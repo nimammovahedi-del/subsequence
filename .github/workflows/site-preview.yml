@@ -1,34 +1,57 @@
 name: site-preview
-# Throwaway: rebuilds the site from the data on the `data-preview` branch and
-# deploys it. Makes no requests to EDGAR.
+# Throwaway: rebuilds the site from the artifacts of a finished backfill run
+# and deploys it. Makes no requests to EDGAR. Also publishes the review
+# packets and exports to the orphan branch `data-review` for labelling.
 on:
   push:
     branches: [bootstrap/site]
 permissions:
-  contents: read
+  contents: write
+  actions: read
 concurrency:
   group: site-preview
   cancel-in-progress: true
+env:
+  RUN_ID: "46137637880"
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with:
-          ref: data-preview
-          path: data-in
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: python -m pip install -e .
-      - run: rm -rf data-in/.git && python -m subsequence site --from data-in --out site-out
+      - name: Download backfill output
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download "$RUN_ID" -R "$GITHUB_REPOSITORY" -n dist -D data-in
+          gh run download "$RUN_ID" -R "$GITHUB_REPOSITORY" -n review-packets -D review-in
+          ls data-in | head -40; du -sh data-in review-in
+      - name: Publish review packets and exports to data-review
+        run: |
+          mkdir out && cp -r review-in out/review
+          for p in exports manifest.json coverage.txt; do [ -e "data-in/$p" ] && cp -r "data-in/$p" out/ || true; done
+          find data-in -maxdepth 2 -not -path 'data-in/api/*' | head -60 > out/dist-listing.txt
+          cd out
+          git init -q -b data-review
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Review packets and exports from run ${RUN_ID}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" data-review
+      - name: Build site
+        run: |
+          set -o pipefail
+          python -m subsequence site --from data-in --out site-out 2>&1 | tee build.log
       - name: Deploy
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: 4a1a222aa396d1f60add72e0f8f99ffd
         run: |
-          echo "DEPLOY files: $(find site-out -type f | wc -l)"
+          set -o pipefail
+          echo "DEPLOY files: $(find site-out -type f | wc -l)"; du -sh site-out
           npx --yes wrangler@4 pages deploy site-out --project-name subsequence --branch main --commit-dirty=true | tee deploy.log
           grep -Eo 'https://[a-z0-9.-]+\.pages\.dev' deploy.log | sort -u | sed 's/^/DEPLOY url: /'
