@@ -12,7 +12,7 @@ Subsequence keeps a version history of what public companies tell investors abou
 ## Hard rules
 
 1. **$0.** Free data (SEC EDGAR, public domain), free tiers only. Never buy court documents.
-2. **No AI at runtime.** No API key exists. Deterministic rules do triage. Model labelling happens in batch, by Claude sessions that read review packets (`review-packets`), and is committed as JSONL under `labels/`. The pipeline merges those labels. Anything not yet labelled is published as `review: "rules"` rather than `review: "model"`.
+2. **No AI at runtime.** No API key exists. Deterministic rules do triage. Model labelling happens in batch, by language-model sessions that read review packets (`review-packets`), and is committed as JSONL under `labels/`. The pipeline merges those labels. Anything not yet labelled is published as `review: "rules"` rather than `review: "model"`.
 3. **Visitors never cause a database read.** See the read budget below.
 4. **Every claim links to an official record.** Each event stores the accession number and the sec.gov URL of the filing it came from. Wording is "last mentioned in", never "closed" or "dropped".
 5. **SEC fair access.** Declared User-Agent from the `SEC_USER_AGENT` variable, at most 5 requests a second (the SEC limit is 10), and every response cached so nothing is fetched twice.
