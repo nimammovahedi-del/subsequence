@@ -12,7 +12,7 @@ Subsequence keeps a version history of what public companies tell investors abou
 ## Hard rules
 
 1. **$0.** Free data (SEC EDGAR, public domain), free tiers only. Never buy court documents.
-2. **No AI at runtime.** No API key exists. Deterministic rules do triage. Model labelling happens in batch, by Claude sessions, and is committed as JSONL under `labels/`. The pipeline merges those labels. Anything not yet labelled is published as `review: "rules"` rather than `review: "model"`.
+2. **No AI at runtime.** No API key exists. Deterministic rules do triage. Model labelling happens in batch, by Claude sessions that read review packets (`review-packets`), and is committed as JSONL under `labels/`. The pipeline merges those labels. Anything not yet labelled is published as `review: "rules"` rather than `review: "model"`.
 3. **Visitors never cause a database read.** See the read budget below.
 4. **Every claim links to an official record.** Each event stores the accession number and the sec.gov URL of the filing it came from. Wording is "last mentioned in", never "closed" or "dropped".
 5. **SEC fair access.** Declared User-Agent from the `SEC_USER_AGENT` variable, at most 5 requests a second (the SEC limit is 10), and every response cached so nothing is fetched twice.
@@ -29,8 +29,16 @@ GitHub Actions (daily)                     Cloudflare, account lrdrill
   build /exports/v1  ------------->  same static assets
 ```
 
-- The pipeline is Python 3.12 in `subsequence/`. State lives in one SQLite file plus an HTTP cache, both restored at the start of each run and saved at the end (GitHub release asset `data-latest`; R2 if it outgrows 2 GB).
+- The pipeline is Python 3.12 in `subsequence/`. State lives in one SQLite file plus an HTTP cache. The SQLite file is saved, gzipped, as an asset of the GitHub release `data-latest` (R2 if it outgrows the 2 GB asset limit); the HTTP cache lives in the Actions cache.
 - The development environment cannot reach sec.gov. Fetching happens only in GitHub Actions.
+
+### Backfill and daily runs
+
+- **Backfill** (`.github/workflows/backfill.yml`, manual): the company list (`--top N`) is split into N shards by `--shard I/N`. Companies are sorted by CIK and the k-th goes to shard `k mod N + 1`, so the split is deterministic and shard sizes differ by at most one. Each shard job runs `ingest` and `build` into its own SQLite file and uploads it as an artifact. A final job runs `merge`, which copies every company from the shard files into one database (a company in a later file replaces all of its rows), re-applies `labels/`, and exports once. Sharded-then-merged output is byte-identical to an unsharded run (tested on the fixtures). At most two shards run at a time, each limited to 2.5 requests a second, so the total stays at 5.
+- **Daily** (`.github/workflows/daily.yml`, scheduled): restores the database from the release asset, runs `run-all --since-last` and exports. `--since-last` asks each stored company only for filings on or after its newest stored filing, and `build --incremental` re-aligns and re-threads only companies that got a new filing. Flags and plans (8-Ks, Form 4s) are refreshed for every company, because they arrive between periodic filings. Incremental output is byte-identical to a full rebuild (tested on the fixtures).
+- Flags and plans are stored in the `feed_records` table at build time, so `merge` and `export --no-feeds` need no access to EDGAR. In incremental runs a company whose submissions list is unchanged (same accession numbers) keeps its stored flags and plans.
+- Both workflows read `SEC_USER_AGENT` from `vars.SEC_USER_AGENT` and stop at the first step if it is unset. Neither deploys anything yet. Both are untested: they were checked by reading, YAML parsing and a local run of the same commands against the fixtures.
+- Known limits, from estimates rather than runs: a ten-year, 500-company backfill is about 25 times the 35-minute live run, about 15 hours of fetching at 5 requests a second, so 12 shards (2 at a time) take about 2.5 hours each. The database is about 170 KB per filing on the fixtures, so about 3.5 GB for 20,000 filings, which should gzip to about 1 GB, under the 2 GB asset limit. The HTTP caches of all shards together will exceed the 10 GB Actions cache limit, so older shard caches get evicted. The daily run's own cache starts empty: its first runs re-read the 8-K, Form 4 and periodic documents of every company that filed anything that day.
 - The site is static files. There is no Worker script on the request path.
 
 ## Read budget (Cloudflare free tier, checked 2026-11-27)
@@ -38,7 +46,7 @@ GitHub Actions (daily)                     Cloudflare, account lrdrill
 | Resource | Free limit | Subsequence use | How it stays there |
 |---|---|---|---|
 | Static asset requests | Free and unlimited | All page views and all JSON | Everything a visitor sees is a pre-built file |
-| Static asset files | 20,000 per deployment, 25 MiB each | Target under 5,000 | One HTML page and one JSON bundle per company. Redlines render in the browser from the company bundle, not one file per filing pair |
+| Static asset files | 20,000 per deployment, 25 MiB each | At most 12 per company (11 JSON + 1 HTML): 6,000 for 500 companies at the ceiling, about 2,800 expected | See "Company data" below. Redlines render in the browser from the per-section change files, not one file per filing pair |
 | Worker requests | 100,000 a day | 0 for browsing | No Worker on the request path. Do not set `run_worker_first`. Do not enable Workers Caching, which bills static requests |
 | D1 rows read | 5 million a day, hard-enforced since 2026-09-01 | 0 for browsing | D1 is not used for the site. If alerts or accounts are added later, they get their own budget: at most 20 rows read per request, indexed lookups only, no table scans |
 | D1 rows written | 100,000 a day | 0 | The build writes files, not D1 rows |
@@ -55,15 +63,43 @@ Search is a static index built at deploy time (client-side), so it also costs no
   `inq_` + first 16 hex of sha1(`cik|first_accession|normalised_anchor`).
 - The company-record product (separate repo) owns corporate-family matching. Subsequence only publishes by CIK.
 
+## Company data for the site: `/api/v1/`
+
+| File | Contents |
+|---|---|
+| `index.json` | every company: cik, name, ticker, counts, latest filing, `bundle` path |
+| `went-quiet.json` | inquiry records with status `not_in_latest`, except those whose `absence_note` is `reworded_still_present` or `merged_into_other_paragraph` |
+| `company/<cik>.json` | the first file a company page loads: `company`, `filings` (with section methods and lengths), `inquiries` (same records as the export), `change_counts` per section (`total`, `boilerplate`, `indexed`), `change_files`, `changes`, `snippets_omitted` |
+| `company/<cik>/changes-<kind>.json` | full change records for one section: `legal_proceedings`, `contingencies` or `risk_factors` |
+| `company/<cik>/changes-<kind>-<year>[-<year>][-pN].json` | the same, split when one file would exceed the file limit: whole years packed together in filing order, a year split by filing, a filing by change |
+
+- `changes` in the company file is a compact index of the changes that are not tagged boilerplate, grouped by comparison: `[{kind, from_accession, to_accession, file, items: [{id, change_type, tags, materiality, snippet}]}]`. `file` indexes `change_files` (`{path, kind, count, from_date, to_date}`), where the full record with `old_text` and `new_text` lives. Boilerplate changes are counted in `change_counts` and kept in the change files, not in the index.
+- `snippet` is about 200 characters starting a few words before the first changed word. If the company file would exceed 900,000 bytes, snippets are set to null, lowest materiality first, and `snippets_omitted` counts them.
+- Full change records: `{id, kind, change_type, from_accession, to_accession, old_text, new_text, similarity, tags, entities, materiality, review}`. Filing dates, forms and URLs come from the company file's `filings`.
+
+**Size targets**, checked by a size report printed at every export (`SIZE TARGET EXCEEDED` lines; `--strict-sizes` makes them fatal) and by a test on the fixtures:
+
+| Target | Limit | Fixtures (20 companies) | Live estimate, 10 years (see below) |
+|---|---|---|---|
+| company file (first load) | under 1 MB | largest 244 KB (SMCI) | largest 900 KB (3M, 2,907 of 4,087 snippets dropped) |
+| any single file | under 2 MB | largest 1.05 MB | largest 1.93 MB |
+| JSON files per company | at most 11 (12 with the HTML page) | at most 4 | at most 9, mean 4.5 |
+
+If a company would need more than 11 JSON files, boilerplate changes are left out of its change files too (`boilerplate_included: false`); they stay counted.
+
+Live estimate: the 20 preview bundles (2021-01 to 2026-11) were re-split with the same code, and each company's history was replayed shifted back five years and cut at 2017-01-01 to approximate ten years. For those 20 companies that gives 66 MB in 91 files. These 20 were chosen for heavy legal disclosure, so 500 times their mean (1.7 GB, about 2,300 files) is an upper estimate.
+
 ## Export contract for other products: `/exports/v1/`
 
 Rebuilt in full on every site build. No runtime calls between products.
 
 - `manifest.json`: `schema_version`, `generated_at`, `files: [{name, record_type, count, sha256, bytes}]`
 - `inquiries.ndjson.gz`: one record per inquiry thread
-  `{record_type:"inquiry", id, cik, company_name, title, matter_type, agency_or_court, status, first_mentioned, last_mentioned, events, confidence, review, page_url, updated_at}`
+  `{record_type:"inquiry", id, cik, company_name, title, matter_type, agency_or_court, status, absence_note, absence_evidence, merged_from, first_mentioned, last_mentioned, events, confidence, review, page_url, updated_at}`
   - `matter_type`: `investigation | subpoena | litigation | other`
-  - `status`: `mentioned_in_latest | not_in_latest | outcome_stated`
+  - `status`: `mentioned_in_latest | not_in_latest | outcome_stated`, always computed from the filings. A label with `absence_note: outcome_stated_elsewhere` exports `outcome_stated`.
+  - `absence_note`: `null | absent | reworded_still_present | merged_into_other_paragraph | outcome_stated_elsewhere`, set only by a reviewed label and only while status is `not_in_latest` (or became `outcome_stated` through it). `reworded_still_present` and `merged_into_other_paragraph` mean the matter is still in the next filing in other words, so these threads are left out of went-quiet. `absence_evidence`: null or a short quote supporting the note.
+  - `merged_from`: ids of threads combined into this one by `same_matter_as` labels (union of mentions, earliest first mention, latest last mention, status recomputed). The exported id is that of the thread the others point to. Threads labelled `drop` are not exported.
   - `first_mentioned`, `last_mentioned`: `{accession, form, filed_date, url}`
   - `events`: `[{date, accession, url, change_type, excerpt}]`, excerpt at most 300 characters
   - `confidence`: 0 to 1
