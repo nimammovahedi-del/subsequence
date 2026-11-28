@@ -119,3 +119,5 @@ A thread is listed in `api/v1/went-quiet.json` only when all of these hold:
 3. No label says the matter is still present in other words (`reworded_still_present`, `merged_into_other_paragraph`) or that an outcome was stated.
 
 The wording on any page is "last mentioned in", never "closed" or "dropped".
+
+Each inquiry record carries rule 2 as `absent_from_later_annual` (true or false), so other products can apply the same test.
