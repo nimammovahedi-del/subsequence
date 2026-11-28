@@ -1,0 +1,204 @@
+name: backfill
+# Full history for the N largest filers, split into shard jobs so that no job
+# comes near the 6-hour limit. Not yet run: written and checked by reading only.
+#
+# plan    resolves the company list once (so every shard sees the same list)
+# shard   ingest + build for its part of the list; uploads its SQLite file
+# merge   merges all shard files, applies labels/, exports once, uploads dist
+#
+# Fair access: at most 2 shards run at a time, each at 2.5 requests a second,
+# so the workflow as a whole stays at 5 requests a second.
+on:
+  workflow_dispatch:
+    inputs:
+      top:
+        description: Number of largest filers, by dei:EntityPublicFloat
+        type: number
+        default: 500
+      since:
+        description: Earliest filing date (YYYY-MM-DD)
+        type: string
+        default: "2016-01-01"
+      shards:
+        description: Number of shard jobs (1-40)
+        type: number
+        default: 12
+      save_state:
+        description: Save the merged database as release asset data-latest/subsequence.sqlite.gz (the daily run starts from it)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+# backfill and daily both write the saved state: never run them at once
+concurrency:
+  group: subsequence-state
+  cancel-in-progress: false
+
+env:
+  SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      shards: ${{ steps.shards.outputs.shards }}
+      companies: ${{ steps.companies.outputs.companies }}
+    steps:
+      - name: Check SEC contact is configured
+        run: |
+          if [ -z "$SEC_USER_AGENT" ]; then
+            echo "::error::Repository variable SEC_USER_AGENT is not set (Settings > Secrets and variables > Actions > Variables). EDGAR requires a declared User-Agent: a project name and a contact address."
+            exit 1
+          fi
+      - name: Check inputs
+        id: shards
+        env:
+          TOP: ${{ inputs.top }}
+          SINCE: ${{ inputs.since }}
+          SHARDS: ${{ inputs.shards }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, re, sys
+          top, since, shards = os.environ["TOP"], os.environ["SINCE"], os.environ["SHARDS"]
+          if not re.fullmatch(r"[0-9]+", top) or not 1 <= int(top) <= 5000:
+              sys.exit(f"::error::top must be a whole number from 1 to 5000, got {top!r}")
+          if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", since):
+              sys.exit(f"::error::since must be YYYY-MM-DD, got {since!r}")
+          if not re.fullmatch(r"[0-9]+", shards) or not 1 <= int(shards) <= 40:
+              sys.exit(f"::error::shards must be a whole number from 1 to 40, got {shards!r}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("shards=" + json.dumps(list(range(1, int(shards) + 1))) + "\n")
+          EOF
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -e .
+      - name: Resolve company list
+        id: companies
+        env:
+          TOP: ${{ inputs.top }}
+        run: |
+          set -o pipefail
+          list=$(python -m subsequence list-companies --source edgar --cache work/http-cache --top "$TOP")
+          echo "$(echo "$list" | tr ',' '\n' | wc -l) companies"
+          echo "companies=$list" >> "$GITHUB_OUTPUT"
+
+  shard:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    env:
+      COMPANIES: ${{ needs.plan.outputs.companies }}
+      SHARD: ${{ matrix.shard }}/${{ inputs.shards }}
+      SINCE: ${{ inputs.since }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -e .
+      - uses: actions/cache@v4
+        with:
+          path: work/http-cache
+          key: edgar-cache-shard-${{ matrix.shard }}-of-${{ inputs.shards }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            edgar-cache-shard-${{ matrix.shard }}-of-${{ inputs.shards }}-
+      - name: Ingest
+        run: |
+          python -m subsequence --db work/shard.sqlite ingest --source edgar --cache work/http-cache \
+            --max-rps 2.5 --companies "$COMPANIES" --shard "$SHARD" --since "$SINCE"
+      - name: Build (segment, align, threads, exhibit 21, flags, plans)
+        run: |
+          set -o pipefail
+          /usr/bin/time -v python -m subsequence --db work/shard.sqlite build --source edgar \
+            --cache work/http-cache --max-rps 2.5 --tolerate-segment-errors 2>&1 | tee build.log | tail -120
+      - name: Pack shard database
+        run: |
+          python - <<'EOF'
+          import os, sqlite3
+          out = f"work/shard-{os.environ['SHARD'].split('/')[0]}.sqlite"
+          sqlite3.connect("work/shard.sqlite").execute(f"VACUUM INTO '{out}'")
+          print(out, os.path.getsize(out), "bytes")
+          EOF
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.shard }}
+          path: work/shard-${{ matrix.shard }}.sqlite
+          if-no-files-found: error
+          retention-days: 7
+
+  merge:
+    needs: [plan, shard]
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: write  # only used by "Save state" when save_state is true
+    env:
+      SHARDS: ${{ inputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -e .
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: shard-*
+          path: work/shards
+          merge-multiple: true
+      - name: Check every shard arrived
+        run: |
+          ls -l work/shards
+          n=$(find work/shards -name 'shard-*.sqlite' | wc -l)
+          if [ "$n" -ne "$SHARDS" ]; then
+            echo "::error::expected $SHARDS shard databases, found $n"
+            exit 1
+          fi
+      - name: Merge, apply labels, export
+        run: |
+          set -o pipefail
+          python -m subsequence --db work/subsequence.sqlite merge work/shards/shard-*.sqlite \
+            --out dist --review-out review-packets 2>&1 | tee merge.log
+          if grep -q "SIZE TARGET EXCEEDED" merge.log; then
+            grep "SIZE TARGET EXCEEDED" merge.log | sed 's/^/::warning::/'
+          fi
+          python -m subsequence --db work/subsequence.sqlite coverage > dist/coverage.txt
+          du -sh dist work/subsequence.sqlite
+          find dist -type f | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: review-packets
+          path: review-packets
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Save state
+        if: ${{ inputs.save_state }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gzip -1 -c work/subsequence.sqlite > work/subsequence.sqlite.gz
+          ls -l work/subsequence.sqlite.gz
+          if ! gh release view data-latest >/dev/null 2>&1; then
+            gh release create data-latest --prerelease --title "Pipeline state" \
+              --notes "Pipeline state (SQLite, gzipped). Written by the backfill and daily workflows; not a software release."
+          fi
+          gh release upload data-latest work/subsequence.sqlite.gz --clobber
