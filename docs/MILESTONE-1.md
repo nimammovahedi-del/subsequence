@@ -159,3 +159,28 @@ These were confirmed correct:
 - Inquiry `events[].change_type` has two values beyond first_mention and modified: `last_mention`, and `not_mentioned` (the next filing after the last mention).
 - `exhibit21.ndjson.gz` includes only rows whose text was fetched.
 - The flags and plans files come from the sibling modules `flags.py` and `plans.py`. They are called from `export.py`, and their exceptions are caught.
+
+## Live run against EDGAR (2026-11-28)
+
+The `preview-run` workflow ran the whole pipeline against live EDGAR for the same 20 companies, filings since 2021-01-01. Output is on the orphan branch `data-preview`.
+
+| Measure | Result |
+|---|---|
+| Wall time | 35 min 26 s on a GitHub-hosted runner, cold cache |
+| Peak memory | about 590 MB |
+| Periodic filings | 456 (113 10-K, 343 10-Q) |
+| Legal proceedings found | 456 of 456 (331 are cross-references) |
+| Contingencies note found | 441 of 456 (96.7%) |
+| Risk factors in 10-Ks | 112 of 113 |
+| Change events | 18,199 |
+| Inquiry threads | 147: 56 mentioned in latest, 33 outcome stated, 58 not in latest |
+| Flags | 1,140 |
+| Plan records | 2,932 |
+| Exhibit 21 texts | 113 |
+| Company bundles | 37 MB of JSON in total, largest 5.9 MB (3M) |
+
+What the live run shows that the samples did not:
+
+- The 58 "not in latest" threads are not yet fit to publish as a feed. Several are the same matter split into two or three threads (J&J opioid subpoenas, Pfizer Quillivant, 3M PFAS), some have mechanical titles that are not readable, and single-mention threads with low confidence are mostly noise. They need the batch labelling pass (merge, retitle, drop) before anything is shown.
+- Company bundles are large because every change carries full old and new text. They must be split or trimmed before the site is built (target under 1 MB per first load).
+- A full 500-company, ten-year backfill will not fit one 6-hour job at this speed. It needs the HTTP cache persisted between runs and the backfill sharded across several runs.
