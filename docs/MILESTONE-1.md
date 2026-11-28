@@ -187,7 +187,7 @@ What the live run shows that the samples did not:
 
 ## After the first labelling batch (2026-11-28)
 
-Four Sonnet sessions labelled all 147 threads from review packets (`labels/2026-11-28-batch-01.jsonl`): 10 dropped, 29 merged into another thread, 55 absence notes (20 absent, 20 outcome stated elsewhere, 12 reworded and still present, 3 merged into another paragraph).
+Four language-model sessions labelled all 147 threads from review packets (`labels/2026-11-28-batch-01.jsonl`): 10 dropped, 29 merged into another thread, 55 absence notes (20 absent, 20 outcome stated elsewhere, 12 reworded and still present, 3 merged into another paragraph).
 
 | | Rules only | With labels and the annual-report rule |
 |---|---|---|
