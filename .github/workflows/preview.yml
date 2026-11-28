@@ -45,7 +45,7 @@ jobs:
         run: |
           set -o pipefail
           /usr/bin/time -v python -m subsequence -v run-all --source edgar --cache work/http-cache \
-            --companies "$COMPANIES" --since "$SINCE" --out dist 2>&1 | tee run.log | tail -200
+            --companies "$COMPANIES" --since "$SINCE" --out dist --review-out dist/review 2>&1 | tee run.log | tail -200
       - name: Summaries
         if: always()
         run: |
