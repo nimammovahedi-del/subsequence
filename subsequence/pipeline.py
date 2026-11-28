@@ -20,18 +20,52 @@ log = logging.getLogger("subsequence")
 
 # --------------------------------------------------------------------- ingest
 
+def parse_shard(spec: str | None) -> tuple[int, int] | None:
+    """``"I/N"`` (1-based) -> (I, N)."""
+    if not spec:
+        return None
+    try:
+        i, n = (int(x) for x in spec.split("/"))
+    except ValueError:
+        raise ValueError(f"--shard must look like I/N, got {spec!r}") from None
+    if n < 1 or not 1 <= i <= n:
+        raise ValueError(f"--shard {spec}: need 1 <= I <= N")
+    return i, n
+
+
+def shard_select(ciks, shard: tuple[int, int] | None) -> list[str]:
+    """Deterministic split of a company list: sort by CIK, deduplicate, and
+    give the k-th company (0-based) to shard ``k % N + 1``. Every company lands
+    in exactly one shard and shard sizes differ by at most one."""
+    ordered = sorted({cik10(c) for c in ciks})
+    if not shard:
+        return ordered
+    i, n = shard
+    return [c for k, c in enumerate(ordered) if k % n == i - 1]
+
+
 def ingest(con, source: Source, companies: list[str] | None = None, since: str | None = None,
-           forms=PERIODIC_FORMS) -> list[str]:
-    """Register companies and their periodic filings. Returns the CIKs ingested."""
+           forms=PERIODIC_FORMS, shard: tuple[int, int] | None = None, since_last: bool = False) -> list[str]:
+    """Register companies and their periodic filings. Returns the CIKs ingested.
+
+    ``shard`` keeps only this shard's part of the company list. With
+    ``since_last`` a company already stored is asked only for filings on or
+    after its newest stored filing (others start at ``since``), and with no
+    companies given the stored companies are used."""
     tickers = source.company_tickers()
+    latest = store.latest_filing_dates(con) if since_last else {}
+    stored = [r[0] for r in con.execute("SELECT cik FROM companies ORDER BY cik")] if since_last else []
     if companies:
         resolved = resolve_companies(tickers, companies)
+    elif stored:
+        resolved = resolve_companies(tickers, stored)
     elif hasattr(source, "ciks"):
         resolved = resolve_companies(tickers, source.ciks())
     else:
         raise ValueError("no companies given")
+    keep = set(shard_select([c for c, _t, _n in resolved], shard))
     out = []
-    for c, ticker, name in resolved:
+    for c, ticker, name in sorted({r[0]: r for r in resolved if r[0] in keep}.values()):
         try:
             sub = source.submissions(c)
             name = sub.get("name") or name
@@ -40,7 +74,7 @@ def ingest(con, source: Source, companies: list[str] | None = None, since: str |
         except Exception as e:  # noqa: BLE001
             log.warning("no submissions for %s: %s", c, e)
         store.upsert_company(con, c, name, ticker)
-        for f in source.filings(c, forms, since):
+        for f in source.filings(c, forms, latest.get(c) or since):
             store.upsert_filing(con, f)
         out.append(c)
     store.set_meta(con, "source", {"kind": source.name,
@@ -49,6 +83,12 @@ def ingest(con, source: Source, companies: list[str] | None = None, since: str |
         store.set_meta(con, "since", since)
     con.commit()
     return out
+
+
+def companies_with_new_filings(con) -> list[str]:
+    """Companies with periodic filings not yet segmented (new since the last build)."""
+    return [r[0] for r in con.execute(
+        "SELECT DISTINCT cik FROM filings WHERE form IN ('10-K','10-Q') AND segmented=0 ORDER BY cik")]
 
 
 # -------------------------------------------------------------------- segment
@@ -123,13 +163,21 @@ def build_changes(con, cik: str) -> list[dict]:
     return rows
 
 
-def build(con, source: Source | None = None, force: bool = False, ciks: list[str] | None = None) -> dict:
+def build(con, source: Source | None = None, force: bool = False, ciks: list[str] | None = None,
+          incremental: bool = False) -> dict:
+    """Segment new filings, then rebuild changes and threads for ``ciks``
+    (default all companies; with ``incremental``, only companies that had new
+    filings) and apply labels."""
     if source is None:
         meta = store.get_meta(con, "source") or {"kind": "fixtures", "root": None}
         source = make_source(meta["kind"], meta.get("root"))
+    if incremental and ciks is None:
+        ciks = companies_with_new_filings(con)
     errors = segment_all(con, source, force=force)
-    ciks = ciks or [r[0] for r in con.execute("SELECT cik FROM companies ORDER BY cik")]
-    stats = {"segment_errors": errors, "changes": 0, "inquiries": 0}
+    if ciks is None:
+        ciks = [r[0] for r in con.execute("SELECT cik FROM companies ORDER BY cik")]
+    stats = {"segment_errors": errors, "changes": 0, "inquiries": 0, "companies_rebuilt": len(ciks),
+             "rebuilt_ciks": [cik10(c) for c in ciks]}
     for c in ciks:
         c = cik10(c)
         stats["changes"] += len(build_changes(con, c))
