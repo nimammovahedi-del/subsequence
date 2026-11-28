@@ -2,6 +2,8 @@ name: preview-run
 # Runs the pipeline against live EDGAR for a small set of companies and
 # publishes the output to the orphan branch `data-preview` for inspection.
 on:
+  push:
+    branches: [bootstrap/fixtures]
   workflow_dispatch:
     inputs:
       companies:
@@ -20,7 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
-      SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+      SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT || 'Subsequence filings research benswolo7776@gmail.com' }}
       COMPANIES: ${{ inputs.companies || 'BA,WFC,META,TSLA,JNJ,PFE,WMT,GOOGL,AMZN,UNH,MMM,XOM,GS,JPM,COIN,SMCI,UBER,CVS,ADM,HON' }}
       SINCE: ${{ inputs.since || '2021-01-01' }}
     steps:
