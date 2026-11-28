@@ -48,33 +48,25 @@ def icon(k: str) -> str:
             f'stroke-width="1.4" aria-hidden="true">{ICONS[k]}</svg>')
 
 
-def logo_svg(light: bool = False, size: int = 34) -> str:
-    """The six-square mark: ink and orange squares, one dashed hollow square."""
-    a, b = ("#ffffff", "#ffffff") if light else ("#16181d", "#d9480f")
-    h = round(size * 22 / 34)
-    return (f'<svg width="{size}" height="{h}" viewBox="0 0 34 22" aria-hidden="true">'
-            f'<rect x="0" y="0" width="9" height="9" fill="{a}"/><rect x="12" y="0" width="9" height="9" fill="{b}"/>'
-            f'<rect x="24.75" y="0.75" width="7.5" height="7.5" fill="none" stroke="{a}" stroke-width="1.5" '
-            f'stroke-dasharray="2.5 2"/>'
-            f'<rect x="0" y="12" width="9" height="9" fill="{b}" opacity=".45"/>'
-            f'<rect x="12" y="12" width="9" height="9" fill="{a}"/><rect x="24" y="12" width="9" height="9" '
-            f'fill="{b}"/></svg>')
+def logo_svg(light: bool = False, size: int = 28) -> str:
+    """The offset-filings mark: two outlined pages behind a solid accent page."""
+    k, bg = ("#ffffff", "#16181d") if light else ("#16181d", "#ffffff")
+    return (f'<svg width="{size}" height="{size}" viewBox="0 0 48 48" aria-hidden="true">'
+            f'<rect x="5" y="5" width="26" height="26" fill="none" stroke="{k}" stroke-width="2.5"/>'
+            f'<rect x="11" y="11" width="26" height="26" fill="{bg}" stroke="{k}" stroke-width="2.5"/>'
+            f'<rect x="17" y="17" width="26" height="26" class="logo-accent"/></svg>')
 
 
 def logo(light: bool = False) -> str:
-    return f'<a class="logo" href="/">{logo_svg(light)}<span>Subsequence</span></a>'
+    return f'<a class="logo" href="/" aria-label="Subsequence">{logo_svg(light)}<span>Sub<b>sequence</b></span></a>'
 
 
 def favicon_svg() -> str:
-    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36">'
-            '<rect width="36" height="36" fill="#ffffff"/>'
-            '<g transform="translate(1 7)">'
-            '<rect x="0" y="0" width="9" height="9" fill="#16181d"/><rect x="12" y="0" width="9" height="9" fill="#d9480f"/>'
-            '<rect x="24.75" y="0.75" width="7.5" height="7.5" fill="none" stroke="#16181d" stroke-width="1.5" '
-            'stroke-dasharray="2.5 2"/>'
-            '<rect x="0" y="12" width="9" height="9" fill="#d9480f" opacity=".45"/>'
-            '<rect x="12" y="12" width="9" height="9" fill="#16181d"/><rect x="24" y="12" width="9" height="9" '
-            'fill="#d9480f"/></g></svg>\n')
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">'
+            '<rect width="48" height="48" fill="#ffffff"/>'
+            '<rect x="5" y="5" width="26" height="26" fill="none" stroke="#16181d" stroke-width="3"/>'
+            '<rect x="11" y="11" width="26" height="26" fill="#ffffff" stroke="#16181d" stroke-width="3"/>'
+            '<rect x="17" y="17" width="26" height="26" fill="#d92d20"/></svg>\n')
 
 
 def sec_link(url: str | None, text: str, cls: str = "f") -> str:
