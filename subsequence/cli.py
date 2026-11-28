@@ -78,7 +78,7 @@ def cmd_build(args) -> int:
 def _print_export(res, out) -> None:
     for f in res["manifest"]["files"]:
         print(f"{f['name']:24} {f['count']:6} records  {f['bytes']:9} bytes  {f['sha256'][:12]}")
-    print(f"{res['companies']} company bundles, {res['went_quiet']} went-quiet threads -> {out}")
+    print(f"{res['companies']} company bundles, {res['went_quiet']} went-quiet threads ({res.get('went_quiet_candidates', 0)} more unverified) -> {out}")
     print(format_size_report(res["sizes"]))
 
 
