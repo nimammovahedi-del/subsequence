@@ -536,3 +536,150 @@ def build_threads(con, cik: str) -> list[dict]:
         uniq.append(d)
     uniq.sort(key=lambda d: (d["first_date"], d["id"]))
     return uniq
+
+
+# ------------------------------------------------- labelled, merged threads
+
+ABSENCE_NOTES = ("absent", "reworded_still_present", "merged_into_other_paragraph", "outcome_stated_elsewhere")
+# a reviewer found the matter still in the next filing: it did not go quiet
+NOT_QUIET_NOTES = {"reworded_still_present", "merged_into_other_paragraph"}
+
+
+def mention_filings(con, cik: str) -> list[dict]:
+    """The company's periodic filings that have a section mentions come from,
+    in filing order (the sequence ``collect_mentions`` walks)."""
+    return [dict(f) for f in store.company_filings(con, cik)
+            if any(store.has_section(con, f["accession"], k) for k in MENTION_KINDS)]
+
+
+def next_comparable_filing(filings: list[dict], mention_forms, last_accession: str) -> dict | None:
+    """First filing after ``last_accession`` of a form that has carried the matter."""
+    seen = {_base_form(f) for f in mention_forms}
+    accs = [f["accession"] for f in filings]
+    if last_accession not in accs:
+        return None
+    for f in filings[accs.index(last_accession) + 1:]:
+        if _base_form(f.get("form", "")) in seen:
+            return f
+    return None
+
+
+def _mention_rows(con, inquiry_id: str) -> list[dict]:
+    return [dict(m) for m in con.execute(
+        """SELECT m.*, f.form, f.url FROM inquiry_mentions m JOIN filings f ON f.accession = m.accession
+           WHERE m.inquiry_id=? ORDER BY m.filed_date, m.accession, m.paragraph_id""", (inquiry_id,))]
+
+
+def _recompute_change_types(ms: list[dict]) -> list[dict]:
+    out = []
+    prev = None
+    i = 0
+    while i < len(ms):
+        j = i
+        while j < len(ms) and ms[j]["accession"] == ms[i]["accession"]:
+            j += 1
+        group = ms[i:j]
+        norms = {normalise(m["text"]) for m in group}
+        for k, m in enumerate(group):
+            if k:
+                ct = "same_filing"
+            elif prev is None:
+                ct = "first_mention"
+            else:
+                ct = "unchanged" if norms == prev else "modified"
+            out.append({**m, "change_type": ct})
+        prev = norms
+        i = j
+    return out
+
+
+def _thread_status(ms: list[dict], filings: list[dict]) -> tuple[str, str | None]:
+    last_acc = ms[-1]["accession"]
+    outcome = None
+    for m in ms:
+        if m["accession"] == last_acc:
+            outcome = outcome or _outcome_sentence(m["text"])
+    if outcome:
+        return "outcome_stated", outcome
+    nxt = next_comparable_filing(filings, [m["form"] for m in ms], last_acc)
+    return ("not_in_latest" if nxt else "mentioned_in_latest"), None
+
+
+def _agency_key(a: str):
+    return _agency_label([a])
+
+
+def resolved_threads(con, cik: str) -> list[dict]:
+    """Threads as they are published: rule output with labels applied, groups
+    joined by ``same_matter_as`` combined into one thread, dropped threads left
+    out. A thread that is not merged keeps its rule status and mentions
+    unchanged; a merged one gets the union of mentions and a recomputed status.
+
+    ``same_matter_as`` is followed to the end of the chain within the company;
+    a pointer to an unknown id or another company is ignored, and a thread
+    whose chain runs into a cycle is not merged. The thread at the end of the chain (the root) gives the id,
+    title, matter type, review and confidence. Dropping the root drops the
+    whole group; dropping a member removes only its mentions."""
+    rows = {r["id"]: dict(r) for r in con.execute("SELECT * FROM inquiries WHERE cik=?", (cik,))}
+
+    def root_of(i):
+        seen = [i]
+        while True:
+            nxt = rows[seen[-1]].get("same_matter_as")
+            if not nxt or nxt not in rows:
+                return seen[-1]
+            if nxt in seen:
+                return i  # a cycle: labels contradict each other, merge nothing
+            seen.append(nxt)
+
+    groups: dict[str, list[str]] = {}
+    for i in sorted(rows):
+        groups.setdefault(root_of(i), []).append(i)
+    filings = None
+    out = []
+    for rid in sorted(groups, key=lambda r: (rows[r]["first_date"], r)):
+        root = rows[rid]
+        if root.get("dropped"):
+            continue
+        members = [rows[i] for i in groups[rid] if not rows[i].get("dropped")]
+        members.sort(key=lambda r: (r["first_date"], r["id"]))
+        if len(members) == 1:
+            ms = _mention_rows(con, rid)
+            t = {**root, "mentions": ms, "merged_from": []}
+        else:
+            filings = filings if filings is not None else mention_filings(con, cik)
+            by_key = {}
+            for mem in members:
+                for m in _mention_rows(con, mem["id"]):
+                    k = (m["accession"], m["paragraph_id"])
+                    if k not in by_key or len(m["text"]) > len(by_key[k]["text"]):
+                        by_key[k] = m
+            ms = sorted(by_key.values(), key=lambda m: (m["filed_date"], m["accession"], m["paragraph_id"]))
+            ms = _recompute_change_types(ms)
+            status, outcome = _thread_status(ms, filings)
+            if root["agency_or_court"] != root.get("rule_agency"):
+                agency = root["agency_or_court"]  # labelled
+            else:
+                ags = {a for mem in members for a in (mem["agency_or_court"] or "").split("; ") if a}
+                agency = "; ".join(sorted(ags, key=_agency_key))
+            t = {**root, "mentions": ms, "status": status, "outcome_text": outcome, "agency_or_court": agency,
+                 "first_accession": ms[0]["accession"], "first_date": ms[0]["filed_date"],
+                 "last_accession": ms[-1]["accession"], "last_date": ms[-1]["filed_date"],
+                 "merged_from": [m["id"] for m in members if m["id"] != rid]}
+        # the absence note of the root, else of the member holding the last mention
+        note_src = root if root.get("absence_note") else next(
+            (m for m in members if m.get("absence_note") and m["last_accession"] == t["last_accession"]), None)
+        note = note_src.get("absence_note") if note_src else None
+        evidence = note_src.get("absence_evidence") if note_src else None
+        if t["status"] != "not_in_latest":
+            note = evidence = None  # the matter is mentioned again; the note is moot
+        elif note == "outcome_stated_elsewhere":
+            t["status"] = "outcome_stated"
+            t["outcome_text"] = evidence or t.get("outcome_text")
+        t["absence_note"], t["absence_evidence"] = note, evidence
+        out.append(t)
+    return out
+
+
+def went_quiet(t: dict) -> bool:
+    return t["status"] == "not_in_latest" and t.get("absence_note") not in NOT_QUIET_NOTES

@@ -11,9 +11,9 @@ from pathlib import Path
 from . import exhibit21, store
 from .coverage import format_table, rows_from_db, summarize
 from .edgar import fixtures_dir, make_source
-from .export import export
-from .labels import review_queue
-from .pipeline import build, ingest
+from .export import export, format_size_report, refresh_feeds
+from .labels import apply_labels, review_queue
+from .pipeline import build, ingest, parse_shard
 
 DEFAULT_DB = "work/subsequence.sqlite"
 
@@ -27,7 +27,8 @@ def _source(args, con=None):
             kind, root = meta["kind"], root or meta.get("root")
     if kind is None:
         kind = "fixtures" if (root or fixtures_dir()) else "edgar"
-    return make_source(kind, root, cache_dir=getattr(args, "cache", "work/http-cache"))
+    return make_source(kind, root, cache_dir=getattr(args, "cache", "work/http-cache"),
+                       max_rps=getattr(args, "max_rps", None) or 5.0)
 
 
 def _companies(args, source) -> list[str] | None:
@@ -42,21 +43,43 @@ def _companies(args, source) -> list[str] | None:
 def cmd_ingest(args) -> int:
     con = store.connect(args.db)
     src = _source(args)
-    ciks = ingest(con, src, _companies(args, src), since=args.since)
+    ciks = ingest(con, src, _companies(args, src), since=args.since, shard=parse_shard(args.shard),
+                  since_last=args.since_last)
+    args.ingested = ciks
     n = con.execute("SELECT COUNT(*) FROM filings").fetchone()[0]
-    print(f"ingested {len(ciks)} companies from {src.name}; {n} filings in {args.db}")
+    shard = f" (shard {args.shard})" if args.shard else ""
+    print(f"ingested {len(ciks)} companies{shard} from {src.name}; {n} filings in {args.db}")
     return 0
 
 
 def cmd_build(args) -> int:
     con = store.connect(args.db)
     src = _source(args, con)
-    stats = build(con, src, force=args.force)
-    n21 = sum(exhibit21.collect(con, src, r[0]) for r in con.execute("SELECT cik FROM companies ORDER BY cik"))
+    incremental = getattr(args, "incremental", False)
+    stats = build(con, src, force=args.force, incremental=incremental)
+    all_ciks = [r[0] for r in con.execute("SELECT cik FROM companies ORDER BY cik")]
+    rebuilt = stats.pop("rebuilt_ciks")
+    n21 = sum(exhibit21.collect(con, src, c) for c in rebuilt)
     con.commit()
     stats["exhibit21_rows"] = n21
+    if not getattr(args, "no_feeds", False):
+        # flags and plans come from 8-Ks and Form 4s, which arrive between
+        # periodic filings: refresh them for every selected company
+        feed_ciks = getattr(args, "ingested", None) or all_ciks
+        notes = refresh_feeds(con, src, feed_ciks, only_changed=incremental, stats=stats)
+        for n in notes:
+            logging.warning(n)
     print(json.dumps(stats, indent=1, sort_keys=True))
-    return 1 if stats["segment_errors"] else 0
+    if stats["segment_errors"] and not getattr(args, "tolerate_segment_errors", False):
+        return 1
+    return 0
+
+
+def _print_export(res, out) -> None:
+    for f in res["manifest"]["files"]:
+        print(f"{f['name']:24} {f['count']:6} records  {f['bytes']:9} bytes  {f['sha256'][:12]}")
+    print(f"{res['companies']} company bundles, {res['went_quiet']} went-quiet threads -> {out}")
+    print(format_size_report(res["sizes"]))
 
 
 def cmd_export(args) -> int:
@@ -66,11 +89,49 @@ def cmd_export(args) -> int:
         try:
             src = _source(args, con)
         except Exception as e:  # noqa: BLE001
-            logging.warning("no source for flags/plans: %s", e)
+            logging.warning("no source for flags/plans, using stored records: %s", e)
     res = export(con, args.out, source=src)
-    for f in res["manifest"]["files"]:
-        print(f"{f['name']:24} {f['count']:6} records  {f['bytes']:9} bytes  {f['sha256'][:12]}")
-    print(f"{res['companies']} company bundles, {res['went_quiet']} went-quiet threads -> {args.out}")
+    _print_export(res, args.out)
+    return 1 if (res["sizes"]["violations"] and getattr(args, "strict_sizes", False)) else 0
+
+
+def cmd_merge(args) -> int:
+    con = store.connect(args.db)
+    st = store.merge_databases(con, args.shards)
+    st["labels_applied"] = apply_labels(con)
+    con.commit()
+    print(json.dumps({"merged": st}, sort_keys=True))
+    if args.out:
+        res = export(con, args.out, source=None)
+        _print_export(res, args.out)
+        if res["sizes"]["violations"] and args.strict_sizes:
+            return 1
+    if args.review_out:
+        return cmd_review_packets(argparse.Namespace(db=args.db, out=args.review_out))
+    return 0
+
+
+def cmd_list_companies(args) -> int:
+    """Resolve the company selection once (e.g. for shard jobs that must all
+    see the same list) and print it as comma-separated CIKs."""
+    from .edgar import resolve_companies
+    from .pipeline import shard_select
+    src = _source(args)
+    wanted = _companies(args, src) or (src.ciks() if hasattr(src, "ciks") else [])
+    ciks = shard_select([c for c, _t, _n in resolve_companies(src.company_tickers(), wanted)],
+                        parse_shard(args.shard))
+    print(",".join(ciks))
+    return 0 if ciks else 1
+
+
+def cmd_review_packets(args) -> int:
+    from .packets import write_packets
+    con = store.connect(args.db)
+    st = write_packets(con, args.out)
+    print(f"{st['inquiries']} inquiries in {st['companies']} review packets -> {args.out} "
+          f"({st['bytes']:,} bytes, largest {st['largest']:,})")
+    for cik in st["over_limit"]:
+        print(f"PACKET OVER LIMIT {cik}")
     return 0
 
 
@@ -105,9 +166,13 @@ def cmd_review_queue(args) -> int:
 def cmd_run_all(args) -> int:
     rc = cmd_ingest(args)
     args.force = False
-    rc |= cmd_build(args)
     args.no_feeds = False
+    args.incremental = args.since_last
+    rc |= cmd_build(args)  # also refreshes flags and plans for the ingested companies
+    args.no_feeds = True  # export uses the records build just stored
     rc |= cmd_export(args)
+    if args.review_out:
+        rc |= cmd_review_packets(argparse.Namespace(db=args.db, out=args.review_out))
     con = store.connect(args.db)
     s = summarize(rows_from_db(con))
     print(json.dumps({"coverage": s}, sort_keys=True))
@@ -124,24 +189,59 @@ def main(argv=None) -> int:
         p.add_argument("--source", choices=["fixtures", "edgar"])
         p.add_argument("--fixtures", help="fixtures directory (default $SUBSEQUENCE_FIXTURES)")
         p.add_argument("--cache", default="work/http-cache", help="HTTP cache directory for edgar")
+        p.add_argument("--max-rps", type=float, default=5.0,
+                       help="EDGAR requests per second for this process (at most 5; lower it when several "
+                            "shards run at once so that their sum stays at 5)")
+
+    def select_args(p):
+        p.add_argument("--companies", action="append", help="tickers or CIKs, comma separated")
+        p.add_argument("--top", type=int, help="add the N largest filers by dei:EntityPublicFloat")
+        p.add_argument("--since", help="filed on or after YYYY-MM-DD")
+        p.add_argument("--shard", help="I/N: only the I-th of N parts of the company list (1-based, by CIK)")
+        p.add_argument("--since-last", action="store_true",
+                       help="incremental: per stored company only filings since its newest stored one; "
+                            "with no companies given, the stored companies")
 
     p = sub.add_parser("ingest", help="register companies and their 10-K/10-Q filings")
     src_args(p)
-    p.add_argument("--companies", action="append", help="tickers or CIKs, comma separated")
-    p.add_argument("--top", type=int, help="add the N largest filers by dei:EntityPublicFloat")
-    p.add_argument("--since", help="filed on or after YYYY-MM-DD")
+    select_args(p)
     p.set_defaults(func=cmd_ingest)
 
-    p = sub.add_parser("build", help="segment, align, classify, inquiries, exhibit 21")
+    p = sub.add_parser("build", help="segment, align, classify, inquiries, exhibit 21, flags and plans")
     src_args(p)
     p.add_argument("--force", action="store_true", help="re-segment every filing")
+    p.add_argument("--incremental", action="store_true",
+                   help="rebuild changes and threads only for companies with new filings")
+    p.add_argument("--no-feeds", action="store_true", help="do not rebuild flags and plans")
+    p.add_argument("--tolerate-segment-errors", action="store_true",
+                   help="exit 0 even if some filings failed to segment (they are listed in the output)")
     p.set_defaults(func=cmd_build)
 
     p = sub.add_parser("export", help="write exports/v1 and api/v1")
     src_args(p)
     p.add_argument("--out", default="dist")
-    p.add_argument("--no-feeds", action="store_true", help="skip flags and plans")
+    p.add_argument("--no-feeds", action="store_true",
+                   help="do not rebuild flags and plans from the source; export the stored ones")
+    p.add_argument("--strict-sizes", action="store_true", help="exit 1 if a size target is exceeded")
     p.set_defaults(func=cmd_export)
+
+    p = sub.add_parser("merge", help="merge per-shard databases into --db, apply labels, export once")
+    p.add_argument("shards", nargs="+", help="shard SQLite files")
+    p.add_argument("--out", help="export directory (omit to merge only)")
+    p.add_argument("--review-out", help="also write review packets to this directory")
+    p.add_argument("--strict-sizes", action="store_true")
+    p.set_defaults(func=cmd_merge)
+
+    p = sub.add_parser("list-companies", help="print the selected companies as comma-separated CIKs")
+    src_args(p)
+    p.add_argument("--companies", action="append")
+    p.add_argument("--top", type=int)
+    p.add_argument("--shard")
+    p.set_defaults(func=cmd_list_companies)
+
+    p = sub.add_parser("review-packets", help="one JSON file per company with its unreviewed inquiry threads")
+    p.add_argument("--out", required=True)
+    p.set_defaults(func=cmd_review_packets)
 
     p = sub.add_parser("coverage", help="segmentation coverage table")
     p.add_argument("--fixtures")
@@ -156,10 +256,11 @@ def main(argv=None) -> int:
 
     p = sub.add_parser("run-all", help="ingest + build + export (CI)")
     src_args(p)
-    p.add_argument("--companies", action="append")
-    p.add_argument("--top", type=int)
-    p.add_argument("--since")
+    select_args(p)
     p.add_argument("--out", default="dist")
+    p.add_argument("--review-out", help="also write review packets to this directory")
+    p.add_argument("--strict-sizes", action="store_true")
+    p.add_argument("--tolerate-segment-errors", action="store_true")
     p.set_defaults(func=cmd_run_all)
 
     args = ap.parse_args(argv)

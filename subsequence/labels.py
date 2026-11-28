@@ -11,8 +11,12 @@ import os
 from pathlib import Path
 
 CHANGE_FIELDS = {"tags", "materiality"}
-INQUIRY_FIELDS = {"title", "matter_type", "agency", "same_matter_as", "status_note"}
+INQUIRY_FIELDS = {"title", "matter_type", "agency", "same_matter_as", "drop", "absence_note", "absence_evidence"}
+META_FIELDS = {"id", "review", "note"}  # note: reviewer's reasoning, kept in labels/ only
 MATTER_TYPES = {"investigation", "subpoena", "litigation", "other"}
+ABSENCE_NOTES = ("absent", "reworded_still_present", "merged_into_other_paragraph", "outcome_stated_elsewhere")
+REVIEWS = {"model", "human"}
+MAX_EVIDENCE = 500
 
 
 def default_labels_dir() -> Path:
@@ -48,6 +52,14 @@ def read_labels(labels_dir: Path | None = None) -> dict[str, dict]:
 
 def _validate(rid: str, rec: dict) -> dict:
     clean = {}
+    allowed = META_FIELDS | (CHANGE_FIELDS if rid.startswith("chg_") else INQUIRY_FIELDS)
+    if "status" in rec:
+        raise ValueError(f"{rid}: status cannot be labelled; use absence_note (see labels/README.md)")
+    unknown = sorted(set(rec) - allowed)
+    if unknown:
+        raise ValueError(f"{rid}: unknown label fields {unknown}")
+    if rec.get("review", "model") not in REVIEWS:
+        raise ValueError(f"{rid}: review must be one of {sorted(REVIEWS)}")
     if rid.startswith("chg_"):
         if "tags" in rec:
             if not isinstance(rec["tags"], list) or not all(isinstance(t, str) for t in rec["tags"]):
@@ -59,27 +71,60 @@ def _validate(rid: str, rec: dict) -> dict:
                 raise ValueError(f"{rid}: materiality must be within 0..1")
             clean["materiality"] = round(m, 3)
     else:
-        for k in ("title", "agency", "same_matter_as"):
+        for k in ("title", "agency"):
             if k in rec:
-                if rec[k] is not None and not isinstance(rec[k], str):
-                    raise ValueError(f"{rid}: {k} must be a string")
-                clean[k] = rec[k]
+                if not isinstance(rec[k], str) or not rec[k].strip():
+                    raise ValueError(f"{rid}: {k} must be a non-empty string")
+                clean[k] = rec[k].strip()
+        if "same_matter_as" in rec:
+            v = rec["same_matter_as"]
+            if v is not None and not (isinstance(v, str) and v.startswith("inq_")):
+                raise ValueError(f"{rid}: same_matter_as must be an inquiry id or null")
+            if v == rid:
+                raise ValueError(f"{rid}: same_matter_as points at itself")
+            clean["same_matter_as"] = v
         if "matter_type" in rec:
             if rec["matter_type"] not in MATTER_TYPES:
                 raise ValueError(f"{rid}: matter_type must be one of {sorted(MATTER_TYPES)}")
             clean["matter_type"] = rec["matter_type"]
+        if "drop" in rec:
+            if not isinstance(rec["drop"], bool):
+                raise ValueError(f"{rid}: drop must be true or false")
+            clean["drop"] = rec["drop"]
+        if "absence_note" in rec:
+            if rec["absence_note"] is not None and rec["absence_note"] not in ABSENCE_NOTES:
+                raise ValueError(f"{rid}: absence_note must be one of {list(ABSENCE_NOTES)} or null")
+            clean["absence_note"] = rec["absence_note"]
+        if "absence_evidence" in rec:
+            v = rec["absence_evidence"]
+            if v is not None and (not isinstance(v, str) or len(v) > MAX_EVIDENCE):
+                raise ValueError(f"{rid}: absence_evidence must be a string of at most {MAX_EVIDENCE} characters")
+            clean["absence_evidence"] = v
     return clean
 
 
+def reset_labels(con) -> None:
+    """Put every previously labelled row back to its rule output, so that a
+    label removed from labels/ stops applying."""
+    con.execute("""UPDATE changes SET tags=rule_tags, materiality=rule_materiality, review='rules'
+                   WHERE review != 'rules' AND rule_tags IS NOT NULL""")
+    con.execute("""UPDATE inquiries SET title=rule_title, matter_type=rule_matter_type,
+                   agency_or_court=rule_agency, same_matter_as=NULL, dropped=0, absence_note=NULL,
+                   absence_evidence=NULL, review='rules'
+                   WHERE (review != 'rules' OR dropped != 0 OR same_matter_as IS NOT NULL
+                          OR absence_note IS NOT NULL) AND rule_title IS NOT NULL""")
+
+
 def apply_labels(con, labels_dir: Path | None = None) -> int:
-    """Apply labels to the changes and inquiries tables. Returns the number of
-    rows updated. Labels for ids that no longer exist are ignored."""
+    """Apply labels to the changes and inquiries tables, starting from the
+    rule output. Returns the number of rows updated. Labels for ids that no
+    longer exist are ignored. Every label is validated before any is applied."""
     labels = read_labels(labels_dir)
+    cleaned = {rid: _validate(rid, labels[rid]) for rid in sorted(labels)}
+    reset_labels(con)
     n = 0
-    for rid in sorted(labels):
-        rec = labels[rid]
-        clean = _validate(rid, rec)
-        review = rec.get("review", "model")
+    for rid, clean in cleaned.items():
+        review = labels[rid].get("review", "model")
         if rid.startswith("chg_"):
             sets, vals = ["review=?"], [review]
             if "tags" in clean:
@@ -92,11 +137,15 @@ def apply_labels(con, labels_dir: Path | None = None) -> int:
         else:
             sets, vals = ["review=?"], [review]
             mapping = {"title": "title", "matter_type": "matter_type", "agency": "agency_or_court",
-                       "same_matter_as": "same_matter_as"}
+                       "same_matter_as": "same_matter_as", "absence_note": "absence_note",
+                       "absence_evidence": "absence_evidence"}
             for k, col in mapping.items():
                 if k in clean:
                     sets.append(f"{col}=?")
                     vals.append(clean[k])
+            if "drop" in clean:
+                sets.append("dropped=?")
+                vals.append(1 if clean["drop"] else 0)
             cur = con.execute(f"UPDATE inquiries SET {', '.join(sets)} WHERE id=?", (*vals, rid))
         n += cur.rowcount
     return n
@@ -129,7 +178,7 @@ def review_queue(con, limit: int = 200, min_materiality: float = 0.0) -> list[di
             "cik": r["cik"], "company_name": r["name"], "rule_title": r["title"],
             "rule_matter_type": r["matter_type"], "rule_agency": r["agency_or_court"], "status": r["status"],
             "first_text": texts[0] if texts else "", "last_text": texts[-1] if texts else "",
-            "fields_to_label": sorted(INQUIRY_FIELDS - {"status_note"}),
+            "fields_to_label": sorted(INQUIRY_FIELDS),
         })
     items.sort(key=lambda x: (-x["priority"], x["id"]))
     return items[:limit]
