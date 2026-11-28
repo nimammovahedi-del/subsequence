@@ -1,0 +1,25 @@
+"""Subset Inter (SIL Open Font License 1.1) to Latin and write WOFF2 files
+for the static site. Run once when the font set changes; the output is
+committed under subsequence/site/assets/fonts/.
+
+    pip install fonttools brotli      # build-time only, not a runtime dependency
+    python scripts/make_fonts.py [/usr/share/fonts/opentype/inter]
+"""
+import sys
+from pathlib import Path
+
+from fontTools import subset
+
+SRC = Path(sys.argv[1] if len(sys.argv) > 1 else "/usr/share/fonts/opentype/inter")
+OUT = Path(__file__).resolve().parent.parent / "subsequence" / "site" / "assets" / "fonts"
+FACES = ["Inter-Regular", "Inter-Medium", "InterDisplay-Regular", "InterDisplay-Medium", "InterDisplay-SemiBold"]
+UNICODES = ("U+0020-007E,U+00A0-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2010-2027,"
+            "U+2030-203A,U+2044,U+20AC,U+2122,U+2190-2193,U+2212")
+
+OUT.mkdir(parents=True, exist_ok=True)
+for face in FACES:
+    dest = OUT / f"{face}.woff2"
+    subset.main([str(SRC / f"{face}.otf"), f"--unicodes={UNICODES}", "--flavor=woff2",
+                 "--layout-features=kern,liga,calt,tnum,case", "--desubroutinize",
+                 f"--output-file={dest}"])
+    print(f"{dest.name}: {dest.stat().st_size:,} bytes")
