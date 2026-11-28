@@ -157,7 +157,7 @@ def test_export_contract(con, tmp_path, monkeypatch):
     recs = [json.loads(x) for x in gzip.decompress((ex / "inquiries.ndjson.gz").read_bytes()).splitlines()]
     keys = {"record_type", "id", "cik", "company_name", "title", "matter_type", "agency_or_court", "status",
             "first_mentioned", "last_mentioned", "events", "confidence", "review", "page_url", "updated_at",
-            "absence_note", "absence_evidence", "absent_from_later_annual", "merged_from"}
+            "absence_note", "absence_evidence", "absent_from_later_annual", "absence_verified", "merged_from"}
     for r in recs:
         assert set(r) == keys
         assert r["record_type"] == "inquiry" and r["review"] == "rules"
@@ -168,7 +168,8 @@ def test_export_contract(con, tmp_path, monkeypatch):
         assert 0 <= r["confidence"] <= 1
     sec = next(r for r in recs if r["agency_or_court"] == "SEC")
     assert [e["change_type"] for e in sec["events"]] == ["first_mention", "modified", "last_mention", "not_mentioned"]
-    quiet = json.loads((out / "api" / "v1" / "went-quiet.json").read_text())["inquiries"]
+    _wq = json.loads((out / "api" / "v1" / "went-quiet.json").read_text())
+    quiet = _wq["inquiries"] + _wq["unverified_candidates"]
     # listed only when a later annual report also leaves the matter out
     assert [q["id"] for q in quiet] == [r["id"] for r in recs
                                         if r["status"] == "not_in_latest" and r["absent_from_later_annual"]]
@@ -224,3 +225,16 @@ def test_went_quiet_needs_a_later_annual_report():
     assert not went_quiet({**base, "absent_from_later_annual": False})
     assert not went_quiet({**base, "absent_from_later_annual": True, "absence_note": "reworded_still_present"})
     assert not went_quiet({"status": "mentioned_in_latest", "absence_note": None, "absent_from_later_annual": True})
+
+
+def test_went_quiet_file_separates_verified_from_candidates(con, tmp_path):
+    build_changes(con, CIK)
+    store.replace_inquiries(con, CIK, build_threads(con, CIK))
+    con.commit()
+    out = tmp_path / "dist"
+    export(con, out)
+    wq = json.loads((out / "api" / "v1" / "went-quiet.json").read_text())
+    assert set(wq) == {"schema_version", "inquiries", "unverified_candidates"}
+    # nothing is labelled in this test, so nothing may be published as verified
+    assert wq["inquiries"] == []
+    assert all(i["absence_verified"] is not True for i in wq["unverified_candidates"])

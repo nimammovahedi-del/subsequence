@@ -11,7 +11,8 @@ import os
 from pathlib import Path
 
 CHANGE_FIELDS = {"tags", "materiality"}
-INQUIRY_FIELDS = {"title", "matter_type", "agency", "same_matter_as", "drop", "absence_note", "absence_evidence"}
+INQUIRY_FIELDS = {"title", "matter_type", "agency", "same_matter_as", "drop", "absence_note", "absence_evidence",
+                  "absence_verified"}
 META_FIELDS = {"id", "review", "note"}  # note: reviewer's reasoning, kept in labels/ only
 MATTER_TYPES = {"investigation", "subpoena", "litigation", "other"}
 ABSENCE_NOTES = ("absent", "reworded_still_present", "merged_into_other_paragraph", "outcome_stated_elsewhere")
@@ -95,6 +96,13 @@ def _validate(rid: str, rec: dict) -> dict:
             if rec["absence_note"] is not None and rec["absence_note"] not in ABSENCE_NOTES:
                 raise ValueError(f"{rid}: absence_note must be one of {list(ABSENCE_NOTES)} or null")
             clean["absence_note"] = rec["absence_note"]
+        if "absence_verified" in rec:
+            v = rec["absence_verified"]
+            if not isinstance(v, bool):
+                raise ValueError(f"{rid}: absence_verified must be true or false")
+            if v and not rec.get("absence_note"):
+                raise ValueError(f"{rid}: absence_verified true needs an absence_note (what the full sections showed)")
+            clean["absence_verified"] = v
         if "absence_evidence" in rec:
             v = rec["absence_evidence"]
             if v is not None and (not isinstance(v, str) or len(v) > MAX_EVIDENCE):
@@ -110,9 +118,9 @@ def reset_labels(con) -> None:
                    WHERE review != 'rules' AND rule_tags IS NOT NULL""")
     con.execute("""UPDATE inquiries SET title=rule_title, matter_type=rule_matter_type,
                    agency_or_court=rule_agency, same_matter_as=NULL, dropped=0, absence_note=NULL,
-                   absence_evidence=NULL, review='rules'
+                   absence_evidence=NULL, absence_verified=NULL, review='rules'
                    WHERE (review != 'rules' OR dropped != 0 OR same_matter_as IS NOT NULL
-                          OR absence_note IS NOT NULL) AND rule_title IS NOT NULL""")
+                          OR absence_note IS NOT NULL OR absence_verified IS NOT NULL) AND rule_title IS NOT NULL""")
 
 
 def apply_labels(con, labels_dir: Path | None = None) -> int:
@@ -146,6 +154,9 @@ def apply_labels(con, labels_dir: Path | None = None) -> int:
             if "drop" in clean:
                 sets.append("dropped=?")
                 vals.append(1 if clean["drop"] else 0)
+            if "absence_verified" in clean:
+                sets.append("absence_verified=?")
+                vals.append(1 if clean["absence_verified"] else 0)
             cur = con.execute(f"UPDATE inquiries SET {', '.join(sets)} WHERE id=?", (*vals, rid))
         n += cur.rowcount
     return n

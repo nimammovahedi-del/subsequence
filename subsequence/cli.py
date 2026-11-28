@@ -78,7 +78,7 @@ def cmd_build(args) -> int:
 def _print_export(res, out) -> None:
     for f in res["manifest"]["files"]:
         print(f"{f['name']:24} {f['count']:6} records  {f['bytes']:9} bytes  {f['sha256'][:12]}")
-    print(f"{res['companies']} company bundles, {res['went_quiet']} went-quiet threads -> {out}")
+    print(f"{res['companies']} company bundles, {res['went_quiet']} went-quiet threads ({res.get('went_quiet_candidates', 0)} more unverified) -> {out}")
     print(format_size_report(res["sizes"]))
 
 
@@ -132,6 +132,19 @@ def cmd_review_packets(args) -> int:
           f"({st['bytes']:,} bytes, largest {st['largest']:,})")
     for cik in st["over_limit"]:
         print(f"PACKET OVER LIMIT {cik}")
+    return 0
+
+
+def cmd_verify_packets(args) -> int:
+    from .verify import write_verify_packets
+    con = store.connect(args.db)
+    st = write_verify_packets(con, args.out)
+    print(f"{st['threads']} went-quiet threads in verify packets -> {args.out} "
+          f"({st['bytes']:,} bytes, largest {st['largest']:,}, truncated {len(st['truncated'])})")
+    for i in st["no_annual_report"]:
+        print(f"NO LATER ANNUAL REPORT {i}")
+    for i in st["over_limit"]:
+        print(f"PACKET OVER LIMIT {i}")
     return 0
 
 
@@ -242,6 +255,11 @@ def main(argv=None) -> int:
     p = sub.add_parser("review-packets", help="one JSON file per company with its unreviewed inquiry threads")
     p.add_argument("--out", required=True)
     p.set_defaults(func=cmd_review_packets)
+
+    p = sub.add_parser("verify-packets", help="one JSON file per went-quiet thread with the complete legal "
+                                              "sections of the later annual report")
+    p.add_argument("--out", required=True)
+    p.set_defaults(func=cmd_verify_packets)
 
     p = sub.add_parser("coverage", help="segmentation coverage table")
     p.add_argument("--fixtures")
