@@ -439,6 +439,10 @@ def _outcome_sentence(text: str) -> str | None:
     return None
 
 
+def _base_form(form: str) -> str:
+    return (form or "").split("/")[0].strip().upper()
+
+
 def describe(t: Thread, cik: str, filings: list[dict]) -> dict:
     first = t.mentions[0]
     last_ms = t.last
@@ -461,16 +465,18 @@ def describe(t: Thread, cik: str, filings: list[dict]) -> dict:
     title = f"{label} {noun}: {subject}".strip(" :")
     title = excerpt(title, 120)
     anchor = normalise(_anchor_sentence(first))[:200]
-    latest_idx = len(filings) - 1
+    seen_forms = {_base_form(m.form) for m in t.mentions}
+    comparable_later = [f for f in filings[t.last_idx + 1:] if _base_form(f.get("form", "")) in seen_forms]
     outcome = None
     for m in last_ms:
         outcome = outcome or _outcome_sentence(m.text)
     if outcome:
         status = "outcome_stated"
-    elif t.last_idx == latest_idx:
-        status = "mentioned_in_latest"
     else:
-        status = "not_in_latest"
+        # A matter disclosed only in annual reports is not "gone" because a
+        # quarterly report came next. Compare only against later filings of a
+        # form that has carried this matter before.
+        status = "not_in_latest" if comparable_later else "mentioned_in_latest"
 
     # several chunks of one paragraph in a thread: one mention with the chunks joined
     merged: list[Mention] = []
@@ -513,7 +519,7 @@ def describe(t: Thread, cik: str, filings: list[dict]) -> dict:
         "first_date": first.filed_date, "last_date": last.filed_date, "anchor": anchor,
         "confidence": round(max(0.05, min(1.0, conf)), 3), "review": "rules",
         "outcome_text": outcome, "mentions": mentions,
-        "next_filing": (filings[t.last_idx + 1] if t.last_idx + 1 < len(filings) else None),
+        "next_filing": (comparable_later[0] if comparable_later else None),
     }
 
 
