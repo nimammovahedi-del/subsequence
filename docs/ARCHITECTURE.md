@@ -109,3 +109,13 @@ Rebuilt in full on every site build. No runtime calls between products.
 ## Universe
 
 Largest 500 filers first, ranked by `dei:EntityPublicFloat` from the SEC frames API (free and official). Ten years of 10-K and 10-Q history. The first milestone is 20 companies over five years.
+
+## When a matter counts as "went quiet"
+
+A thread is listed in `api/v1/went-quiet.json` only when all of these hold:
+
+1. Its status is `not_in_latest`: a later filing of a form that has carried the matter leaves it out.
+2. An annual report (10-K) filed after the last mention also leaves it out. Many filers restate a matter only in the 10-K and use 10-Qs for updates, so absence from a 10-Q alone is not evidence.
+3. No label says the matter is still present in other words (`reworded_still_present`, `merged_into_other_paragraph`) or that an outcome was stated.
+
+The wording on any page is "last mentioned in", never "closed" or "dropped".
