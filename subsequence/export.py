@@ -541,6 +541,11 @@ def export(con, out: str | Path, source=None) -> dict:
     write_json(api / "index.json", {"schema_version": SCHEMA_VERSION, "companies": index})
     quiet = [i for i in inquiries if went_quiet(i)]
     quiet.sort(key=lambda i: (i["last_mentioned"]["filed_date"], i["id"]), reverse=True)
-    write_json(api / "went-quiet.json", {"schema_version": SCHEMA_VERSION, "inquiries": quiet})
-    return {"manifest": manifest, "companies": len(index), "went_quiet": len(quiet), "notes": notes,
+    # Only threads a reviewer checked against the full later annual report are
+    # published as "went quiet". The rest are candidates awaiting that check.
+    verified = [i for i in quiet if i.get("absence_verified") is True]
+    candidates = [i for i in quiet if i.get("absence_verified") is not True]
+    write_json(api / "went-quiet.json", {"schema_version": SCHEMA_VERSION, "inquiries": verified,
+                                         "unverified_candidates": candidates})
+    return {"manifest": manifest, "companies": len(index), "went_quiet": len(verified), "went_quiet_candidates": len(candidates), "notes": notes,
             "sizes": size_report(sizes)}

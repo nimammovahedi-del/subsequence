@@ -126,7 +126,8 @@ def _export(con, tmp_path, monkeypatch):
     export(con, out)
     import gzip
     recs = [json.loads(x) for x in gzip.open(out / "exports" / "v1" / "inquiries.ndjson.gz")]
-    quiet = json.loads((out / "api" / "v1" / "went-quiet.json").read_text())["inquiries"]
+    _wq = json.loads((out / "api" / "v1" / "went-quiet.json").read_text())
+    quiet = _wq["inquiries"] + _wq["unverified_candidates"]
     bundle = json.loads((out / "api" / "v1" / "company" / f"{CIK}.json").read_text())
     return out, {r["id"]: r for r in recs}, [q["id"] for q in quiet], bundle
 
