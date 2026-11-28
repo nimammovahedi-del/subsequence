@@ -1,0 +1,49 @@
+ingested 20 companies from edgar; 456 filings in work/subsequence.sqlite
+{
+ "changes": 18199,
+ "companies_rebuilt": 20,
+ "exhibit21_rows": 113,
+ "feeds_built": 20,
+ "feeds_unchanged": 0,
+ "inquiries": 169,
+ "labels_applied": 169,
+ "segment_errors": {}
+}
+inquiries.ndjson.gz         122 records      41991 bytes  0f4311eec942
+flags.ndjson.gz            1140 records      97323 bytes  23272fa6b8fb
+plans.ndjson.gz            2932 records     330479 bytes  e7d1d824d511
+exhibit21.ndjson.gz         113 records     167671 bytes  61b5c584a00d
+20 company bundles, 12 went-quiet threads (1 more unverified) -> dist
+api/v1 company data: 20 companies, 81 files, 36,383,016 bytes; largest company file 732,338 (target 1,000,000), largest file 1,819,428 (target 2,000,000), most files per company 6 (target 11)
+  0000066740  company   732,338  largest 1,792,782  files  6  total  5,805,293
+  0001326801  company   286,946  largest 1,287,568  files  4  total  3,409,665
+  0000200406  company   356,507  largest 1,819,428  files  5  total  2,994,988
+  0000886982  company   260,413  largest 1,449,850  files  4  total  2,635,496
+  0000019617  company   437,038  largest 1,466,169  files  4  total  2,631,660
+0 inquiries in 0 review packets -> dist/review (0 bytes, largest 0)
+site: 153 pages, 168 site files -> dist
+deployment: 256 files (api_json 83, assets 13, exports 5, html 153, other 2); largest 1,819,428 bytes; limits 20,000 files, 26,214,400 bytes per file
+{"coverage": {"contingencies": 441, "filings": 456, "legal_proceedings": 456, "legal_proceedings_xref": 331, "risk_factors_10k": 112, "risk_factors_all": 417, "ten_k": 113}}
+	Command being timed: "python -m subsequence -v run-all --source edgar --cache work/http-cache --companies BA,WFC,META,TSLA,JNJ,PFE,WMT,GOOGL,AMZN,UNH,MMM,XOM,GS,JPM,COIN,SMCI,UBER,CVS,ADM,HON --since 2021-01-01 --out dist --review-out dist/review --site"
+	User time (seconds): 626.26
+	System time (seconds): 28.51
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 10:55.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 587932
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 22
+	Minor (reclaiming a frame) page faults: 12992781
+	Voluntary context switches: 4216
+	Involuntary context switches: 3734
+	Swaps: 0
+	File system inputs: 3920
+	File system outputs: 795128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
