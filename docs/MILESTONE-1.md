@@ -184,3 +184,20 @@ What the live run shows that the samples did not:
 - The 58 "not in latest" threads are not yet fit to publish as a feed. Several are the same matter split into two or three threads (J&J opioid subpoenas, Pfizer Quillivant, 3M PFAS), some have mechanical titles that are not readable, and single-mention threads with low confidence are mostly noise. They need the batch labelling pass (merge, retitle, drop) before anything is shown.
 - Company bundles are large because every change carries full old and new text. They must be split or trimmed before the site is built (target under 1 MB per first load).
 - A full 500-company, ten-year backfill will not fit one 6-hour job at this speed. It needs the HTTP cache persisted between runs and the backfill sharded across several runs.
+
+## After the first labelling batch (2026-11-28)
+
+Four Sonnet sessions labelled all 147 threads from review packets (`labels/2026-11-28-batch-01.jsonl`): 10 dropped, 29 merged into another thread, 55 absence notes (20 absent, 20 outcome stated elsewhere, 12 reworded and still present, 3 merged into another paragraph).
+
+| | Rules only | With labels and the annual-report rule |
+|---|---|---|
+| Published threads | 147 | 108 |
+| Listed as "went quiet" | 58 | 14 |
+| Warm-cache run time | 35 to 43 min cold | 7 to 11 min |
+
+Known problems the labels do not fix:
+
+- **Thread drift.** For filers with dense legal notes (J&J, Pfizer, Meta, CVS, 3M) the linker sometimes carries a thread from one matter into a neighbouring one, so the first and last mention can describe different matters. Labellers flagged about a dozen such threads. The linker needs a stricter subject test, and drifted threads need splitting, before these companies' pages are trustworthy.
+- **Weak evidence for "absent".** A labeller sees only the five most similar paragraphs of the next filing. Each of the 14 listed threads should get a second check against the full legal sections of the later annual report before it is published.
+- **Spin-offs.** A matter can leave a company's filings because the business left the company (3M's health-care spin-off), which is not silence.
+- Review packets cap mention text, and some 3M and Meta paragraphs were truncated.
