@@ -1,0 +1,260 @@
+"""Static exports.
+
+``<out>/exports/v1/``: the cross-product contract from ARCHITECTURE.md
+(manifest.json, inquiries/flags/plans/exhibit21 as gzipped NDJSON).
+
+``<out>/api/v1/``: what the static site reads: ``index.json``,
+``went-quiet.json`` and one bundle per company under ``company/<cik>.json``.
+
+Everything is deterministic: records are sorted, JSON keys are sorted, gzip
+headers carry mtime 0. Only ``manifest.generated_at`` depends on the clock
+(``SOURCE_DATE_EPOCH`` pins it).
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import gzip
+import hashlib
+import io
+import json
+import logging
+import os
+from pathlib import Path
+
+from . import store
+from .textutil import excerpt
+
+log = logging.getLogger("subsequence")
+
+SCHEMA_VERSION = "1.0.0"
+
+
+def _dumps(o, pretty=False) -> str:
+    if pretty:
+        return json.dumps(o, sort_keys=True, ensure_ascii=False, indent=1)
+    return json.dumps(o, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
+
+
+def write_ndjson_gz(path: Path, records: list[dict]) -> bytes:
+    buf = io.BytesIO()
+    for r in records:
+        buf.write(_dumps(r).encode("utf-8"))
+        buf.write(b"\n")
+    out = io.BytesIO()
+    with gzip.GzipFile(filename="", mode="wb", fileobj=out, mtime=0, compresslevel=9) as gz:
+        gz.write(buf.getvalue())
+    data = out.getvalue()
+    path.write_bytes(data)
+    return data
+
+
+def write_json(path: Path, obj, pretty=False) -> bytes:
+    data = (_dumps(obj, pretty) + "\n").encode("utf-8")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(data)
+    return data
+
+
+def generated_at() -> str:
+    epoch = os.environ.get("SOURCE_DATE_EPOCH")
+    t = dt.datetime.fromtimestamp(int(epoch), dt.timezone.utc) if epoch else dt.datetime.now(dt.timezone.utc)
+    return t.replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
+
+def page_url(cik: str, anchor: str | None = None) -> str:
+    base = os.environ.get("SUBSEQUENCE_BASE_URL", "").rstrip("/")
+    u = f"{base}/company/{cik}/"
+    return u + (f"#{anchor}" if anchor else "")
+
+
+# ------------------------------------------------------------------ records
+
+def _filing_ref(row) -> dict:
+    return {"accession": row["accession"], "form": row["form"], "filed_date": row["filed_date"], "url": row["url"]}
+
+
+def _company_filings(con, cik):
+    """Periodic filings that carry a legal-proceedings or contingencies section."""
+    return con.execute(
+        """SELECT * FROM filings f WHERE f.cik=? AND f.form IN ('10-K','10-Q') AND EXISTS (
+             SELECT 1 FROM sections s WHERE s.accession=f.accession
+             AND s.kind IN ('legal_proceedings','contingencies'))
+           ORDER BY f.filed_date, f.report_date, f.accession""", (cik,)).fetchall()
+
+
+def inquiry_records(con) -> list[dict]:
+    out = []
+    names = {r["cik"]: r["name"] for r in con.execute("SELECT cik, name FROM companies")}
+    filings = {r["accession"]: r for r in con.execute("SELECT * FROM filings")}
+    latest = {}
+    order = {}
+    for cik in names:
+        fl = _company_filings(con, cik)
+        if fl:
+            latest[cik] = fl[-1]["filed_date"]
+        order[cik] = [r["accession"] for r in fl]
+    for t in con.execute("SELECT * FROM inquiries ORDER BY cik, first_date, id"):
+        ms = con.execute(
+            """SELECT * FROM inquiry_mentions WHERE inquiry_id=?
+               ORDER BY filed_date, accession, paragraph_id""", (t["id"],)).fetchall()
+        events = []
+        last_acc = None
+        for m in ms:
+            if m["change_type"] in ("first_mention", "modified"):
+                f = filings[m["accession"]]
+                events.append({"date": m["filed_date"], "accession": m["accession"], "url": f["url"],
+                               "change_type": m["change_type"], "excerpt": excerpt(m["text"], 300)})
+            last_acc = m["accession"]
+        if last_acc and (not events or events[-1]["accession"] != last_acc):
+            f = filings[last_acc]
+            lm = [m for m in ms if m["accession"] == last_acc][0]
+            events.append({"date": f["filed_date"], "accession": last_acc, "url": f["url"],
+                           "change_type": "last_mention", "excerpt": excerpt(lm["text"], 300)})
+        seq = order.get(t["cik"], [])
+        if t["last_accession"] in seq:
+            i = seq.index(t["last_accession"])
+            if i + 1 < len(seq):
+                f = filings[seq[i + 1]]
+                events.append({"date": f["filed_date"], "accession": f["accession"], "url": f["url"],
+                               "change_type": "not_mentioned", "excerpt": ""})
+        out.append({
+            "record_type": "inquiry",
+            "id": t["id"],
+            "cik": t["cik"],
+            "company_name": names.get(t["cik"], ""),
+            "title": t["title"],
+            "matter_type": t["matter_type"],
+            "agency_or_court": t["agency_or_court"],
+            "status": t["status"],
+            "first_mentioned": _filing_ref(filings[t["first_accession"]]),
+            "last_mentioned": _filing_ref(filings[t["last_accession"]]),
+            "events": events,
+            "confidence": t["confidence"],
+            "review": t["review"],
+            "page_url": page_url(t["cik"], t["id"]),
+            "updated_at": latest.get(t["cik"], t["last_date"]),
+        })
+    out.sort(key=lambda r: (r["cik"], r["first_mentioned"]["filed_date"], r["id"]))
+    return out
+
+
+def exhibit21_records(con) -> list[dict]:
+    """Only rows whose text has been fetched (the fixtures hold no exhibits)."""
+    return [{"record_type": "exhibit21", "cik": r["cik"], "fiscal_year": r["fiscal_year"],
+             "accession": r["accession"], "url": r["url"], "text": r["text"]}
+            for r in con.execute("SELECT * FROM exhibit21 WHERE text IS NOT NULL ORDER BY cik, fiscal_year, accession")]
+
+
+def feed_records(con, source) -> tuple[list[dict], list[dict], list[str]]:
+    """Flags and plans from the sibling modules, when present. Returns
+    (flags, plans, notes)."""
+    flags, plans, notes = [], [], []
+    if source is None:
+        return flags, plans, ["no source: flags and plans not built"]
+    try:
+        from . import flags as flags_mod
+    except Exception as e:  # noqa: BLE001
+        flags_mod = None
+        notes.append(f"flags module unavailable: {e}")
+    try:
+        from . import plans as plans_mod
+    except Exception as e:  # noqa: BLE001
+        plans_mod = None
+        notes.append(f"plans module unavailable: {e}")
+    for c in con.execute("SELECT cik, name FROM companies ORDER BY cik").fetchall():
+        try:
+            sub = source.submissions(c["cik"])
+        except Exception as e:  # noqa: BLE001
+            notes.append(f"{c['cik']}: no submissions ({e})")
+            continue
+
+        def load(acc, _cik=c["cik"]):
+            return source.document_by_accession(_cik, acc)
+
+        if flags_mod is not None and hasattr(flags_mod, "build_flags"):
+            try:
+                flags.extend(flags_mod.build_flags(c["cik"], c["name"], sub, load_document=load))
+            except Exception as e:  # noqa: BLE001
+                notes.append(f"{c['cik']}: flags failed ({type(e).__name__}: {e})")
+        if plans_mod is not None and hasattr(plans_mod, "build_plans"):
+            try:
+                plans.extend(plans_mod.build_plans(c["cik"], c["name"], sub, load))
+            except Exception as e:  # noqa: BLE001
+                notes.append(f"{c['cik']}: plans failed ({type(e).__name__}: {e})")
+    key = lambda r: (r.get("cik", ""), r.get("date") or "", r.get("id", ""))  # noqa: E731
+    return sorted(flags, key=key), sorted(plans, key=key), notes
+
+
+# ---------------------------------------------------------------- bundles
+
+def _change_record(r, filings) -> dict:
+    f = filings[r["to_accession"]]
+    p = filings[r["from_accession"]]
+    return {
+        "id": r["id"], "kind": r["kind"], "change_type": r["change_type"],
+        "from": _filing_ref(p), "to": _filing_ref(f),
+        "old_text": r["old_text"], "new_text": r["new_text"], "similarity": r["similarity"],
+        "tags": json.loads(r["tags"]), "entities": json.loads(r["entities"]),
+        "materiality": r["materiality"], "review": r["review"],
+    }
+
+
+def company_bundle(con, cik: str, inquiries: list[dict]) -> dict:
+    c = con.execute("SELECT * FROM companies WHERE cik=?", (cik,)).fetchone()
+    filings = {r["accession"]: r for r in con.execute("SELECT * FROM filings WHERE cik=?", (cik,))}
+    flist = []
+    for r in con.execute("SELECT * FROM filings WHERE cik=? ORDER BY filed_date, report_date, accession", (cik,)):
+        secs = {s["kind"]: {"method": s["method"], "char_len": s["char_len"], "xref": s["xref"]}
+                for s in con.execute("SELECT kind, method, char_len, xref FROM sections WHERE accession=?",
+                                     (r["accession"],))}
+        flist.append({**_filing_ref(r), "report_date": r["report_date"], "sections": secs})
+    changes = [_change_record(r, filings) for r in con.execute(
+        """SELECT c.* FROM changes c JOIN filings f ON f.accession = c.to_accession WHERE c.cik=?
+           ORDER BY f.filed_date, c.to_accession, c.kind, COALESCE(c.new_ord, c.old_ord), c.change_type, c.id""",
+        (cik,))]
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "company": {"cik": cik, "name": c["name"], "ticker": c["ticker"], "page_url": page_url(cik)},
+        "filings": flist,
+        "changes": changes,
+        "inquiries": [i for i in inquiries if i["cik"] == cik],
+    }
+
+
+def export(con, out: str | Path, source=None) -> dict:
+    out = Path(out)
+    ex = out / "exports" / "v1"
+    api = out / "api" / "v1"
+    ex.mkdir(parents=True, exist_ok=True)
+    (api / "company").mkdir(parents=True, exist_ok=True)
+
+    inquiries = inquiry_records(con)
+    flags, plans, notes = feed_records(con, source)
+    for n in notes:
+        log.warning(n)
+    files = []
+    for name, rtype, recs in (("inquiries.ndjson.gz", "inquiry", inquiries),
+                              ("flags.ndjson.gz", "flag", flags),
+                              ("plans.ndjson.gz", "plan", plans),
+                              ("exhibit21.ndjson.gz", "exhibit21", exhibit21_records(con))):
+        data = write_ndjson_gz(ex / name, recs)
+        files.append({"name": name, "record_type": rtype, "count": len(recs),
+                      "sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data)})
+    manifest = {"schema_version": SCHEMA_VERSION, "generated_at": generated_at(), "files": files}
+    write_json(ex / "manifest.json", manifest, pretty=True)
+
+    index = []
+    for c in con.execute("SELECT * FROM companies ORDER BY cik").fetchall():
+        b = company_bundle(con, c["cik"], inquiries)
+        write_json(api / "company" / f"{c['cik']}.json", b)
+        index.append({"cik": c["cik"], "name": c["name"], "ticker": c["ticker"],
+                      "filings": len(b["filings"]), "changes": len(b["changes"]),
+                      "inquiries": len(b["inquiries"]),
+                      "latest_filing": b["filings"][-1]["filed_date"] if b["filings"] else None,
+                      "bundle": f"company/{c['cik']}.json"})
+    write_json(api / "index.json", {"schema_version": SCHEMA_VERSION, "companies": index})
+    quiet = [i for i in inquiries if i["status"] == "not_in_latest"]
+    quiet.sort(key=lambda i: (i["last_mentioned"]["filed_date"], i["id"]), reverse=True)
+    write_json(api / "went-quiet.json", {"schema_version": SCHEMA_VERSION, "inquiries": quiet})
+    return {"manifest": manifest, "companies": len(index), "went_quiet": len(quiet), "notes": notes}

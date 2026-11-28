@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subsequence"
+version = "0.1.0"
+description = "Version history of what US public companies say in SEC filings about their legal exposure"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "lxml>=5.0",
+    "rapidfuzz>=3.6",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+subsequence = "subsequence.cli:main"
+
+[tool.setuptools]
+packages = ["subsequence"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
