@@ -7,7 +7,7 @@ name = "subsequence"
 version = "0.1.0"
 description = "Version history of what US public companies say in SEC filings about their legal exposure"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = [
     "lxml>=5.0",
     "rapidfuzz>=3.6",
@@ -21,7 +21,10 @@ test = ["pytest>=8.0"]
 subsequence = "subsequence.cli:main"
 
 [tool.setuptools]
-packages = ["subsequence"]
+packages = ["subsequence", "subsequence.site"]
+
+[tool.setuptools.package-data]
+"subsequence.site" = ["assets/*.css", "assets/*.js", "assets/fonts/*.woff2", "assets/fonts/OFL.txt"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

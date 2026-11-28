@@ -12,7 +12,7 @@ Subsequence keeps a version history of what public companies tell investors abou
 ## Hard rules
 
 1. **$0.** Free data (SEC EDGAR, public domain), free tiers only. Never buy court documents.
-2. **No AI at runtime.** No API key exists. Deterministic rules do triage. Model labelling happens in batch, by Claude sessions that read review packets (`review-packets`), and is committed as JSONL under `labels/`. The pipeline merges those labels. Anything not yet labelled is published as `review: "rules"` rather than `review: "model"`.
+2. **No AI at runtime.** No API key exists. Deterministic rules do triage. Model labelling happens in batch, by language-model sessions that read review packets (`review-packets`), and is committed as JSONL under `labels/`. The pipeline merges those labels. Anything not yet labelled is published as `review: "rules"` rather than `review: "model"`.
 3. **Visitors never cause a database read.** See the read budget below.
 4. **Every claim links to an official record.** Each event stores the accession number and the sec.gov URL of the filing it came from. Wording is "last mentioned in", never "closed" or "dropped".
 5. **SEC fair access.** Declared User-Agent from the `SEC_USER_AGENT` variable, at most 5 requests a second (the SEC limit is 10), and every response cached so nothing is fetched twice.
@@ -37,7 +37,7 @@ GitHub Actions (daily)                     Cloudflare, account lrdrill
 - **Backfill** (`.github/workflows/backfill.yml`, manual): the company list (`--top N`) is split into N shards by `--shard I/N`. Companies are sorted by CIK and the k-th goes to shard `k mod N + 1`, so the split is deterministic and shard sizes differ by at most one. Each shard job runs `ingest` and `build` into its own SQLite file and uploads it as an artifact. A final job runs `merge`, which copies every company from the shard files into one database (a company in a later file replaces all of its rows), re-applies `labels/`, and exports once. Sharded-then-merged output is byte-identical to an unsharded run (tested on the fixtures). At most two shards run at a time, each limited to 2.5 requests a second, so the total stays at 5.
 - **Daily** (`.github/workflows/daily.yml`, scheduled): restores the database from the release asset, runs `run-all --since-last` and exports. `--since-last` asks each stored company only for filings on or after its newest stored filing, and `build --incremental` re-aligns and re-threads only companies that got a new filing. Flags and plans (8-Ks, Form 4s) are refreshed for every company, because they arrive between periodic filings. Incremental output is byte-identical to a full rebuild (tested on the fixtures).
 - Flags and plans are stored in the `feed_records` table at build time, so `merge` and `export --no-feeds` need no access to EDGAR. In incremental runs a company whose submissions list is unchanged (same accession numbers) keeps its stored flags and plans.
-- Both workflows read `SEC_USER_AGENT` from `vars.SEC_USER_AGENT` and stop at the first step if it is unset. Neither deploys anything yet. Both are untested: they were checked by reading, YAML parsing and a local run of the same commands against the fixtures.
+- Both workflows read `SEC_USER_AGENT` from `vars.SEC_USER_AGENT` and stop at the first step if it is unset. Neither deploys anything; `deploy.yml` (manual only) is the one workflow that would. Both are untested: they were checked by reading, YAML parsing and a local run of the same commands against the fixtures.
 - Known limits, from estimates rather than runs: a ten-year, 500-company backfill is about 25 times the 35-minute live run, about 15 hours of fetching at 5 requests a second, so 12 shards (2 at a time) take about 2.5 hours each. The database is about 170 KB per filing on the fixtures, so about 3.5 GB for 20,000 filings, which should gzip to about 1 GB, under the 2 GB asset limit. The HTTP caches of all shards together will exceed the 10 GB Actions cache limit, so older shard caches get evicted. The daily run's own cache starts empty: its first runs re-read the 8-K, Form 4 and periodic documents of every company that filed anything that day.
 - The site is static files. There is no Worker script on the request path.
 
@@ -46,7 +46,7 @@ GitHub Actions (daily)                     Cloudflare, account lrdrill
 | Resource | Free limit | Subsequence use | How it stays there |
 |---|---|---|---|
 | Static asset requests | Free and unlimited | All page views and all JSON | Everything a visitor sees is a pre-built file |
-| Static asset files | 20,000 per deployment, 25 MiB each | At most 12 per company (11 JSON + 1 HTML): 6,000 for 500 companies at the ceiling, about 2,800 expected | See "Company data" below. Redlines render in the browser from the per-section change files, not one file per filing pair |
+| Static asset files | 20,000 per deployment, 25 MiB each | 251 for the 20-company preview; about 11,000 for 500 companies over ten years at the ceiling, about 7,800 expected | See "Site file budget" below. Redlines render in the browser from the per-section change files, not one file per filing pair |
 | Worker requests | 100,000 a day | 0 for browsing | No Worker on the request path. Do not set `run_worker_first`. Do not enable Workers Caching, which bills static requests |
 | D1 rows read | 5 million a day, hard-enforced since 2026-09-01 | 0 for browsing | D1 is not used for the site. If alerts or accounts are added later, they get their own budget: at most 20 rows read per request, indexed lookups only, no table scans |
 | D1 rows written | 100,000 a day | 0 | The build writes files, not D1 rows |
@@ -54,6 +54,34 @@ GitHub Actions (daily)                     Cloudflare, account lrdrill
 | Cron triggers | 5 per account | 0 | Scheduling is GitHub Actions |
 
 Search is a static index built at deploy time (client-side), so it also costs nothing.
+
+## Static site: `/`
+
+`python -m subsequence site --out dist` exports `--db` into `dist/` and writes the pages next to the JSON (`--from DIR` renders an existing export instead; `run-all --site` does both in one run). Code: `subsequence/site/`. The pages read only `api/v1` and `exports/v1`, so they show exactly what the downloads contain. `wrangler.jsonc` serves `dist/` as static assets with no Worker script; `.github/workflows/deploy.yml` (manual, untested) uploads it.
+
+| Path | Page |
+|---|---|
+| `/` | landing: counts, the four tools, the checked went-quiet list and a quarter grid |
+| `/companies/`, `/company/<cik>/` | company list; one page per company with inquiries, the latest changes (word diffs), flags, plans and filings read. All changes load on demand from `api/v1/company/<cik>/changes-*.json` |
+| `/inquiries/`, `/inquiry/<id>/` | every published inquiry; one page per inquiry with its full timeline |
+| `/went-quiet/` | the `inquiries` list of `went-quiet.json` only; `unverified_candidates` are never shown |
+| `/changes/`, `/flags/`, `/plans/` | the most recent 200 changes, 300 flags and 300 plan records; the rest are on company pages and in the exports |
+| `/how-it-works/`, `/data/`, `/corrections/`, `404.html` | method, downloads, corrections |
+| `/assets/`, `/favicon.svg`, `/search-index.json` | one CSS file, one JS file, five Latin-subset Inter WOFF2 files (SIL OFL, `scripts/make_fonts.py`), the client-side search index |
+
+No page requests anything from another host. Every page works without JavaScript; the script adds search suggestions, filters, the inquiry side panel and loading of all changes.
+
+### Site file budget
+
+| Files | 20 companies, filings 2021-01 to 2026-11 (measured) | 500 companies, ten years (estimate) |
+|---|---|---|
+| Fixed: 11 pages, 8 assets, favicon, search index, `index.json`, `went-quiet.json`, 5 export files | 28 | 28 |
+| Company HTML pages, 1 per company | 20 | 500 |
+| Company JSON, 1 to 11 per company | 83 (mean 4.2) | 2,250 expected (mean 4.5), 5,500 ceiling |
+| Inquiry pages, 1 per published thread | 122 (6.1 per company) | about 5,000 |
+| Total | **251** | **about 7,800 expected, 11,000 at the JSON ceiling** |
+
+Assumptions: the JSON figures are the estimate in "Company data" below. Inquiry pages: the 20 preview companies were chosen for heavy legal disclosure and publish 6.1 threads each over six years; scaled to ten years that is about 10 per company, so 500 x 10 = 5,000 is an upper estimate for a list that includes many lighter filers. Both totals stay under the 20,000 limit. The part that can grow without a per-company cap is the inquiry pages: the limit would be reached at about 28 published threads per company on average with every company at the JSON ceiling. If that approaches, the cut is to stop writing `/inquiry/<id>/` pages and link each inquiry to its anchor on the company page (`page_url` in the export already points there, and the company page carries each inquiry's status and first events), not to drop pages silently. `build_site` counts every file in the output directory after each build and prints `DEPLOYMENT LIMIT EXCEEDED` above 20,000 files or 25 MiB; the deploy workflow stops on that line.
 
 ## Identity
 

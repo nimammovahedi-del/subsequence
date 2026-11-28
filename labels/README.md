@@ -1,7 +1,7 @@
 # Batch model labels
 
 Subsequence runs rules only. Model labelling happens offline, in batch, by a
-Claude session that reads a review queue and writes JSON Lines files into this
+language-model session that reads a review queue and writes JSON Lines files into this
 directory. The pipeline merges every `labels/*.jsonl` over the rule output on
 each build (`subsequence.labels.apply_labels`, called at the end of `build`).
 Anything without a label stays `review: "rules"`.

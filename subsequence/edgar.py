@@ -116,7 +116,7 @@ class EdgarClient:
                 "'<project name> <contact email>'. Set the environment variable and retry.")
         if max_rps > 5:
             raise ValueError("max_rps above 5 is not allowed (project limit)")
-        self.user_agent = ua.strip()
+        self.user_agent = " ".join(ua.split())  # a value pasted on two lines must not break the header
         self.cache_dir = Path(cache_dir)
         self.transport = transport or UrllibTransport()
         self.limiter = RateLimiter(max_rps, clock=clock, sleep=sleep)

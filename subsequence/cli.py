@@ -95,6 +95,24 @@ def cmd_export(args) -> int:
     return 1 if (res["sizes"]["violations"] and getattr(args, "strict_sizes", False)) else 0
 
 
+def _build_site(src, out) -> int:
+    from .site import build_site, format_report
+    res = build_site(src, out)
+    print(format_report(res))
+    return 1 if res["problems"] else 0
+
+
+def cmd_site(args) -> int:
+    """Static site pages. With --from, render an existing export directory
+    (no database needed); otherwise export --db into --out first."""
+    if args.source_dir:
+        return _build_site(args.source_dir, args.out)
+    con = store.connect(args.db)
+    res = export(con, args.out, source=None)
+    _print_export(res, args.out)
+    return _build_site(args.out, args.out)
+
+
 def cmd_merge(args) -> int:
     con = store.connect(args.db)
     st = store.merge_databases(con, args.shards)
@@ -186,6 +204,8 @@ def cmd_run_all(args) -> int:
     rc |= cmd_export(args)
     if args.review_out:
         rc |= cmd_review_packets(argparse.Namespace(db=args.db, out=args.review_out))
+    if args.site:
+        rc |= _build_site(args.out, args.out)
     con = store.connect(args.db)
     s = summarize(rows_from_db(con))
     print(json.dumps({"coverage": s}, sort_keys=True))
@@ -238,6 +258,13 @@ def main(argv=None) -> int:
     p.add_argument("--strict-sizes", action="store_true", help="exit 1 if a size target is exceeded")
     p.set_defaults(func=cmd_export)
 
+    p = sub.add_parser("site", help="build the static site (HTML, CSS, JS, search index) next to the JSON")
+    p.add_argument("--out", default="dist", help="output directory (default %(default)s)")
+    p.add_argument("--from", dest="source_dir",
+                   help="render an existing export directory instead of exporting --db first; api/ and exports/ "
+                        "are copied into --out when it differs")
+    p.set_defaults(func=cmd_site)
+
     p = sub.add_parser("merge", help="merge per-shard databases into --db, apply labels, export once")
     p.add_argument("shards", nargs="+", help="shard SQLite files")
     p.add_argument("--out", help="export directory (omit to merge only)")
@@ -279,6 +306,7 @@ def main(argv=None) -> int:
     p.add_argument("--review-out", help="also write review packets to this directory")
     p.add_argument("--strict-sizes", action="store_true")
     p.add_argument("--tolerate-segment-errors", action="store_true")
+    p.add_argument("--site", action="store_true", help="also build the static site into --out")
     p.set_defaults(func=cmd_run_all)
 
     args = ap.parse_args(argv)
