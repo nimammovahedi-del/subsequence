@@ -66,7 +66,7 @@ def favicon_svg() -> str:
             '<rect width="48" height="48" fill="#ffffff"/>'
             '<rect x="5" y="5" width="26" height="26" fill="none" stroke="#16181d" stroke-width="3"/>'
             '<rect x="11" y="11" width="26" height="26" fill="#ffffff" stroke="#16181d" stroke-width="3"/>'
-            '<rect x="17" y="17" width="26" height="26" fill="#d9480f"/></svg>\n')
+            '<rect x="17" y="17" width="26" height="26" fill="#d92d20"/></svg>\n')
 
 
 def sec_link(url: str | None, text: str, cls: str = "f") -> str:
