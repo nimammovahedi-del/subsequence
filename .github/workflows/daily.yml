@@ -1,0 +1,93 @@
+name: daily
+# Incremental update once a day. Not yet run: written and checked by reading only.
+#
+# State is the SQLite file kept as asset subsequence.sqlite.gz of the release
+# data-latest (written by backfill.yml with save_state, then by this workflow).
+# A release asset does not expire, unlike artifacts (at most 90 days), and
+# costs nothing. The previous copy is kept as subsequence.prev.sqlite.gz.
+on:
+  schedule:
+    - cron: "23 10 * * *"  # 10:23 UTC daily, after EDGAR's overnight processing
+  workflow_dispatch:
+
+permissions:
+  contents: write  # to replace the state asset on the data-latest release
+
+# backfill and daily both write the saved state: never run them at once
+concurrency:
+  group: subsequence-state
+  cancel-in-progress: false
+
+env:
+  SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+  GH_TOKEN: ${{ github.token }}
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Check SEC contact is configured
+        run: |
+          if [ -z "$SEC_USER_AGENT" ]; then
+            echo "::error::Repository variable SEC_USER_AGENT is not set (Settings > Secrets and variables > Actions > Variables). EDGAR requires a declared User-Agent: a project name and a contact address."
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -e .
+      - uses: actions/cache@v4
+        with:
+          path: work/http-cache
+          key: edgar-cache-daily-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            edgar-cache-daily-
+      - name: Restore state
+        run: |
+          mkdir -p work
+          if ! gh release download data-latest --pattern subsequence.sqlite.gz --dir work; then
+            echo "::error::No saved state: release data-latest has no asset subsequence.sqlite.gz. Run the backfill workflow with save_state first."
+            exit 1
+          fi
+          mv work/subsequence.sqlite.gz work/subsequence.prev.sqlite.gz
+          gunzip -c work/subsequence.prev.sqlite.gz > work/subsequence.sqlite
+          python - <<'EOF'
+          import sqlite3, sys
+          con = sqlite3.connect("work/subsequence.sqlite")
+          ok = con.execute("PRAGMA quick_check").fetchone()[0]
+          n = con.execute("SELECT COUNT(*) FROM companies").fetchone()[0]
+          print(f"state: quick_check={ok}, {n} companies")
+          if ok != "ok" or n == 0:
+              sys.exit("::error::restored state is damaged or empty")
+          EOF
+      - name: Incremental run
+        run: |
+          set -o pipefail
+          python -m subsequence --db work/subsequence.sqlite run-all --source edgar --cache work/http-cache \
+            --since-last --tolerate-segment-errors --out dist --review-out review-packets 2>&1 | tee run.log | tail -150
+          if grep -q "SIZE TARGET EXCEEDED" run.log; then
+            grep "SIZE TARGET EXCEEDED" run.log | sed 's/^/::warning::/'
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+          if-no-files-found: error
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        with:
+          name: review-packets
+          path: review-packets
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Save state
+        run: |
+          python -c "import sqlite3; sqlite3.connect('work/subsequence.sqlite').execute(\"VACUUM INTO 'work/state.sqlite'\")"
+          gzip -1 -c work/state.sqlite > work/subsequence.sqlite.gz
+          ls -l work/subsequence.sqlite.gz work/subsequence.prev.sqlite.gz
+          gh release upload data-latest work/subsequence.prev.sqlite.gz --clobber
+          gh release upload data-latest work/subsequence.sqlite.gz --clobber

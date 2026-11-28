@@ -456,9 +456,10 @@ class FixtureSource:
         return [{"cik": c, "name": "", "public_float": None} for c in self.ciks()][:limit]
 
 
-def make_source(kind: str, fixtures: str | None = None, cache_dir: str = "work/http-cache") -> Source:
+def make_source(kind: str, fixtures: str | None = None, cache_dir: str = "work/http-cache",
+                max_rps: float = 5.0) -> Source:
     if kind == "fixtures":
         return FixtureSource(fixtures)
     if kind == "edgar":
-        return EdgarSource(EdgarClient(cache_dir=cache_dir))
+        return EdgarSource(EdgarClient(cache_dir=cache_dir, max_rps=max_rps))
     raise ValueError(f"unknown source {kind!r}")
