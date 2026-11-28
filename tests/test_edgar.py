@@ -167,3 +167,8 @@ def test_fixture_source():
     assert src.filing_index("12927", "0000012927-25-000015")["directory"]["item"]
     assert src.document_by_accession("12927", fl[0].accession) == src.document(fl[0])
     assert src.submissions(12927)["name"] == "BOEING CO"
+
+
+def test_user_agent_whitespace_is_collapsed(tmp_path):
+    c = EdgarClient(user_agent="Example project\r\ncontact-at-example", cache_dir=tmp_path)
+    assert c.user_agent == "Example project contact-at-example"
