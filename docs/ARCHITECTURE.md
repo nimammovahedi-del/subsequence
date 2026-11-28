@@ -95,10 +95,11 @@ Rebuilt in full on every site build. No runtime calls between products.
 
 - `manifest.json`: `schema_version`, `generated_at`, `files: [{name, record_type, count, sha256, bytes}]`
 - `inquiries.ndjson.gz`: one record per inquiry thread
-  `{record_type:"inquiry", id, cik, company_name, title, matter_type, agency_or_court, status, absence_note, absence_evidence, merged_from, first_mentioned, last_mentioned, events, confidence, review, page_url, updated_at}`
+  `{record_type:"inquiry", id, cik, company_name, title, matter_type, agency_or_court, status, absence_note, absence_evidence, absent_from_later_annual, absence_verified, merged_from, first_mentioned, last_mentioned, events, confidence, review, page_url, updated_at}`
   - `matter_type`: `investigation | subpoena | litigation | other`
   - `status`: `mentioned_in_latest | not_in_latest | outcome_stated`, always computed from the filings. A label with `absence_note: outcome_stated_elsewhere` exports `outcome_stated`.
   - `absence_note`: `null | absent | reworded_still_present | merged_into_other_paragraph | outcome_stated_elsewhere`, set only by a reviewed label and only while status is `not_in_latest` (or became `outcome_stated` through it). `reworded_still_present` and `merged_into_other_paragraph` mean the matter is still in the next filing in other words, so these threads are left out of went-quiet. `absence_evidence`: null or a short quote supporting the note.
+  - `absent_from_later_annual`: true when a 10-K filed after the last mention exists and leaves the matter out (rule 2 of "went quiet" below). `absence_verified`: true only when a reviewer set the absence note after reading a verify packet, that is the complete legal-proceedings and contingencies sections of that 10-K; false otherwise, including for every unlabelled thread.
   - `merged_from`: ids of threads combined into this one by `same_matter_as` labels (union of mentions, earliest first mention, latest last mention, status recomputed). The exported id is that of the thread the others point to. Threads labelled `drop` are not exported.
   - `first_mentioned`, `last_mentioned`: `{accession, form, filed_date, url}`
   - `events`: `[{date, accession, url, change_type, excerpt}]`, excerpt at most 300 characters
@@ -120,4 +121,6 @@ A thread is listed in `api/v1/went-quiet.json` only when all of these hold:
 
 The wording on any page is "last mentioned in", never "closed" or "dropped".
 
-Each inquiry record carries rule 2 as `absent_from_later_annual` (true or false), so other products can apply the same test.
+Each inquiry record carries rule 2 as `absent_from_later_annual` (true or false), so other products can apply the same test. `python -m subsequence verify-packets --out DIR` writes one JSON file per thread that currently qualifies, with the thread's first and last mention and the complete legal-proceedings and contingencies sections of the first 10-K after the last mention, so a reviewer can check rule 2 against the whole text rather than against the closest paragraphs. A label that records that check sets `absence_verified: true`.
+
+A thread must stay one matter from first to last mention, or rule 1 measures the wrong thing. The linker (`inquiries.py`) holds every link to the thread's first mention by its subject terms (names, places, districts, amounts, docket numbers) and its opening event date, not only to the previous mention, and splits paragraphs that enumerate several dated matters. `scripts/drift_report.py` scores how far each stored thread drifts.

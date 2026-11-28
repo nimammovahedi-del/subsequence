@@ -55,6 +55,8 @@ INSTRUCTIONS = {
         "absence_note": list(ABSENCE_NOTES),
         "absence_evidence": "short quote (at most 500 characters) from the candidate paragraph that supports "
                             "absence_note",
+        "absence_verified": "leave out here: set true only after reading the complete legal sections of the "
+                            "later annual report in a verify packet (python -m subsequence verify-packets)",
         "review": "'model' (default) or 'human'",
         "note": "optional free-text reasoning, not published",
     },

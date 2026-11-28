@@ -80,6 +80,153 @@ def keywords(text: str) -> set[str]:
     return words
 
 
+# ------------------------------------------------------- subject identity
+# What tells one matter from its neighbours is rarely the agency or the
+# inquiry vocabulary (most paragraphs of a dense legal note share both) but
+# the named subject: a product, a country, a site, a district, a case, the
+# date the matter began. These helpers extract those terms; the linker
+# requires them to agree with a thread's first mention, not only with its
+# previous one.
+
+_MONTH_NAMES = ("january", "february", "march", "april", "may", "june", "july", "august", "september",
+                "october", "november", "december")
+_EVENT_DATE_RE = re.compile(
+    r"\b(January|February|March|April|May|June|July|August|September|October|November|December)"
+    r"\s+(?:\d{1,2},\s+)?((?:19|20)\d\d)\b"
+    r"|\b(first|second|third|fourth)\s+quarter\s+of\s+(?:fiscal\s+)?((?:19|20)\d\d)\b"
+    r"|\b(?:[Ii]n|[Ss]ince|[Bb]eginning\s+in|[Dd]uring)\s+(?:(?:early|mid|late)[-\s]+)?((?:19|20)\d\d)\b")
+# words that are capitalised in legal notes without naming a matter
+_GENERIC_PROPER = set("""
+attorney attorneys general generals district districts court courts office offices department departments state states
+united federal civil criminal investigative demand demands act false claims commission commissions division branch
+unit company agency agencies eastern western northern southern central middle judicial panel enforcement government
+governmental us inc corp ltd llc plc n.a l.p s.a also staff board directors director bureau authority authorities
+administration services service section part item note notes chapter class action actions superior supreme circuit
+appeals appellate county city town region regional national international public prosecutor prosecutors prosecution
+the a an in on of for and or to its their our we his her plaintiffs plaintiff defendants defendant relator relators
+ex rel et al v vs complaint complaints order orders statement objections notice notices regulation regulations rule rules
+law laws code act's committee subcommittee senate house congress congressional member members ranking chairman
+legal proceedings matters matter litigation contingencies investigation investigations inquiry inquiries subpoena
+subpoenas request requests information documents program programs practices policy policies business operations
+""".split())
+_DISTRICT_RE = re.compile(
+    r"\b(Northern|Southern|Eastern|Western|Middle|Central)\s+District\s+of\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)"
+    r"|\bDistrict\s+of\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)"
+    r"|\b([SNEWCM])\.?\s?D\.?\s?(N\.?\s?Y|Cal|Tex|Fla|Ill|Pa|Va|Ga|Ala|La|Mich|Ohio|Wash|Wis|Mo|N\.?\s?C|Ind|Okla|Tenn)\b\.?"
+    r"|\b(SDNY|EDNY|NDNY|WDNY|NDCA|EDVA|WDVA|EDPA|NDIL|SDTX|NDAL|USAO-NDAL)\b")
+_DIR = {"N": "northern", "S": "southern", "E": "eastern", "W": "western", "C": "central", "M": "middle"}
+_ABBR_STATE = {"ny": "new york", "cal": "california", "ca": "california", "tex": "texas", "tx": "texas",
+               "fla": "florida", "ill": "illinois", "il": "illinois", "pa": "pennsylvania", "va": "virginia",
+               "ga": "georgia", "ala": "alabama", "al": "alabama", "la": "louisiana", "mich": "michigan",
+               "ohio": "ohio", "wash": "washington", "wis": "wisconsin", "mo": "missouri", "nc": "north carolina",
+               "ind": "indiana", "okla": "oklahoma", "tenn": "tennessee"}
+_AMOUNT_TERM_RE = re.compile(r"\$\s?(\d[\d,]*(?:\.\d+)?)\s*(million|billion)?", re.I)
+_DOCKET_RE = re.compile(r"\b(?:No\.|Case\s+No\.|Docket\s+No\.)\s*(\d[\w:\-]*\d)|\b(\d{1,2}:\d{2}-[a-z]{2}-\d{3,6})\b"
+                        r"|\bCase\s+No\.\s*(\d+\s+of\s+\d{4})", re.I)
+
+
+def event_dates(text: str) -> list[tuple[int, int]]:
+    """Dates of events, in order: (year, month), month 0 when only the year or
+    quarter is given (quarters map to their first month)."""
+    out = []
+    for m in _EVENT_DATE_RE.finditer(text):
+        if m.group(1):
+            d = (int(m.group(2)), _MONTH_NAMES.index(m.group(1).lower()) + 1)
+        elif m.group(3):
+            d = (int(m.group(4)), 1 + 3 * ("first", "second", "third", "fourth").index(m.group(3).lower()))
+        else:
+            d = (int(m.group(5)), 0)
+        if d not in out:
+            out.append(d)
+    return out
+
+
+def _dates_match(a: tuple[int, int], b: tuple[int, int]) -> bool:
+    return a[0] == b[0] and (a[1] == b[1] or not a[1] or not b[1])
+
+
+def _date_in(d: tuple[int, int], ds) -> bool:
+    return any(_dates_match(d, x) for x in ds)
+
+
+def opening_date(text: str) -> tuple[int, int] | None:
+    """The date the chunk opens with: the first event date of its first
+    sentence that carries one within its first 160 characters ("In March 2017,
+    Janssen received ...", "On December 9, 2020, the FTC filed ...")."""
+    for s in sentences(text)[:2]:
+        ds = event_dates(s[:160])
+        if ds:
+            return ds[0]
+    if re.search(r"\bv\.\s|\bex\s+rel\.", text[:250]):
+        ds = event_dates(text[:450])  # a case caption first: "U.S. ex rel. X v. Y (S.D.N.Y.). In December 2019, ..."
+        if ds:
+            return ds[0]
+    return None
+
+
+def subject_terms(text: str) -> set[str]:
+    """Distinguishing subject terms of a text: capitalised words that are not
+    sentence-initial, acronyms, product and place names, districts, docket
+    numbers and dollar amounts, minus agency names and the capitalised
+    vocabulary every legal note shares. Lower case. ``d:`` marks a district,
+    ``$`` an amount, ``#`` a docket number."""
+    out: set[str] = set()
+    t = text
+    for m in _DISTRICT_RE.finditer(t):
+        if m.group(1):
+            d, place = m.group(1).lower(), m.group(2).lower()
+        elif m.group(3):
+            d, place = "", m.group(3).lower()
+        elif m.group(4):
+            st = re.sub(r"[\s.]", "", m.group(5)).lower()
+            d, place = _DIR[m.group(4)], _ABBR_STATE.get(st, st)
+        else:
+            g = m.group(6).replace("USAO-", "")
+            d, place = _DIR[g[0]], _ABBR_STATE.get(g[2:].lower(), g[2:].lower())
+        out.add(f"d:{d} {place}".replace(": ", ":"))
+        out.update(w for w in place.split() if len(w) >= 3)  # the place also names the subject
+    for m in _AMOUNT_TERM_RE.finditer(t):
+        out.add(f"${m.group(1).replace(',', '')}{(m.group(2) or '')[:1].lower()}")
+    for m in _DOCKET_RE.finditer(t):
+        out.add("#" + (m.group(1) or m.group(2) or m.group(3)).lower())
+    t = _DISTRICT_RE.sub(" ", t)
+    t = _mask_agencies(t)
+    for s in sentences(t):
+        toks = re.findall(r"[A-Za-z][A-Za-z0-9&']*[A-Za-z0-9]|\d{3,4}", s)
+        for i, tok in enumerate(toks):
+            tl = tok.lower().strip("'")
+            if tl.endswith("'s"):
+                tl = tl[:-2]
+            if tok == "AGENCY" or tl in _STOP or tl in _GENERIC_PROPER or len(tl) < 3:
+                continue
+            if re.fullmatch(r"(?:19|20)\d\d", tl) or tl in _MONTH_NAMES:
+                continue
+            acronym = len(tok) >= 3 and tok.isupper() and tok.isalpha()
+            if acronym or (tok[0].isupper() and i > 0) or tok.isdigit():
+                out.add(tl)
+    return out
+
+
+_HEADING_ONLY_RE = re.compile(r"[.;:!?)\"'”]\s*$")
+
+
+def heading_only(text: str) -> bool:
+    """A paragraph that is only a heading or caption, with no sentence of its
+    own: "*California Attorney General Lawsuit and Governmental Inquiries",
+    "*U.S. Department of Justice Antitrust Division Investigation"."""
+    t = text.strip().lstrip("*•-–— ").strip()
+    if not t:
+        return True
+    if len(t) > 220 or _HEADING_ONLY_RE.search(t):
+        return False
+    words = re.findall(r"[A-Za-z][A-Za-z'\-]*", t)
+    if not words:
+        return True
+    small = {"and", "of", "the", "for", "to", "in", "on", "a", "an", "or", "by", "with", "at", "from", "under"}
+    caps = sum(1 for w in words if w[0].isupper() or w.lower() in small)
+    return caps >= 0.8 * len(words)
+
+
 @dataclass
 class Mention:
     filing_idx: int
@@ -97,6 +244,20 @@ class Mention:
     keywords: set
     specificity: float
     seed: bool  # may start a thread (contains a specific inquiry sentence)
+    # subject identity, derived from ``text``
+    subj: set = field(default_factory=set, repr=False)
+    opening_terms: set = field(default_factory=set, repr=False)
+    open_date: tuple | None = None
+    dates: list = field(default_factory=list, repr=False)
+    words: set = field(default_factory=set, repr=False)
+
+    def __post_init__(self):
+        self.subj = subject_terms(self.text)
+        ss = [x for x in sentences(self.text) if len(x.split()) >= 6]  # skip run-in headings ("Other Regulatory.")
+        self.opening_terms = subject_terms(ss[0]) if ss else set()
+        self.open_date = opening_date(self.text)
+        self.dates = event_dates(self.text)
+        self.words = set(self.norm.split())
 
 
 @dataclass
@@ -118,6 +279,27 @@ class Thread:
         out = set()
         for m in self.mentions[-4:]:
             out |= m.keywords
+        return out
+
+    @property
+    def terms(self) -> set:
+        out = set()
+        for m in self.mentions:
+            out |= m.subj
+        return out
+
+    @property
+    def words(self) -> set:
+        out = set()
+        for m in self.mentions:
+            out |= m.words
+        return out
+
+    @property
+    def all_dates(self) -> list:
+        out = []
+        for m in self.mentions:
+            out.extend(m.dates)
         return out
 
 
@@ -144,12 +326,22 @@ def _wcos(a: set, b: set, idf: dict) -> float:
     return shared / (na * nb)
 
 
-def link_score(m: Mention, prev: Mention, thread_kw: set | None = None, idf: dict | None = None) -> float:
+def link_score(m: Mention, prev: Mention, thread_kw: set | None = None, idf: dict | None = None,
+               subj_ctx: set | None = None, sidf: dict | None = None) -> float:
+    """0..1 similarity of a mention to a thread's previous mention: text
+    similarity, keyword cosine (with the previous mention, or the thread's
+    recent keywords), agency agreement and a shared specific heading.
+    ``subj_ctx`` (subject terms of the thread's first and previous mention,
+    weighted by ``sidf``) lets a heavily reworded paragraph that still names
+    the same site, product or case keep its thread; :func:`same_matter`
+    guards against the drift such a lenient score would otherwise allow."""
     if m.norm == prev.norm:
         return 1.0
     idf = idf or {}
     sim = 0.5 * fuzz.ratio(m.norm, prev.norm) / 100 + 0.5 * fuzz.token_set_ratio(m.norm, prev.norm) / 100
     kw = max(_wcos(m.keywords, prev.keywords, idf), 0.9 * _wcos(m.keywords, thread_kw or set(), idf))
+    if subj_ctx:
+        kw = max(kw, 0.9 * _wcos(m.subj, subj_ctx, sidf or {}))
     if m.agencies and prev.agencies:
         ag = 1.0 if m.agencies & prev.agencies else 0.0
     else:
@@ -183,15 +375,31 @@ def _generic_heading(h: str) -> bool:
     return bool(_GENERIC_HEADING.match(h.strip())) or "unaudited" in h.lower() or not re.search(r"[A-Za-z]{3}", h)
 
 
+_RUNNING_HEADER = re.compile(r"unaudited|continued|^note\s+\d+\b|^\d+\.?$|^page\s+\d+", re.I)
+
+
+def _is_heading_paragraph(t: str) -> bool:
+    if "\n" in t:
+        return False
+    if len(t) < 90 and not re.search(r"[.:;]$", t) and not t.startswith("*"):
+        return True
+    return t.startswith("*") and heading_only(t)  # "*California Attorney General Lawsuit and ..."
+
+
 def _section_paragraphs_with_heading(rows) -> list[tuple]:
-    """(row, heading) where heading is the latest short title-like paragraph before it."""
+    """(row, heading) where heading is the latest short title-like paragraph
+    before it. A generic topic heading ("Other", "GENERAL LITIGATION",
+    "GOVERNMENT PROCEEDINGS") ends the scope of the specific heading before
+    it, so that paragraphs after it are not attributed to, say, "Opioid
+    Litigation"; running headers ("(continued)", "Note 12") change nothing."""
     out = []
     heading = ""
     for r in rows:
         t = r["text"]
-        if len(t) < 90 and not re.search(r"[.:;]$", t) and not t.startswith("*") and "\n" not in t:
-            if not _generic_heading(t) or not heading:
-                heading = t if not re.search(r"unaudited|continued", t, re.I) else heading
+        if _is_heading_paragraph(t):
+            h = t.lstrip("*").strip()
+            if not _RUNNING_HEADER.search(h):
+                heading = h
             continue
         out.append((r, heading))
     return out
@@ -202,19 +410,100 @@ _LOSS_BOILERPLATE = re.compile(
     r"|\bnot\s+covered\s+by\s+(?:available\s+)?insurance|\bmaterial\s+adverse\s+effect", re.I)
 
 
+_PRIVATE_RE = re.compile(
+    r"\b(?:(?:putative\s+)?class\s+actions?|derivative\s+(?:actions?|complaints?|lawsuits?|suits?|litigation)|"
+    r"shareholders?\s+(?:demands?|derivative|suits?|lawsuits?)|special\s+litigation\s+committee|plaintiffs?|"
+    r"multidistrict\s+litigation)\b", re.I)
+
+
+def _private_only(chunk: str) -> bool:
+    """Every inquiry sentence of the chunk is about private suits or a board
+    committee ("the Board appointed a Special Litigation Committee to
+    investigate the allegations"): such a chunk does not start a thread."""
+    inq = [x for x in sentences(chunk) if INQUIRY_RE.search(x)]
+    return bool(inq) and all(_PRIVATE_RE.search(x) for x in inq)
+
+
+# formal steps of a government investigation that use none of the inquiry words
+_FORMAL_STEP_RE = re.compile(
+    r"\bstatements?\s+of\s+objections\b|\bshow\s+cause\s+notices?\b|\b(?:notices?|findings?)\s+of\s+violation\b",
+    re.I)
+
+
 def _inquiry_sentence(s: str) -> bool:
     if _LOSS_BOILERPLATE.search(s):
         return False
+    if _FORMAL_STEP_RE.search(s) and (agencies(s) or GOV_WORD_RE.search(s) or _GOV_PARTY_RE.search(s)):
+        return specificity(s) >= 0.2
     return bool(INQUIRY_RE.search(s)) and is_government_inquiry(s) and specificity(s) >= 0.2
+
+
+_ANAPHORA_RE = re.compile(
+    r"\b(?:same\s+(?:subject|matters?|issues?|conduct|topics?|practices)|similar\s+(?:subjects?|matters?|issues?|"
+    r"requests?|subpoenas?|demands?|CIDs?|inquir(?:y|ies)|investigations?|nature|records|information|topics?)|"
+    r"(?:this|that|these|such|both|those)\s+(?:matters?|investigations?|inquir(?:y|ies)|subpoenas?|requests?|CIDs?|"
+    r"demands?|reviews?)|records\s+(?:of\s+a\s+)?similar|related\s+(?:requests?|subpoenas?|demands?)|"
+    r"(?:also|subsequently|thereafter)\s+(?:served|issued|received)\s+(?:the\s+Company\s+with\s+)?additional)\b", re.I)
+# "the investigation", "its inquiry", "closing the investigation": a sentence
+# about a matter already introduced
+_BACK_REF_RE = re.compile(
+    r"\b(?:the|its|their)\s+(?:investigation|inquiry|review|subpoena|CID|civil\s+investigative\s+demand)\b(?!\s+(?:of|into))"
+    r"|\b(?:clos(?:e|ed|ing)|conclud(?:e|ed|ing)|terminat(?:e|ed|ing))\s+(?:the|its|their)\s+(?:investigation|inquiry|review)\b",
+    re.I)
+_MONTHS_ALT = "January|February|March|April|May|June|July|August|September|October|November|December"
+# a sentence that opens on a date: how dense notes enumerate separate matters
+# ("In March 2016, ...", "Similarly, in September 2020, ...", "And in January 2021, ...")
+_DATE_LED_RE = re.compile(
+    r"^(?:(?:also|and|similarly|additionally|separately|further(?:more)?|moreover|in\s+addition|"
+    r"as\s+(?:another|a\s+further)\s+example|for\s+(?:example|instance))\s*,?\s+)*"
+    r"(?:in|on|beginning\s+(?:in|on)|since|during)\s+(?:(?:early|mid|late)[\s-]+)?"
+    r"(?:the\s+(?:first|second|third|fourth)\s+quarter\s+of\s+)?(?:" + _MONTHS_ALT + r"|(?:19|20)\d\d)\b", re.I)
+_GOV_PARTY_RE = re.compile(
+    r"\b(?:Attorneys?\s+General|Department\s+of\s+[A-Z]\w+(?:\s+(?:and|of)\s+[A-Z]\w+)*|[A-Z]\w+\s+Commission|"
+    r"Public\s+Prosecut\w+|Prosecutor|Ministry|Directorate|Bureau|Agency|Authority|Regulator)\b")
+
+
+def _gov_party(s: str) -> bool:
+    return bool(agencies(s) or GOV_WORD_RE.search(s) or _GOV_PARTY_RE.search(s))
+
+
+def _new_enumerated_matter(s: str, cur: list[str]) -> bool:
+    """A date-led inquiry sentence that names a party or a subject the chunk so
+    far does not, and does not point back at it: the start of the next matter
+    in a paragraph that lists several."""
+    if not _DATE_LED_RE.match(s) or _ANAPHORA_RE.search(s) or OUTCOME_RE.search(s) or SETTLEMENT_RE.search(s) \
+            or _BACK_REF_RE.search(s):
+        return False
+    if not (INQUIRY_RE.search(s) and _gov_party(s)):
+        return False
+    body = " ".join(cur)
+    novel = subject_terms(s) - subject_terms(body)
+    if not novel:
+        return False
+    s_ags, b_ags = set(agencies(s)), set(agencies(body))
+    d = opening_date(s)
+    new_party = bool(s_ags) and not s_ags <= b_ags
+    new_date = d is not None and not _date_in(d, event_dates(body))
+    return new_party or new_date
 
 
 def chunks(text: str) -> list[tuple[str, bool]]:
     """Split a paragraph into matter chunks. Returns (chunk_text, has_inquiry).
 
-    A new chunk starts at an inquiry sentence that introduces a new event (a
-    date or a named subject) whose distinctive words barely overlap with the
-    current chunk. A non-inquiry sentence right before it that is about the
-    new event moves with it."""
+    A new chunk starts at
+    - an inquiry sentence that introduces a new event (a date or a named
+      subject) whose distinctive words barely overlap with the current chunk;
+    - a date-led inquiry sentence naming a new party or subject in a paragraph
+      that enumerates matters ("For example, in December 2019, the Attorney
+      General for the State of California issued ... Similarly, in September
+      2020, the Attorney General for the State of Massachusetts ...");
+    - the first government-inquiry sentence after text that names no
+      government party at all (private class actions, then "In addition, ...
+      became the subject of FTC ... inquiries"), so that private litigation
+      does not become the opening of a government-inquiry thread.
+    A non-inquiry sentence right before a new chunk that is about the new
+    event moves with it. Sentences that point back ("the same subject
+    matter", "a similar request") never start a chunk."""
     sents = sentences(text)
     if not sents:
         return []
@@ -222,11 +511,13 @@ def chunks(text: str) -> list[tuple[str, bool]]:
     flags: list[bool] = []
     cur: list[str] = []
     cur_inq = False
+    cur_gov = False
     for s in sents:
         inq = _inquiry_sentence(s) or bool(INQUIRY_RE.search(s) and DATE_RE.search(s)
                                            and not _LOSS_BOILERPLATE.search(s))
         kw = keywords(s)
         new_event = False
+        carry_ok = True
         if inq and cur and kw:
             body = cur[:-1] if len(cur) > 1 and not _inquiry_sentence(cur[-1]) else cur
             body_kw = set().union(*(keywords(c) for c in body)) if body else set()
@@ -235,20 +526,26 @@ def chunks(text: str) -> list[tuple[str, bool]]:
                 and bool(DATE_RE.search(s) or re.search(r"\b(?:relating|related|regarding|concerning|into)\b", s)) \
                 and not (OUTCOME_RE.search(s) or SETTLEMENT_RE.search(s)) \
                 and not re.match(r"^(?:The|This|These|That|Such|Those|It|In\s+(?:that|this|these)\s+)\b", s) \
-                and not re.search(r"\b(?:same\s+(?:subject|matters?|issues?|conduct)|similar\s+(?:subject|matters?|issues?)|"
-                                  r"(?:this|that|these|such|both)\s+(?:matters?|investigations?|inquir(?:y|ies)))\b", s, re.I) \
+                and not _ANAPHORA_RE.search(s) and not _BACK_REF_RE.search(s) \
                 and not re.search(r"\b(?:clos(?:e|ed|ing)|conclud(?:e|ed|ing))\s+(?:the|its)\s+(?:investigation|inquiry)\b", s)
+            if not new_event and cur_inq and _new_enumerated_matter(s, cur):
+                new_event = True
+            if not new_event and not cur_inq and not cur_gov and _gov_party(s) and _inquiry_sentence(s) \
+                    and not (OUTCOME_RE.search(s) or SETTLEMENT_RE.search(s)) and _PRIVATE_RE.search(" ".join(cur)):
+                new_event, carry_ok = True, False  # private litigation, then the government's inquiry
             if new_event:
                 carry = []
-                if body is not cur:
+                if carry_ok and body is not cur:
                     pk = keywords(cur[-1])
                     if len(pk & novel) >= 2 or (pk & novel and len(pk & novel) >= len(pk & (body_kw - novel))):
                         carry = [cur.pop()]
                 groups.append(cur)
                 flags.append(cur_inq)
                 cur, cur_inq = carry, False
+                cur_gov = any(_gov_party(c) for c in cur)
         cur.append(s)
         cur_inq = cur_inq or inq
+        cur_gov = cur_gov or _gov_party(s)
     groups.append(cur)
     flags.append(cur_inq)
     return [(" ".join(g), f) for g, f in zip(groups, flags) if g]
@@ -271,11 +568,12 @@ def collect_mentions(con, cik: str) -> tuple[list[dict], list[list[Mention]]]:
                 if not (agencies(text) or GOV_WORD_RE.search(text) or INQUIRY_RE.search(text)):
                     continue
                 for chunk, has_inq in chunks(text):
-                    if sum(ch.isalpha() for ch in chunk) < 0.5 * len(chunk):
+                    if sum(ch.isalpha() for ch in chunk) < 0.5 * len(chunk) or heading_only(chunk):
                         continue
                     ag = set(agencies(chunk))
                     spec = specificity(chunk)
-                    seed = has_inq and spec >= MIN_SPECIFICITY and bool(ag or GOV_WORD_RE.search(chunk))
+                    seed = has_inq and spec >= MIN_SPECIFICITY and bool(ag or GOV_WORD_RE.search(chunk)) \
+                        and not _private_only(chunk)
                     if not seed and not (ag or INQUIRY_RE.search(chunk)):
                         continue
                     ms.append(Mention(fi, f["accession"], f["form"], f["filed_date"], f["url"], kind, r["id"],
@@ -284,9 +582,136 @@ def collect_mentions(con, cik: str) -> tuple[list[dict], list[list[Mention]]]:
     return filings, per_filing
 
 
+def subject_idf(per_filing: list[list[Mention]]) -> tuple[dict, set]:
+    """IDF of subject terms over the company's distinct mention texts, and the
+    set of rare terms (in at most a fifth of them, or in at most two)."""
+    import math
+    df: dict = {}
+    seen = set()
+    for ms in per_filing:
+        for m in ms:
+            if m.norm in seen:
+                continue
+            seen.add(m.norm)
+            for w in m.subj:
+                df[w] = df.get(w, 0) + 1
+    n = len(seen)
+    idf = {w: math.log((n + 1) / (c + 0.5)) for w, c in df.items()}
+    rare = {w for w, c in df.items() if c <= max(2, 0.2 * n)}
+    return idf, rare
+
+
+def _containment_w(a: set, b: set, idf: dict) -> float | None:
+    """IDF-weighted share of the smaller term set found in the other; None
+    when either side has no subject terms."""
+    if not a or not b:
+        return None
+    wa = sum(idf.get(w, 1.0) for w in a)
+    wb = sum(idf.get(w, 1.0) for w in b)
+    shared = sum(idf.get(w, 1.0) for w in a & b)
+    return shared / min(wa, wb) if min(wa, wb) > 0 else 0.0
+
+
+def _overlap_w(a: set, b: set, idf: dict) -> float:
+    """IDF-weighted share of the larger term set found in the other."""
+    if not a or not b:
+        return 0.0
+    wa = sum(idf.get(w, 1.0) for w in a)
+    wb = sum(idf.get(w, 1.0) for w in b)
+    shared = sum(idf.get(w, 1.0) for w in a & b)
+    return shared / max(wa, wb) if max(wa, wb) > 0 else 0.0
+
+
+def _text_sim(a: str, b: str) -> float:
+    return 0.5 * fuzz.ratio(a, b) / 100 + 0.5 * fuzz.token_set_ratio(a, b) / 100
+
+
+def _present(term: str, terms: set, words: set) -> bool:
+    """A subject term is present in a text if the text has it as a subject
+    term or, lower-cased, as words ("Antitrust Department" against "antitrust
+    violations", "Connecticut Office" against "District of Connecticut")."""
+    if term in terms:
+        return True
+    if term[0] in "$#":
+        return False
+    if term.startswith("d:"):
+        # a district is present only as that district: the Northern District
+        # of New York is not the Southern one
+        place = " ".join(p for p in term[2:].split() if p not in _DIR.values())
+        if any(t.startswith("d:") and t.endswith(place) for t in terms):
+            return False
+        key = place
+    else:
+        key = term
+    parts = key.split()
+    return bool(parts) and all(p in words for p in parts)
+
+
+def same_matter(m: Mention, t: Thread, idf: dict, rare: set) -> bool:
+    """Subject test for linking ``m`` to thread ``t``, on top of the link score.
+
+    The link score compares a mention with the thread's previous mention, so a
+    thread can walk from one matter to a neighbouring one that is worded the
+    same way (one FCPA request after another, one CID after another). This
+    test holds every link to the thread's FIRST mention as well:
+    - a mention whose text is identical to one already in the thread is the
+      same matter, and so is one nearly identical to the previous mention
+      unless it also fails both the date and the novelty test below;
+    - otherwise it is refused when it opens on an event date the thread never
+      mentions while the thread's opening date is absent from it, unless it
+      carries most of the first mention's subject terms and, if either
+      opening sentence names a rare subject the other lacks, the two term
+      sets largely coincide (a notice of violation after an information
+      request at the same site is a new matter);
+    - it is refused when its opening sentence names a rare subject the thread
+      never names while the first mention's opening sentence names a rare
+      subject it lacks (Russia against Mexico), unless the subject terms
+      agree for the most part (IDF-weighted containment of at least 0.7);
+    - it is refused when it shares almost no subject terms with the first
+      mention, unless it is close to the previous mention's text and lacks
+      none of the first mention's rare opening terms;
+    - it is refused when it carries no date of its own, does not name the
+      first mention's opening date and lacks a rare subject of the first
+      mention's opening sentence (an undated "continues to engage with the
+      agencies" summary after a dated subpoena)."""
+    if any(m.norm == x.norm for x in t.mentions):
+        return True
+    prev_sim = max(_text_sim(m.norm, p.norm) for p in t.last)
+    ref = t.mentions[0]
+    tdates = t.all_dates
+    date_conflict = bool(m.open_date and ref.open_date and not _date_in(m.open_date, tdates)
+                         and not _date_in(ref.open_date, m.dates))
+    cont = _containment_w(m.subj, ref.subj, idf)
+    # what the thread is about: its first mention and its latest filing's
+    # mentions (not everything it ever absorbed: one sentence naming three
+    # sites would otherwise license all three)
+    ctx = [ref] + [x for x in t.last if x is not ref]
+    tterms = set().union(*(x.subj for x in ctx))
+    twords = set().union(*(x.words for x in ctx))
+    m_novel = {w for w in m.opening_terms if w in rare and not _present(w, tterms, twords)}
+    r_novel = {w for w in ref.opening_terms if w in rare and not _present(w, m.subj, m.words)}
+    novelty = bool(m_novel and r_novel)
+    if date_conflict and novelty:
+        return False  # even when worded alike: one state AG suit after another
+    if prev_sim >= 0.9:
+        return True
+    if date_conflict and (cont is None or cont < 0.6):
+        return False
+    if date_conflict and (m_novel or r_novel) and _overlap_w(m.subj, ref.subj, idf) < 0.6:
+        return False  # a new event at the same site or under the same statute
+    if novelty and (cont is None or cont < 0.7):
+        return False
+    if cont is not None and cont < 0.1 and (prev_sim < 0.8 or r_novel):
+        return False
+    if r_novel and not m.open_date and ref.open_date and not _date_in(ref.open_date, m.dates):
+        return False  # an undated summary that names neither the first event's date nor its subject
+    return True
+
+
 def link(per_filing: list[list[Mention]]) -> list[Thread]:
     threads: list[Thread] = []
     idf = idf_table(per_filing)
+    sidf, rare = subject_idf(per_filing)
     for fi, ms in enumerate(per_filing):
         cands = []
         for mi, m in enumerate(ms):
@@ -295,9 +720,10 @@ def link(per_filing: list[list[Mention]]) -> list[Thread]:
                 if gap < 1 or gap > MAX_GAP + 1:
                     continue
                 tkw = t.keywords
-                s = max(link_score(m, p, tkw, idf) for p in t.last)
+                ctx = t.mentions[0].subj | t.mentions[-1].subj
+                s = max(link_score(m, p, tkw, idf, ctx, sidf) for p in t.last)
                 need = LINK_THRESHOLD + 0.05 * (gap - 1) + (0.0 if m.seed else 0.04)
-                if s >= need:
+                if s >= need and same_matter(m, t, sidf, rare):
                     cands.append((-s, mi, ti, s))
         cands.sort()
         used_m, used_t = set(), set()
@@ -309,25 +735,33 @@ def link(per_filing: list[list[Mention]]) -> list[Thread]:
             used_t.add(ti)
             assigned[mi] = (ti, s)
         # another chunk of the same matter in the same filing may join a thread
-        # that already got one, if the match is strong and it is not a chunk
-        # split off the same paragraph (those are separate events by construction)
+        # that already got one, if the match is strong, it is not a chunk
+        # split off the same paragraph (those are separate events by
+        # construction) and it does not open on a date the thread never had
         for _neg, mi, ti, s in cands:
             if mi in used_m or s < LINK_THRESHOLD + 0.14:
                 continue
             taken = {ms[x].paragraph_id for x, (tt, _s) in assigned.items() if tt == ti}
             if ms[mi].paragraph_id in taken:
                 continue
+            od = ms[mi].open_date
+            if od and not _date_in(od, threads[ti].all_dates):
+                continue
             used_m.add(mi)
             assigned[mi] = (ti, s)
         # a thread that found no chunk of its own may share one already linked to
-        # another thread (two inquiries later described in one sentence)
+        # another thread (two inquiries later described in one sentence), if
+        # the shared chunk names the thread's opening date
         shared = []
         for _neg, mi, ti, s in cands:
             if ti in used_t or mi not in assigned or s < LINK_THRESHOLD + 0.05:
                 continue
+            ref = threads[ti].mentions[0]
+            if ref.open_date and not _date_in(ref.open_date, ms[mi].dates):
+                continue
             used_t.add(ti)
             shared.append((ti, mi, s))
-        new_by_heading: dict[str, int] = {}
+        new_by_heading: dict[str, list[int]] = {}
         for mi, m in enumerate(ms):
             if mi in assigned:
                 ti, s = assigned[mi]
@@ -335,20 +769,38 @@ def link(per_filing: list[list[Mention]]) -> list[Thread]:
                 threads[ti].link_scores.append(s)
             elif m.seed:
                 key = m.heading if m.heading and not _generic_heading(m.heading) else None
-                if key and key in new_by_heading:
-                    # same specific heading in the same filing: one matter, unless the
-                    # chunks name different agencies (one heading, several regulators)
-                    prev_ags = set().union(*(x.agencies for x in threads[new_by_heading[key]].mentions))
-                    if not m.agencies or not prev_ags or m.agencies & prev_ags:
-                        threads[new_by_heading[key]].mentions.append(m)
-                        continue
+                joined = False
+                for k in new_by_heading.get(key, []) if key else []:
+                    # same specific heading in the same filing: one matter, unless
+                    # the chunks name different agencies (one heading, several
+                    # regulators) or fail the subject test (one heading over
+                    # several matters, each opening "In <Month Year>, ...")
+                    t = threads[k]
+                    prev_ags = set().union(*(x.agencies for x in t.mentions))
+                    if (not m.agencies or not prev_ags or m.agencies & prev_ags) and _same_heading_matter(m, t, sidf, rare):
+                        t.mentions.append(m)
+                        joined = True
+                        break
+                if joined:
+                    continue
                 threads.append(Thread([m], []))
                 if key:
-                    new_by_heading[key] = len(threads) - 1
+                    new_by_heading.setdefault(key, []).append(len(threads) - 1)
         for ti, mi, s in shared:
             threads[ti].mentions.append(ms[mi])
             threads[ti].link_scores.append(s)
     return threads
+
+
+def _same_heading_matter(m: Mention, t: Thread, idf: dict, rare: set) -> bool:
+    """Two seeds under one specific heading of one filing describe the same
+    matter only if neither opens on its own event date and they pass the
+    subject test."""
+    ref = t.mentions[0]
+    if m.open_date and ref.open_date and not _dates_match(m.open_date, ref.open_date) \
+            and not _date_in(m.open_date, t.all_dates):
+        return False
+    return same_matter(m, t, idf, rare)
 
 
 # ------------------------------------------------------------- description
@@ -671,12 +1123,17 @@ def resolved_threads(con, cik: str) -> list[dict]:
             (m for m in members if m.get("absence_note") and m["last_accession"] == t["last_accession"]), None)
         note = note_src.get("absence_note") if note_src else None
         evidence = note_src.get("absence_evidence") if note_src else None
+        verified = bool(note_src.get("absence_verified")) if note_src else False
         if t["status"] != "not_in_latest":
             note = evidence = None  # the matter is mentioned again; the note is moot
+            verified = False
         elif note == "outcome_stated_elsewhere":
             t["status"] = "outcome_stated"
             t["outcome_text"] = evidence or t.get("outcome_text")
         t["absence_note"], t["absence_evidence"] = note, evidence
+        # true only when a reviewer read the complete legal sections of the
+        # later annual report (a verify packet), not just the closest paragraphs
+        t["absence_verified"] = bool(verified and note)
         # Many filers repeat a matter only in the annual report and use 10-Qs
         # for updates, so absence from a 10-Q alone proves little. Record
         # whether a 10-K filed after the last mention also leaves it out.

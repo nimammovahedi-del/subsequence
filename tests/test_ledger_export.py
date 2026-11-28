@@ -157,7 +157,7 @@ def test_export_contract(con, tmp_path, monkeypatch):
     recs = [json.loads(x) for x in gzip.decompress((ex / "inquiries.ndjson.gz").read_bytes()).splitlines()]
     keys = {"record_type", "id", "cik", "company_name", "title", "matter_type", "agency_or_court", "status",
             "first_mentioned", "last_mentioned", "events", "confidence", "review", "page_url", "updated_at",
-            "absence_note", "absence_evidence", "absent_from_later_annual", "merged_from"}
+            "absence_note", "absence_evidence", "absent_from_later_annual", "absence_verified", "merged_from"}
     for r in recs:
         assert set(r) == keys
         assert r["record_type"] == "inquiry" and r["review"] == "rules"

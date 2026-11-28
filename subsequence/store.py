@@ -132,6 +132,7 @@ EXTRA_COLUMNS = (
     ("inquiries", "dropped", "INTEGER NOT NULL DEFAULT 0"),
     ("inquiries", "absence_note", "TEXT"),
     ("inquiries", "absence_evidence", "TEXT"),
+    ("inquiries", "absence_verified", "INTEGER"),
 )
 
 # Tables keyed by company, in dependency order, with the SQL that selects one
