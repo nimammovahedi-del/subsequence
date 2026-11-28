@@ -282,7 +282,8 @@ def test_numbers_come_from_the_data(tmp_path):
     assert nums(la) == ["12", "4", "4", "1"]   # filings, changes, inquiries, went quiet
     assert nums(lb) == ["18", "6", "4", "1"]
     co = page(a, "company/0000078003/index.html")
-    assert nums(co) == ["4", "1", "1", "1"]   # inquiries, checked quiet, non-boilerplate changes, flags
+    assert "has told investors about <b>4 government inquiries</b>" in co
+    assert '<b class="r">1 is no longer mentioned</b>' in co
 
 
 def test_data_is_escaped(site):
@@ -371,8 +372,10 @@ def test_company_page_content(site):
     root, _ = site
     h = page(root, "company/0000078003/index.html")
     assert "<h1>Pfizer Inc</h1>" in h
-    for tab in ("Inquiries", "Changes", "Flags", "Plans", "Filings"):
-        assert f">{tab}<span>" in h
+    for sec in ("inquiries", "changes", "flags", "plans", "filings"):
+        assert f'<section class="sec" id="{sec}">' in h
+    for sec in ("inquiries", "changes", "flags", "plans"):
+        assert f'<a class="ask" href="#{sec}">' in h   # question cards at the top lead to each section
     assert "<del>is cooperating with it.</del>" in h and "<ins>produced documents; contact [address removed].</ins>" in h
     assert 'data-load-changes="0000078003"' in h
     assert 'id="inq_aaaaaaaaaaaaaaaa"' in h  # anchor used by page_url in the export
