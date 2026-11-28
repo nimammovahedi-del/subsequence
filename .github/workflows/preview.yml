@@ -47,7 +47,18 @@ jobs:
         run: |
           set -o pipefail
           /usr/bin/time -v python -m subsequence -v run-all --source edgar --cache work/http-cache \
-            --companies "$COMPANIES" --since "$SINCE" --out dist --review-out dist/review 2>&1 | tee run.log | tail -200
+            --companies "$COMPANIES" --since "$SINCE" --out dist --review-out dist/review --site 2>&1 | tee run.log | tail -200
+      - name: Deploy site to Cloudflare Pages (skipped while the token secret is missing)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 4a1a222aa396d1f60add72e0f8f99ffd
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "DEPLOY skipped: CLOUDFLARE_API_TOKEN is not set"; exit 0; fi
+          rsync -a --exclude review --exclude coverage.txt --exclude run-tail.log --exclude .git dist/ site-out/
+          echo "DEPLOY files: $(find site-out -type f | wc -l)"
+          npx --yes wrangler@4 pages project create subsequence --production-branch main || true
+          npx --yes wrangler@4 pages deploy site-out --project-name subsequence --branch main --commit-dirty=true | tee deploy.log
+          grep -Eo 'https://[a-z0-9.-]+\.pages\.dev' deploy.log | sort -u | sed 's/^/DEPLOY url: /'
       - name: Summaries
         if: always()
         run: |
