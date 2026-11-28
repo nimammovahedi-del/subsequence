@@ -163,7 +163,7 @@
       var p = document.getElementById("d-" + id);
       if (!p) return false;
       $$(".inqd", panels).forEach(function (x) { x.hidden = x !== p; });
-      $$("tr[data-inq]").forEach(function (tr) { tr.classList.toggle("sel", tr.getAttribute("data-inq") === id); });
+      $$("[data-inq]").forEach(function (tr) { tr.classList.toggle("sel", tr.getAttribute("data-inq") === id); });
       if (scroll && window.matchMedia("(max-width:1279px)").matches) panels.scrollIntoView({ behavior: "smooth", block: "start" });
       return true;
     };
@@ -296,4 +296,57 @@
       draw(true);
     }
   });
+
+  /* ---------- motion: sections rise into view, the network drifts ---------- */
+  var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!calm && "IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { rootMargin: "0px 0px -8% 0px" });
+    $$("main > .sec > .wrap, .netfig, .hero .stats").forEach(function (el) {
+      if (el.getBoundingClientRect().top > window.innerHeight * 0.92) { el.classList.add("rv"); io.observe(el); }
+    });
+  }
+  var net = $(".net");
+  if (net) {
+    var nodes = {}, lines = $$("line", net).map(function (l) {
+      return { el: l, a: l.getAttribute("data-a"), b: l.getAttribute("data-b") };
+    });
+    $$("g[data-id]", net).forEach(function (g, k) {
+      nodes[g.getAttribute("data-id")] = { el: g, x: +g.getAttribute("data-x"), y: +g.getAttribute("data-y"),
+        cx: +g.getAttribute("data-x"), cy: +g.getAttribute("data-y"), ph: k * 2.399, amp: g.classList.contains("ag") ? 7 : 4 };
+    });
+    var focus = function (id) {
+      net.classList.toggle("focus", !!id);
+      var keep = {};
+      lines.forEach(function (l) {
+        var on = !!id && (l.a === id || l.b === id);
+        l.el.classList.toggle("hi", on);
+        if (on) { keep[l.a] = keep[l.b] = true; }
+      });
+      Object.keys(nodes).forEach(function (k) { nodes[k].el.classList.toggle("dim", !!id && !keep[k]); });
+    };
+    Object.keys(nodes).forEach(function (k) {
+      var el = nodes[k].el;
+      el.addEventListener("mouseenter", function () { focus(k); });
+      el.addEventListener("mouseleave", function () { focus(null); });
+    });
+    if (!calm && window.requestAnimationFrame) {
+      var tick = function (t) {
+        for (var k in nodes) {
+          var n = nodes[k];
+          n.cx = n.x + Math.sin(t / 2600 + n.ph) * n.amp;
+          n.cy = n.y + Math.cos(t / 3300 + n.ph * 1.7) * n.amp;
+          n.el.setAttribute("transform", "translate(" + n.cx.toFixed(2) + " " + n.cy.toFixed(2) + ")");
+        }
+        for (var i = 0; i < lines.length; i++) {
+          var a = nodes[lines[i].a], b = nodes[lines[i].b], e = lines[i].el;
+          e.setAttribute("x1", a.cx.toFixed(2)); e.setAttribute("y1", a.cy.toFixed(2));
+          e.setAttribute("x2", b.cx.toFixed(2)); e.setAttribute("y2", b.cy.toFixed(2));
+        }
+        window.requestAnimationFrame(tick);
+      };
+      window.requestAnimationFrame(tick);
+    }
+  }
 })();
