@@ -1,0 +1,15 @@
+// Cloudflare Workers static assets only. There is no Worker script: no "main",
+// no "run_worker_first", no bindings. Every request is served from the files
+// in assets.directory, which `python -m subsequence site --out dist` writes
+// (HTML pages next to api/v1 and exports/v1). See docs/ARCHITECTURE.md for the
+// file budget (at most 20,000 files per deployment, 25 MiB per file).
+// Deployed only by .github/workflows/deploy.yml, which is manual and untested.
+{
+  "name": "subsequence",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

@@ -1,0 +1,71 @@
+name: deploy
+# UNTESTED. Written and checked by reading and YAML parsing only; it has never run.
+#
+# Manual only. Builds the static site from the saved state (release asset
+# subsequence.sqlite.gz on data-latest, written by backfill.yml and daily.yml)
+# and uploads it to Cloudflare Workers static assets with wrangler.jsonc. No
+# Worker script is deployed. Needs:
+#   secret   CLOUDFLARE_API_TOKEN   (Workers Scripts: Edit on the account)
+#   variable CLOUDFLARE_ACCOUNT_ID
+# Nothing here contacts EDGAR.
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type "deploy" to publish the site'
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: subsequence-deploy
+  cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  deploy:
+    if: ${{ github.event.inputs.confirm == 'deploy' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check Cloudflare settings
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::error::Set the secret CLOUDFLARE_API_TOKEN and the variable CLOUDFLARE_ACCOUNT_ID first."
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -e .
+      - name: Restore state
+        run: |
+          mkdir -p work
+          gh release download data-latest --pattern subsequence.sqlite.gz --dir work
+          gunzip -c work/subsequence.sqlite.gz > work/subsequence.sqlite
+      - name: Build JSON and site
+        run: |
+          set -o pipefail
+          python -m subsequence --db work/subsequence.sqlite site --out dist 2>&1 | tee site.log | tail -40
+          if grep -q "DEPLOYMENT LIMIT EXCEEDED" site.log; then
+            echo "::error::deployment limits exceeded, not deploying"
+            exit 1
+          fi
+          echo "files: $(find dist -type f | wc -l)"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Upload static assets
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@4 deploy --config wrangler.jsonc

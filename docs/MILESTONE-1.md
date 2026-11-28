@@ -187,7 +187,7 @@ What the live run shows that the samples did not:
 
 ## After the first labelling batch (2026-11-28)
 
-Four Sonnet sessions labelled all 147 threads from review packets (`labels/2026-11-28-batch-01.jsonl`): 10 dropped, 29 merged into another thread, 55 absence notes (20 absent, 20 outcome stated elsewhere, 12 reworded and still present, 3 merged into another paragraph).
+Four language-model sessions labelled all 147 threads from review packets (`labels/2026-11-28-batch-01.jsonl`): 10 dropped, 29 merged into another thread, 55 absence notes (20 absent, 20 outcome stated elsewhere, 12 reworded and still present, 3 merged into another paragraph).
 
 | | Rules only | With labels and the annual-report rule |
 |---|---|---|
@@ -254,3 +254,15 @@ Still wrong:
 - **Over-splitting.** Where a filer rewrites one matter with new dates or names, the subject test splits it (the duplicate pairs above, 3M state suits restated per state). `same_matter_as` labels can join them, but that needs another labelling pass.
 - **Label drift.** Labels follow ids, not text. A rule change that moves mentions between threads silently re-points labels (38 changed survivors). A label should carry a fingerprint of the first mention so that a changed thread falls back to `review: "rules"`.
 - The 41 went-quiet threads have no verified absence yet. Until reviewers work through the verify packets, the feed rests on rule 2 alone.
+
+## After the relabel and the second check (2026-11-28, live run on commit fd82273)
+
+The linker fix re-pointed many thread ids, so the first label batch was removed and all 169 rule-built threads were relabelled (`labels/2026-11-28-batch-02.jsonl`: 25 drops, 22 merges). 122 threads are published: 50 outcome stated, 38 mentioned in the latest filing, 34 not in the latest filing.
+
+Seventeen threads passed the went-quiet rules. Each was checked by a reviewer against the complete legal sections of the later annual report (`labels/2026-11-28-batch-03-verify.jsonl`):
+
+- 12 verified absent and published in `api/v1/went-quiet.json` under `inquiries`: Pfizer 5, Johnson & Johnson 3, 3M 2, CVS Health 1, Archer-Daniels-Midland 1.
+- 1 left under `unverified_candidates`: Wells Fargo (SEC cash sweep). Its annual legal note sits in Exhibit 13, which the pipeline does not segment yet.
+- 4 removed: Amazon (outcome stated: fine imposed), Tesla (reworded, still present), 3M California AG and Wisconsin AG (merged into the AFFF multidistrict paragraph).
+
+Known gaps: Exhibit 13 filers are not segmented; labels are keyed by thread id only, so a future linker change needs a relabel or a first-mention fingerprint; some real matters were lost when drifted threads were dropped (Tesla SEC governance subpoenas, Alphabet DOJ search suit).
