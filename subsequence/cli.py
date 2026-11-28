@@ -135,6 +135,19 @@ def cmd_review_packets(args) -> int:
     return 0
 
 
+def cmd_verify_packets(args) -> int:
+    from .verify import write_verify_packets
+    con = store.connect(args.db)
+    st = write_verify_packets(con, args.out)
+    print(f"{st['threads']} went-quiet threads in verify packets -> {args.out} "
+          f"({st['bytes']:,} bytes, largest {st['largest']:,}, truncated {len(st['truncated'])})")
+    for i in st["no_annual_report"]:
+        print(f"NO LATER ANNUAL REPORT {i}")
+    for i in st["over_limit"]:
+        print(f"PACKET OVER LIMIT {i}")
+    return 0
+
+
 def cmd_coverage(args) -> int:
     con = store.connect(args.db)
     rows = rows_from_db(con)
@@ -242,6 +255,11 @@ def main(argv=None) -> int:
     p = sub.add_parser("review-packets", help="one JSON file per company with its unreviewed inquiry threads")
     p.add_argument("--out", required=True)
     p.set_defaults(func=cmd_review_packets)
+
+    p = sub.add_parser("verify-packets", help="one JSON file per went-quiet thread with the complete legal "
+                                              "sections of the later annual report")
+    p.add_argument("--out", required=True)
+    p.set_defaults(func=cmd_verify_packets)
 
     p = sub.add_parser("coverage", help="segmentation coverage table")
     p.add_argument("--fixtures")

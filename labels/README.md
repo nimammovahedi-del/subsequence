@@ -48,6 +48,41 @@ Paragraph text is cut at 6,000 characters with a marker
 cap is lowered, then some middle "modified" mentions are left out
 (`modified_mentions_omitted` says how many). Packets are deterministic.
 
+## Verify packets (for threads listed as "went quiet")
+
+```
+python -m subsequence verify-packets --out work/verify
+```
+
+One file per thread that currently qualifies as went quiet,
+`work/verify/<id>.json`; files of threads that no longer qualify are removed.
+Review packets show only the five paragraphs of the next filing closest to
+the last mention, which is weak evidence that a matter is gone. A verify
+packet has the whole evidence:
+
+- `thread`: id, title, agency, matter type, status, current absence label,
+  and the first and last mention (form, date, sec.gov URL, the matter text
+  and the full paragraph).
+- `later_annual_report`: the first 10-K filed after the last mention
+  (accession, date, URL) and `sections`: the COMPLETE legal-proceedings and
+  contingencies sections, as ordered paragraphs. Heading paragraphs have
+  `heading: true`; other paragraphs carry the `subheading` above them.
+- `keyword_hits`: for each distinguishing term of the thread (the subject
+  terms of its first and last mention: names, places, districts, amounts,
+  docket numbers; longer content words when there are fewer than four), the
+  number of sentences of those sections that contain it and up to 8 of them.
+  `terms_not_found` lists the terms that occur nowhere. A hit is not proof
+  that the matter is there and a miss is not proof that it is gone.
+
+Read the sections in full, then set `absence_note`, `absence_evidence` and
+`absence_verified: true` on the thread. Packets stay under about 600 KB: when
+one would be larger, paragraph text is cut with `[TRUNCATED: n of m
+characters shown]` markers (the cap is lowered step by step, `truncated` and
+`paragraph_text_cap` say so) and, as a last resort, trailing paragraphs of a
+section are replaced by one `[TRUNCATED: n trailing paragraphs ...]` entry
+(`paragraphs_omitted`). Do not set `absence_verified` on a truncated packet
+unless the cut text cannot matter. Packets are deterministic.
+
 ## File format
 
 - One JSON object per line, UTF-8. Blank lines and lines starting with `//`
@@ -86,6 +121,7 @@ Inquiry labels (`inq_...`), all fields optional:
 | `same_matter_as` | inquiry id or null | this thread is the same matter as that one (rules split one matter in two) |
 | `absence_note` | `absent`, `reworded_still_present`, `merged_into_other_paragraph`, `outcome_stated_elsewhere` or null | why the matter is not found in the next comparable filing (threads at `not_in_latest`) |
 | `absence_evidence` | string, at most 500 characters | short quote from the next filing that supports `absence_note` |
+| `absence_verified` | `true` or `false` | `true` only after reading the verify packet of the thread (the complete legal sections of the later annual report); needs an `absence_note` |
 | `review` | `"model"` or `"human"` | |
 
 **Merging.** `same_matter_as` is followed to the end of the chain (A to B to
