@@ -128,6 +128,7 @@ def inquiry_records(con) -> list[dict]:
                 "status": t["status"],
                 "absence_note": t["absence_note"],
                 "absence_evidence": t["absence_evidence"],
+                "absent_from_later_annual": t["absent_from_later_annual"],
                 "merged_from": t["merged_from"],
                 "first_mentioned": _filing_ref(filings[t["first_accession"]]),
                 "last_mentioned": _filing_ref(filings[t["last_accession"]]),
