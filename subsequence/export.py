@@ -162,6 +162,11 @@ def feed_records(con, source) -> tuple[list[dict], list[dict], list[str]]:
     except Exception as e:  # noqa: BLE001
         plans_mod = None
         notes.append(f"plans module unavailable: {e}")
+    # Bound document downloads: parse 8-K / NT documents only inside the ingest
+    # window, and Form 4s only since the 10b5-1 checkbox existed (April 2023).
+    row = con.execute("SELECT value FROM meta WHERE key='since'").fetchone() if _has_meta(con) else None
+    since = json.loads(row[0]) if row and row[0] else None
+    plans_since = max(since or "", "2023-04-01")
     for c in con.execute("SELECT cik, name FROM companies ORDER BY cik").fetchall():
         try:
             sub = source.submissions(c["cik"])
@@ -174,16 +179,20 @@ def feed_records(con, source) -> tuple[list[dict], list[dict], list[str]]:
 
         if flags_mod is not None and hasattr(flags_mod, "build_flags"):
             try:
-                flags.extend(flags_mod.build_flags(c["cik"], c["name"], sub, load_document=load))
+                flags.extend(flags_mod.build_flags(c["cik"], c["name"], sub, load_document=load, parse_since=since))
             except Exception as e:  # noqa: BLE001
                 notes.append(f"{c['cik']}: flags failed ({type(e).__name__}: {e})")
         if plans_mod is not None and hasattr(plans_mod, "build_plans"):
             try:
-                plans.extend(plans_mod.build_plans(c["cik"], c["name"], sub, load))
+                plans.extend(plans_mod.build_plans(c["cik"], c["name"], sub, load, since=plans_since))
             except Exception as e:  # noqa: BLE001
                 notes.append(f"{c['cik']}: plans failed ({type(e).__name__}: {e})")
     key = lambda r: (r.get("cik", ""), r.get("date") or "", r.get("id", ""))  # noqa: E731
     return sorted(flags, key=key), sorted(plans, key=key), notes
+
+
+def _has_meta(con) -> bool:
+    return con.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='meta'").fetchone() is not None
 
 
 # ---------------------------------------------------------------- bundles
