@@ -371,7 +371,7 @@ def test_company_page_content(site):
     root, _ = site
     h = page(root, "company/0000078003/index.html")
     assert "<h1>Pfizer Inc</h1>" in h
-    for tab in ("Inquiries", "Legal text changes", "Governance flags", "Trading plans", "Filings read"):
+    for tab in ("Inquiries", "Changes", "Flags", "Plans", "Filings"):
         assert f">{tab}<span>" in h
     assert "<del>is cooperating with it.</del>" in h and "<ins>produced documents; contact [address removed].</ins>" in h
     assert 'data-load-changes="0000078003"' in h
