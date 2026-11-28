@@ -157,7 +157,7 @@ def test_export_contract(con, tmp_path, monkeypatch):
     recs = [json.loads(x) for x in gzip.decompress((ex / "inquiries.ndjson.gz").read_bytes()).splitlines()]
     keys = {"record_type", "id", "cik", "company_name", "title", "matter_type", "agency_or_court", "status",
             "first_mentioned", "last_mentioned", "events", "confidence", "review", "page_url", "updated_at",
-            "absence_note", "absence_evidence", "merged_from"}
+            "absence_note", "absence_evidence", "absent_from_later_annual", "merged_from"}
     for r in recs:
         assert set(r) == keys
         assert r["record_type"] == "inquiry" and r["review"] == "rules"
@@ -169,7 +169,10 @@ def test_export_contract(con, tmp_path, monkeypatch):
     sec = next(r for r in recs if r["agency_or_court"] == "SEC")
     assert [e["change_type"] for e in sec["events"]] == ["first_mention", "modified", "last_mention", "not_mentioned"]
     quiet = json.loads((out / "api" / "v1" / "went-quiet.json").read_text())["inquiries"]
-    assert [q["id"] for q in quiet] == [sec["id"]]
+    # listed only when a later annual report also leaves the matter out
+    assert [q["id"] for q in quiet] == [r["id"] for r in recs
+                                        if r["status"] == "not_in_latest" and r["absent_from_later_annual"]]
+    assert sec["status"] == "not_in_latest"
     bundle = json.loads((out / "api" / "v1" / "company" / f"{CIK}.json").read_text())
     assert bundle["company"]["ticker"] == "EXF" and len(bundle["filings"]) == 4
     assert bundle["changes"] and bundle["inquiries"]
@@ -212,3 +215,12 @@ def test_exhibit21_collect_uses_source(con):
     assert collect(con, Src(), CIK) == 1
     r = con.execute("SELECT * FROM exhibit21").fetchone()
     assert (r["fiscal_year"], r["document"], r["text"]) == (2023, "a202412dec3110kex21.htm", "Sub One LLC")
+
+
+def test_went_quiet_needs_a_later_annual_report():
+    from subsequence.inquiries import went_quiet
+    base = {"status": "not_in_latest", "absence_note": None}
+    assert went_quiet({**base, "absent_from_later_annual": True})
+    assert not went_quiet({**base, "absent_from_later_annual": False})
+    assert not went_quiet({**base, "absent_from_later_annual": True, "absence_note": "reworded_still_present"})
+    assert not went_quiet({"status": "mentioned_in_latest", "absence_note": None, "absent_from_later_annual": True})
