@@ -677,9 +677,19 @@ def resolved_threads(con, cik: str) -> list[dict]:
             t["status"] = "outcome_stated"
             t["outcome_text"] = evidence or t.get("outcome_text")
         t["absence_note"], t["absence_evidence"] = note, evidence
+        # Many filers repeat a matter only in the annual report and use 10-Qs
+        # for updates, so absence from a 10-Q alone proves little. Record
+        # whether a 10-K filed after the last mention also leaves it out.
+        filings = filings if filings is not None else mention_filings(con, cik)
+        accs = [f["accession"] for f in filings]
+        later = filings[accs.index(t["last_accession"]) + 1:] if t["last_accession"] in accs else []
+        t["absent_from_later_annual"] = any(_base_form(f.get("form", "")) == "10-K" for f in later)
         out.append(t)
     return out
 
 
 def went_quiet(t: dict) -> bool:
-    return t["status"] == "not_in_latest" and t.get("absence_note") not in NOT_QUIET_NOTES
+    """Listed as "went quiet" only when an annual report filed after the last
+    mention leaves the matter out, and no label says it is still there."""
+    return (t["status"] == "not_in_latest" and t.get("absence_note") not in NOT_QUIET_NOTES
+            and t.get("absent_from_later_annual", True))
