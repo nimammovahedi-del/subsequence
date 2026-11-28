@@ -23,24 +23,30 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install -e .
-      - name: Download backfill output
+      - name: Download saved state
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh run download "$RUN_ID" -R "$GITHUB_REPOSITORY" -n dist -D data-in
-          gh run download "$RUN_ID" -R "$GITHUB_REPOSITORY" -n review-packets -D review-in
-          ls data-in | head -40; du -sh data-in review-in
-      - name: Publish review packets and exports to data-review
+          mkdir -p work state
+          gh release download data-latest -R "$GITHUB_REPOSITORY" -p subsequence.sqlite.gz -D state
+          gunzip state/subsequence.sqlite.gz && ls -l state
+      - name: Apply labels and export
         run: |
-          mkdir out && cp -r review-in out/review
-          for p in exports manifest.json coverage.txt; do [ -e "data-in/$p" ] && cp -r "data-in/$p" out/ || true; done
-          find data-in -maxdepth 2 -not -path 'data-in/api/*' | head -60 > out/dist-listing.txt
+          set -o pipefail
+          python -m subsequence --db work/subsequence.sqlite merge state/subsequence.sqlite \
+            --out data-in --review-out review-in 2>&1 | tee merge.log | tail -40
+          python -m subsequence --db work/subsequence.sqlite verify-packets --out verify-in 2>&1 | tail -5
+          ls verify-in | wc -l; du -sh verify-in review-in || true
+      - name: Publish verify packets and exports to data-review
+        run: |
+          mkdir out && cp -r verify-in out/verify && (cp -r review-in out/review || true)
+          cp -r data-in/exports out/ && cp merge.log out/
           cd out
           git init -q -b data-review
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -q -m "Review packets and exports from run ${RUN_ID}"
+          git commit -q -m "Verify packets and exports after labels"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" data-review
       - name: Build site
         run: |
