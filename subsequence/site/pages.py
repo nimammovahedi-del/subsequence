@@ -576,93 +576,241 @@ def _collapse(rows: list[str], open_n: int, what: str) -> str:
     return "".join(rows[:open_n]), "".join(rows[open_n:])
 
 
+KIND_PLAIN = {
+    "q": ("No longer mentioned", "Reported for a while, then missing from an annual report that was read in full."),
+    "n": ("Not in the latest filing", "Missing from the newest report. Not yet checked against a full annual report."),
+    "o": ("Outcome reported", "The company stated an outcome, such as a settlement or a ruling."),
+    "m": ("Still being reported", "Described in the company’s latest filing."),
+}
+KIND_ORDER = ("q", "n", "o", "m")
+
+FLAG_PLAIN = {
+    "officer_director_change": "An executive or board member left or joined.",
+    "periodic_report_amendment": "A report was refiled with corrections.",
+    "late_filing_notice": "The company told the SEC a report would be late.",
+    "delisting_notice": "A notice about its stock exchange listing.",
+    "material_impairment": "A large write-down of the value of an asset.",
+    "non_reliance": "Earlier financial statements should no longer be relied on.",
+    "auditor_change": "The company changed its outside auditor.",
+    "cybersecurity_incident": "A significant cyber incident was reported.",
+    "cover_error_correction": "The report corrects an error in earlier statements.",
+    "cover_recovery_analysis": "Executive pay may have to be recovered.",
+    "cover_icfr_attestation_absent": "No auditor sign-off on internal controls.",
+    "flag_cluster": "Several kinds of flag within one year.",
+}
+# rarer kinds, drawn in the accent colour
+HEAVY_FLAGS = ("non_reliance", "auditor_change", "late_filing_notice", "material_impairment", "delisting_notice",
+               "cybersecurity_incident")
+STEPS_MAX = 8
+COMPARISON_ROWS = 12
+
+
+def more(summary: str, body: str, open_: bool = False) -> str:
+    """Detail a reader can open. Works without JavaScript."""
+    if not body:
+        return ""
+    return f'<details class="more"{" open" if open_ else ""}><summary>{summary}</summary><div class="morein">{body}</div></details>'
+
+
+def _is(n: int, one: str, many: str) -> str:
+    return f"{num(n)} {one if n == 1 else many}"
+
+
+def inquiry_sentence(name: str, n: dict, total: int, since: str, filings: int) -> str:
+    """One plain sentence on a company's inquiries."""
+    if not total:
+        return (f'<p class="plain">{esc(name)} has not described a government inquiry in the '
+                f'{plural(filings, "filing")} read.</p>')
+    parts = []
+    if n.get("q"):
+        parts.append(f'<b class="r">{_is(n["q"], "is", "are")} no longer mentioned</b> in its filings')
+    if n.get("o"):
+        parts.append(f'{_is(n["o"], "has", "have")} an outcome the company reported')
+    if n.get("m"):
+        parts.append(f'{_is(n["m"], "is", "are")} still being reported')
+    if n.get("n"):
+        parts.append(f'{_is(n["n"], "was", "were")} left out of the latest filing')
+    tail = (", ".join(parts[:-1]) + " and " + parts[-1]) if len(parts) > 1 else parts[0]
+    tail = tail[0].upper() + tail[1:] if not tail.startswith("<b") else tail
+    return (f'<p class="plain">{esc(name)} has told investors about <b>'
+            f'{plural(total, "government inquiry", "government inquiries")}</b> since {esc(since)}. {tail}.</p>')
+
+
+def status_bar(n: dict) -> str:
+    """One bar split by where the inquiries stand."""
+    order = [k for k in KIND_ORDER if n.get(k)]
+    if not order:
+        return ""
+    seg = "".join(f'<i class="{k}" style="flex:{n[k]}"></i>' for k in order)
+    key = "".join(f'<div style="flex:{n[k]}"><b>{num(n[k])}</b>{esc(KIND_PLAIN[k][0])}</div>' for k in order)
+    return f'<div class="seg" aria-hidden="true">{seg}</div><div class="segk">{key}</div>'
+
+
+def kinds_row(c: dict, bars: bool = True) -> str:
+    """Added, reworded and removed paragraphs as three numbers."""
+    tot = max(sum(c.get(k, 0) for k in ("added", "modified", "removed")), 1)
+    items = [("added", "paragraphs added", "New text that was not in the previous filing.", ""),
+             ("modified", "paragraphs reworded", "Same subject, different words or amounts.", ""),
+             ("removed", "paragraphs removed", "Text in the previous filing that is gone from this one.", " rm")]
+    out = []
+    for k, cap, text, cls in items:
+        bar = f'<div class="bar" style="width:{c.get(k, 0) / tot * 100:.0f}%"></div>' if bars else ""
+        out.append(f'<div class="kind{cls}"><b>{num(c.get(k, 0))}</b><span>{cap}</span><p>{text}</p>{bar}</div>')
+    return f'<div class="kinds">{"".join(out)}</div>'
+
+
+def big3(items: list[tuple[str, str, bool]]) -> str:
+    return '<div class="big3">' + "".join(
+        f'<div{" class=a" if hot else ""}><b>{esc(v)}</b>{esc(t)}</div>' for v, t, hot in items) + "</div>"
+
+
+def dot_rows(rows: list[tuple[str, list[tuple[str, str]], bool, str]], dom: tuple[int, int], lab: str = "") -> str:
+    """One row per label, one dot per dated record. rows: (label html, [(date, title)], accent, href)."""
+    if not rows:
+        return ""
+    out = []
+    for lab_html, dots, hot, href in rows:
+        bs = "".join(f'<b style="left:{charts.pos(dt, dom)}%" title="{esc(t)}"></b>' for dt, t in dots)
+        inner = f'<span class="tn">{lab_html}</span><span class="tk">{bs}</span><span class="te">{num(len(dots))}</span>'
+        cls = f'tr{" hot" if hot else ""}'
+        out.append(f'<a class="{cls}" href="{esc(href)}">{inner}</a>' if href else f'<span class="{cls}">{inner}</span>')
+    years = "".join(f"<span>{y}</span>" for y in range(dom[0], dom[1]))
+    axis = f'<div class="tr ax" aria-hidden="true"><span class="tn"></span><span class="tk yrs">{years}</span><span class="te"></span></div>'
+    st = f"--y:{dom[1] - dom[0]}" + (f";--lab:{lab}" if lab else "")
+    return f'<div class="tl dotrow" style="{st}">{"".join(out)}{axis}</div>'
+
+
+def _year_before(date: str) -> str:
+    return f"{int(date[:4]) - 1}{date[4:]}"
+
+
 def company_page(L: Layout, cik: str) -> str:
     d = L.d
     b = d.companies[cik]
     c = b["company"]
     name = display_name(c["name"])
+    short = short_name(c["name"])
     filings = b["filings"]
-    inqs = _sort_inquiries(d, b["inquiries"])
-    nq = sum(1 for i in inqs if i["id"] in d.verified_ids)
+    inqs = b["inquiries"]
     nch = sum(v["indexed"] for v in b["change_counts"].values())
     ntot = sum(v["total"] for v in b["change_counts"].values())
     flags = sorted(d.flags_by_cik.get(cik, []), key=lambda f: (f["date"], f["id"]), reverse=True)
     plans = sorted(d.plans_by_cik.get(cik, []), key=lambda p: (p["date"], p["id"]), reverse=True)
     lo, hi = (filings[0]["filed_date"], filings[-1]["filed_date"]) if filings else (None, None)
+    y0 = lo[:4] if lo else ""
+    cdom = (int(lo[:4]), int(hi[:4]) + 1) if lo else charts.domain(d)
     meta = [f'Ticker {esc(c.get("ticker") or "none")}', f"CIK {esc(cik)}"]
     if filings:
         meta.append(f"{plural(len(filings), 'filing')} read, {esc(fmt_month(lo))} to {esc(fmt_month(hi))}")
         meta.append(f'Latest: {sec_link(filings[-1]["url"], esc(filings[-1]["form"]) + " filed " + esc(fmt_date(hi)))}')
-    band = f"""<div class="band">
-<div><div class="num">{num(len(inqs))}</div><p>{"inquiry" if len(inqs) == 1 else "inquiries"} tracked</p></div>
-<div class="hl"><div class="num">{num(nq)}</div><p>went quiet, checked</p></div>
-<div><div class="num">{num(nch)}</div><p>text changes, boilerplate left out</p></div>
-<div><div class="num">{num(len(flags))}</div><p>governance flags</p></div></div>"""
-    tabs = [("Inquiries", "#inquiries", num(len(inqs))), ("Changes", "#changes", num(nch)),
-            ("Flags", "#flags", num(len(flags))), ("Plans", "#plans", num(len(plans))),
-            ("Filings", "#filings", num(len(filings)))]
-    tabbar = '<nav class="tabs" aria-label="Sections">' + "".join(
-        f'<a href="{h}"{" class=\"on\"" if k == 0 else ""}>{t}<span>{n}</span></a>' for k, (t, h, n) in enumerate(tabs)) + "</nav>"
+
+    kn: dict[str, int] = {}
+    for i in inqs:
+        k = charts.kind(d, i)
+        kn[k] = kn.get(k, 0) + 1
+    order = [k for k in KIND_ORDER if kn.get(k)]
+
+    # the newest comparison
+    fdate = lambda g: d.filing_by_acc.get(g["to_accession"], {}).get("filed_date", "")  # noqa: E731
+    groups = sorted(b["changes"], key=lambda g: (fdate(g), g["kind"]), reverse=True)
+    latest = fdate(groups[0]) if groups else ""
+    lf = d.filing_by_acc.get(groups[0]["to_accession"], {}) if groups else {}
+    lc: dict[str, int] = {}
+    for g in groups:
+        if fdate(g) == latest:
+            for it in g["items"]:
+                lc[it["change_type"]] = lc.get(it["change_type"], 0) + 1
+    lname = f'{esc(lf.get("form", ""))} filed {esc(fmt_date(lf.get("filed_date")))}' if lf else ""
+
+    shown_flags = [f for f in flags if f["flag_type"] != "flag_cluster" and (not lo or f["date"] >= y0)]
+    year_flags = [f for f in shown_flags if hi and f["date"] > _year_before(hi)]
+    adopted = sum(1 for p in plans if p["event"] == "adopted")
+    trades = sum(1 for p in plans if p["event"] == "trade_under_plan")
+
+    asks = f"""<div class="asks">
+<a class="ask" href="#inquiries"><div class="cap">Inquiries</div><h3>Who is asking {esc(short)} questions, and what happened next?</h3><div class="viz">{charts.agency_bars(d, inqs, 3) or big3([("0", "inquiries described", False)])}</div><div class="go">See {plural(len(inqs), "inquiry", "inquiries")} {ARROW}</div></a>
+<a class="ask" href="#changes"><div class="cap">Changes</div><h3>What did the latest filing change in the legal text?</h3><div class="viz">{big3([(num(lc.get("added", 0)), "added", False), (num(lc.get("modified", 0)), "reworded", False), (num(lc.get("removed", 0)), "removed", True)])}</div><div class="go">{lname or "No comparison yet"} {ARROW}</div></a>
+<a class="ask" href="#flags"><div class="cap">Flags</div><h3>Any leadership, auditor or reporting events?</h3><div class="viz">{big3([(num(len(year_flags)), "in the last 12 months", False), (num(len(shown_flags)), f"since {y0}", False)])}</div><div class="go">See the timeline {ARROW}</div></a>
+<a class="ask" href="#plans"><div class="cap">Plans</div><h3>Are insiders selling under preset trading plans?</h3><div class="viz">{big3([(num(adopted), "plans adopted", False), (num(trades), "trades reported", False)])}</div><div class="go">See the records {ARROW}</div></a></div>"""
 
     head = f"""<section class="pagehead co"><div class="wrap"><div class="crumb"><a href="/companies/">Companies</a> / {esc(name)}</div>
 <h1>{esc(name)}</h1><div class="meta">{"".join(f"<span>{m}</span>" for m in meta)}</div></div></section>
-<div class="wrap">{band}{tabbar}</div>"""
-
-    recent = f"""<section class="sec"><div class="wrap">{sechead("What changed most recently.",
-        "Compared paragraph by paragraph with the previous filing of the same type. Removed words are struck through; added words are highlighted.")}
-{recent_diffs(d, cik)}</div></section>"""
+<section class="sec tight"><div class="wrap">{inquiry_sentence(short, kn, len(inqs), y0, len(filings))}{status_bar(kn)}{asks}</div></section>"""
 
     if inqs:
-        panels = "".join(inquiry_panel(d, i, k > 0) for k, i in enumerate(inqs))
-        lo_y, hi_y = filings[0]["filed_date"][:4], filings[-1]["filed_date"][:4]
-        cap = f"{plural(len(inqs), 'inquiry', 'inquiries')} across {plural(len(filings), 'filing')}, {lo_y if lo_y == hi_y else lo_y + ' to ' + hi_y}"
-        inq_body = (f'<div class="inqgrid"><div class="ccard"><div class="cap">{cap}</div>'
-                    f'{charts.timeline(d, inqs, company=False, select=True, dom=(int(lo_y), int(hi_y) + 1))}'
-                    f'{charts.timeline_legend(quiet=nq > 0, ticks=True)}</div>'
+        grp = ""
+        for k in order:
+            rows = [i for i in charts.by_quiet_then_recent(d, inqs) if charts.kind(d, i) == k]
+            grp += (f'<div class="grp"><h3 class="gh"><i class="dot {k}"></i>{esc(KIND_PLAIN[k][0])} · {num(len(rows))}'
+                    f'<span>{esc(KIND_PLAIN[k][1])}</span></h3>{charts.timeline(d, rows, company=False, select=True, dom=cdom)}</div>')
+        shown_first = [i for k in order for i in charts.by_quiet_then_recent(d, inqs) if charts.kind(d, i) == k]
+        panels = "".join(inquiry_panel(d, i, n > 0) for n, i in enumerate(shown_first))
+        inq_body = (f'<div class="inqgrid"><div class="ccard">{grp}{charts.timeline_legend(quiet=bool(kn.get("q")), ticks=True)}</div>'
                     f'<div class="card panel" data-panels>{panels}</div></div>')
     else:
         inq_body = ('<p class="note">No government inquiry has been identified in this company’s legal '
                     'disclosures so far.</p>')
-    inq = f"""<section class="sec tight" id="inquiries"><div class="wrap">{sechead("Inquiries.",
-        "Each line follows one inquiry from the first filing that mentions it to the last. Select a line to see what the filings said.")}{inq_body}</div></section>"""
+    inq = f"""<section class="sec" id="inquiries"><div class="wrap">{sechead("Inquiries, and where each one stands.",
+        "Each line runs from the first filing that mentions an inquiry to the last. Select one to read what the company said.")}{inq_body}</div></section>"""
 
-    groups = [g for g in reversed(b["changes"])]
     for g in groups:
         g["_cik"] = cik
     items, shown = change_items(d, groups, cik_of=lambda g: cik, cap=COMPANY_CHANGES_MAX)
     counts = " · ".join(f'{label(SECTION_LABELS, k)} {num(v["indexed"])}' for k, v in b["change_counts"].items())
     load = ""
     if b.get("change_files"):
-        load = (f'<div class="loadall" data-load-changes="{esc(cik)}" data-name="{esc(short_name(c["name"]))}">'
+        load = (f'<div class="loadall" data-load-changes="{esc(cik)}" data-name="{esc(short)}">'
                 f'<button type="button" class="btn">Load all {num(nch)} changes with full text {ARROW}</button>'
                 f'<p class="sm">Loads this company’s change files ({num(ntot)} records including boilerplate) '
                 f'from <a href="/data/">the data downloads</a>.</p></div>')
-    ch = f"""<section class="sec" id="changes"><div class="wrap">{sechead("Legal text changes.",
-        f"The {num(shown)} most recent of {num(nch)} changes, not counting boilerplate. {esc(counts)}.")}
-{chart_card("Changes found, by quarter of the later filing", charts.quarters_count(d, [d.filing_by_acc.get(g["to_accession"], {}).get("filed_date", "") for g in groups for _ in g["items"]], "changes"), cls="wide")}
-<div class="feed" data-feed>{items or '<p class="note">No changes found.</p>'}</div>{load}</div></section>"""
+    if groups:
+        dates = [fdate(g) for g in groups for _ in g["items"]]
+        ch_body = (kinds_row(lc)
+                   + chart_card(f"Changes found in every filing since {y0}", charts.quarters_count(d, dates, "changes"), cls="wide")
+                   + more("Read the biggest change in the latest filing", recent_diffs(d, cik, 1), True)
+                   + more(f"Show the {num(shown)} most recent of {num(nch)} changes with their text",
+                          f'<p class="sm">{esc(counts)}. Boilerplate is left out.</p><div class="feed" data-feed>{items}</div>{load}'))
+    else:
+        ch_body = '<p class="note">No changes found between this company’s filings.</p>'
+    ch = f"""<section class="sec" id="changes"><div class="wrap">{sechead("What the latest filing changed.",
+        (f"The {lname}, compared with the filing before it. " if lname else "") + "Routine date and numbering updates are left out.")}{ch_body}</div></section>"""
 
+    by: dict[str, list[dict]] = {}
+    for f in shown_flags:
+        by.setdefault(f["flag_type"], []).append(f)
+    rows = [(esc(label(FLAG_LABELS, t)), [(f["date"], fmt_date(f["date"])) for f in fs], t in HEAVY_FLAGS, "")
+            for t, fs in sorted(by.items(), key=lambda kv: (-len(kv[1]), kv[0]))]
     frows = [flag_row(d, f, company=False) for f in flags[:COMPANY_FLAGS_MAX]]
     a, rest = _collapse(frows, COMPANY_ROWS_OPEN, "flags")
     fnote = (f'<p class="sm">Showing the {num(COMPANY_FLAGS_MAX)} most recent of {num(len(flags))}. All records are in '
              f'<a href="/data/">flags.ndjson.gz</a>.</p>' if len(flags) > COMPANY_FLAGS_MAX else "")
-    fl = (f'<div class="scroll"><table class="tbl stack"><thead><tr><th>Date</th><th>Flag</th><th>What the filing says</th><th>Filing</th></tr></thead>'
-          f'<tbody>{a}</tbody>{f"<tbody class=more-rows>{rest}</tbody>" if rest else ""}</table></div>'
-          + (f'<button type="button" class="btn ghost" data-more>Show all {num(len(frows))} {ARROW}</button>' if rest else "")
-          + fnote) if flags else '<p class="note">No governance flags for this company.</p>'
-    flsec = f"""<section class="sec" id="flags"><div class="wrap">{sechead("Governance flags.",
-        "Filings of a given kind exist and say what is quoted. A flag is not an accusation.")}{fl}</div></section>"""
+    ftable = (f'<div class="scroll"><table class="tbl stack"><thead><tr><th>Date</th><th>Flag</th><th>What the filing says</th><th>Filing</th></tr></thead>'
+              f'<tbody>{a}</tbody>{f"<tbody class=more-rows>{rest}</tbody>" if rest else ""}</table></div>'
+              + (f'<button type="button" class="btn ghost" data-more>Show all {num(len(frows))} {ARROW}</button>' if rest else "")
+              + fnote) if flags else ""
+    fl_body = ((f'<div class="ccard">{dot_rows(rows, cdom)}</div>' if rows else "")
+               + more(f"Show {plural(len(flags), 'event')} with what each filing says", ftable)
+               ) if flags else '<p class="note">No governance flags for this company.</p>'
+    flsec = f"""<section class="sec" id="flags"><div class="wrap">{sechead("Leadership, auditor and reporting events.",
+        "Each dot is one filing of that kind. A dot says the filing exists and what it states. It is not an accusation.")}{fl_body}</div></section>"""
 
     prows = [plan_row(d, p, company=False) for p in plans[:COMPANY_PLANS_MAX]]
     a, rest = _collapse(prows, COMPANY_ROWS_OPEN, "plans")
     pnote = (f'<p class="sm">Showing the {num(COMPANY_PLANS_MAX)} most recent of {num(len(plans))}. All records are in '
              f'<a href="/data/">plans.ndjson.gz</a>.</p>' if len(plans) > COMPANY_PLANS_MAX else "")
-    pl = (f'<div class="scroll"><table class="tbl stack"><thead><tr><th>Date</th><th>Person</th><th>Event</th><th>Detail</th><th>Filing</th></tr></thead>'
-          f'<tbody>{a}</tbody>{f"<tbody class=more-rows>{rest}</tbody>" if rest else ""}</table></div>'
-          + (f'<button type="button" class="btn ghost" data-more>Show all {num(len(prows))} {ARROW}</button>' if rest else "")
-          + pnote) if plans else '<p class="note">No Rule 10b5-1 plan records for this company.</p>'
-    plsec = f"""<section class="sec" id="plans"><div class="wrap">{sechead("Trading plans.",
-        "Rule 10b5-1 plan adoptions and terminations from annual and quarterly reports, and Form 4 trades marked as made under a plan.")}{pl}</div></section>"""
+    ptable = (f'<div class="scroll"><table class="tbl stack"><thead><tr><th>Date</th><th>Person</th><th>Event</th><th>Detail</th><th>Filing</th></tr></thead>'
+              f'<tbody>{a}</tbody>{f"<tbody class=more-rows>{rest}</tbody>" if rest else ""}</table></div>'
+              + (f'<button type="button" class="btn ghost" data-more>Show all {num(len(prows))} {ARROW}</button>' if rest else "")
+              + pnote) if plans else ""
+    if plans:
+        pdates = [(p["date"], p["event"]) for p in plans if not lo or p["date"] >= y0]
+        prow = [(esc(label(PLAN_LABELS, ev)), [(dt, fmt_date(dt)) for dt, e in pdates if e == ev], False, "")
+                for ev in ("adopted", "terminated", "trade_under_plan") if any(e == ev for _, e in pdates)]
+        pl_body = (f'<div class="ccard">{dot_rows(prow, cdom)}</div>' if prow else "") + more(f"Show {plural(len(plans), 'plan record')}", ptable)
+    else:
+        pl_body = '<p class="note">No Rule 10b5-1 plan records for this company.</p>'
+    plsec = f"""<section class="sec" id="plans"><div class="wrap">{sechead("Insider trading plans.",
+        "Rule 10b5-1 plans let officers and directors sell shares on a preset schedule. Each dot is a plan adopted or terminated, or a trade reported under one.")}{pl_body}</div></section>"""
 
     frs = []
     for f in reversed(filings):
@@ -671,14 +819,13 @@ def company_page(L: Layout, cik: str) -> str:
         frs.append(f'<tr><td data-label="Filed" class="nw">{esc(fmt_date(f["filed_date"]))}</td><td data-label="Form">{esc(f["form"])}</td>'
                    f'<td data-label="Period">{esc(fmt_date(f.get("report_date")))}</td><td data-label="Sections read">{esc(found)}</td>'
                    f'<td data-label="Filing" class="nw">{sec_link(f["url"], "Open on sec.gov")}</td></tr>')
-    fi = f"""<section class="sec" id="filings"><div class="wrap">{sechead("Filings read.",
+    ftab = (f'<div class="scroll"><table class="tbl stack"><thead><tr><th>Filed</th><th>Form</th><th>Period</th><th>Sections read</th><th>Filing</th></tr></thead><tbody>{"".join(frs)}</tbody></table></div>')
+    fi = f"""<section class="sec" id="filings"><div class="wrap">{sechead("Where this comes from.",
         f"{plural(len(filings), 'annual or quarterly report')} with a legal proceedings or contingencies section. <a href=\"/api/v1/company/{esc(cik)}.json\">Company data file</a>.")}
-<div class="scroll"><table class="tbl stack"><thead><tr><th>Filed</th><th>Form</th><th>Period</th><th>Sections read</th><th>Filing</th></tr></thead><tbody>{"".join(frs)}</tbody></table></div></div></section>"""
-    return L.page(name, head + inq + recent + ch + flsec + plsec + fi, "Companies",
+{more(f"Show the {plural(len(filings), 'filing')} read", ftab)}</div></section>"""
+    return L.page(name, head + inq + ch + flsec + plsec + fi, "Companies",
                   description=f"What {name} has disclosed in SEC filings about government inquiries and legal matters, filing by filing.")
 
-
-# ------------------------------------------------------------------ inquiries
 
 def inquiries_page(L: Layout) -> str:
     d = L.d
@@ -714,25 +861,118 @@ def inquiries_page(L: Layout) -> str:
     return L.page("Inquiries", body, "Inquiries")
 
 
+def _span(a: str, b: str) -> str:
+    m = (int(b[:4]) - int(a[:4])) * 12 + int(b[5:7]) - int(a[5:7])
+    if m < 1:
+        return ""
+    if m < 24:
+        return plural(m, "month")
+    y, r = divmod(m, 12)
+    return f"{y} years" + (f" and {plural(r, 'month')}" if r else "")
+
+
+def inquiry_plain(d: SiteData, i: dict, k: str) -> str:
+    """The inquiry's history in one or two plain sentences."""
+    name = esc(short_name(i["company_name"]))
+    fm, lm = i["first_mentioned"]["filed_date"], i["last_mentioned"]["filed_date"]
+    first = f'{name} first told investors about this in <b>{esc(fmt_month(fm, True))}</b>'
+    span = _span(fm, lm)
+    kept = f" and kept reporting it for {span}" if span else ""
+    if k == "q":
+        ann = d.first_annual_after(i["cik"], lm)
+        end = (f'<b class="r">Its {esc(fmt_month(ann["filed_date"], True))} annual report no longer mentions it.</b>' if ann
+               else '<b class="r">A later annual report no longer mentions it.</b>')
+        return f'<p class="plain">{first}{kept}. {end}</p>'
+    if k == "m":
+        return f'<p class="plain">{first} and <b>still describes it</b> in its latest filing, from {esc(fmt_month(lm, True))}.</p>'
+    if k == "o":
+        return (f'<p class="plain">{first}{kept}. <b>The filings state an outcome</b>, and the last mention was in '
+                f'{esc(fmt_month(lm, True))}.</p>')
+    return (f'<p class="plain">{first}{kept}. The last mention was in {esc(fmt_month(lm, True))}, and it is '
+            f'<b>not in the latest filing</b>.</p>')
+
+
+def _steps(d: SiteData, i: dict, evs: list[dict], k: str) -> str:
+    def step(date: str, text: str, cls: str = "") -> str:
+        return f'<div class="step{cls}"><b>{esc(date)}</b><span>{esc(text)}</span></div>'
+    out = []
+    for n, e in enumerate(evs):
+        last = n == len(evs) - 1
+        text = "Last mention" if last and len(evs) > 1 and k != "m" else "First mention" if n == 0 else "Wording changed"
+        out.append(step(fmt_month(e["date"]), text, " last" if last else ""))
+    if len(out) > STEPS_MAX:
+        cut = len(out) - STEPS_MAX + 1
+        out = out[:3] + [step("…", f"{plural(cut, 'more change')} in wording", " gap")] + out[3 + cut:]
+    if k == "q":
+        ann = d.first_annual_after(i["cik"], i["last_mentioned"]["filed_date"])
+        if ann:
+            out.append(step(fmt_month(ann["filed_date"]), "Annual report read in full. Not found.", " q"))
+    elif k == "n":
+        fs = d.companies[i["cik"]]["filings"]
+        if fs:
+            out.append(step(fmt_month(fs[-1]["filed_date"]), "Not in the latest filing.", " q"))
+    return f'<div class="steps">{"".join(out)}</div>'
+
+
+def _wording_rows(d: SiteData, evs: list[dict]) -> list[str]:
+    rows = []
+    for n, e in enumerate(evs):
+        f = d.filing_by_acc.get(e["accession"], {})
+        prev = evs[n - 1].get("excerpt") if n else None
+        if n == 0:
+            what, body = "What it first said", f'<div class="diff q">{esc(e.get("excerpt") or "")}</div>'
+        elif e.get("excerpt") == prev:
+            what, body = "No change in wording", '<p class="sm">Same wording as the filing before.</p>'
+        else:
+            what, body = "What changed", f'<div class="diff q">{trim_diff(prev, e.get("excerpt"), 12)}</div>'
+        form = esc(f.get("form") or "Filing")
+        rows.append(f'<div class="wc" data-rec="event"><div class="wd">{esc(fmt_date(e["date"]))}<span>{what}</span>'
+                    f'<span>{sec_link(e.get("url"), f"{form} on sec.gov")}</span></div>{body}</div>')
+    return rows
+
+
+QUIET_RULES = """<ol>
+<li>The latest filing of a form that has carried the matter leaves it out.</li>
+<li>An annual report (10-K) filed after the last mention also leaves it out. Many companies restate matters only in the annual report, so absence from a quarterly report alone is not enough.</li>
+<li>No reviewer found the matter still present in other words, folded into another paragraph, or with an outcome stated.</li>
+<li>A reviewer read the complete legal proceedings and contingencies sections of that annual report and recorded that the matter is absent.</li></ol>"""
+
+
 def inquiry_page(L: Layout, i: dict) -> str:
     d = L.d
-    v = i["id"] in d.verified_ids
+    k = charts.kind(d, i)
     name = display_name(i["company_name"])
+    evs = [e for e in i["events"] if e["change_type"] != "not_mentioned" and e.get("excerpt")]
     merged = (f'<p class="sm">Combined from {plural(len(i["merged_from"]) + 1, "thread")} that a reviewer found to be '
               f'the same matter.</p>' if i.get("merged_from") else "")
     review = ("Reviewed in a batch labelling pass." if i.get("review") == "model"
               else "Built by rules; not yet reviewed.")
-    facts = [("Company", company_link(d, i["cik"])), ("Agency or court", esc(i.get("agency_or_court") or "Not named")),
-             ("Type", esc(label(MATTER_LABELS, i.get("matter_type")))),
-             ("First mentioned", filing_link(i["first_mentioned"])), ("Last mentioned in", filing_link(i["last_mentioned"])),
-             ("Status", status_chip(i, v)), ("Review", esc(review))]
-    dl = "".join(f"<div><dt>{k}</dt><dd>{val}</dd></div>" for k, val in facts)
+    who = esc((i.get("agency_or_court") or "Not named").replace(";", " and"))
+    fm, lm = i["first_mentioned"], i["last_mentioned"]
+    facts = f"""<div class="facts4" data-rec="inquiry"><div><span>Who is asking</span><b>{who}</b></div>
+<div><span>First mentioned</span><b>{esc(fmt_month(fm["filed_date"], True))}</b><small>{filing_link(fm)}</small></div>
+<div><span>Last mentioned in</span><b>{esc(fmt_month(lm["filed_date"], True))}</b><small>{filing_link(lm)}</small></div>
+<div><span>Wording</span><b>{plural(len(evs), "version")} across its filings</b></div></div>"""
+    rows = _wording_rows(d, evs)
+    if len(rows) > 7:
+        mid = len(rows) - 5
+        wc = rows[0] + more(f"Show {plural(mid, 'earlier change')} in wording", "".join(rows[1:1 + mid])) + "".join(rows[1 + mid:])
+    else:
+        wc = "".join(rows)
+    how = f'<div class="note">{status_sentence(d, i)}</div>' + (QUIET_RULES if k == "q" else "") + \
+        '<p class="sm">The status describes the filings. It says nothing about the state of the inquiry itself. <a href="/how-it-works/">How statuses are set</a>.</p>'
+    dl = "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in [
+        ("Company", company_link(d, i["cik"])), ("Type", esc(label(MATTER_LABELS, i.get("matter_type")))),
+        ("Status", status_chip(i, k == "q")), ("Review", esc(review)),
+        ("Record id", f'<span class="mono">{esc(i["id"])}</span>')])
     body = f"""<section class="pagehead"><div class="wrap"><div class="crumb"><a href="/inquiries/">Inquiries</a> / <a href="/company/{esc(i["cik"])}/">{esc(name)}</a></div>
-<h1 class="h1s">{esc(i["title"])}</h1></div></section>
-<section class="sec tight"><div class="wrap two r" data-rec="inquiry">
-<div>{chart_card("First mention to last mention", charts.timeline(d, [i], company=False, links=False) + charts.timeline_legend(quiet=v, ticks=True), cls="wide one")}<div class="note">{status_sentence(d, i)}</div><h2 class="h3">Timeline.</h2>{merged}<div class="timeline">{event_rows(d, i)}</div></div>
-<aside><dl class="facts">{dl}</dl><p class="sm">Record id <span class="mono">{esc(i["id"])}</span>. {sec_link(i["last_mentioned"]["url"], "Last filing that mentions it")}.</p></aside>
-</div></section>"""
+<span class="pill {k}">{esc(KIND_PLAIN[k][0])}</span><h1 class="h1s">{esc(i["title"])}</h1></div></section>
+<section class="sec tight"><div class="wrap">{inquiry_plain(d, i, k)}{facts}</div></section>
+<section class="sec"><div class="wrap">{sechead("The story in the filings.", "Each step is a filing that first mentioned the inquiry or changed how it was described.")}
+<div class="ccard">{_steps(d, i, evs, k)}</div>
+{more("How this status was set" if k != "q" else "What “no longer mentioned” means, and how this was checked", how)}</div></section>
+<section class="sec"><div class="wrap">{sechead("How the wording changed.", "Words the company removed are struck through. Words it added are highlighted.")}{merged}
+<div class="wcs">{wc}</div>{more("Record details", f'<dl class="facts">{dl}</dl>')}</div></section>"""
     return L.page(f'{i["title"]} ({short_name(i["company_name"])})', body, "Inquiries",
                   description=f'{name}: {i["title"]}. Every mention in SEC filings, with links to each filing.')
 
@@ -751,21 +991,51 @@ def went_quiet_page(L: Layout) -> str:
             f'<td data-label="Checked against">{filing_link(ann) if ann else ""}</td>'
             f'<td data-label="Status">{chip(WENT_QUIET_LABEL, "q")}</td></tr>')
     table = (f'<table class="tbl stack"><thead><tr><th>Company</th><th>Inquiry</th><th>First mentioned</th><th>Last mentioned in</th>'
-             f'<th>Annual report checked</th><th>Status</th></tr></thead><tbody>{"".join(rows)}</tbody></table>'
-             if rows else '<p class="note">No inquiry has passed all four checks yet.</p>')
+             f'<th>Annual report checked</th><th>Status</th></tr></thead><tbody>{"".join(rows)}</tbody></table>') if rows else ""
+    ncos = len({i["cik"] for i in wq})
+    plain = (f'<p class="plain"><b class="r">{plural(len(wq), "inquiry", "inquiries")}</b> at {plural(ncos, "company", "companies")} '
+             f'{"was" if len(wq) == 1 else "were"} reported for a while and then left out of the filings, with no outcome stated.</p>'
+             if wq else '<p class="note">No inquiry has passed all four checks yet.</p>')
     body = f"""<section class="pagehead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Went quiet</div>
-<h1>Inquiries that went quiet.</h1><p class="lead">{plural(len(wq), "inquiry", "inquiries")} that a company disclosed and then stopped mentioning. Each was checked by reading the complete legal sections of the next annual report.</p></div></section>
-<section class="sec tight"><div class="wrap">{chart_card("First mention to last mention · dashed since", charts.timeline(d, wq, ticks=False), cls="wide") if wq else ""}{table}
-<div class="rules"><h2 class="h3">What it takes to be listed.</h2><ol>
-<li>The latest filing of a form that has carried the matter leaves it out.</li>
-<li>An annual report (10-K) filed after the last mention also leaves it out. Many companies restate matters only in the annual report, so absence from a quarterly report alone is not enough.</li>
-<li>No reviewer found the matter still present in other words, folded into another paragraph, or with an outcome stated.</li>
-<li>A reviewer read the complete legal proceedings and contingencies sections of that annual report and recorded that the matter is absent.</li></ol>
-<p class="sm">“No longer mentioned” is a fact about the filings. It says nothing about the state of the inquiry itself. Matters that pass the first three rules but have not had the fourth check are not shown here. <a href="/how-it-works/">How it works</a>.</p></div></div></section>"""
+<h1>Inquiries that went quiet.</h1><p class="lead">A company told investors about an inquiry, then stopped mentioning it. Each one here was checked by reading the complete legal sections of the next annual report.</p></div></section>
+<section class="sec tight"><div class="wrap">{plain}{chart_card("First mention to last mention · dashed since", charts.timeline(d, wq, ticks=False), "Select a line to read what the company said.", cls="wide") if wq else ""}
+{more(f"Show {plural(len(wq), 'inquiry', 'inquiries')} as a table, with links to each filing", table)}
+{more("What it takes to be listed", QUIET_RULES + '<p class="sm">“No longer mentioned” is a fact about the filings. It says nothing about the state of the inquiry itself. Matters that pass the first three rules but have not had the fourth check are not shown here. <a href="/how-it-works/">How it works</a>.</p>', True)}</div></section>"""
     return L.page("Went quiet", body, "Went quiet")
 
 
 # ------------------------------------------------------------------ feeds
+
+def _months_back(date: str, n: int) -> str:
+    y, m = int(date[:4]), int(date[5:7]) - n
+    while m < 1:
+        y, m = y - 1, m + 12
+    return f"{y}-{m:02d}-01"
+
+
+def stacked_quarters(d: SiteData, recs: list[tuple[str, str]]) -> str:
+    """Quarter columns split into reworded, added and removed. recs: (date, change type)."""
+    dom = charts.domain(d)
+    cols = [{} for _ in range((dom[1] - dom[0]) * 4)]
+    for dt, t in recs:
+        if dt and dom[0] <= int(dt[:4]) < dom[1]:
+            c = cols[charts._q(dt, dom)]
+            c[t] = c.get(t, 0) + 1
+    mx = max((sum(c.values()) for c in cols), default=0) or 1
+    bars = "".join("<div>" + "".join(f'<i class="{cl}" style="height:{c.get(t, 0) / mx * 100:.1f}%"></i>'
+                                     for t, cl in (("removed", "r"), ("added", "a"), ("modified", "m")) if c.get(t)) + "</div>"
+                   for c in cols)
+    years = "".join(f"<span>{y}</span>" for y in range(dom[0], dom[1]))
+    return (f'<div class="qc" style="--y:{dom[1] - dom[0]}"><div class="stk" role="img" aria-label="Changes per quarter by kind">{bars}</div>'
+            f'<div class="yrs" aria-hidden="true">{years}</div></div>'
+            '<ul class="lg"><li><i class="sw r"></i>Removed</li><li><i class="sw a"></i>Added</li><li><i class="sw m"></i>Reworded</li></ul>')
+
+
+def _glyph(c: dict) -> str:
+    t = sum(c.values())
+    seg = "".join(f'<i class="{cl}" style="flex:{c[k]}"></i>' for k, cl in (("modified", "m"), ("added", "a"), ("removed", "r")) if c.get(k))
+    return f'<div class="glyph" style="width:{min(140, 20 + t * 9)}px">{seg}</div>'
+
 
 def changes_page(L: Layout) -> str:
     d = L.d
@@ -778,39 +1048,110 @@ def changes_page(L: Layout) -> str:
     total = sum(len(g["items"]) for g in groups)
     items, shown = change_items(d, groups, cap=CHANGES_FEED_MAX)
     kinds = "".join(f'<option value="{k}">{esc(v)}</option>' for k, v in SECTION_LABELS.items())
+    tot: dict[str, int] = {}
+    recs = []
+    for g in groups:
+        for it in g["items"]:
+            tot[it["change_type"]] = tot.get(it["change_type"], 0) + 1
+            recs.append((date(g), it["change_type"]))
+    charts_row = ""
+    if groups:
+        cut = _months_back(date(groups[0]), 6)
+        by: dict[str, list[int]] = {}
+        for g in groups:
+            if date(g) >= cut:
+                v = by.setdefault(g["_cik"], [0, 0])
+                v[0] += len(g["items"])
+                v[1] += sum(1 for it in g["items"] if it["change_type"] == "removed")
+        top = sorted(by.items(), key=lambda kv: (-kv[1][0], kv[0]))[:7]
+        m2 = top[0][1][0] or 1
+        bars = '<div class="bars">' + "".join(
+            f'<a class="br" href="/company/{esc(c)}/#changes"><span class="bl">{esc(short_name(d.name(c)))}</span><span class="bt">'
+            f'<i style="width:{v[0] / m2 * 100:.0f}%"></i><b style="width:{v[1] / m2 * 100:.0f}%"></b></span>'
+            f'<span class="bn">{num(v[0])}</span></a>' for c, v in top) + "</div>"
+        charts_row = (f'<div class="trio wide-left">{chart_card("Changes per quarter, by kind", stacked_quarters(d, recs), "Annual reports arrive early in the year, so those columns are taller.")}'
+                      f'{chart_card(f"Most changes since {fmt_month(cut)} · red removed", bars)}</div>')
+    rows = []
+    for g in groups[:COMPARISON_ROWS]:
+        c: dict[str, int] = {}
+        for it in g["items"]:
+            c[it["change_type"]] = c.get(it["change_type"], 0) + 1
+        topit = max(g["items"], key=lambda it: it.get("materiality") or 0) if g["items"] else {}
+        f2 = d.filing_by_acc.get(g["to_accession"])
+        rows.append(f'<div class="fr" data-rec="change"><small>{esc(fmt_date(date(g)))}</small><div><b>{company_link(d, g["_cik"], True)}</b>'
+                    f'<small>{esc(label(SECTION_LABELS, g["kind"]))} · {filing_link(f2)}</small></div><p class="q">{esc(topit.get("snippet") or "")}</p>'
+                    f'<div>{_glyph(c)}<small>{num(c.get("added", 0))} added · {num(c.get("modified", 0))} reworded · {num(c.get("removed", 0))} removed</small></div></div>')
+    feed = (f'<div class="filters" data-filter-feed><label>Section <select data-key="kind"><option value="">All sections</option>{kinds}</select></label></div>'
+            f'<div class="feed">{items}</div>'
+            '<p class="sm">Older changes, and the full old and new text of each, are on each company page and in the <a href="/data/">company data files</a>.</p>')
     body = f"""<section class="pagehead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Legal text changes</div>
-<h1>Legal text changes.</h1><p class="lead">The {num(shown)} most recent of {num(total)} changes in legal proceedings, contingencies and risk factor text, not counting boilerplate such as date roll-forwards and note renumbering.</p></div></section>
-<section class="sec tight"><div class="wrap">{chart_card("Changes found, by quarter of the later filing", charts.quarters_count(d, [date(g) for g in groups for _ in g["items"]], "changes"), cls="wide")}
-<div class="filters" data-filter-feed><label>Section <select data-key="kind"><option value="">All sections</option>{kinds}</select></label></div>
-<div class="feed">{items}</div>
-<p class="sm">Older changes, and the full old and new text of each, are on each company page and in the <a href="/data/">company data files</a>.</p></div></section>"""
+<h1>What companies changed in their legal text.</h1><p class="lead">Every annual and quarterly report is compared with the one before it, paragraph by paragraph. {num(total)} changes so far, not counting boilerplate such as date roll-forwards and note renumbering.</p></div></section>
+<section class="sec tight"><div class="wrap">{kinds_row(tot, bars=False)}{charts_row}</div></section>
+<section class="sec"><div class="wrap">{sechead("Latest comparisons.", "One row per section of a filing. The bar shows how much changed and how.")}
+<div class="frs">{"".join(rows)}</div>{more(f"Show the {num(shown)} most recent changes with their text", feed)}</div></section>"""
     return L.page("Legal text changes", body, "Legal text changes")
 
 
 def flags_page(L: Layout) -> str:
     d = L.d
+    dom = charts.domain(d)
     fl = sorted(d.flags, key=lambda f: (f["date"], f["id"]), reverse=True)
     show = fl[:FLAGS_PAGE_MAX]
     types = sorted({f["flag_type"] for f in show}, key=lambda t: label(FLAG_LABELS, t))
     to = "".join(f'<option value="{esc(t)}">{esc(label(FLAG_LABELS, t))}</option>' for t in types)
+    cur = [f for f in fl if f["date"] >= str(dom[0]) and f["flag_type"] != "flag_cluster"]
+    by: dict[str, int] = {}
+    for f in cur:
+        by[f["flag_type"]] = by.get(f["flag_type"], 0) + 1
+    mx = max(by.values(), default=1)
+    kinds = "".join(
+        f'<div class="br"><span class="bl"><b>{esc(label(FLAG_LABELS, t))}</b><small>{esc(FLAG_PLAIN.get(t, ""))}</small></span>'
+        f'<span class="bt">{"<b" if t in HEAVY_FLAGS else "<i"} style="width:{max(v / mx * 100, .6):.1f}%"></{"b" if t in HEAVY_FLAGS else "i"}></span>'
+        f'<span class="bn">{num(v)}</span></div>' for t, v in sorted(by.items(), key=lambda kv: (-kv[1], kv[0])))
+    heavy: dict[str, list[dict]] = {}
+    for f in cur:
+        if f["flag_type"] in HEAVY_FLAGS:
+            heavy.setdefault(f["cik"], []).append(f)
+    rows = [(f"<b>{esc(short_name(d.name(c)))}</b>", [(f["date"], f'{label(FLAG_LABELS, f["flag_type"])}, {fmt_date(f["date"])}') for f in fs],
+             True, f"/company/{c}/#flags") for c, fs in sorted(heavy.items(), key=lambda kv: (-len(kv[1]), kv[0]))[:12]]
+    table = (f'<div class="filters" data-filter="flagtable"><label>Flag <select data-key="type"><option value="">All flags</option>{to}</select></label><span class="sm count" aria-live="polite"></span></div>'
+             f'<div class="scroll"><table class="tbl stack" id="flagtable"><thead><tr><th>Date</th><th>Company</th><th>Flag</th><th>What the filing says</th><th>Filing</th></tr></thead><tbody>{"".join(flag_row(d, f) for f in show)}</tbody></table></div>'
+             f'<p class="sm">All {num(len(fl))} records are in <a href="/data/">flags.ndjson.gz</a>; each company page lists its own.</p>')
+    heavy_sec = (f'<div class="ccard">{dot_rows(rows, dom, "minmax(0,240px)")}</div>' if rows
+                 else '<p class="note">None of these in the filings read so far.</p>')
     body = f"""<section class="pagehead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Governance flags</div>
-<h1>Governance flags.</h1><p class="lead">The {num(len(show))} most recent of {num(len(fl))} flags: officer, director and auditor changes, restatements, late filing notices and annual report cover-page boxes. A flag says that a filing of that kind exists and what it states. It is not an accusation.</p></div></section>
-<section class="sec tight"><div class="wrap">{chart_card("Flags by quarter", charts.quarters_count(d, [f["date"] for f in fl], "flags"), cls="wide")}<div class="filters" data-filter="flagtable"><label>Flag <select data-key="type"><option value="">All flags</option>{to}</select></label><span class="sm count" aria-live="polite"></span></div>
-<div class="scroll"><table class="tbl stack" id="flagtable"><thead><tr><th>Date</th><th>Company</th><th>Flag</th><th>What the filing says</th><th>Filing</th></tr></thead><tbody>{"".join(flag_row(d, f) for f in show)}</tbody></table></div>
-<p class="sm">All {num(len(fl))} records are in <a href="/data/">flags.ndjson.gz</a>; each company page lists its own.</p></div></section>"""
+<h1>Events worth a second look.</h1><p class="lead">Filings that report a change in leadership, auditors or financial reporting. A flag says that a filing of that kind exists and what it states. It is not an accusation.</p></div></section>
+<section class="sec tight"><div class="wrap">{chart_card(f"{num(len(cur))} flags since {dom[0]}, by kind · red are the rarer ones", f'<div class="bars kindbars">{kinds}</div>', cls="wide")}</div></section>
+<section class="sec"><div class="wrap">{sechead("Where the rarer flags fall.", "Late filing notices, auditor changes, warnings about earlier financial statements, write-downs, listing notices and cyber incidents. One dot per filing.")}
+{heavy_sec}{more(f"Show the {num(len(show))} most recent of {num(len(fl))} flags as a list, with a filter", table)}</div></section>"""
     return L.page("Governance flags", body, "Governance flags")
 
 
 def plans_page(L: Layout) -> str:
     d = L.d
+    dom = charts.domain(d)
     pl = sorted(d.plans, key=lambda p: (p["date"], p["id"]), reverse=True)
     show = pl[:PLANS_PAGE_MAX]
     to = "".join(f'<option value="{k}">{esc(v)}</option>' for k, v in PLAN_LABELS.items())
+    n = {ev: sum(1 for p in pl if p["event"] == ev) for ev in ("adopted", "terminated", "trade_under_plan")}
+    tally = f"""<div class="kinds"><div class="kind"><b>{num(n["adopted"])}</b><span>plans adopted</span><p>An officer or director set up a schedule for future trades.</p></div>
+<div class="kind"><b>{num(n["terminated"])}</b><span>plans terminated</span><p>A plan was cancelled before it ran out.</p></div>
+<div class="kind"><b>{num(n["trade_under_plan"])}</b><span>trades reported</span><p>Form 4 trades marked as made under a plan.</p></div></div>"""
+    byco: dict[str, list[dict]] = {}
+    for p in pl:
+        if p["date"] >= str(dom[0]):
+            byco.setdefault(p["cik"], []).append(p)
+    rows = [(f"<b>{esc(short_name(d.name(c)))}</b>", [(p["date"], f'{label(PLAN_LABELS, p["event"])}, {fmt_date(p["date"])}') for p in ps],
+             False, f"/company/{c}/#plans") for c, ps in sorted(byco.items(), key=lambda kv: (-len(kv[1]), kv[0]))[:12]]
+    table = (f'<div class="filters" data-filter="plantable"><label>Event <select data-key="type"><option value="">All events</option>{to}</select></label><span class="sm count" aria-live="polite"></span></div>'
+             f'<div class="scroll"><table class="tbl stack" id="plantable"><thead><tr><th>Date</th><th>Company</th><th>Person</th><th>Event</th><th>Detail</th><th>Filing</th></tr></thead><tbody>{"".join(plan_row(d, p) for p in show)}</tbody></table></div>'
+             f'<p class="sm">“First trade under 90 days after adoption” marks an officer’s or director’s first trade after adopting a plan when fewer than 90 days passed. The cooling-off rule has other branches, so this is a prompt to read the filings, not a finding. All {num(len(pl))} records are in <a href="/data/">plans.ndjson.gz</a>.</p>')
     body = f"""<section class="pagehead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Trading plans</div>
-<h1>Trading plans.</h1><p class="lead">The {num(len(show))} most recent of {num(len(pl))} records of Rule 10b5-1 trading plans: adoptions and terminations reported in annual and quarterly reports, and Form 4 trades marked as made under a plan.</p></div></section>
-<section class="sec tight"><div class="wrap">{chart_card("Plan records by quarter", charts.quarters_count(d, [p["date"] for p in pl], "plan records"), cls="wide")}<div class="filters" data-filter="plantable"><label>Event <select data-key="type"><option value="">All events</option>{to}</select></label><span class="sm count" aria-live="polite"></span></div>
-<div class="scroll"><table class="tbl stack" id="plantable"><thead><tr><th>Date</th><th>Company</th><th>Person</th><th>Event</th><th>Detail</th><th>Filing</th></tr></thead><tbody>{"".join(plan_row(d, p) for p in show)}</tbody></table></div>
-<p class="sm">“First trade under 90 days after adoption” marks an officer’s or director’s first trade after adopting a plan when fewer than 90 days passed. The cooling-off rule has other branches, so this is a prompt to read the filings, not a finding. All {num(len(pl))} records are in <a href="/data/">plans.ndjson.gz</a>.</p></div></section>"""
+<h1>Insider trading plans.</h1><p class="lead">Rule 10b5-1 plans let officers and directors buy or sell company shares on a preset schedule. Companies report when a plan is adopted or terminated, and insiders mark trades made under one.</p></div></section>
+<section class="sec tight"><div class="wrap">{tally}{chart_card("Plan records by quarter", charts.quarters_count(d, [p["date"] for p in pl], "plan records"), cls="wide")}</div></section>
+<section class="sec"><div class="wrap">{sechead("Where the records fall.", "The companies with the most plan records. One dot per record.")}
+{f'<div class="ccard">{dot_rows(rows, dom, "minmax(0,240px)")}</div>' if rows else '<p class="note">No plan records yet.</p>'}
+{more(f"Show the {num(len(show))} most recent of {num(len(pl))} records as a list, with a filter", table)}</div></section>"""
     return L.page("Trading plans", body, "Trading plans")
 
 
