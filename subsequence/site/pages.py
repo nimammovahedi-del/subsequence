@@ -44,6 +44,9 @@ NAV = [("Investigations", "/inquiries/", "Inquiries"), ("Went quiet", "/went-qui
        ("Insider plans", "/plans/", "Trading plans"), ("Companies", "/companies/", "Companies"),
        ("Method", "/how-it-works/", "How it works")]
 
+# Share cards need absolute addresses. Change this when the site moves to its own domain.
+SITE_URL = "https://subsequence.pages.dev"
+
 SEARCH_ICON = ('<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
                'aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>')
 
@@ -137,6 +140,18 @@ class Layout:
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Subsequence">
+<meta property="og:title" content="{esc(full_title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:image" content="{SITE_URL}/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Subsequence: what public companies tell the SEC about investigations, tracked filing by filing.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{SITE_URL}/og.png">
 <link rel="preload" href="/assets/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/InterDisplay-Light.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
