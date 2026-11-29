@@ -485,7 +485,7 @@ def inquiry_panel(d: SiteData, i: dict, hidden: bool) -> str:
     return (f'<div class="inqd" id="d-{esc(i["id"])}"{h}><div class="eyebrow">Selected inquiry</div>'
             f'<h3>{esc(i["title"])}</h3><div class="note">{status_sentence(d, i)}</div>'
             f'<p class="sm span">First mentioned in {filing_link(i["first_mentioned"])}, last mentioned in {filing_link(i["last_mentioned"])}.</p>'
-            f'{event_rows(d, i, 3)}'
+            f'{more(f"Show what the company said, {plural(min(n, 3), "excerpt")}", event_rows(d, i, 3))}'
             f'{btn(f"/inquiry/{i["id"]}/", f"Full timeline, {plural(n, "event")}")}</div>')
 
 
@@ -1149,43 +1149,72 @@ def plans_page(L: Layout) -> str:
 
 # ------------------------------------------------------------------ about pages
 
-def how_page(L: Layout) -> str:
-    d = L.d
-    t = d.totals()
-    lo, hi = d.filing_dates
-    body = f"""<section class="pagehead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Method</div>
-<h1>How it works.</h1><p class="lead">What Subsequence reads, how it compares filings, and what its labels do and do not mean.</p></div></section>
-<section class="sec tight"><div class="wrap prose">
-<h2 class="h3">What is read</h2>
-<p>This build covers {plural(t["companies"], "company", "companies")} and {plural(t["filings"], "annual or quarterly report")} (forms 10-K and 10-Q) filed from {esc(fmt_date(lo))} to {esc(fmt_date(hi))}, taken from SEC EDGAR. From each report it extracts three sections: legal proceedings, the contingencies note in the financial statements, and risk factors. Governance flags come from 8-K reports, late filing notices (NT 10-K and NT 10-Q), amended reports and annual report cover pages. Trading plan records come from the Item 408 disclosure in annual and quarterly reports and from Form 4 insider reports.</p>
-<h2 class="h3">How filings are compared</h2>
-<p>Each section is split into paragraphs and lined up with the same section of the previous filing. Legal proceedings and contingencies are compared filing to filing; risk factors are compared from one annual report to the next. A paragraph can be added, reworded or no longer in the text. Changes that only roll dates forward or renumber notes are tagged boilerplate and counted, but left out of the lists.</p>
-<h2 class="h3">How inquiries are followed</h2>
-<p>Paragraphs that describe a specific government inquiry (a subpoena, investigation, civil investigative demand or similar request) start a thread. Later paragraphs join the thread when they describe the same matter, judged by its names, places, amounts, docket numbers and the date of the first event. The thread records the first filing that mentions the matter, every filing that changes the wording, and the last filing that mentions it.</p>
-<p>Statuses are literal. <b>{esc(status_label("mentioned_in_latest"))}</b>: the company’s latest report contains the matter. <b>{esc(status_label("not_in_latest"))}</b>: it does not. <b>{esc(status_label("outcome_stated"))}</b>: the filings describe an outcome, such as a settlement or a court decision. The site says “last mentioned in” and “no longer mentioned”; it does not describe the state of the matter itself.</p>
-<h2 class="h3">When an inquiry counts as “went quiet”</h2>
-<ol><li>Its status is {esc(status_label("not_in_latest").lower())}: a later filing of a form that has carried the matter leaves it out.</li>
-<li>An annual report filed after the last mention also leaves it out. Many companies restate a matter only in the annual report and use quarterly reports for updates, so absence from a quarterly report alone is not evidence.</li>
-<li>No reviewer found that the matter is still present in other words, folded into another paragraph, or that an outcome was stated.</li>
-<li>A reviewer read the complete legal proceedings and contingencies sections of that annual report and recorded that the matter is absent.</li></ol>
-<p>Only inquiries that pass all four are listed on <a href="/went-quiet/">Went quiet</a> and marked “{esc(WENT_QUIET_LABEL)}”.</p>
-<h2 class="h3">Review</h2>
-<p>The pipeline runs on fixed rules; no AI system runs when a page is built or viewed. Thread titles, merges of threads that describe the same matter, and notes on why a matter is absent are reviewed in batches by a language model reading prepared review files, and the resulting labels are kept as files in the project’s repository. A record marked “built by rules” has not been through that review.</p>
-<h2 class="h3">Limits and known gaps</h2>
-<ul>
+_HOW_REVIEW = """<p>The pipeline runs on fixed rules; no AI system runs when a page is built or viewed. Thread titles, merges of threads that describe the same matter, and notes on why a matter is absent are reviewed in batches by a language model reading prepared review files, and the resulting labels are kept as files in the project’s repository. A record marked “built by rules” has not been through that review.</p>"""
+
+_HOW_LIMITS = """<ul>
 <li>Thread linking is heuristic. A matter that is heavily reworded can start a new thread, and the old one then shows as not in the latest filing. Two threads can describe one matter, and a thread can occasionally carry text from a neighbouring matter.</li>
 <li>Some companies put their legal note in Exhibit 13 to the annual report. Those exhibits are not read yet, so such matters cannot be checked for the went-quiet list.</li>
 <li>Titles are short summaries and can be mechanical. The filing text, linked from every entry, is the record.</li>
 <li>A matter can leave a company’s filings because the business left the company, for example after a spin-off.</li>
 <li>Private litigation is visible as tagged text changes but does not form threads; only government inquiries do.</li>
 <li>Amended reports (10-K/A, 10-Q/A) are flagged but not compared as their own versions. 8-K text is not compared.</li>
-<li>Governance flags and trading plan records are built by rules and pattern matching. Names and roles can be missed or misread in unusual wording.</li></ul>
-<h2 class="h3" id="corrections">Corrections</h2>
-<p>Every entry on this site comes from a company’s own SEC filing and links to it. If an entry misstates what a filing says, links two different matters, splits one matter in two, or has a misleading title, it is corrected at the source: the rule or the review label that produced it is fixed, and the next build republishes every affected page and data file.</p>
+<li>Governance flags and trading plan records are built by rules and pattern matching. Names and roles can be missed or misread in unusual wording.</li></ul>"""
+
+_HOW_CORR = """<p>Every entry on this site comes from a company’s own SEC filing and links to it. If an entry misstates what a filing says, links two different matters, splits one matter in two, or has a misleading title, it is corrected at the source: the rule or the review label that produced it is fixed, and the next build republishes every affected page and data file.</p>
 <p>Corrections are never made by editing a page by hand, so a fix also reaches the data downloads. A correction to an inquiry thread may change which filing it was last mentioned in, or remove it from the went-quiet list.</p>
-<p>A contact address for reporting errors will be published on this page soon.</p>
-<h2 class="h3">Not advice</h2>
-<p>Subsequence reports what companies wrote in their own filings. It is not legal or investment advice, and nothing here is a finding about any company or person. Read the linked filing before relying on an entry. See <a href="/legal/">Legal</a> for the full terms.</p>
+<p>A contact address for reporting errors will be published on this page soon.</p>"""
+
+_HOW_ADVICE = """<p>Subsequence reports what companies wrote in their own filings. It is not legal or investment advice, and nothing here is a finding about any company or person. Read the linked filing before relying on an entry. See <a href="/legal/">Legal</a> for the full terms.</p>"""
+
+
+def _flow(steps: list[tuple[str, str, str]]) -> str:
+    """Numbered boxes joined by arrows: (big text, title, one line)."""
+    out = []
+    for k, (big, title, text) in enumerate(steps, 1):
+        out.append(f'<li><span class="fn">{k}</span><b class="fb">{big}</b><h3>{title}</h3><p>{text}</p></li>')
+    return f'<ol class="flow">{"".join(out)}</ol>'
+
+
+def how_page(L: Layout) -> str:
+    d = L.d
+    t = d.totals()
+    lo, hi = d.filing_dates
+    pipeline = _flow([
+        (num(t["companies"]), "Companies", "The largest US public companies, taken from SEC EDGAR."),
+        (num(t["filings"]), "Reports read", f"Annual and quarterly reports (10-K, 10-Q), {esc(fmt_month(lo, True))} to {esc(fmt_month(hi, True))}."),
+        ("3", "Sections kept", "Legal proceedings, the contingencies note, and risk factors."),
+        (num(t["changes"]), "Changes found", "Each section is lined up with the same section of the previous filing."),
+        (num(t["inquiries"]), "Inquiries followed", "Each government inquiry is tracked from its first mention to its last."),
+    ])
+    diff = """<div class="mdiff" aria-hidden="true"><div><div class="cap">Previous filing</div><i></i><i></i><i class="rm"></i><i></i></div>
+<div class="marr">&rarr;</div><div><div class="cap">This filing</div><i></i><i class="mod"></i><i></i><i class="add"></i></div>
+<ul><li><i class="mod"></i><b>Reworded</b> same subject, new words or amounts</li><li><i class="rm"></i><b>Removed</b> in the last filing, gone from this one</li><li><i class="add"></i><b>Added</b> new in this filing</li></ul></div>"""
+    life = """<div class="mlife" aria-hidden="true"><div class="ln"><i class="a"></i><i class="b"></i><i class="c"></i><span class="solid"></span><span class="dash"></span></div>
+<div class="lk"><div><b>First mention</b>The filing where the company first describes it.</div><div><b>Wording changes</b>Every later filing that words it differently.</div><div><b>Last mention</b>The last filing that still describes it.</div><div><b>After</b>Later filings that leave it out.</div></div></div>"""
+    kinds = "".join(f'<div class="mk"><i class="sw {k}"></i><b>{esc(KIND_PLAIN[k][0])}</b><p>{esc(KIND_PLAIN[k][1])}</p></div>' for k in ("m", "o", "n", "q"))
+    gate = """<ol class="gate"><li><b>Left out of a later filing</b><span>A filing of a form that used to carry the matter no longer has it.</span></li>
+<li><b>Left out of an annual report too</b><span>Many companies restate matters only once a year, so a quarterly report alone is not evidence.</span></li>
+<li><b>Not still there in other words</b><span>Not reworded, not folded into another paragraph, and no outcome stated.</span></li>
+<li><b>Full read of the annual report</b><span>A reviewer reads the complete legal sections and records that it is absent.</span></li>
+<li class="end"><b>Listed as went quiet</b><span>A matter that fails any step is not listed.</span></li></ol>"""
+    body = f"""<section class="pagehead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Method</div>
+<h1>How it works.</h1><p class="lead">Subsequence reads company filings, compares each one with the one before, and follows every government inquiry a company discloses.</p></div></section>
+<section class="sec tight"><div class="wrap">{sechead("From filings to findings.", "Five steps, all from public SEC documents.")}{pipeline}
+{more("More on what is read", f'<div class="prose"><p>From each report the site keeps three sections: legal proceedings, the contingencies note in the financial statements, and risk factors. Governance events come from 8-K reports, late filing notices (NT 10-K and NT 10-Q), amended reports and annual report cover pages. Trading plan records come from the Item 408 disclosure in annual and quarterly reports and from Form 4 insider reports.</p></div>')}</div></section>
+<section class="sec"><div class="wrap">{sechead("How two filings are compared.", "Paragraph by paragraph. Updates that only roll dates forward or renumber notes are counted but left out of the lists.")}
+<div class="ccard">{diff}</div>
+{more("More on comparing", '<div class="prose"><p>Legal proceedings and contingencies are compared filing to filing. Risk factors are compared from one annual report to the next.</p></div>')}</div></section>
+<section class="sec"><div class="wrap">{sechead("How an inquiry is followed.", "A paragraph about a specific subpoena, investigation or civil demand starts a thread. Later paragraphs about the same matter join it.")}
+<div class="ccard">{life}</div>
+<div class="mks">{kinds}</div>
+{more("More on matching and labels", '<div class="prose"><p>Paragraphs are matched to a thread by names, places, amounts, docket numbers and the date of the first event. Labels are literal. The site says “last mentioned in” and “no longer mentioned”; it does not describe the state of the matter itself.</p></div>')}</div></section>
+<section class="sec"><div class="wrap">{sechead("When an inquiry counts as “went quiet”.", "Four checks, in order. Only inquiries that pass all four appear on the Went quiet page.")}
+{gate}</div></section>
+<section class="sec"><div class="wrap">{sechead("The fine print.", "Open any of these for detail.")}
+{more("Who reviews the data", f'<div class="prose">{_HOW_REVIEW}</div>')}
+{more("Limits and known gaps", f'<div class="prose">{_HOW_LIMITS}</div>')}
+<div id="corrections">{more("Corrections", f'<div class="prose">{_HOW_CORR}</div>', open_=True)}</div>
+{more("Not advice", f'<div class="prose">{_HOW_ADVICE}</div>')}
 </div></section>"""
     return L.page("How it works", body, "How it works")
 
