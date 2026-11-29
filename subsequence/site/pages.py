@@ -61,12 +61,11 @@ def icon(k: str) -> str:
 
 
 def logo_svg(light: bool = False, size: int = 28) -> str:
-    """The offset-filings mark: two outlined pages behind a solid accent page."""
-    k, bg = ("#ffffff", "#16181d") if light else ("#16181d", "#ffffff")
-    return (f'<svg width="{size}" height="{size}" viewBox="0 0 48 48" aria-hidden="true">'
-            f'<rect x="5" y="5" width="26" height="26" fill="none" stroke="{k}" stroke-width="2.5"/>'
-            f'<rect x="11" y="11" width="26" height="26" fill="{bg}" stroke="{k}" stroke-width="2.5"/>'
-            f'<rect x="17" y="17" width="26" height="26" class="logo-accent"/></svg>')
+    """The asterisk mark (the fine-print sign): two dark strokes and one accent stroke."""
+    k = "#ffffff" if light else "#16181d"
+    return (f'<svg width="{size}" height="{size}" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke-width="3.5">'
+            f'<path d="M16 4v24M5.6 10l20.8 12" stroke="{k}"/>'
+            f'<path d="M26.4 10L5.6 22" class="logo-accent"/></svg>')
 
 
 def logo(light: bool = False) -> str:
@@ -74,11 +73,10 @@ def logo(light: bool = False) -> str:
 
 
 def favicon_svg() -> str:
-    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">'
-            '<rect width="48" height="48" fill="#ffffff"/>'
-            '<rect x="5" y="5" width="26" height="26" fill="none" stroke="#16181d" stroke-width="3"/>'
-            '<rect x="11" y="11" width="26" height="26" fill="#ffffff" stroke="#16181d" stroke-width="3"/>'
-            '<rect x="17" y="17" width="26" height="26" fill="#d92d20"/></svg>\n')
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke-width="4">'
+            '<rect width="32" height="32" fill="#ffffff"/>'
+            '<path d="M16 4v24M5.6 10l20.8 12" stroke="#16181d"/>'
+            '<path d="M26.4 10L5.6 22" stroke="#d92d20"/></svg>\n')
 
 
 def sec_link(url: str | None, text: str, cls: str = "f") -> str:
