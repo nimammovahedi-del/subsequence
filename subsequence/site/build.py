@@ -25,7 +25,8 @@ MAX_FILE_BYTES = 25 * 1024 * 1024
 # Files this module writes, so a rebuild can remove pages that no longer exist
 _SITE_DIRS = ("assets", "companies", "company", "inquiries", "inquiry", "went-quiet", "changes", "flags", "plans",
               "how-it-works", "data", "corrections", "legal")
-_SITE_FILES = ("index.html", "404.html", "favicon.svg", "search-index.json")
+_IMAGES = ("og.png", "apple-touch-icon.png", "favicon-32.png", "icon-192.png")
+_SITE_FILES = ("index.html", "404.html", "favicon.svg", "search-index.json") + _IMAGES
 
 
 def _write(path: Path, text: str, written: list[Path]) -> None:
@@ -97,6 +98,9 @@ def build_site(src: str | Path, out: str | Path | None = None) -> dict:
             shutil.copyfile(f, out / "assets" / "fonts" / f.name)
             written.append(out / "assets" / "fonts" / f.name)
     _write(out / "favicon.svg", pages.favicon_svg(), written)
+    for name in _IMAGES:  # share card and icons, served from the site root
+        shutil.copyfile(ASSETS / "img" / name, out / name)
+        written.append(out / name)
     _write(out / "search-index.json", pages.search_index(d), written)
 
     L = pages.Layout(d, version)
