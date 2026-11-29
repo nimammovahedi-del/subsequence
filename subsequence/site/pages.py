@@ -5,6 +5,7 @@ every count is computed from ``SiteData``."""
 from __future__ import annotations
 
 import json
+from collections import Counter
 
 from . import charts
 from .data import SiteData
@@ -38,9 +39,16 @@ ICONS = {
 }
 
 # (one-word label, address, key the page builders pass as ``active``)
-NAV = [("Inquiries", "/inquiries/", "Inquiries"), ("Quiet", "/went-quiet/", "Went quiet"),
-       ("Changes", "/changes/", "Legal text changes"), ("Flags", "/flags/", "Governance flags"),
-       ("Plans", "/plans/", "Trading plans"), ("Companies", "/companies/", "Companies")]
+NAV = [("Investigations", "/inquiries/", "Inquiries"), ("Went quiet", "/went-quiet/", "Went quiet"),
+       ("Text changes", "/changes/", "Legal text changes"), ("Events", "/flags/", "Governance flags"),
+       ("Insider plans", "/plans/", "Trading plans"), ("Companies", "/companies/", "Companies"),
+       ("Method", "/how-it-works/", "How it works")]
+
+SEARCH_ICON = ('<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+               'aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>')
+
+FOOT_LINKS = ('<a href="/how-it-works/">Method</a><a href="/how-it-works/#corrections">Corrections</a>'
+              '<a href="/data/">Data downloads</a><a href="/legal/">Legal</a><a href="/companies/">All companies</a>')
 
 DISCLAIMER = ("Subsequence reports what companies wrote in their own SEC filings. “No longer mentioned” "
               "means the text stopped appearing in the filings; it is not a statement about the status of the "
@@ -115,10 +123,6 @@ class Layout:
     def __init__(self, d: SiteData, asset_version: str = ""):
         self.d = d
         self.v = asset_version
-        lo, hi = d.filing_dates
-        t = d.totals()
-        rng = f", filings from {fmt_month(lo, True)} to {fmt_month(hi, True)}" if lo else ""
-        self.strip = f"Preview build: {plural(t['companies'], 'company', 'companies')}{rng}"
 
     def page(self, title: str, body: str, active: str = "", description: str = "", path: str = "/") -> str:
         q = f"?v={self.v}" if self.v else ""
@@ -143,18 +147,16 @@ class Layout:
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="top"><div class="wrap"><div class="strip"><span class="badge">PREVIEW</span><span>{esc(self.strip)}</span></div>
-<nav aria-label="About"><a href="/how-it-works/">Method</a><a href="/data/">Data</a><a href="/corrections/">Corrections</a></nav></div></div>
 <header class="nav"><div class="wrap">{logo()}
 <button class="menu" type="button" aria-expanded="false" aria-controls="navlinks"><span>Menu</span><i></i></button>
-<nav class="links" id="navlinks" aria-label="Main">{links}<a class="mob-only" href="/how-it-works/">How it works</a><a class="mob-only" href="/data/">Data downloads</a><a class="mob-only" href="/corrections/">Corrections</a></nav>
-<a class="cta" href="/companies/" data-open-search>Search a company {ARROW}</a></div></header>
+<nav class="links" id="navlinks" aria-label="Main">{links}<a class="mob-only" href="/data/">Data downloads</a><a class="mob-only" href="/legal/">Legal</a></nav>
+<a class="cta" href="/companies/" data-open-search aria-label="Search a company" title="Search a company">{SEARCH_ICON}</a></div></header>
 <div class="searchpanel" id="searchpanel" hidden><div class="wrap">{search_form("sp", autofocus=False)}<button type="button" class="close" data-close-search>Close</button></div></div>
 <main id="main">
 {body}
 </main>
 <footer class="foot"><div class="wrap"><div>{logo()}</div><p>{esc(DISCLAIMER)}</p>
-<nav aria-label="Footer"><a href="/how-it-works/">How it works</a><a href="/data/">Data downloads</a><a href="/corrections/">Corrections</a><a href="/companies/">All companies</a></nav></div></footer>
+<nav aria-label="Footer">{FOOT_LINKS}</nav></div></footer>
 </body>
 </html>
 """
@@ -310,13 +312,13 @@ def chart_card(title: str, body: str, note: str = "", cls: str = "") -> str:
     return f'<div class="ccard {cls}"><div class="cap">{title}</div>{body}{n}</div>'
 
 
-TOOLS = [("inq", "Inquiries", "/inquiries/",
+TOOLS = [("inq", "Investigations", "/inquiries/",
           "Each subpoena, investigation and civil demand a company discloses, followed from first mention to last."),
-         ("diff", "Changes", "/changes/",
+         ("diff", "Text changes", "/changes/",
           "Legal proceedings, contingencies and risk factor text compared paragraph by paragraph between filings."),
-         ("flag", "Flags", "/flags/",
+         ("flag", "Events", "/flags/",
           "Officer, director and auditor changes, restatements and late filings, from 8-K reports and cover pages."),
-         ("plan", "Plans", "/plans/",
+         ("plan", "Insider plans", "/plans/",
           "Rule 10b5-1 trading plans adopted or terminated by officers and directors, and the trades reported under them.")]
 
 
@@ -335,7 +337,7 @@ def landing(L: Layout) -> str:
     fig = (f'<figure class="netfig">{net}<figcaption>Companies joined to the agencies whose inquiries they disclose. '
            f'Red lines include an inquiry that went quiet.</figcaption></figure>') if net else ""
     hero = f"""<section class="hero"><div class="wrap{" has-net" if net else ""}"><div class="hero-in">
-<h1 class="display">What public companies tell the SEC about investigations, <em>tracked filing by filing.</em></h1>
+<h1 class="display">What public companies tell the SEC about investigations, <em class="ln">tracked filing by filing.</em></h1>
 <p class="lead">Subsequence reads annual and quarterly reports, lines up the legal disclosures, and shows what was added, reworded or no longer mentioned. Every entry links to the filing.</p>
 {search_form("hero", examples=examples)}</div>{fig}</div>
 <div class="wrap">{stats}</div></section>"""
@@ -357,30 +359,22 @@ def landing(L: Layout) -> str:
         "Disclosed for several filings, then absent from a later annual report.")}{qbody}</div></section>"""
 
     inqs = d.inquiries
-    trio = "".join([
-        chart_card(f"{plural(len(inqs), 'inquiry', 'inquiries')} · one dot each", charts.status_dots(d, inqs)),
-        chart_card("By agency · red went quiet", charts.agency_bars(d, inqs),
+    kn = Counter(charts.kind(d, i) for i in inqs)
+    pair = "".join([
+        chart_card("Who is asking · red went quiet", charts.agency_bars(d, inqs),
                    "An inquiry that names two agencies counts for both."),
         chart_card("Inquiries being mentioned, by quarter", charts.quarters_active(d, inqs),
-                   "A red column is a quarter in which an inquiry that went quiet was last mentioned."),
+                   "A red column is a quarter in which an inquiry that went quiet was last mentioned.", cls="wide"),
     ])
     shape = f"""<section class="sec"><div class="wrap">{sechead("The shape of the record.",
-        "Where the inquiries stand in the latest filings, who is asking, and how many are being disclosed at once.")}
-<div class="trio">{trio}</div></div></section>""" if inqs else ""
-
-    rows = charts.by_end(inqs)
-    capped = len(rows) > LANDING_TL_MAX
-    if capped:
-        rows = charts.by_end(charts.by_quiet_then_recent(d, inqs)[:LANDING_TL_MAX])
-    every = f"""<section class="sec"><div class="wrap">{sechead("Every inquiry, first mention to last.",
-        (f"The {num(len(rows))} with the most recent last mention, of {num(len(inqs))}." if capped else
-         f"{plural(len(rows), 'line')}, one per inquiry, in order of last mention.") + " Select a line to open it.")}
-{charts.timeline(d, rows, labels=False)}{charts.timeline_legend()}{btn("/inquiries/", "All inquiries")}</div></section>""" if rows else ""
+        f"Where {plural(len(inqs), 'inquiry', 'inquiries')} stand in the latest filings, who is asking, and how many are being disclosed at once.")}
+<div class="shape"><div class="ccard shape-top"><div class="cap">Where they stand</div>{status_bar(kn)}</div>
+<div class="trio two-up">{pair}</div></div>{btn("/inquiries/", "All inquiries")}</div></section>""" if inqs else ""
 
     minis = charts.multiples(d)
     comp = f"""<section class="sec"><div class="wrap">{sechead("Company by company.",
         "The companies with the most disclosed inquiries. Each line is one inquiry.")}{minis}{btn("/companies/", f"All {plural(len(d.index), 'company', 'companies')}")}</div></section>""" if minis else ""
-    return L.page("", hero + four + quiet + shape + every + comp, description=(
+    return L.page("", hero + four + quiet + shape + comp, description=(
         "Subsequence tracks what US public companies disclose in SEC filings about government inquiries and "
         "legal matters: what was added, reworded or no longer mentioned, with a link to every filing."))
 
@@ -1161,7 +1155,7 @@ def how_page(L: Layout) -> str:
     d = L.d
     t = d.totals()
     lo, hi = d.filing_dates
-    body = f"""<section class="pagehead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / How it works</div>
+    body = f"""<section class="pagehead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Method</div>
 <h1>How it works.</h1><p class="lead">What Subsequence reads, how it compares filings, and what its labels do and do not mean.</p></div></section>
 <section class="sec tight"><div class="wrap prose">
 <h2 class="h3">What is read</h2>
@@ -1188,10 +1182,14 @@ def how_page(L: Layout) -> str:
 <li>Private litigation is visible as tagged text changes but does not form threads; only government inquiries do.</li>
 <li>Amended reports (10-K/A, 10-Q/A) are flagged but not compared as their own versions. 8-K text is not compared.</li>
 <li>Governance flags and trading plan records are built by rules and pattern matching. Names and roles can be missed or misread in unusual wording.</li></ul>
+<h2 class="h3" id="corrections">Corrections</h2>
+<p>Every entry on this site comes from a company’s own SEC filing and links to it. If an entry misstates what a filing says, links two different matters, splits one matter in two, or has a misleading title, it is corrected at the source: the rule or the review label that produced it is fixed, and the next build republishes every affected page and data file.</p>
+<p>Corrections are never made by editing a page by hand, so a fix also reaches the data downloads. A correction to an inquiry thread may change which filing it was last mentioned in, or remove it from the went-quiet list.</p>
+<p>A contact address for reporting errors will be published on this page soon.</p>
 <h2 class="h3">Not advice</h2>
-<p>Subsequence reports what companies wrote in their own filings. It is not legal or investment advice, and nothing here is a finding about any company or person. Read the linked filing before relying on an entry. See <a href="/corrections/">Corrections</a> if something is wrong.</p>
+<p>Subsequence reports what companies wrote in their own filings. It is not legal or investment advice, and nothing here is a finding about any company or person. Read the linked filing before relying on an entry. See <a href="/legal/">Legal</a> for the full terms.</p>
 </div></section>"""
-    return L.page("How it works", body)
+    return L.page("How it works", body, "How it works")
 
 
 def data_page(L: Layout) -> str:
@@ -1215,15 +1213,26 @@ def data_page(L: Layout) -> str:
     return L.page("Data downloads", body)
 
 
-def corrections_page(L: Layout) -> str:
-    body = """<section class="pagehead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Corrections</div>
-<h1>Corrections.</h1><p class="lead">How errors are handled.</p></div></section>
+def legal_page(L: Layout) -> str:
+    body = """<section class="pagehead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Legal</div>
+<h1>Legal.</h1><p class="lead">What this site is, what it is not, and the terms for using it.</p></div></section>
 <section class="sec tight"><div class="wrap prose">
-<p>Every entry on this site comes from a company’s own SEC filing and links to it. If an entry misstates what a filing says, links two different matters, splits one matter in two, or has a misleading title, it is corrected at the source: the rule or the review label that produced it is fixed, and the next build republishes every affected page and data file.</p>
-<p>Corrections are never made by editing a page by hand, so a fix also reaches the data downloads. A correction to an inquiry thread may change which filing it was last mentioned in, or remove it from the went-quiet list.</p>
-<p>A contact address for reporting errors will be published on this page soon.</p>
+<h2 class="h3">What Subsequence is</h2>
+<p>Subsequence is an independent index of public filings that companies make with the U.S. Securities and Exchange Commission. It is not affiliated with, endorsed by or operated by the SEC, any other government agency, or any company that appears on it.</p>
+<h2 class="h3">Not advice</h2>
+<p>Nothing on this site is legal, investment, accounting or other professional advice. Do not buy or sell a security, or make a legal decision, on the basis of this site. Read the filing itself and consult a qualified professional.</p>
+<h2 class="h3">No findings about anyone</h2>
+<p>Every entry reports what a company wrote in its own filing and links to that filing on sec.gov. A disclosed inquiry, subpoena or investigation is not a finding of wrongdoing. “No longer mentioned” and “went quiet” describe only the text of the filings: the matter stopped appearing. They say nothing about the status or outcome of the matter itself. Governance events and trading plan records are listed because they were reported, not because anything improper is alleged.</p>
+<h2 class="h3">Accuracy</h2>
+<p>The site is built by software from public documents and reviewed in batches, as described under <a href="/how-it-works/">Method</a>. It can contain errors, omissions and out-of-date entries, and it is provided as is, without warranties of any kind. The filing on sec.gov is the record; where this site and the filing differ, the filing governs. To the extent the law allows, the operators of this site are not liable for losses that arise from relying on it.</p>
+<h2 class="h3">Corrections</h2>
+<p>Errors are fixed in the data and the site is rebuilt. See <a href="/how-it-works/#corrections">Corrections</a> for how that works.</p>
+<h2 class="h3">Using the data</h2>
+<p>SEC filings are public documents. You may use, quote and republish the data files offered under <a href="/data/">Data downloads</a>; please cite the underlying filing and check it before relying on a record. Company names and trademarks belong to their owners and are used only to identify the filer.</p>
+<h2 class="h3">Privacy</h2>
+<p>The site has no accounts, sets no cookies and runs no advertising or analytics scripts. Searches run in your browser. The hosting provider keeps standard server logs. People named on this site appear only because a public SEC filing names them.</p>
 </div></section>"""
-    return L.page("Corrections", body)
+    return L.page("Legal", body)
 
 
 def not_found_page(L: Layout) -> str:

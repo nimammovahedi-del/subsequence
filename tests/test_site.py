@@ -258,7 +258,7 @@ def test_pages_exist(site):
     for rel in ["index.html", "404.html", "companies/index.html", "company/0000078003/index.html",
                 "company/0000000042/index.html", "inquiries/index.html", "inquiry/inq_aaaaaaaaaaaaaaaa/index.html",
                 "went-quiet/index.html", "changes/index.html", "flags/index.html", "plans/index.html",
-                "how-it-works/index.html", "data/index.html", "corrections/index.html", "favicon.svg",
+                "how-it-works/index.html", "data/index.html", "legal/index.html", "favicon.svg",
                 "search-index.json", "assets/site.css", "assets/site.js", "assets/fonts/Inter-Regular.woff2",
                 "assets/fonts/OFL.txt"]:
         assert (root / rel).is_file(), rel
@@ -274,10 +274,7 @@ def test_numbers_come_from_the_data(tmp_path):
     build_site(a)
     build_site(b)
     la, lb = page(a, "index.html"), page(b, "index.html")
-    assert "Preview build: 2 companies, filings from February 2021 to May 2022" in la
-    assert "Preview build: 3 companies, filings from February 2021 to May 2022" in lb
-    # every page carries the strip
-    assert all("Preview build: 2 companies" in p.read_text() for p in html_pages(a))
+    assert all("Preview build" not in p.read_text() and "PREVIEW" not in p.read_text() for p in html_pages(a))
     nums = lambda h: re.findall(r'<div class="num">([^<]+)</div>', h)  # noqa: E731
     assert nums(la) == ["12", "4", "4", "1"]   # filings, changes, inquiries, went quiet
     assert nums(lb) == ["18", "6", "4", "1"]
