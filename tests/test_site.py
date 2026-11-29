@@ -258,7 +258,7 @@ def test_pages_exist(site):
     for rel in ["index.html", "404.html", "companies/index.html", "company/0000078003/index.html",
                 "company/0000000042/index.html", "inquiries/index.html", "inquiry/inq_aaaaaaaaaaaaaaaa/index.html",
                 "went-quiet/index.html", "changes/index.html", "flags/index.html", "plans/index.html",
-                "how-it-works/index.html", "data/index.html", "corrections/index.html", "favicon.svg",
+                "how-it-works/index.html", "data/index.html", "legal/index.html", "favicon.svg",
                 "search-index.json", "assets/site.css", "assets/site.js", "assets/fonts/Inter-Regular.woff2",
                 "assets/fonts/OFL.txt"]:
         assert (root / rel).is_file(), rel
@@ -274,15 +274,13 @@ def test_numbers_come_from_the_data(tmp_path):
     build_site(a)
     build_site(b)
     la, lb = page(a, "index.html"), page(b, "index.html")
-    assert "Preview build: 2 companies, filings from February 2021 to May 2022" in la
-    assert "Preview build: 3 companies, filings from February 2021 to May 2022" in lb
-    # every page carries the strip
-    assert all("Preview build: 2 companies" in p.read_text() for p in html_pages(a))
+    assert all("Preview build" not in p.read_text() and "PREVIEW" not in p.read_text() for p in html_pages(a))
     nums = lambda h: re.findall(r'<div class="num">([^<]+)</div>', h)  # noqa: E731
     assert nums(la) == ["12", "4", "4", "1"]   # filings, changes, inquiries, went quiet
     assert nums(lb) == ["18", "6", "4", "1"]
     co = page(a, "company/0000078003/index.html")
-    assert nums(co) == ["4", "1", "1", "1"]   # inquiries, checked quiet, non-boilerplate changes, flags
+    assert "has told investors about <b>4 government inquiries</b>" in co
+    assert '<b class="r">1 is no longer mentioned</b>' in co
 
 
 def test_data_is_escaped(site):
@@ -371,8 +369,10 @@ def test_company_page_content(site):
     root, _ = site
     h = page(root, "company/0000078003/index.html")
     assert "<h1>Pfizer Inc</h1>" in h
-    for tab in ("Inquiries", "Changes", "Flags", "Plans", "Filings"):
-        assert f">{tab}<span>" in h
+    for sec in ("inquiries", "changes", "flags", "plans", "filings"):
+        assert f'<section class="sec" id="{sec}">' in h
+    for sec in ("inquiries", "changes", "flags", "plans"):
+        assert f'<a class="ask" href="#{sec}">' in h   # question cards at the top lead to each section
     assert "<del>is cooperating with it.</del>" in h and "<ins>produced documents; contact [address removed].</ins>" in h
     assert 'data-load-changes="0000078003"' in h
     assert 'id="inq_aaaaaaaaaaaaaaaa"' in h  # anchor used by page_url in the export
