@@ -24,7 +24,7 @@ MAX_FILE_BYTES = 25 * 1024 * 1024
 
 # Files this module writes, so a rebuild can remove pages that no longer exist
 _SITE_DIRS = ("assets", "companies", "company", "inquiries", "inquiry", "went-quiet", "changes", "flags", "plans",
-              "how-it-works", "data", "corrections")
+              "how-it-works", "data", "corrections", "legal")
 _SITE_FILES = ("index.html", "404.html", "favicon.svg", "search-index.json")
 
 
@@ -114,7 +114,7 @@ def build_site(src: str | Path, out: str | Path | None = None) -> dict:
     _write(out / "plans" / "index.html", pages.plans_page(L), written)
     _write(out / "how-it-works" / "index.html", pages.how_page(L), written)
     _write(out / "data" / "index.html", pages.data_page(L), written)
-    _write(out / "corrections" / "index.html", pages.corrections_page(L), written)
+    _write(out / "legal" / "index.html", pages.legal_page(L), written)
 
     counts = count_files(out)
     problems = []
