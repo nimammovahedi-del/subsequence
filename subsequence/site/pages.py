@@ -414,18 +414,18 @@ def companies_page(L: Layout) -> str:
         rows.append(
             f'<tr data-name="{esc(display_name(c["name"]).lower())} {esc((c.get("ticker") or "").lower())} {esc(cik)}">'
             f'<td data-label="Company" class="c"><a href="/company/{esc(cik)}/">{esc(display_name(c["name"]))}</a></td>'
-            f'<td data-label="Ticker">{esc(c.get("ticker") or "")}</td><td data-label="CIK" class="mono">{esc(cik)}</td>'
-            f'<td data-label="Filings read" class="n">{num(c["filings"])}</td>'
+            f'<td data-label="Ticker">{esc(c.get("ticker") or "")}</td><td data-label="CIK" class="mono xm">{esc(cik)}</td>'
+            f'<td data-label="Filings read" class="n xm">{num(c["filings"])}</td>'
             f'<td data-label="Inquiries" class="n">{num(c["inquiries"])}</td>'
             f'<td data-label="Went quiet" class="n">{num(nq)}</td>'
             f'<td data-label="Text changes" class="n">{num(c["changes"])}</td>'
             f'<td data-label="Flags" class="n">{num(len(d.flags_by_cik.get(cik, [])))}</td>'
-            f'<td data-label="Plan records" class="n">{num(len(d.plans_by_cik.get(cik, [])))}</td>'
-            f'<td data-label="Latest filing">{esc(fmt_date(c.get("latest_filing")))}</td></tr>')
+            f'<td data-label="Plan records" class="n xm">{num(len(d.plans_by_cik.get(cik, [])))}</td>'
+            f'<td data-label="Latest filing" class="xm">{esc(fmt_date(c.get("latest_filing")))}</td></tr>')
     body = f"""<section class="pagehead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Companies</div>
 <h1>Companies.</h1><p class="lead">{plural(len(d.index), "company", "companies")} in this build. Search by name, ticker or CIK, or pick one from the list.</p>
 <div class="narrow">{search_form("co", autofocus=False)}</div></div></section>
-<section class="sec tight"><div class="wrap"><div class="scroll"><table class="tbl stack" id="companies"><thead><tr><th>Company</th><th>Ticker</th><th>CIK</th><th class="n">Filings read</th><th class="n">Inquiries</th><th class="n">Went quiet</th><th class="n">Text changes</th><th class="n">Flags</th><th class="n">Plan records</th><th>Latest filing</th></tr></thead>
+<section class="sec tight"><div class="wrap"><div class="scroll"><table class="tbl stack compact" id="companies" data-page="60"><thead><tr><th>Company</th><th>Ticker</th><th>CIK</th><th class="n">Filings read</th><th class="n">Inquiries</th><th class="n">Went quiet</th><th class="n">Text changes</th><th class="n">Flags</th><th class="n">Plan records</th><th>Latest filing</th></tr></thead>
 <tbody>{"".join(rows)}</tbody></table></div><p class="sm empty" hidden>No company matches.</p></div></section>"""
     return L.page("Companies", body, "Companies")
 
@@ -660,7 +660,7 @@ def status_bar(n: dict) -> str:
     if not order:
         return ""
     seg = "".join(f'<i class="{k}" style="flex:{n[k]}"></i>' for k in order)
-    key = "".join(f'<div style="flex:{n[k]}"><b>{num(n[k])}</b>{esc(KIND_PLAIN[k][0])}</div>' for k in order)
+    key = "".join(f'<div style="flex:{n[k]}"><i class="{k}"></i><b>{num(n[k])}</b>{esc(KIND_PLAIN[k][0])}</div>' for k in order)
     return f'<div class="seg" aria-hidden="true">{seg}</div><div class="segk">{key}</div>'
 
 
@@ -874,7 +874,7 @@ def inquiries_page(L: Layout) -> str:
 <div class="trio two-up">{chart_card(f"{plural(len(inqs), 'inquiry', 'inquiries')} · one dot each", charts.status_dots(d, inqs))}{chart_card("By agency · red went quiet", charts.agency_bars(d, inqs, 8), "An inquiry that names two agencies counts for both.")}</div>
 <div class="filters" data-filter="inqtable"><label>Status <select data-key="status"><option value="">All statuses</option>{so}</select></label>
 <label>Company <select data-key="cik"><option value="">All companies</option>{co}</select></label><span class="sm count" aria-live="polite"></span></div>
-<table class="tbl stack" id="inqtable"><thead><tr><th>Company</th><th>Inquiry</th><th>First mentioned</th><th>Last mentioned</th><th>Status</th></tr></thead><tbody>{"".join(rows)}</tbody></table>
+<table class="tbl stack compact" id="inqtable" data-page="60"><thead><tr><th>Company</th><th>Inquiry</th><th>First mentioned</th><th>Last mentioned</th><th>Status</th></tr></thead><tbody>{"".join(rows)}</tbody></table>
 <p class="sm">“{esc(status_label("not_in_latest"))}” is literal: the latest filing does not contain the matter. Many companies restate matters only in the annual report, so a matter can be missing from a quarterly report and still be live. <a href="/how-it-works/">How statuses are set</a>.</p></div></section>"""
     return L.page("Inquiries", body, "Inquiries")
 
@@ -949,6 +949,8 @@ def _wording_rows(d: SiteData, evs: list[dict]) -> list[str]:
     return rows
 
 
+QUIET_CHART_MAX = 30  # lines drawn before the rest go behind an openable row
+
 QUIET_RULES = """<ol>
 <li>The latest filing of a form that has carried the matter leaves it out.</li>
 <li>An annual report (10-K) filed after the last mention also leaves it out. Many companies restate matters only in the annual report, so absence from a quarterly report alone is not enough.</li>
@@ -1016,7 +1018,8 @@ def went_quiet_page(L: Layout) -> str:
              if wq else '<p class="note">No inquiry has passed all four checks yet.</p>')
     body = f"""<section class="pagehead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Went quiet</div>
 <h1>Inquiries that went quiet.</h1><p class="lead">A company told investors about an inquiry, then stopped mentioning it. Each one here was checked by reading the complete legal sections of the next annual report.</p></div></section>
-<section class="sec tight"><div class="wrap">{plain}{chart_card("First mention to last mention · dashed since", charts.timeline(d, wq, ticks=False), "Select a line to read what the company said.", cls="wide") if wq else ""}
+<section class="sec tight"><div class="wrap">{plain}{chart_card("First mention to last mention · dashed since" + (f" · the {QUIET_CHART_MAX} most recent" if len(wq) > QUIET_CHART_MAX else ""), charts.timeline(d, wq[:QUIET_CHART_MAX], ticks=False), "Select a line to read what the company said.", cls="wide") if wq else ""}
+{more(f"Show the other {num(len(wq) - QUIET_CHART_MAX)} on the chart", charts.timeline(d, wq[QUIET_CHART_MAX:], ticks=False)) if len(wq) > QUIET_CHART_MAX else ""}
 {more(f"Show {plural(len(wq), 'inquiry', 'inquiries')} as a table, with links to each filing", table)}
 {more("What it takes to be listed", QUIET_RULES + '<p class="sm">“No longer mentioned” is a fact about the filings. It says nothing about the state of the inquiry itself. Matters that pass the first three rules but have not had the fourth check are not shown here. <a href="/how-it-works/">How it works</a>.</p>', True)}</div></section>"""
     return L.page("Went quiet", body, "Went quiet")

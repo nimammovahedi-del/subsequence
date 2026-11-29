@@ -657,6 +657,10 @@ a.br{color:var(--ink)!important;text-decoration:none!important}a.br:hover .bl{co
 .sf-word{font-family:var(--display);font-weight:300;font-size:16.1vw;line-height:.74;letter-spacing:-.06em;white-space:nowrap;margin:56px 0 0 0;transform:translateY(9%);text-align:center}
 .sf-word b{font-weight:600}.sf-word em{font-style:normal;color:var(--em);font-weight:300;margin-left:.02em}
 
+.segk i{display:none}
+tr.pg{display:none!important}
+.pgmore{margin:18px 0 6px;cursor:pointer;background:none}
+
 /* ---------- responsive ---------- */
 @media (max-width:1439px){
   .nav .links a{padding:0 11px;font-size:15px}
@@ -896,3 +900,45 @@ a.br{color:var(--ink)!important;text-decoration:none!important}a.br:hover .bl{co
 @media (max-width:900px){.sf-grid{grid-template-columns:1fr 1fr}.sf-about{grid-column:1/-1}.sfoot{padding-top:44px}.sf-line{margin-top:44px}
   .sf-key span:nth-child(2){display:none}.sf-word{margin-top:36px}}
 @media print{.sfoot{display:none}}
+
+/* ---------- phone pass ---------- */
+@media (max-width:759px){
+  /* search stays reachable from every page */
+  .cta{display:flex!important;margin:6px 6px 6px 4px}
+  .menu{padding:0 10px 0 12px}
+  /* status key becomes a two-column legend with swatches */
+  .segk{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin-top:12px}
+  .segk div{display:grid;grid-template-columns:14px auto;column-gap:8px;align-items:center;font-size:10.5px!important}
+  .segk b{font-size:20px!important;grid-column:2}
+  .segk i{display:block;width:14px;height:14px;grid-row:1/3;background:var(--ink);opacity:.8}
+  .segk i.q{background:var(--co);opacity:1}
+  .segk i.n{background:repeating-linear-gradient(135deg,var(--co) 0 2px,transparent 2px 6px);border:1.5px solid var(--co);opacity:1}
+  .segk i.o{background:transparent;border:1.5px solid var(--ink);opacity:1}
+  /* landing: tools two by two, fewer company minis */
+  .tiles{grid-template-columns:1fr 1fr;gap:12px}
+  .tile{padding:16px 14px 14px;border:1px solid var(--line)!important}
+  .tile h3{font-size:14px}.tile p{font-size:13px;line-height:1.45}
+  .minis .mini:nth-child(n+5){display:none}
+  /* long tables: one compact card per row */
+  table.stack.compact tr{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;padding:12px 0}
+  table.stack.compact td{width:auto!important;padding:0!important}
+  table.stack.compact td.xm{display:none}
+  table.stack.compact td.c,table.stack.compact td[data-label="Inquiry"]{flex:0 0 100%}
+  table.stack.compact td[data-label]::before{position:static;display:inline;width:auto;margin:0 6px 0 0;font-size:10.5px}
+  table.stack.compact td.c::before,table.stack.compact td[data-label="Inquiry"]::before,table.stack.compact td[data-label="Status"]::before{display:none}
+  table.stack.compact td.c{font-size:13px;font-family:var(--mono);text-transform:uppercase;letter-spacing:.04em;color:var(--mut)}
+  #companies.compact td.c{font:500 16.5px var(--sans);text-transform:none;letter-spacing:0;color:var(--ink)}
+  table.stack.compact td[data-label="Inquiry"]{font-size:16px;line-height:1.35;margin-bottom:2px}
+  table.stack.compact td[data-label="Inquiry"] small{display:block;color:var(--mut);font-size:13px}
+  table.stack.compact td[data-label="Status"]{flex:0 0 100%;margin-top:4px}
+  table.stack.compact td.n{font-family:var(--mono);font-size:14px}
+  .pgmore{width:100%;justify-content:space-between}
+  /* menu rows big enough to tap */
+  .nav .links{padding:6px 0!important}
+  .nav .links a{padding:13px 18px!important;font-size:14px!important;border-bottom:1px solid var(--line)}
+  .nav .links a:last-child{border-bottom:0}
+  .nav .links a::after{display:none}
+  .searchpanel .wrap{padding-top:12px;padding-bottom:12px}
+  details.more>summary{padding-top:16px;padding-bottom:16px}
+  .sfoot nav a{line-height:2.3}
+}
