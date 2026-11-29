@@ -50,8 +50,20 @@ SITE_URL = "https://subsequence.pages.dev"
 SEARCH_ICON = ('<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
                'aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>')
 
-FOOT_LINKS = ('<a href="/how-it-works/">Method</a><a href="/how-it-works/#corrections">Corrections</a>'
-              '<a href="/data/">Data downloads</a><a href="/legal/">Legal</a><a href="/companies/">All companies</a>')
+_TICKS = "".join(f'<i style="left:{x}%"></i>' for x in (0, 9, 18, 27, 36, 45, 54, 63))
+
+FOOTER = f"""<footer class="sfoot"><div class="wrap">
+<div class="sf-grid">
+<div class="sf-about"><p>Subsequence reports what companies wrote in their own SEC filings. “No longer mentioned” means the text stopped appearing in the filings; it is not a statement about the status of the matter. Nothing here is legal or investment advice. Subsequence is independent and not affiliated with the SEC.</p></div>
+<nav aria-label="Explore"><h4>Explore</h4><a href="/inquiries/">Investigations</a><a href="/went-quiet/">Went quiet</a><a href="/changes/">Text changes</a><a href="/flags/">Events</a><a href="/plans/">Insider plans</a><a href="/companies/">All companies</a></nav>
+<nav aria-label="Sources"><h4>Sources</h4><a href="https://www.sec.gov/search-filings" rel="noopener">SEC EDGAR filings</a><a href="https://www.sec.gov/files/form10-k.pdf" rel="noopener">Form 10-K</a><a href="https://www.sec.gov/files/form10-q.pdf" rel="noopener">Form 10-Q</a><a href="https://www.sec.gov/files/form8-k.pdf" rel="noopener">Form 8-K</a></nav>
+<nav aria-label="About"><h4>About</h4><a href="/how-it-works/">Method</a><a href="/how-it-works/#corrections">Corrections</a><a href="/data/">Data downloads</a><a href="/legal/">Legal</a></nav>
+</div>
+<div class="sf-line" aria-hidden="true">{_TICKS}<b></b><span></span></div>
+<div class="sf-key" aria-hidden="true"><span>First mention</span><span>Last mention</span><span>No longer mentioned</span></div>
+</div>
+<div class="sf-word" aria-hidden="true">Sub<b>sequence</b><em>*</em></div>
+</footer>"""
 
 DISCLAIMER = ("Subsequence reports what companies wrote in their own SEC filings. “No longer mentioned” "
               "means the text stopped appearing in the filings; it is not a statement about the status of the "
@@ -168,8 +180,7 @@ class Layout:
 <main id="main">
 {body}
 </main>
-<footer class="foot"><div class="wrap"><div>{logo()}</div><p>{esc(DISCLAIMER)}</p>
-<nav aria-label="Footer">{FOOT_LINKS}</nav></div></footer>
+{FOOTER}
 </body>
 </html>
 """
