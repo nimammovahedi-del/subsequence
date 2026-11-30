@@ -239,3 +239,20 @@ def test_fixture_item408_methods():
     assert sum(x[2] for x in by["ADM"]) == 7
     assert sum(x[2] for x in by["SMCI"]) == 8
     assert sum(x[2] for x in by["BA"]) == 0
+
+
+def test_termination_dated_after_its_filing_becomes_scheduled_end():
+    base = {"cik": "0000000001", "person": "A", "id": "pln_1", "event": "terminated", "date": "2026-12-19",
+            "detail": {"filed": "2026-05-06", "adoption_date": "2026-03-13", "person_key": "a", "expiration_date": None}}
+    real = {**base, "id": "pln_2", "date": "2026-04-01"}
+    orphan = {**base, "id": "pln_3", "detail": {**base["detail"], "adoption_date": None}}
+    out = plans.normalize_plan_records([base, real, orphan])
+    assert [r["id"] for r in out] == ["pln_1", "pln_2"]
+    fixed = out[0]
+    assert fixed["event"] == "adopted" and fixed["date"] == "2026-03-13"
+    assert fixed["detail"]["expiration_date"] == "2026-12-19"
+    assert fixed["detail"]["termination_date_is_scheduled_end"] is True
+    assert out[1]["event"] == "terminated"
+    # an adoption that is already recorded is not added twice
+    have = {**base, "id": "pln_4", "event": "adopted", "date": "2026-03-13"}
+    assert [r["id"] for r in plans.normalize_plan_records([have, base])] == ["pln_4"]
