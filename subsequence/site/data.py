@@ -79,12 +79,18 @@ class SiteData:
         return {
             "companies": len(self.index),
             "filings": sum(c["filings"] for c in self.index),
-            "changes": sum(c["changes"] for c in self.index),
+            "changes": sum(self.listed_changes(c["cik"]) for c in self.index),
             "inquiries": len(self.inquiries),
             "went_quiet": len(self.went_quiet),
             "flags": len(self.flags),
             "plans": len(self.plans),
         }
+
+    def listed_changes(self, cik: str) -> int:
+        """Text changes shown on the site for one company: boilerplate (date
+        roll-forwards, renumbered notes) is left out. Every page uses this
+        number so the totals agree."""
+        return sum(len(g["items"]) for g in self.companies[cik].get("changes", []))
 
     def change_records(self, cik: str, kind: str | None = None) -> list[dict]:
         """Full change records of one company (all sections, or one), read
