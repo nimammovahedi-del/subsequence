@@ -276,8 +276,8 @@ def test_numbers_come_from_the_data(tmp_path):
     la, lb = page(a, "index.html"), page(b, "index.html")
     assert all("Preview build" not in p.read_text() and "PREVIEW" not in p.read_text() for p in html_pages(a))
     nums = lambda h: re.findall(r'<div class="num">([^<]+)</div>', h)  # noqa: E731
-    assert nums(la) == ["12", "4", "4", "1"]   # filings, changes, inquiries, went quiet
-    assert nums(lb) == ["18", "6", "4", "1"]
+    assert nums(la) == ["12", "2", "4", "1"]   # filings, listed changes (no boilerplate), inquiries, went quiet
+    assert nums(lb) == ["18", "3", "4", "1"]
     co = page(a, "company/0000078003/index.html")
     assert "has told investors about <b>4 government inquiries</b>" in co
     assert '<b class="r">1 is no longer mentioned</b>' in co
@@ -430,3 +430,12 @@ def test_no_model_names_or_emails_in_new_files():
         t = p.read_text(encoding="utf-8")
         assert not names.search(t), (p, names.search(t).group(0))
         assert not EMAIL.search(t), p
+
+
+def test_totals_agree_across_pages(site):
+    root, _ = site
+    home, ch = page(root, "index.html"), page(root, "changes/index.html")
+    shown = re.search(r'<div class="num">([\d,]+)</div><div class="lbl">text changes found', home) or \
+        re.search(r'>([\d,]+)</[a-z]+>\s*<[^>]+>text changes found', home)
+    assert shown, "landing shows a text changes total"
+    assert f"{shown.group(1)} changes so far" in ch

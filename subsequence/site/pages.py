@@ -418,7 +418,7 @@ def companies_page(L: Layout) -> str:
             f'<td data-label="Filings read" class="n xm">{num(c["filings"])}</td>'
             f'<td data-label="Inquiries" class="n">{num(c["inquiries"])}</td>'
             f'<td data-label="Went quiet" class="n">{num(nq)}</td>'
-            f'<td data-label="Text changes" class="n">{num(c["changes"])}</td>'
+            f'<td data-label="Text changes" class="n">{num(d.listed_changes(cik))}</td>'
             f'<td data-label="Flags" class="n">{num(len(d.flags_by_cik.get(cik, [])))}</td>'
             f'<td data-label="Plan records" class="n xm">{num(len(d.plans_by_cik.get(cik, [])))}</td>'
             f'<td data-label="Latest filing" class="xm">{esc(fmt_date(c.get("latest_filing")))}</td></tr>')
@@ -1121,6 +1121,7 @@ def flags_page(L: Layout) -> str:
     types = sorted({f["flag_type"] for f in show}, key=lambda t: label(FLAG_LABELS, t))
     to = "".join(f'<option value="{esc(t)}">{esc(label(FLAG_LABELS, t))}</option>' for t in types)
     cur = [f for f in fl if f["date"] >= str(dom[0]) and f["flag_type"] != "flag_cluster"]
+    older = sum(1 for f in fl if f["date"] < str(dom[0]))
     by: dict[str, int] = {}
     for f in cur:
         by[f["flag_type"]] = by.get(f["flag_type"], 0) + 1
@@ -1137,14 +1138,16 @@ def flags_page(L: Layout) -> str:
              True, f"/company/{c}/#flags") for c, fs in sorted(heavy.items(), key=lambda kv: (-len(kv[1]), kv[0]))[:12]]
     table = (f'<div class="filters" data-filter="flagtable"><label>Flag <select data-key="type"><option value="">All flags</option>{to}</select></label><span class="sm count" aria-live="polite"></span></div>'
              f'<div class="scroll"><table class="tbl stack" id="flagtable"><thead><tr><th>Date</th><th>Company</th><th>Flag</th><th>What the filing says</th><th>Filing</th></tr></thead><tbody>{"".join(flag_row(d, f) for f in show)}</tbody></table></div>'
-             f'<p class="sm">All {num(len(fl))} records are in <a href="/data/">flags.ndjson.gz</a>; each company page lists its own.</p>')
+             f'<p class="sm">This page counts flags since {dom[0]}, the period of the reports read. '
+             f'{f"The data file also holds {num(older)} older records from 8-K history. " if older else ""}'
+             f'All {num(len(fl))} records are in <a href="/data/">flags.ndjson.gz</a>; each company page lists its own.</p>')
     heavy_sec = (f'<div class="ccard">{dot_rows(rows, dom, "minmax(0,240px)")}</div>' if rows
                  else '<p class="note">None of these in the filings read so far.</p>')
     body = f"""<section class="pagehead"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Governance flags</div>
 <h1>Events worth a second look.</h1><p class="lead">Filings that report a change in leadership, auditors or financial reporting. A flag says that a filing of that kind exists and what it states. It is not an accusation.</p></div></section>
 <section class="sec tight"><div class="wrap">{chart_card(f"{num(len(cur))} flags since {dom[0]}, by kind · red are the rarer ones", f'<div class="bars kindbars">{kinds}</div>', cls="wide")}</div></section>
 <section class="sec"><div class="wrap">{sechead("Where the rarer flags fall.", "Late filing notices, auditor changes, warnings about earlier financial statements, write-downs, listing notices and cyber incidents. One dot per filing.")}
-{heavy_sec}{more(f"Show the {num(len(show))} most recent of {num(len(fl))} flags as a list, with a filter", table)}</div></section>"""
+{heavy_sec}{more(f"Show the {num(len(show))} most recent of {num(len(cur))} flags as a list, with a filter", table)}</div></section>"""
     return L.page("Governance flags", body, "Governance flags")
 
 
