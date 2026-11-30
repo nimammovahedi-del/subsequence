@@ -328,6 +328,14 @@
     $$("main > .sec > .wrap, .netfig, .hero .stats").forEach(function (el) {
       if (el.getBoundingClientRect().top > window.innerHeight * 0.92) { el.classList.add("rv"); io.observe(el); }
     });
+    /* never leave content hidden: reveal on scroll if the observer missed it, and everything after a few seconds */
+    var showSeen = function (all) {
+      $$(".rv:not(.in)").forEach(function (el) {
+        if (all || el.getBoundingClientRect().top < window.innerHeight) { el.classList.add("in"); io.unobserve(el); }
+      });
+    };
+    window.addEventListener("scroll", function () { showSeen(false); }, { passive: true });
+    setTimeout(function () { showSeen(true); }, 3500);
   }
   var net = $(".net");
   if (net) {
