@@ -107,6 +107,26 @@
   });
   $$("[data-close-search]").forEach(function (b) { b.addEventListener("click", function () { panel.hidden = true; }); });
 
+  /* long tables: show a page of rows at a time (data-page on the table) */
+  function paginate(table, reset) {
+    var size = parseInt(table.getAttribute("data-page") || "0", 10);
+    if (!size) return;
+    if (!window.matchMedia("(max-width:759px)").matches) return;  /* phones only; wide screens keep the full table */
+    if (reset || !table._lim) table._lim = size;
+    var rows = $$("tbody tr", table).filter(function (tr) { return !tr.hidden; });
+    rows.forEach(function (tr, k) { tr.classList.toggle("pg", k >= table._lim); });
+    var btn = table._more;
+    if (!btn) {
+      btn = table._more = document.createElement("button");
+      btn.type = "button"; btn.className = "btn ghost pgmore";
+      btn.addEventListener("click", function () { table._lim += size; paginate(table, false); });
+      table.parentNode.insertBefore(btn, table.nextSibling);
+    }
+    var left = rows.length - table._lim;
+    btn.hidden = left <= 0;
+    btn.textContent = "Show " + Math.min(size, left) + " more (" + left + " left)";
+  }
+
   /* companies page: filter the table as you type, and from ?q= */
   var coTable = $("#companies");
   if (coTable) {
@@ -118,6 +138,7 @@
         tr.hidden = !ok; if (ok) shown++;
       });
       if (empty) empty.hidden = shown > 0;
+      paginate(coTable, true);
     };
     var q0 = new URLSearchParams(location.search).get("q");
     if (q0) { coInput.value = q0; }
@@ -135,7 +156,8 @@
         var ok = selects.every(function (s) { return !s.value || tr.getAttribute("data-" + s.getAttribute("data-key")) === s.value; });
         tr.hidden = !ok; if (ok) shown++;
       });
-      if (count) count.textContent = shown + " of " + rows.length + " shown";
+      if (count) count.textContent = shown + " of " + rows.length + " match";
+      paginate(table, true);
     }
     selects.forEach(function (s) { s.addEventListener("change", apply); });
     apply();
