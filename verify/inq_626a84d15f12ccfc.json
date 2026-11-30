@@ -1,0 +1,844 @@
+{
+ "cik": "0001276187",
+ "company_name": "Energy Transfer LP",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 39,
+     "sentence": "On March 23, 2017, the Delaware Supreme Court affirmed the Court's ruling on the June 2016 trial."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "delaware"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 46,
+     "sentence": "In December 2018, the former Chester County District Attorney (the \"Chester County DA\") sent a letter to the Partnership stating that his office was investigating the Partnership and related entities for \"potential crimes\" related to the Mariner East pipelines."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 49,
+     "sentence": "In accordance with the terms of the Amended Consent Decree, when the Mariner East 2/Mariner East 2X pipelines reached the point of mechanical completion in Chester County on March 23, 2022, the Amended Consent Decree terminated, which the Partnership communicated to the Chester County DA via letter on March 29, 2022."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "east"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 14,
+     "sentence": "On October 28, 2022, the EPA issued a Notice of Proposed Debarment (\"NPD\") arising from SPLP's and ETC Northeast Pipeline, LLC's nolo contendere plea agreements and convictions for violations of Pennsylvania's Clean Streams Law related to the Revolution and Mariner 2 pipelines."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 46,
+     "sentence": "In December 2018, the former Chester County District Attorney (the \"Chester County DA\") sent a letter to the Partnership stating that his office was investigating the Partnership and related entities for \"potential crimes\" related to the Mariner East pipelines."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 49,
+     "sentence": "In accordance with the terms of the Amended Consent Decree, when the Mariner East 2/Mariner East 2X pipelines reached the point of mechanical completion in Chester County on March 23, 2022, the Amended Consent Decree terminated, which the Partnership communicated to the Chester County DA via letter on March 29, 2022."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "mariner"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "An adverse determination with respect to one or more of the MTBE cases could have a significant impact on results of operations during the period in which any such adverse determination occurs, but such an adverse determination likely would not have a material adverse effect on the Partnership's consolidated financial position."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "Rover and the Partnership are cooperating with the investigation."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "Enforcement Staff has provided Rover with a notice pursuant to Section 1b.19 of the FERC's regulations that Enforcement Staff intends to recommend that the FERC pursue an enforcement action against Rover and the Partnership."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "Any and all losses, including any fines and penalties from government agencies, resulting from the general contractor's alleged actions in conducting such HDD operations are subject to indemnity rights in favor of Rover and the Partnership."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "Given the stage of the proceedings, the Partnership is unable at this time to provide an assessment of the potential outcome or range of potential liability, if any; however, the Partnership believes the indemnity described above will be applicable to the penalty proposed by Enforcement Staff and intends to vigorously defend itself against the subject claims."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 16,
+     "sentence": "Given the early stage of this proceeding, the Partnership is unable at this time to provide an assessment of the potential outcome or range of potential liability, if any."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Winter Storm Uri, which occurred in February 2021, resulted in one-time impacts to the Partnership's consolidated net income and also affected the results of operations in certain segments."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "The ultimate realization of credit losses and the resolution of disputed purchases and sales of natural gas could materially impact the Partnership's financial condition and results of operations in future periods."
+    }
+   ],
+   "sentences_with_term": 29,
+   "term": "partnership"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "As of December 31, 2022, Sunoco Defendants are defendants in four cases, including one case each initiated by the States of Maryland, one by the Commonwealth of Pennsylvania and two by the Commonwealth of Puerto Rico."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The actions brought by the State of Maryland and Commonwealth of Pennsylvania have also named as defendants ETO, ETP Holdco, and Sunoco Partners Marketing & Terminals L.P. (now known as Energy Transfer Marketing & Terminals L.P.)."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 10,
+     "sentence": "The PA AG commenced an investigation regarding the Incident, and the United States Attorney for the Western District of Pennsylvania issued a federal grand jury subpoena for documents relevant to the Incident."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 11,
+     "sentence": "On February 2, 2022, the PA AG issued a press release related to the Revolution pipeline, and released a Grand Jury Presentment and filed a criminal complaint against ETC Northeast Pipeline, LLC in Magisterial District Court No. 12-2-02 in Dauphin County, Pennsylvania, with respect to nine misdemeanor charges related to various alleged violations of the Clean Streams Law associated with the construction of the Revolution pipeline."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 12,
+     "sentence": "The resolution also included terms that ETC Northeast Pipeline, LLC would pay an approximate $23 thousand fine to the Clean Water Fund at the Pennsylvania Department of Environmental Protection and SPLP would pay a $35 thousand fine to the Clean Water Fund at the Pennsylvania Department of Environmental Protection."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 14,
+     "sentence": "On October 28, 2022, the EPA issued a Notice of Proposed Debarment (\"NPD\") arising from SPLP's and ETC Northeast Pipeline, LLC's nolo contendere plea agreements and convictions for violations of Pennsylvania's Clean Streams Law related to the Revolution and Mariner 2 pipelines."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "As of December 31, 2022, Sunoco Defendants are defendants in four cases, including one case initiated by the State of Maryland, one by the Commonwealth of Pennsylvania and two by the Commonwealth of Puerto Rico."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "The actions brought by the State of Maryland and Commonwealth of Pennsylvania have also named as defendants ETO, ETP Holdco, and Sunoco Partners Marketing & Terminals L.P., now known as Energy Transfer Marketing & Terminals L.P."
+    }
+   ],
+   "sentences_with_term": 13,
+   "term": "pennsylvania"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001276187-23-000014",
+  "filed_date": "2023-02-17",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 15246,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 20,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "For information regarding legal proceedings, Note 11 in \"Item 8. Financial Statements and Supplementary Data\" in this Annual Report on Form 10-K for the year ended December 31, 2022."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Additionally, we have received notices of violations and potential fines under various federal, state and local provisions relating to the discharge of materials into the environment or protection of the environment. While we believe that even if any one or more of the following environmental proceedings were decided against us, it would not be material to our financial position, results of operations or cash flows, we are required to report environmental governmental proceedings if we reasonably believe that such proceedings reasonably could result in monetary sanctions in excess of $0.3 million."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "ETC Sunoco and Energy Transfer R&M (collectively, \"Sunoco Defendants\") are defendants in lawsuits alleging MTBE contamination of groundwater. The plaintiffs, state-level governmental entities, assert product liability, nuisance, trespass, negligence, violation of environmental laws, and/or deceptive business practices claims. The plaintiffs seek to recover compensatory damages, and in some cases also seek natural resource damages, injunctive relief, punitive damages, and attorneys' fees."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "As of December 31, 2022, Sunoco Defendants are defendants in four cases, including one case each initiated by the States of Maryland, one by the Commonwealth of Pennsylvania and two by the Commonwealth of Puerto Rico. The more recent Puerto Rico action is a companion case alleging damages for additional sites beyond those at issue in the initial Puerto Rico action. The actions brought by the State of Maryland and Commonwealth of Pennsylvania have also named as defendants ETO, ETP Holdco, and Sunoco Partners Marketing & Terminals L.P. (now known as Energy Transfer Marketing & Terminals L.P.)."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "It is reasonably possible that a loss may be realized in the remaining cases; however, we are unable to estimate the possible loss or range of loss in excess of amounts accrued. An adverse determination with respect to one or more of the MTBE cases could have a significant impact on results of operations during the period in which any such adverse determination occurs, but such an adverse determination likely would not have a material adverse effect on the Partnership's consolidated financial position."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "In late 2016, FERC Enforcement Staff began a non-public investigation related to Rover's purchase and removal of a potentially historic home (known as the Stoneman House) while Rover's application for permission to construct the new 711-mile interstate natural gas pipeline and related facilities was pending. On March 18, 2021, FERC issued an Order to Show Cause and Notice of Proposed Penalty (Docket No. IN19-4-000), ordering Rover to explain why it should not pay a $20 million civil penalty for alleged violations of FERC regulations requiring certificate holders to be forthright in their submissions of information to the FERC. Rover filed its answer and denial to the order on June 21, 2021 and a surreply on September 15, 2021. FERC issued an order on January 20, 2022 setting the matter for hearing before an administrative law judge. On January 25, 2022, the chief judge assigned an administrative law judge and set a timeline for a prehearing conference."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "On February 1, 2022, Energy Transfer and Rover filed a Complaint for Declaratory Relief in the United States District Court for the Northern District of Texas seeking an order declaring that FERC must bring its enforcement action in federal district court (instead of before an administrative law judge). Also on February 1, 2022, Energy Transfer and Rover filed an expedited request to stay the proceedings before the FERC administrative law judge pending the outcome of the federal district court case. On May 24, 2022, the District Court ordered a stay of the FERC's enforcement case and the District Court case pending the resolution of two cases pending before the United States Supreme Court. Arguments were heard in those cases on November 7, 2022. Energy Transfer and Rover intend to vigorously defend this claim."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "In mid-2017, FERC Enforcement Staff began a non-public investigation regarding allegations that diesel fuel may have been included in the drilling mud at the Tuscarawas River horizontal directional drilling (\"HDD\") operations. Rover and the Partnership are cooperating with the investigation. Enforcement Staff has provided Rover with a notice pursuant to Section 1b.19 of the FERC's regulations that Enforcement Staff intends to recommend that the FERC pursue an enforcement action against Rover and the Partnership. The company disagrees with Enforcement Staff's findings and intends to vigorously defend against any potential penalty. On December 16, 2021, FERC issued an Order to Show Cause and Notice of Proposed Penalty (Docket No. IN17-4-000), ordering Rover to show cause why it should not be found to have violated Section 7(e) of the Natural Gas Act, Section 157.20 of FERC's regulations, and the Rover Pipeline Certificate Order, and assessed civil penalties of $40 million."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "",
+      "text": "Rover and Energy Transfer filed their answer to this order on March 21, 2022, and Enforcement Staff filed a reply on April 20, 2022. Rover and Energy Transfer filed their surreply to this order on May 13, 2022. Any and all losses, including any fines and penalties from government agencies, resulting from the general contractor's alleged actions in conducting such HDD operations are subject to indemnity rights in favor of Rover and the Partnership. Given the stage of the proceedings, the Partnership is unable at this time to provide an assessment of the potential outcome or range of potential liability, if any; however, the Partnership believes the indemnity described above will be applicable to the penalty proposed by Enforcement Staff and intends to vigorously defend itself against the subject claims."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "",
+      "text": "On November 3, 2017, the State of Ohio and the Ohio Environmental Protection Agency (\"Ohio EPA\") filed suit against Rover and other defendants (collectively, the \"Defendants\") seeking to recover approximately $2.6 million in civil penalties allegedly owed and certain injunctive relief related to permit compliance. The Defendants filed several motions to dismiss, which were granted on all counts. The Ohio EPA appealed, and on December 9, 2019, the Fifth District court of appeals entered a unanimous judgment affirming the trial court. The Ohio EPA sought review from the Ohio Supreme Court. On April 22, 2020, the Ohio Supreme Court granted the review. On March 17, 2022, the Ohio Supreme Court reversed in part and remanded to the Ohio trial court. The Ohio Supreme Court agreed with Rover that the State of Ohio had waived its rights under Section 401 of the Clean Water Act but remanded to the trial court to determine whether any of the allegations fell outside the scope of the waiver. On remand, the Ohio EPA voluntarily dismissed four of the other five defendants and dismissed one of its counts against Rover. In its Fourth Amended Complaint, the Ohio EPA removed all paragraphs that alleged violations by the four dismissed defendants, including those where the dismissed defendants were alleged to have acted jointly with Rover or others. At a June 2, 2022, status conference, the trial judge set a schedule for Rover and the other remaining defendant to file motions to dismiss the Fourth Amended Complaint. On August 1, 2022, Rover and the other remaining defendant each filed their respective motions. Briefing on those motions was completed on November 4, 2022. The motions remain pending before the court."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "",
+      "text": "The PA AG commenced an investigation regarding the Incident, and the United States Attorney for the Western District of Pennsylvania issued a federal grand jury subpoena for documents relevant to the Incident. The scope of these investigations is not further known at this time."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "",
+      "text": "On February 2, 2022, the PA AG issued a press release related to the Revolution pipeline, and released a Grand Jury Presentment and filed a criminal complaint against ETC Northeast Pipeline, LLC in Magisterial District Court No. 12-2-02 in Dauphin County, Pennsylvania, with respect to nine misdemeanor charges related to various alleged violations of the Clean Streams Law associated with the construction of the Revolution pipeline."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "",
+      "text": "On August 5, 2022, the PA AG held a press conference to announce that the matter had been resolved through an agreement whereby ETC Northeast Pipeline, LLC and SPLP entered a plea of no contest to all charges. The resolution also included terms that ETC Northeast Pipeline, LLC would pay an approximate $23 thousand fine to the Clean Water Fund at the Pennsylvania Department of Environmental Protection and SPLP would pay a $35 thousand fine to the Clean Water Fund at the Pennsylvania Department of Environmental Protection. Additionally, both companies would jointly establish a fund of approximately $0.4 million to create a Homeowner Well Water Supply Grievance Program and pay $10 million to support water quality improvement projects. The plea agreement was entered by court on August 12, 2022, and the matter is now closed."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "",
+      "text": "In January 2019, we received notice from the DOJ on behalf of the EPA that a civil penalty enforcement action was being pursued under the Clean Water Act for an estimated 450 barrel crude oil release from the Mid-Valley Pipeline operated by SPLP and owned by Mid-Valley. The release purportedly occurred in October 2014 on a nature preserve located in Hamilton County, Ohio, near Cincinnati, Ohio. After discovery and notification of the release, SPLP conducted substantial emergency response, remedial work and primary restoration in three phases and the primary restoration has been acknowledged to be complete. Operation and maintenance (O&M) activities will continue for several years. In December of 2019, SPLP reached an agreement in principal with the EPA regarding payment of a civil penalty which will be subject to public comment. The DOJ, on behalf of United States Department of Interior Fish and Wildlife, and the Ohio Attorney General, on behalf of the Ohio EPA, along with technical representatives from those agencies have resolved in principal the natural resource damage assessment claims related to state endangered species and compensatory restoration."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "",
+      "text": "On October 28, 2022, the EPA issued a Notice of Proposed Debarment (\"NPD\") arising from SPLP's and ETC Northeast Pipeline, LLC's nolo contendere plea agreements and convictions for violations of Pennsylvania's Clean Streams Law related to the Revolution and Mariner 2 pipelines. The following entities were proposed for debarment: (1) SPLP (pleading entity); (2) ETC Northeast Pipeline, LLC (pleading entity); (3) Energy Transfer LP; (4) SemGroup LLC; and (5) LE GP, LLC. The NPD presently prevents the named entities from pursuing or renewing Federal government contracts or Federal financial assistance agreements. We are engaging with the EPA to address the EPA's concerns. Currently, none of the entities named in the NPD are party to any Federal government contracts or Federal financial assistance agreements."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "",
+      "text": "In July 2021, Energy Transfer LP, Energy Transfer R&M and certain of their affiliates were named as parties in a complaint filed by the Ohio Petroleum Underground Storage Tank Release Compensation Board (\"PUSTRCB\") to recover over $8.5 million paid by PUSTRCB to Energy Transfer R&M or on Energy Transfer R&M's behalf due to alleged false, misleading and/or fraudulent representations. Specifically, in 1996, Energy Transfer R&M filed a lawsuit in the Superior Court of California (Los Angeles City) against its historic Commercial General Liability (\"CGL\") insurers, excess and re-insurers entitled Jalisco et al. v. Argonaut et al. (\"Jalisco\") - Case No. BC158441 - seeking a declaration of coverage under insurance policies which had been in place before 1986. The Jalisco action included refineries, Superfund sites, oil fields, pipelines, and service stations, among other sites, and the lawsuit was ultimately settled with the insurers. Sunoco, Inc. received reimbursement from PUSTRCB for costs incurred at service stations located in Ohio, and PUSTRCB now claims that Sunoco, Inc. failed to disclose to PUSTRCB the claims asserted against its insurers, the Jalisco action and the settlements and failed to repay the monies received from PUSTRCB. PUSTRCB seeks compensatory damages, restitution and disgorgement, punitive damages, interest and attorney's fees. A $3.2 million settlement was agreed upon in December 2022, and the matter was resolved and dismissed in January 2023 without admission of responsibility."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "",
+      "text": "On February 3, 2022, the State of New Mexico, ex rel. Hector Balderas, Attorney General filed a Complaint against ETO, Transwestern, Kinder Morgan, Inc., El Paso Natural Gas LLC, and Northwest Pipeline, LLC in Cause No. D-101-CV-2022-00174 in the First Judicial District Court, County of Santa Fe, State of New Mexico, seeking to recover statewide damages for contamination with PCBs used for decades by the oil and gas industry in the operation and maintenance of pipeline infrastructure. The complaint alleges discharge or release of PCBs into the natural environment from compressor stations in connection with the operation of the Transwestern Pipeline. Given the early stage of this proceeding, the Partnership is unable at this time to provide an assessment of the potential outcome or range of potential liability, if any."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "",
+      "text": "On June 29, 2022, near Henderson, Tennessee, a Mid Valley Pipeline Company mowing contractor struck an exposed section of the 22-inch diameter Hornsby to Denver line segment while mowing. The brush cutter mowing implement cut open the pipeline and released an estimated 4,345 barrels of crude oil into the surrounding area. Approximately 3,343 barrels of crude oil were recovered during initial remediation activities with the remaining volume contained within the materials removed and disposed of in accordance with applicable environmental laws and regulations. Corrective action is being completed pursuant to the Tennessee DEC's Division of Remediation - Voluntary Action Program. No injuries resulted from the incident. Mid Valley received a Notice of Federal Interest regarding the incident and has also supplied PHMSA with information as requested. No other government agency action has occurred at this time."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "",
+      "text": "Additionally, we have received notices of violations and potential fines under various federal, state and local provisions relating to the discharge of materials into the environment or protection of the environment. While we believe that even if any one or more of the environmental proceedings listed above were decided against us, it would not be material to our financial position, results of operations or cash flows, we are required to report environmental governmental proceedings if we reasonably believe that such proceedings will result in monetary sanctions in excess of $300,000."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "",
+      "text": "For a description of other legal proceedings, see Note 11 to our consolidated financial statements included in \"Item 8. Financial Statements and Supplementary Data.\""
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 49675,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsContingenciesAndGuaranteesTextBlock",
+    "paragraph_count": 84,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Winter Storm Impacts"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Winter Storm Impacts",
+      "text": "Winter Storm Uri, which occurred in February 2021, resulted in one-time impacts to the Partnership's consolidated net income and also affected the results of operations in certain segments. The recognition of the impacts of Winter Storm Uri during 2021 required management to make certain estimates and assumptions, including estimates of expected credit losses and assumptions related to the resolution of disputes with counterparties with respect to certain purchases and sales of natural gas. The ultimate realization of credit losses and the resolution of disputed purchases and sales of natural gas could materially impact the Partnership's financial condition and results of operations in future periods."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "FERC Proceedings"
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Rover - FERC - Stoneman House"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Rover - FERC - Stoneman House",
+      "text": "In late 2016, FERC Enforcement Staff began a non-public investigation related to Rover's purchase and removal of a potentially historic home (known as the Stoneman House) while Rover's application for permission to construct the new 711-mile interstate natural gas pipeline and related facilities was pending. On March 18, 2021, FERC issued an Order to Show Cause and Notice of Proposed Penalty (Docket No. IN19-4-000), ordering Rover to explain why it should not pay a $20 million civil penalty for alleged violations of FERC regulations requiring certificate holders to be forthright in their submissions of information to the FERC. Rover filed its answer and denial to the order on June 21, 2021 and a surreply on September 15, 2021. FERC issued an order on January 20, 2022 setting the matter for hearing before an administrative law judge. The hearing was set to commence on March 6, 2023."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Rover - FERC - Stoneman House",
+      "text": "On February 1, 2022, Energy Transfer and Rover filed a Complaint for Declaratory Relief in the United States District Court for the Northern District of Texas seeking an order declaring that FERC must bring its enforcement action in federal district court (instead of before an administrative law judge). Also on February 1, 2022, Energy Transfer and Rover filed an expedited request to stay the proceedings before the FERC administrative law judge pending the outcome of the federal district court case. On May 24, 2022, the District Court ordered a stay of the FERC's enforcement case and the District Court case pending the resolution of two cases pending before the United States Supreme Court. Arguments were heard in those cases on November 7, 2022. Energy Transfer and Rover intend to vigorously defend this claim."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Rover - FERC - Tuscarawas"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Rover - FERC - Tuscarawas",
+      "text": "In mid-2017, FERC Enforcement Staff began a non-public investigation regarding allegations that diesel fuel may have been included in the drilling mud at the Tuscarawas River horizontal directional drilling (\"HDD\") operations. Rover and the Partnership are cooperating with the investigation. In 2019, Enforcement Staff provided Rover with a notice pursuant to Section 1b.19 of the FERC regulations that Enforcement Staff intended to recommend that the FERC pursue an enforcement action against Rover and the Partnership. On December 16, 2021, FERC issued an Order to Show Cause and Notice of Proposed Penalty (Docket No. IN17-4-000), ordering Rover and Energy Transfer to show cause why they should not be found to have violated Section 7(e) of the Natural Gas Act, Section 157.20 of FERC's regulations, and the Rover Pipeline Certificate Order, and assessed civil penalties of $40 million."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Rover - FERC - Tuscarawas",
+      "text": "Rover and Energy Transfer filed their answer to this order on March 21, 2022, and Enforcement Staff filed a reply on April 20, 2022. Rover and Energy Transfer filed their surreply to this order on May 13, 2022. The primary contractor (and one of the subcontractors) responsible for the HDD operations of the Tuscarawas River site have agreed to indemnify Rover and the Partnership for any and all losses, including any fines and penalties from government agencies, resulting from their actions in conducting such HDD operations. Given the stage of the proceedings, the Partnership is unable at this time to provide an assessment of the potential outcome or range of potential liability, if any; however, the Partnership believes the indemnity described above will be applicable to the penalty proposed by Enforcement Staff and intends to vigorously defend itself against the subject claims."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Other FERC Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Other FERC Proceedings",
+      "text": "By an order issued January 16, 2019, the FERC initiated a review of Panhandle's existing rates pursuant to Section 5 of the NGA to determine whether the rates currently charged by Panhandle are just and reasonable and set the matter for hearing. On August 30, 2019, Panhandle filed a general rate proceeding under Section 4 of the NGA. The Natural Gas Act Section 5 and Section 4 proceedings were consolidated by order of the Chief Judge on October 1, 2019. The initial decision by the administrative law judge was issued on March 26, 2021. On April 26, 2021, Panhandle filed its brief on exceptions to the initial decision. On May 17, 2021, Panhandle filed its brief opposing exceptions in this proceeding. On December 16, 2022, the FERC issued its order on Panhandle's rate case. On January 17, 2023, Panhandle filed its request for rehearing in the proceeding."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Other FERC Proceedings",
+      "text": "On July 1, 2022, Transwestern filed a rate case pursuant to Section 4 of the Natural Gas Act. By order dated September 9, 2022, a procedural schedule was adopted in this proceeding, setting the commencement of the hearing for June 22, 2023 with an initial decision anticipated by November 15, 2023. By a subsequent order dated February 14, 2023, the procedural schedule was suspended based on representations that the participants have reached an agreement in principle to resolve all issues in this proceeding and a settlement is being prepared for filing at FERC."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Other FERC Proceedings",
+      "text": "In May 2021, the FERC commenced an audit of SPLP for the period from January 1, 2018 to present to evaluate SPLP's compliance with its FERC oil tariffs, the accounting requirements of the Uniform System of Accounts as prescribed by the FERC, and the FERC's Form No. 6 reporting requirements. The audit is ongoing."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Commitments",
+      "text": "In the normal course of business, Energy Transfer purchases, processes and sells natural gas pursuant to long-term contracts and enters into long-term transportation and storage agreements. Such contracts contain terms that are customary in the industry. Energy Transfer believes that the terms of these agreements are commercially reasonable and will not have a material adverse effect on the Partnership's financial position or results of operations."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Commitments",
+      "text": "Our joint venture agreements require that we fund our proportionate share of capital contributions to our unconsolidated affiliates. Such contributions will depend upon the unconsolidated affiliates' capital requirements, such as for funding capital projects or repayment of long-term obligations."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Commitments",
+      "text": "We have certain non-cancelable rights-of-way (\"ROW\") commitments, which require fixed payments and either expire upon our chosen abandonment or at various dates in the future. The following table reflects ROW expense included in operating expenses in the accompanying consolidated statements of operations:"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Commitments",
+      "text": "Years Ended December 31,\n2022 | 2021 | 2020\nROW expense | $ | 64 | $ | 48 | $ | 47"
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "Litigation and Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Litigation and Contingencies",
+      "text": "We may, from time to time, be involved in litigation and claims arising out of our operations in the normal course of business. Due to the flammable and combustible nature of natural gas and crude oil, the potential exists for personal injury and/or property damage to occur in connection with their transportation, storage or use. In the ordinary course of business, we are sometimes threatened with or named as a defendant in various lawsuits seeking actual and punitive damages for product liability, personal injury and property damage. We maintain liability insurance with insurers in amounts and with coverage and deductibles management believes are reasonable and prudent, and which are generally accepted in the industry. However, there can be no assurance that the levels of insurance protection currently in effect will continue to be available at reasonable prices or that such levels will remain adequate to protect us from material expenses related to product liability, personal injury or property damage in the future."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Litigation and Contingencies",
+      "text": "We or our subsidiaries are parties to various legal proceedings, arbitrations and/or regulatory proceedings incidental to our businesses. For each of these matters, we evaluate the merits of the case, our exposure to the matter, possible legal or settlement strategies, the likelihood of an unfavorable outcome and the availability of insurance coverage. If we determine that an unfavorable outcome of a particular matter is probable and can be estimated, we accrue the contingent obligation, as well as any expected insurance recoverable amounts related to the contingency. As new information becomes available, our estimates may change. The impact of these changes may have a significant effect on our results of operations in a single period."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Litigation and Contingencies",
+      "text": "As of December 31, 2022 and 2021, accruals of approximately $200 million and $144 million, respectively, were reflected on our consolidated balance sheets related to contingent obligations that met both the probable and reasonably estimable criteria. In addition, we may recognize additional contingent losses in the future related to (i) contingent matters for which a loss is currently considered reasonably possible but not probable and/or (ii) losses in excess of amounts that have already been accrued for such contingent matters. In some of these cases, we are not able to estimate possible losses or a range of possible losses in excess of amounts accrued. For such matters where additional contingent losses can be reasonably estimated, the range of additional losses is estimated to be up to approximately $750 million."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Litigation and Contingencies",
+      "text": "The outcome of these matters cannot be predicted with certainty and there can be no assurance that the outcome of a particular matter will not result in the payment of amounts that have not been accrued for the matter. Furthermore, we may revise accrual amounts or our estimates of reasonably possible losses prior to resolution of a particular contingency based on changes in facts and circumstances or changes in the expected outcome."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Litigation and Contingencies",
+      "text": "The following sections include descriptions of certain matters that could impact the Partnership's financial position, results of operations and/or cash flows in future periods. The sections below also include updates to certain matters that have previously been disclosed, even if those matters are not anticipated to have a potentially significant impact on future periods. In addition to the matters disclosed below, the Partnership is also involved in multiple other matters that could impact future periods, including other lawsuits and arbitration related to the Partnership's commercial agreements. With respect to such matters, contingencies that met both the probable and reasonably estimable criteria have been included in the accruals disclosed above, and the range of additional losses disclosed above also reflects any relevant amounts for such matters."
+     },
+     {
+      "heading": true,
+      "ord": 24,
+      "text": "Dakota Access Pipeline"
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Dakota Access Pipeline",
+      "text": "On July 27, 2016, the Standing Rock Sioux Tribe (\"SRST\") filed a lawsuit in the United States District Court for the District of Columbia (\"District Court\") challenging permits issued by the United States Army Corps of Engineers (\"USACE\") that allowed Dakota Access to cross the Missouri River at Lake Oahe in North Dakota. The case was subsequently amended to challenge an easement issued by the USACE that allowed the pipeline to cross land owned by the USACE adjacent to the Missouri River. Dakota Access and the Cheyenne River Sioux Tribe (\"CRST\") intervened. Separate lawsuits filed by the Oglala Sioux Tribe (\"OST\") and the Yankton Sioux Tribe (\"YST\") were consolidated with this action and several individual tribal members intervened (collectively, with SRST and CRST, the \"Tribes\"). On March 25, 2020, the District Court remanded the case back to the USACE for preparation of an Environment Impact Statement (\"EIS\"). On July 6, 2020, the District Court vacated the easement and ordered the Dakota Access Pipeline to be shut down and emptied of oil by August 5, 2020. Dakota Access and the USACE appealed to the United States Court of Appeals for the District of Columbia (\"Court of Appeals\") which granted an administrative stay of the District Court's July 6 order and ordered further briefing on whether to fully stay the July 6 order. On August 5, 2020, the Court of Appeals 1) granted a stay of the portion of the District Court order that required Dakota Access to shut the pipeline down and empty it of oil, 2) denied a motion to stay the March 25 order pending a decision on the merits by the Court of Appeals as to whether the USACE would be required to prepare an EIS, and 3) denied a motion to stay the District Court's order to vacate the easement during this appeal process. The August 5 order also states that the Court of Appeals expected the USACE to clarify its position with respect to whether USACE intended to allow the continued operation of the pipeline notwithstanding the vacatur of the easement and that the District Court may consider additional relief, if necessary."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Dakota Access Pipeline",
+      "text": "On August 10, 2020, the District Court ordered the USACE to submit a status report by August 31, 2020, clarifying its position with regard to its decision-making process with respect to the continued operation of the pipeline. On August 31, 2020, the USACE submitted a status report that indicated that it considered the presence of the pipeline at the Lake Oahe crossing without an easement to constitute an encroachment on federal land, and that it was still considering whether to exercise its enforcement discretion regarding this encroachment. The Tribes subsequently filed a motion seeking an injunction to stop the operation of the pipeline and both USACE and Dakota Access filed briefs in opposition of the motion for injunction. The motion for injunction was fully briefed as of January 8, 2021."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Dakota Access Pipeline",
+      "text": "On January 26, 2021, the Court of Appeals affirmed the District Court's March 25, 2020 order requiring an EIS and its July 6, 2020 order vacating the easement. In this same January 26 order, the Court of Appeals also overturned the District Court's July 6, 2020 order that the pipeline shut down and be emptied of oil. Dakota Access filed for rehearing en banc on April 12, 2021, which the Court of Appeals denied. On September 20, 2021, Dakota Access filed a petition with the U.S. Supreme Court to hear the case. Oppositions were filed by the Solicitor General (December 17, 2021) and the Tribes (December 16, 2021). Dakota Access filed their reply on January 4, 2022. On February 22, 2022, the U.S. Supreme Court declined to hear the case."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Dakota Access Pipeline",
+      "text": "The District Court scheduled a status conference for February 10, 2021 to discuss the effects of the Court of Appeals' January 26, 2021 order on the pending motion for injunctive relief, as well as USACE's expectations as to how it will proceed regarding its enforcement discretion regarding the easement. On May 3, 2021, USACE advised the District Court that it had not changed its position with respect to its opposition to the Tribes' motion for injunction. On May 21, 2021, the District Court denied the plaintiffs' request for an injunction. On June 22, 2021, the District Court terminated the consolidated lawsuits and dismissed all remaining outstanding counts without prejudice."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Dakota Access Pipeline",
+      "text": "The pipeline continues to operate pending completion of the EIS. Energy Transfer anticipates the draft EIS will be completed and published by the USACE in the Spring of 2023, subject to additional delays by the USACE. The release of the draft EIS was paused following the SRST's withdrawal as a cooperating agency on January 20, 2022. However, the pause has since been lifted and the USACE expects to release the draft EIS in the spring of 2023. Energy Transfer cannot determine when or how future lawsuits will be resolved or the impact they may have on the Bakken pipelines; however, Energy Transfer expects after the law and complete record are fully considered, any such proceeding will be resolved in a manner that will allow the pipeline to continue to operate."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Dakota Access Pipeline",
+      "text": "In addition, lawsuits and/or regulatory proceedings or actions of this or a similar nature could result in interruptions to construction or operations of current or future projects, delays in completing those projects and/or increased project costs, all of which could have an adverse effect on our business and results of operations."
+     },
+     {
+      "heading": true,
+      "ord": 31,
+      "text": "Mont Belvieu Incident"
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Mont Belvieu Incident",
+      "text": "On June 26, 2016, a hydrocarbon storage well located on another operator's facility adjacent to Lone Star NGL Mont Belvieu LP's (\"Lone Star\"), now known as Energy Transfer Mont Belvieu NGLs LP, facilities in Mont Belvieu, Texas experienced an over-pressurization resulting in a subsurface release. The subsurface release caused a fire at Lone Star's South Terminal and damage to Lone Star's storage well operations at its South and North Terminals. Normal operations resumed at the facilities in the fall of 2016, with the exception of one of Lone Star's storage wells at the North Terminal that has not been returned to service. Lone Star has obtained payment for most of the losses it has submitted to the adjacent operator. Lone Star continues to quantify and seek reimbursement for outstanding losses."
+     },
+     {
+      "heading": true,
+      "ord": 33,
+      "text": "MTBE Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "MTBE Litigation",
+      "text": "ETC Sunoco and Energy Transfer R&M (collectively, \"Sunoco Defendants\") are defendants in lawsuits alleging MTBE contamination of groundwater. The plaintiffs, state-level governmental entities, assert product liability, nuisance, trespass, negligence, violation of environmental laws, and/or deceptive business practices claims. The plaintiffs seek to recover compensatory damages, and in some cases also seek natural resource damages, injunctive relief, punitive damages, and attorneys' fees."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "MTBE Litigation",
+      "text": "As of December 31, 2022, Sunoco Defendants are defendants in four cases, including one case initiated by the State of Maryland, one by the Commonwealth of Pennsylvania and two by the Commonwealth of Puerto Rico. The more recent Puerto Rico action is a companion case alleging damages for additional sites beyond those at issue in the initial Puerto Rico action. The actions brought by the State of Maryland and Commonwealth of Pennsylvania have also named as defendants ETO, ETP Holdco, and Sunoco Partners Marketing & Terminals L.P., now known as Energy Transfer Marketing & Terminals L.P."
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "MTBE Litigation",
+      "text": "It is reasonably possible that a loss may be realized in the remaining cases; however, we are unable to estimate the possible loss or range of loss in excess of amounts accrued. An adverse determination with respect to one or more of the MTBE cases could have a significant impact on results of operations during the period in which any such adverse determination occurs, but such an adverse determination likely would not have a material adverse effect on the Partnership's consolidated financial position."
+     },
+     {
+      "heading": true,
+      "ord": 37,
+      "text": "Litigation Filed By or Against Williams"
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "Litigation Filed By or Against Williams",
+      "text": "In April and May 2016, The William Companies, Inc. (\"Williams\") filed two lawsuits (the \"Williams Litigation\") against Energy Transfer, LE GP, LLC, and, in one of the lawsuits, Energy Transfer Corp LP, ETE Corp GP, LLC, and Energy Transfer Equity GP, LLC (collectively, \"Energy Transfer Defendants\"), alleging that Energy Transfer Defendants breached their obligations under the Energy Transfer-Williams merger agreement (the \"Merger Agreement\"). In general, Williams alleges that Energy Transfer Defendants breached the Merger Agreement by (a) failing to use commercially reasonable efforts to obtain from Latham & Watkins LLP (\"Latham\") the delivery of a tax opinion concerning Section 721 of the Internal Revenue Code (\"721 Opinion\"), (b) issuing the Partnership's Series A convertible preferred units (the \"Issuance\"), and (c) making allegedly untrue representations and warranties in the Merger Agreement."
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Litigation Filed By or Against Williams",
+      "text": "After a two-day trial on June 20 and 21, 2016, the Court ruled in favor of Energy Transfer Defendants and issued a declaratory judgment that Energy Transfer could terminate the merger after June 28, 2016 because of Latham's inability to provide the required 721 Opinion. The Court did not reach a decision regarding Williams' claims related to the Issuance nor certain of the alleged untrue representations and warranties. On March 23, 2017, the Delaware Supreme Court affirmed the Court's ruling on the June 2016 trial. In September 2016, the parties filed amended pleadings. Williams filed an amended complaint seeking a $410 million termination fee (the \"Termination Fee\") based on the alleged breaches of the Merger Agreement listed above. Energy Transfer Defendants filed amended counterclaims and affirmative defenses, asserting that Williams materially breached the Merger Agreement by, among other things, (a) failing to use its reasonable best efforts to consummate the merger, (b) failing to provide material information to Energy Transfer for inclusion in the Form S-4 related to the merger, (c) failing to facilitate the financing of the merger, and (d) breaching the Merger Agreement's forum-selection clause."
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "Litigation Filed By or Against Williams",
+      "text": "Trial was held regarding the parties' amended claims on May 10-17, 2021, and on December 29, 2021, the Court ruled in favor of Williams and awarded it the Termination Fee plus certain fees and expenses, holding that the Issuance breached the Merger Agreement and that Williams had not materially breached the Merger Agreement, though the Court awarded sanctions against Williams due to its CEO's intentional spoliation of evidence. The Court subsequently awarded Williams approximately $190 million in attorneys' fees, expenses and pre-judgment interest."
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "Litigation Filed By or Against Williams",
+      "text": "On September 21, 2022, the Court entered a final judgment against the Energy Transfer Defendants in the amount of approximately $601 million plus post-judgment interest at a rate of 3.5% per year. The Energy Transfer Defendants filed the notice of appeal of this matter on October 21, 2022 and filed their opening brief in support of their appeal on December 30, 2022. Williams filed their answering brief on January 20, 2023, and the Energy Transfer Defendants filed their reply brief on February 6, 2023."
+     },
+     {
+      "heading": true,
+      "ord": 42,
+      "text": "Rover - State of Ohio"
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "Rover - State of Ohio",
+      "text": "On November 3, 2017, the State of Ohio and the Ohio Environmental Protection Agency (together \"the Ohio EPA\") filed suit against Rover and five other defendants seeking to recover civil penalties allegedly owed and certain injunctive relief related to permit compliance. The defendants filed several motions to dismiss, which were granted on all counts. The Ohio EPA appealed, and on December 9, 2019, the Fifth District Court of Appeals entered a unanimous judgment affirming the trial court. The Ohio EPA sought review from the Ohio Supreme Court, which the defendants opposed in briefs filed in February 2020. On April 22, 2020, the Ohio Supreme Court granted the Ohio EPA's request for review. On March 17, 2022, the Ohio Supreme Court reversed in part and remanded to the Ohio trial court. The Ohio Supreme Court agreed with Rover that the State of Ohio had waived its rights under Section 401 of the Clean Water Act but remanded to the trial court to determine whether any of the allegations fell outside the scope of the waiver."
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "Rover - State of Ohio",
+      "text": "On remand, the Ohio EPA voluntarily dismissed four of the other five defendants and dismissed one of its counts against Rover. In its Fourth Amended Complaint, the Ohio EPA removed all paragraphs that alleged violations by the four dismissed defendants, including those where the dismissed defendants were alleged to have acted jointly with Rover or others. At a June 2, 2022, status conference, the trial judge set a schedule for Rover and the other remaining defendant to file motions to dismiss the Fourth Amended Complaint. On August 1, 2022, Rover and the other remaining defendant each filed their respective motions. Briefing on those motions was completed on November 4, 2022. The motions remain pending before the court."
+     },
+     {
+      "heading": true,
+      "ord": 45,
+      "text": "Chester County, Pennsylvania Investigation"
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "Chester County, Pennsylvania Investigation",
+      "text": "In December 2018, the former Chester County District Attorney (the \"Chester County DA\") sent a letter to the Partnership stating that his office was investigating the Partnership and related entities for \"potential crimes\" related to the Mariner East pipelines."
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "Chester County, Pennsylvania Investigation",
+      "text": "Subsequently, the matter was submitted to an Investigating Grand Jury in Chester County, Pennsylvania, which has issued subpoenas seeking documents and testimony. On September 24, 2019, the Chester County DA sent a Notice of Intent to the Partnership of its intent to pursue an abatement action if certain conditions were not remediated. The Partnership responded to the Notice of Intent within the prescribed time period."
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "Chester County, Pennsylvania Investigation",
+      "text": "In December 2019, the Chester County DA announced charges against a current employee related to the provision of security services. On June 25, 2020, a preliminary hearing was held on the charges against the employee, and the judge dismissed all charges."
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "Chester County, Pennsylvania Investigation",
+      "text": "On April 22, 2021, the Chester County DA filed a Complaint and Consent Decree in the Court of Common Pleas of Chester County, Pennsylvania constituting a settlement agreement between the Chester County DA and the Partnership. A status conference was held on May 10, 2021, and an Amended Consent Decree was filed on June 16, 2021, which was approved and entered by the Court on December 20, 2021. In accordance with the terms of the Amended Consent Decree, when the Mariner East 2/Mariner East 2X pipelines reached the point of mechanical completion in Chester County on March 23, 2022, the Amended Consent Decree terminated, which the Partnership communicated to the Chester County DA via letter on March 29, 2022. A Joint Motion for Termination of the Amended Consent Decree was filed on August 26, 2022. On January 14, 2023, the Court entered an Order terminating the Amended Consent Decree dated December 20, 2021. This matter is now closed."
+     },
+     {
+      "heading": true,
+      "ord": 50,
+      "text": "Shareholder Litigation Regarding Pipeline Construction"
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "Shareholder Litigation Regarding Pipeline Construction",
+      "text": "Various purported unitholders of Energy Transfer have filed derivative actions against various past and current members of Energy Transfer's Board of Directors, LE GP, LLC, and Energy Transfer, as a nominal defendant that assert claims for breach of fiduciary duties, unjust enrichment, waste of corporate assets, breach of Energy Transfer's Partnership Agreement, tortious interference, abuse of control, and gross mismanagement related primarily to matters involving the construction of pipelines in Pennsylvania and Ohio. They also seek damages and changes to Energy Transfer's corporate governance structure. See Bettiol v. LE GP, Case No. 3:19-cv-02890-X (N.D. Tex.); Davidson v. Kelcy L. Warren, Cause No. DC-20-02322 (44th Judicial District of Dallas County, Texas); Harris v. Kelcy L. Warren, Case No. 2:20-cv-00364-GAM (E.D. Pa.); King v. LE GP, Case No. 3:20-cv-00719-X (N.D. Tex.); Inter-Marketing Group USA, Inc. v. LE GP, et at., Case No. 2022-0139-SG (Del. Ch.); Elliot v. LE GP LLC, Case No. 3:22-cv-01527-B (N.D. Tex.); Chapa v. Kelcy L. Warren, et al., Index No. 611307/2022 (N.Y. Sup. Ct.); Elliott v. LE GP et al, Cause No. DC-22-14194 (Dallas County, Tex.); and King v. LE GP, LLC et al, Cause No. DC-22-14159 (Dallas County, Texas). The King action that was filed in the United States District Court for the Northern District of Texas (Case No. 3:20-cv-00719-X) has been consolidated with the Bettiol action. On August 9, 2022, the Elliot action that was filed in the United States District Court for the Northern District of Texas (Case No. 3:22-cv-01527-B) was voluntarily dismissed."
+     },
+     {
+      "heading": false,
+      "ord": 52,
+      "subheading": "Shareholder Litigation Regarding Pipeline Construction",
+      "text": "Another purported unitholder of Energy Transfer, Allegheny County Employees' Retirement System (\"ACERS\"), individually and on behalf of all others similarly situated, filed a suit under the federal securities laws purportedly on behalf of a class, against Energy Transfer and three of Energy Transfer's directors, Kelcy L. Warren, John W. McReynolds, and Thomas E. Long. See Allegheny County Emps.' Ret. Sys. v. Energy Transfer LP, Case No. 2:20-00200-GAM (E.D. Pa.). On June 15, 2020, ACERS filed an amended complaint and added as additional defendants Energy Transfer directors Marshall McCrea and Matthew Ramsey, as well as Michael J. Hennigan and Joseph McGinn. The amended complaint asserts claims for violations of Sections 10(b) and 20(a) of the Exchange Act and Rule 10b-5 promulgated thereunder related primarily to matters involving the construction of pipelines in Pennsylvania. On August 14, 2020, the defendants filed a motion to dismiss ACERS' amended complaint. On April 6, 2021, the court granted in part and denied in part the defendants' motion to dismiss. The court held that ACERS could proceed with its claims regarding certain statements put at issue by the amended complaint while also dismissing claims based on other statements. The court also dismissed without prejudice the claims against defendants McReynolds, McGinn, and Hennigan. Fact discovery is ongoing. On August 23, 2022, the Court granted in part and denied in part ACERS' motion for class certification. The Court certified a class consisting of those who purchased or otherwise acquired common units of Energy Transfer between February 25, 2017 and November 11, 2019."
+     },
+     {
+      "heading": false,
+      "ord": 53,
+      "subheading": "Shareholder Litigation Regarding Pipeline Construction",
+      "text": "On June 3, 2022, another purported unitholder of Energy Transfer, Mike Vega, filed suit, purportedly on behalf of a class, against Energy Transfer and Messrs. Warren, Long, McCrea, and Whitehurst. See Vega v. Energy Transfer LP et al., Case No. 1:22-cv-4614 (S.D.N.Y.). The action asserts claims for violations of Sections 10(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated thereunder related primarily to statements made in connection with the construction of the Rover pipeline project."
+     },
+     {
+      "heading": false,
+      "ord": 54,
+      "subheading": "Shareholder Litigation Regarding Pipeline Construction",
+      "text": "On August 10, 2022, the Court appointed the New Mexico State Investment Council and Public Employees Retirement Association of New Mexico (the \"New Mexico Funds\") as lead plaintiffs. New Mexico Funds filed an amended complaint on September 30, 2022 and added as additional defendants Energy Transfer directors John W. McReynolds and Matthew S. Ramsey. Defendants filed their motion to dismiss the amended complaint on November 4, 2022. On November 7, 2022, the court granted Defendants' motion to transfer and transferred this action to the United States District Court for the Northern District of Texas."
+     },
+     {
+      "heading": false,
+      "ord": 55,
+      "subheading": "Shareholder Litigation Regarding Pipeline Construction",
+      "text": "The defendants cannot predict the outcome of these lawsuits or any lawsuits that might be filed subsequent to the date of this filing; nor can the defendants predict the amount of time and expense that will be required to resolve these lawsuits. However, the defendants believe that the claims are without merit and intend to vigorously contest them."
+     },
+     {
+      "heading": true,
+      "ord": 56,
+      "text": "Cline Class Action"
+     },
+     {
+      "heading": false,
+      "ord": 57,
+      "subheading": "Cline Class Action",
+      "text": "On July 7, 2017, Perry Cline filed a class action complaint in the Eastern District of Oklahoma against Sunoco, Inc. (R&M), LLC (now known as Energy Transfer (R&M), LLC) and Energy Transfer Marketing & Terminals L.P. (collectively, \"ETMT\") that alleged ETMT failed to make timely payments of oil and gas proceeds from Oklahoma wells and to pay statutory interest for those untimely payments. On October 3, 2019, the Court certified a class to include all persons who received untimely payments from Oklahoma wells on or after July 7, 2012, and who have not already been paid statutory interest on the untimely payments (the \"Class\"). Excluded from the Class are those entitled to payments of proceeds that qualify as \"minimum pay,\" prior period adjustments, and pass through payments, as well as governmental agencies and publicly traded oil and gas companies."
+     },
+     {
+      "heading": false,
+      "ord": 58,
+      "subheading": "Cline Class Action",
+      "text": "After a bench trial, on August 17, 2020, Judge John Gibney (sitting from the Eastern District of Virginia) issued an opinion that awarded the Class actual damages of $74.8 million for late payment interest for identified and unidentified royalty owners and interest-on-interest. This amount was later amended to $80.7 million to account for interest accrued from trial (the \"Order\"). Judge Gibney also awarded punitive damages in the amount of $75 million. The Class is also seeking attorneys' fees."
+     },
+     {
+      "heading": false,
+      "ord": 59,
+      "subheading": "Cline Class Action",
+      "text": "On August 27, 2020, ETMT filed its Notice of Appeal with the 10th Circuit and appealed the entirety of the Order. The matter was fully briefed, and oral argument was set for November 15, 2021. However, on November 1, 2021, the 10th Circuit dismissed the appeal due to jurisdictional concerns with finality of the Order. En banc rehearing of this decision was denied on November 29, 2021. On December 1, 2021, ETMT filed a Petition for Writ of Mandamus to the 10th Circuit to correct the jurisdictional problems and secure final judgment. On February 2, 2022, the 10th Circuit denied the Petition for Writ of Mandamus, citing that there are other avenues for ETMT to obtain adequate relief. On February 10, 2022, ETMT filed a Motion to Modify the Plan of Allocation Order and Issue a Rule 58 Judgment with the trial court, requesting the district court to enter a final judgment in compliance with the Rules. ETMT also filed an injunction with the trial court to enjoin all efforts by plaintiffs to execute on any non-final judgment. On March 31, 2022, Judge Gibney denied the Motion to Modify the Plan of Allocation, reiterating his thoughts that the order constitutes a final judgment. Judge Gibney granted the injunction in part (placing a hold on enforcement efforts for 60 days) and denied the injunction in part. The injunction has since been lifted."
+     },
+     {
+      "heading": false,
+      "ord": 60,
+      "subheading": "Cline Class Action",
+      "text": "Despite the fact that ETMT has taken the position that the judgment is not final and not subject to execution, the Class engaged in asset discovery and actively tried to collect on the judgment through garnishment proceedings from ETMT's customers. ETMT unsuccessfully tried to deposit the funds into the Court's Registry. Accordingly, to stop the garnishment proceedings, on December 2, 2022, ETMT wired approximately $161 million to the Plaintiff's approved Plan Administrator, which represents the full amount of the judgment with attorney's fees and post-judgment interest. ETMT did so without waiving its ability to pursue its pending appeal or its right to appeal the merits of the judgment. Plaintiff has since dismissed the garnishment actions."
+     },
+     {
+      "heading": false,
+      "ord": 61,
+      "subheading": "Cline Class Action",
+      "text": "ETMT cannot predict the outcome of the case, nor can ETMT predict the amount of time and expense that will be required to resolve the appeal. A Petition for Writ of Certiorari was filed with the United States Supreme Court on April 28, 2022, seeking review of the 10th Circuit's dismissal of ETMT's appeal. The Supreme Court denied ETMT's Petition on October 3, 2022. Despite the denial of its Petition for Writ of Certiorari, ETMT is still vigorously appealing the finality issues underlying the Order and has appealed the denial of the Motion to Modify to the 10th Circuit in an attempt to get a decision on finality. The appeal to the 10th Circuit has been fully briefed and oral argument is set for March 21, 2023."
+     },
+     {
+      "heading": false,
+      "ord": 62,
+      "subheading": "Cline Class Action",
+      "text": "Energy Transfer LP and ETC Texas Pipeline, Ltd. v. Culberson Midstream LLC, et al."
+     },
+     {
+      "heading": false,
+      "ord": 63,
+      "subheading": "Cline Class Action",
+      "text": "On April 8, 2022, Energy Transfer and ETC Texas Pipeline, Ltd. (\"ETC,\" and together with Energy Transfer, \"Plaintiffs\") filed suit against Culberson Midstream LLC (\"Culberson\"), Culberson Midstream Equity, LLC (\"Culberson Equity\"), and Moontower Resources Gathering, LLC (\"Moontower,\" and together with Culberson and Culberson Equity, \"Defendants\"). On October 1, 2018, ETC and Culberson entered into a Gas Gathering and Processing Agreement (the \"Bypass GGPA\") under which Culberson was to gather gas from its dedicated acreage and deliver all committed gas exclusively to ETC. In connection with the Bypass GGPA, on October 18, 2018, Energy Transfer and Culberson Equity also entered into an Option Agreement. Under the Option Agreement, Culberson Equity and Moontower had the right (but not the obligation) to require Energy Transfer to purchase their respective interests in Culberson by way of a put option. Notably, the Option Agreement is only enforceable so long as the parties comply with the Bypass GGPA. In late March 2022, Culberson Equity and Moontower submitted a put notice to Energy Transfer seeking to require Energy Transfer to purchase their respective interests in Culberson for approximately $93 million. On April 8, 2022, Plaintiffs filed suit against Defendants asserting claims for declaratory judgment and breach of contract. Plaintiffs contend that Defendants materially breached the Bypass GGPA by sending some committed gas to third parties and also by failing to send any gas to Plaintiffs since March 2020, and thus that Defendants' put notice is void. Defendants have answered the lawsuit. Culberson filed a counterclaim against ETC for breach of the Bypass GGPA, seeking the recovery of damages and attorneys' fees. Culberson Equity and Moontower also filed a counterclaim against Energy Transfer for (1) breach of the Option Agreement, and (2) a declaratory judgment concerning Energy Transfer's alleged obligation to purchase the Culberson interests. The lawsuit is pending in the 193rd Judicial District Court in Dallas County, Texas. On April 27, 2022, Defendants filed an application for a temporary restraining order, temporary injunction, and permanent injunction. The Court held a hearing on the application on April 28 and denied the injunction. In early May, Culberson filed a motion to enforce the appraisal process and confirm the validity of their put price calculation, to which Plaintiffs objected. On July 11, 2022, the Court held a hearing on the motion, and on July 19, 2022, the Court ordered the parties to engage in an appraisal process regarding the put price. An independent appraiser was appointed and issued his decision on October 15, 2022, concluding that the put price totals $93 million. Plaintiffs have consistently reiterated their objection to the appraisal process. Defendants filed a motion for summary judgment, but the Court has postponed considering it until the spring of 2023, after further document discovery and depositions. On December 7, 2022, Plaintiffs amended their petition to add a claim against all Defendants for fraudulent inducement. Plaintiffs cannot predict the ultimate outcome of this litigation or the amount of time and expense that will be required to resolve it."
+     },
+     {
+      "heading": true,
+      "ord": 64,
+      "text": "Massachusetts Attorney General v. New England Gas Company"
+     },
+     {
+      "heading": false,
+      "ord": 65,
+      "subheading": "Massachusetts Attorney General v. New England Gas Company",
+      "text": "On July 7, 2011, the Massachusetts Attorney General (the \"MA AG\") filed a regulatory complaint with the Massachusetts Department of Public Utilities (\"DPU\") against New England Gas Company (\"NEG\") with respect to certain environmental cost recoveries. NEG was an operating division of Southern Union Company (\"SUG\"), and the NEG assets were acquired in connection with the merger transaction with Energy Transfer in March 2012. Subsequent to the merger, in 2013, SUG sold the NEG assets to Liberty Utilities (\"Liberty,\" and together with NEG and SUG, \"Respondents\") and retained certain potential liabilities, including the environmental cost recoveries with respect to the pending complaint before the DPU. Specifically, the MA AG seeks a refund to NEG's ratepayers for approximately $18 million in legal fees associated with SUG environmental response activities. The MA AG requests that the DPU initiate an investigation into NEG's collection and reconciliation of recoverable environmental costs, namely: (1) the legal fees charged by the Kasowitz, Benson, Torres & Friedman firm and passed through the recovery mechanism since 2005; (2) the legal fees charged by the Bishop, London & Dodds firm and passed through the recovery mechanisms since 2005; and (3) the legal fees passed through the recovery mechanism that the MA AG contends only qualify for a lesser (i.e., 50 percent) level of recovery. Respondents maintain that, by tariff, these costs are recoverable through rates charged to NEG customers pursuant to the environmental remediation adjustment clause program. After the Respondents answered the complaint and filed a motion to dismiss in 2011, the Hearing Officer deferred decision on the motion to dismiss and issued a stay of discovery pending resolution of a discovery dispute, which it later lifted on June 24, 2013, permitting the case to resume. However, the MA AG failed to take any further steps to prosecute its claims for nearly seven years. The case remained largely dormant until February 2022, when the Hearing Officer denied the motion to dismiss. After receiving input from the parties, the Hearing Officer entered a procedural schedule on March 16, 2022 (which was amended slightly on August 22, 2022). The parties are now actively engaged in discovery and the preparation of pre-filed testimony. Respondents submitted their pre-filed testimony on July 11, 2022. The MA AG served three sets of discovery requests on Respondents on September 9, September 12, and September 20, respectively, to which Respondents timely responded. On October 5, 2022, the MA AG requested that the DPU issue a ruling on whether the information that Respondents redacted in their attorneys' fees invoices is protected by the attorney-client privilege. On the same day, the MA AG also filed a Motion to Stay the Procedural Schedule pending a ruling on the privilege issue. On October 6, 2022, without even affording Respondents the opportunity to respond, the DPU granted the MA AG's request to stay the procedural schedule."
+     },
+     {
+      "heading": false,
+      "ord": 66,
+      "subheading": "Massachusetts Attorney General v. New England Gas Company",
+      "text": "Accordingly, all previous deadlines (including the MA AG's October 7, 2022, deadline to submit direct pre-filed testimony) are presently stayed. Respondents cannot predict the ultimate outcome of this regulatory proceeding, nor can they predict the amount of time and expense that will be required to resolve these claims; however, Respondents will vigorously defend themselves against the MA AG's claims."
+     },
+     {
+      "heading": true,
+      "ord": 67,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 68,
+      "subheading": "Environmental Matters",
+      "text": "Our operations are subject to extensive federal, tribal, state and local environmental and safety laws and regulations that require expenditures to ensure compliance, including related to air emissions and wastewater discharges, at operating facilities and for remediation at current and former facilities as well as waste disposal sites. Historically, our environmental compliance costs have not had a material adverse effect on our results of operations but there can be no assurance that such costs will not be material in the future or that such future compliance with existing, amended or new legal requirements will not have a material adverse effect on our business and operating results. Costs of planning, designing, constructing and operating pipelines, plants and other facilities must incorporate compliance with environmental laws and regulations and safety standards. Failure to comply with these laws and regulations may result in the assessment of administrative, civil and criminal penalties, the imposition of investigatory, remedial and corrective action obligations, natural resource damages, the issuance of injunctions in affected areas and the filing of federally authorized citizen suits. Contingent losses related to all significant known environmental matters have been accrued and/or separately disclosed. However, we may revise accrual amounts prior to resolution of a particular contingency based on changes in facts and circumstances or changes in the expected outcome."
+     },
+     {
+      "heading": false,
+      "ord": 69,
+      "subheading": "Environmental Matters",
+      "text": "Environmental exposures and liabilities are difficult to assess and estimate due to unknown factors such as the magnitude of possible contamination, the timing and extent of remediation, the determination of our liability in proportion to other parties, improvements in cleanup technologies and the extent to which environmental laws and regulations may change in the future. Although environmental costs may have a significant impact on the results of operations for any single period, we believe that such costs will not have a material adverse effect on our financial position."
+     },
+     {
+      "heading": false,
+      "ord": 70,
+      "subheading": "Environmental Matters",
+      "text": "Based on information available at this time and reviews undertaken to identify potential exposure, we believe the amount reserved for environmental matters is adequate to cover the potential exposure for cleanup costs."
+     },
+     {
+      "heading": true,
+      "ord": 71,
+      "text": "Environmental Remediation"
+     },
+     {
+      "heading": false,
+      "ord": 72,
+      "subheading": "Environmental Remediation",
+      "text": "Our subsidiaries are responsible for environmental remediation at certain sites, including the following:"
+     },
+     {
+      "heading": false,
+      "ord": 73,
+      "subheading": "Environmental Remediation",
+      "text": "*certain of our interstate pipelines conduct soil and groundwater remediation related to contamination from past uses of PCBs. PCB assessments are ongoing and, in some cases, our subsidiaries could be contractually responsible for contamination caused by other parties."
+     },
+     {
+      "heading": false,
+      "ord": 74,
+      "subheading": "Environmental Remediation",
+      "text": "*certain gathering and processing systems are responsible for soil and groundwater remediation related to releases of hydrocarbons."
+     },
+     {
+      "heading": false,
+      "ord": 75,
+      "subheading": "Environmental Remediation",
+      "text": "*legacy sites related to Sunoco, Inc. that are subject to environmental assessments, including formerly owned terminals and other logistics assets, retail sites that the Partnership no longer operates, closed and/or sold refineries and other formerly owned sites."
+     },
+     {
+      "heading": false,
+      "ord": 76,
+      "subheading": "Environmental Remediation",
+      "text": "*the Partnership is potentially subject to joint and several liability for the costs of remediation at sites at which it has been identified as a potentially responsible party (\"PRP\"). As of December 31, 2022, the Partnership had been named as a PRP at approximately 31 identified or potentially identifiable \"Superfund\" sites under federal and/or comparable state law. The Partnership is usually one of a number of companies identified as a PRP at a site. The Partnership has reviewed the nature and extent of its involvement at each site and other relevant circumstances and, based upon the Partnership's purported nexus to the sites, believes that its potential liability associated with such sites will not be significant."
+     },
+     {
+      "heading": false,
+      "ord": 77,
+      "subheading": "Environmental Remediation",
+      "text": "To the extent estimable, expected remediation costs are included in the amounts recorded for environmental matters in our consolidated balance sheets. In some circumstances, future costs cannot be reasonably estimated because remediation activities are undertaken as claims are made by customers and former customers. To the extent that an environmental remediation obligation is recorded by a subsidiary that applies regulatory accounting policies, amounts that are expected to be recoverable through tariffs or rates are recorded as regulatory assets on our consolidated balance sheets."
+     },
+     {
+      "heading": false,
+      "ord": 78,
+      "subheading": "Environmental Remediation",
+      "text": "The following table reflects the amounts of accrued liabilities recorded in our consolidated balance sheets related to environmental matters that are considered to be probable and reasonably estimable. Currently, we are not able to estimate possible losses or a range of possible losses in excess of amounts accrued. Except for matters discussed above, we do not have any material environmental matters assessed as reasonably possible that would require disclosure in our consolidated financial statements."
+     },
+     {
+      "heading": false,
+      "ord": 79,
+      "subheading": "Environmental Remediation",
+      "text": "December 31,\n2022 | 2021\nCurrent | $ | 54 | $ | 46\nNon-current | 228 | 247\nTotal environmental liabilities | $ | 282 | $ | 293"
+     },
+     {
+      "heading": false,
+      "ord": 80,
+      "subheading": "Environmental Remediation",
+      "text": "We have established a wholly-owned captive insurance company to bear certain risks associated with environmental obligations related to certain sites that are no longer operating. The premiums paid to the captive insurance company include estimates for environmental claims that have been incurred but not reported, based on an actuarially determined fully developed claims expense estimate. In such cases, we accrue losses attributable to unasserted claims based on the discounted estimates that are used to develop the premiums paid to the captive insurance company."
+     },
+     {
+      "heading": false,
+      "ord": 81,
+      "subheading": "Environmental Remediation",
+      "text": "During the years ended December 31, 2022 and 2021, the Partnership recorded $30 million and $28 million, respectively, of expenditures related to environmental cleanup programs."
+     },
+     {
+      "heading": false,
+      "ord": 82,
+      "subheading": "Environmental Remediation",
+      "text": "Our pipeline operations are subject to regulation by the DOT under PHMSA, pursuant to which PHMSA has established requirements relating to the design, installation, testing, construction, operation, replacement and management of pipeline facilities. Moreover, PHMSA, through the Office of Pipeline Safety, has promulgated a rule requiring pipeline operators to develop integrity management programs to comprehensively evaluate their pipelines, and take measures to protect pipeline segments located in what the rule refers to as \"high consequence areas.\" Activities under these integrity management programs involve the performance of internal pipeline inspections, pressure testing or other effective means to assess the integrity of these regulated pipeline segments, and the regulations require prompt action to address integrity issues raised by the assessment and analysis. Integrity testing and assessment of all of these assets will continue, and the potential exists that results of such testing and assessment could cause us to incur future capital and operating expenditures for repairs or upgrades deemed necessary to ensure the continued safe and reliable operation of our pipelines; however, no estimate can be made at this time of the likely range of such expenditures."
+     },
+     {
+      "heading": false,
+      "ord": 83,
+      "subheading": "Environmental Remediation",
+      "text": "Our operations are also subject to the requirements of OSHA, and comparable state laws that regulate the protection of the health and safety of employees. In addition, the Occupational Safety and Health Administration's hazardous communication standard requires that information be maintained about hazardous materials used or produced in our operations and that this information be provided to employees, state and local government authorities and citizens. We believe that our past costs for OSHA required activities, including general industry standards, record keeping requirements, and monitoring of occupational exposure to regulated substances have not had a material adverse effect on our results of operations but there is no assurance that such costs will not be material in the future."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618723000014/et-20221231.htm"
+ },
+ "terms_not_found": [],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "Delaware County DA; PA AG",
+  "filings_with_mention": 15,
+  "first_mention": {
+   "accession": "0001276187-19-000021",
+   "filed_date": "2019-05-09",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "On March 11, 2019, the Delaware County District Attorney's Office (\"Delaware County D.A.\") announced that the Delaware County D.A. and the Pennsylvania Attorney General's Office (\"Pennsylvania A.G.\"), at the request of the Delaware County D.A., are conducting an investigation of alleged criminal misconduct involving the construction and related activities of the Mariner East pipelines in Delaware County. There are neither specifics with regard to who has made the allegations of criminal misconduct nor specifics of any such conduct. While the Partnership intends to cooperate with the investigation, we intend to vigorously defend ourselves against these allegations.",
+   "paragraph_id": "par_35e9e32aa8a80cbe",
+   "paragraph_text": "On March 11, 2019, the Delaware County District Attorney's Office (\"Delaware County D.A.\") announced that the Delaware County D.A. and the Pennsylvania Attorney General's Office (\"Pennsylvania A.G.\"), at the request of the Delaware County D.A., are conducting an investigation of alleged criminal misconduct involving the construction and related activities of the Mariner East pipelines in Delaware County. There are neither specifics with regard to who has made the allegations of criminal misconduct nor specifics of any such conduct. While the Partnership intends to cooperate with the investigation, we intend to vigorously defend ourselves against these allegations.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618719000021/et-03x31x201910xq.htm"
+  },
+  "id": "inq_626a84d15f12ccfc",
+  "last_mention": [
+   {
+    "accession": "0001276187-22-000072",
+    "filed_date": "2022-11-03",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "On March 11, 2019, the Delaware County District Attorney's Office (the \"Delaware County DA\") announced that the Delaware County DA and the PA AG, at the request of the Delaware County DA, are conducting an investigation of alleged criminal misconduct involving the construction and related activities of the Mariner East pipelines in Delaware County.",
+    "paragraph_id": "par_afb831ecb0ccbb90",
+    "paragraph_text": "On March 11, 2019, the Delaware County District Attorney's Office (the \"Delaware County DA\") announced that the Delaware County DA and the PA AG, at the request of the Delaware County DA, are conducting an investigation of alleged criminal misconduct involving the construction and related activities of the Mariner East pipelines in Delaware County. On March 16, 2020, the PA AG served a Statewide Investigating Grand Jury subpoena for documents relating to inadvertent returns and water supplies related to the Mariner East pipelines. The Partnership has complied with the subpoena. On October 5, 2021, the PA AG held a press conference related to the Mariner East pipelines, released a Grand Jury Presentment and subsequently filed a criminal complaint against Energy Transfer in the Magisterial District Court No. 12-2-02 in Dauphin County, Pennsylvania with respect to 47 misdemeanor charges related to the discharge of industrial waste and pollution and one felony charge related to the failure to report information related to the discharges.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618722000072/et-20220930.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 15,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Delaware County DA and PA AG: Mariner East criminal investigation"
+ },
+ "ticker": "ET",
+ "truncated": false,
+ "verify_version": "1"
+}

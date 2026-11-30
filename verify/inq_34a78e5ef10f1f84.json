@@ -1,0 +1,117 @@
+{
+ "cik": "0000072971",
+ "company_name": "WELLS FARGO & COMPANY/MN",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "account"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "advisory"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cash"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "sweep"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000072971-25-000066",
+  "filed_date": "2025-02-25",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 243,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Information in response to this Item 3 can be found in the 2024 Annual Report to Shareholders under \"Financial Statements - Notes to Financial Statements - Note 13 (Legal Actions).\" That information is incorporated into this item by reference."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 13"
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297125000066/wfc-20241231.htm"
+ },
+ "terms_not_found": [
+  "account",
+  "advisory",
+  "cash",
+  "sweep"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "SEC",
+  "filings_with_mention": 4,
+  "first_mention": {
+   "accession": "0000072971-23-000170",
+   "filed_date": "2023-10-31",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "ADVISORY ACCOUNT CASH SWEEP INVESTIGATION The United States Securities and Exchange Commission (SEC) has undertaken an investigation regarding the cash sweep options that the Company provides to investment advisory clients at account opening.",
+   "paragraph_id": "par_f25f5d3433f219ad",
+   "paragraph_text": "ADVISORY ACCOUNT CASH SWEEP INVESTIGATION The United States Securities and Exchange Commission (SEC) has undertaken an investigation regarding the cash sweep options that the Company provides to investment advisory clients at account opening.",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297123000170/wfc-20230930.htm"
+  },
+  "id": "inq_34a78e5ef10f1f84",
+  "last_mention": [
+   {
+    "accession": "0000072971-24-000243",
+    "filed_date": "2024-10-31",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "ADVISORY ACCOUNT CASH SWEEP MATTERS The United States Securities and Exchange Commission (SEC) has undertaken an investigation regarding the cash sweep options that the Company provides to investment advisory clients at account opening. The Company is in resolution discussions with the SEC, although there can be no assurance as to the outcome of these discussions. In addition, putative class actions have been filed in federal district courts alleging that the Company breached its fiduciary duties or agreements with regard to rates paid to clients in its cash sweep program.",
+    "paragraph_id": "par_d411138124e6083c",
+    "paragraph_text": "ADVISORY ACCOUNT CASH SWEEP MATTERS The United States Securities and Exchange Commission (SEC) has undertaken an investigation regarding the cash sweep options that the Company provides to investment advisory clients at account opening. The Company is in resolution discussions with the SEC, although there can be no assurance as to the outcome of these discussions. In addition, putative class actions have been filed in federal district courts alleging that the Company breached its fiduciary duties or agreements with regard to rates paid to clients in its cash sweep program.",
+    "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000243/wfc-20240930.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 4,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "SEC: advisory account cash sweep options investigation"
+ },
+ "ticker": "WFC",
+ "truncated": false,
+ "verify_version": "1"
+}

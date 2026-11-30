@@ -1,0 +1,297 @@
+{
+ "cik": "0000785161",
+ "company_name": "Encompass Health Corp",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "dallas"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "We have been named as a defendant in a lawsuit filed March 28, 2003 by several individual stockholders in the Circuit Court of Jefferson County, Alabama, captioned Nichols v. HealthSouth Corp. The plaintiffs allege that we, some of our former officers, and our former investment bank engaged in a scheme to overstate and misrepresent our earnings and financial position."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "One of our hospital subsidiaries was named as a defendant in a lawsuit filed August 12, 2013 by an individual in the Circuit Court of Etowah County, Alabama, captioned Honts v. HealthSouth Rehabilitation Hospital of Gadsden, LLC. The plaintiff alleged that her mother, who died more than three months after being discharged from our hospital, received an unprescribed opiate medication at the hospital."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "healthsouth"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "One of our hospital subsidiaries was named as a defendant in a lawsuit filed August 12, 2013 by an individual in the Circuit Court of Etowah County, Alabama, captioned Honts v. HealthSouth Rehabilitation Hospital of Gadsden, LLC. The plaintiff alleged that her mother, who died more than three months after being discharged from our hospital, received an unprescribed opiate medication at the hospital."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "We deny the patient received any such medication, accounted for all the opiates at the hospital and argued the plaintiff established no causal liability between the actions of our staff and her mother's death."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Under the Medicare rule commonly referred to as the \"60% rule,\" an inpatient rehabilitation hospital must treat 60% or more of its patients from at least one of a specified list of medical conditions in order to be reimbursed at the inpatient rehabilitation hospital payment rates, rather than at the lower acute care hospital payment rates."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "hospital"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "houston"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "ltch"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "All of the subpoenas are in connection with an investigation of alleged improper or fraudulent claims submitted to Medicare and Medicaid and request documents and materials relating to practices, procedures, protocols and policies, of certain pre- and post-admissions activities at these hospitals including, among other things, marketing functions, pre-admission screening, post-admission physician evaluations, patient assessment instruments, individualized patient plans of care, and compliance with the Medicare 60% rule."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "medicaid"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "All of the subpoenas are in connection with an investigation of alleged improper or fraudulent claims submitted to Medicare and Medicaid and request documents and materials relating to practices, procedures, protocols and policies, of certain pre- and post-admissions activities at these hospitals including, among other things, marketing functions, pre-admission screening, post-admission physician evaluations, patient assessment instruments, individualized patient plans of care, and compliance with the Medicare 60% rule."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Under the Medicare rule commonly referred to as the \"60% rule,\" an inpatient rehabilitation hospital must treat 60% or more of its patients from at least one of a specified list of medical conditions in order to be reimbursed at the inpatient rehabilitation hospital payment rates, rather than at the lower acute care hospital payment rates."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "It is our obligation as a participant in Medicare and other federal healthcare programs to routinely conduct audits and reviews of the accuracy of our billing systems and other regulatory compliance matters."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Some of these disclosures have resulted in, or may result in, Encompass Health refunding amounts to Medicare or other federal healthcare programs."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "medicare"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "texas"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000785161-18-000012",
+  "filed_date": "2018-02-28",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 233,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Information relating to certain legal proceedings in which we are involved is included in Note 17, Contingencies and Other Commitments, to the accompanying consolidated financial statements, which is incorporated herein by reference."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 17"
+   },
+   {
+    "characters": 10122,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 16,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We operate in a highly regulated industry in which healthcare providers are routinely subject to litigation. As a result, various lawsuits, claims, and legal and regulatory proceedings have been and can be expected to be instituted or asserted against us. The resolution of any such lawsuits, claims, or legal and regulatory proceedings could materially and adversely affect our financial position, results of operations, and cash flows in a given period."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Nichols Litigation-"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Nichols Litigation-",
+      "text": "We have been named as a defendant in a lawsuit filed March 28, 2003 by several individual stockholders in the Circuit Court of Jefferson County, Alabama, captioned Nichols v. HealthSouth Corp. The plaintiffs allege that we, some of our former officers, and our former investment bank engaged in a scheme to overstate and misrepresent our earnings and financial position. The plaintiffs are seeking compensatory and punitive damages. This case was stayed in the Circuit Court on August 8, 2005. The plaintiffs filed an amended complaint on November 9, 2010 to which we responded with a motion to dismiss filed on December 22, 2010. During a hearing on February 24, 2012, plaintiffs' counsel indicated his intent to dismiss certain claims against us. Instead, on March 9, 2012, the plaintiffs amended their complaint to include additional securities fraud claims against Encompass Health and add several former officers to the lawsuit. On September 12, 2012, the plaintiffs further amended their complaint to request certification as a class action. One of those named officers has repeatedly attempted to remove the case to federal district court, most recently on December 11, 2012. We filed our latest motion to remand the case back to state court on January 10, 2013. On September 27, 2013, the federal court remanded the case back to state court. On November 25, 2014, the plaintiffs filed another amended complaint to assert new allegations relating to the time period of 1997 to 2002. On December 10, 2014, we filed a motion to dismiss on the grounds the plaintiffs lack standing because their claims are derivative in nature, and the claims are time-barred by the statute of limitations. On May 26, 2016, the court granted our motion to dismiss. The plaintiffs appealed the dismissal of the case to the Supreme Court of Alabama on June 28, 2016. The supreme court has not yet scheduled a hearing on the appeal."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Nichols Litigation-",
+      "text": "We are vigorously defending ourselves in this case. Based on the stage of litigation, review of the current facts and circumstances as we understand them, the nature of the underlying claim, the results of the proceedings to date, and the nature and scope of the defense we continue to mount, we do not believe an adverse judgment or settlement is probable in this matter, and it is also not possible to estimate an amount of loss, if any, or range of possible loss that might result from an adverse judgment or settlement of this case."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "Other Litigation-"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Other Litigation-",
+      "text": "One of our hospital subsidiaries was named as a defendant in a lawsuit filed August 12, 2013 by an individual in the Circuit Court of Etowah County, Alabama, captioned Honts v. HealthSouth Rehabilitation Hospital of Gadsden, LLC. The plaintiff alleged that her mother, who died more than three months after being discharged from our hospital, received an unprescribed opiate medication at the hospital. We deny the patient received any such medication, accounted for all the opiates at the hospital and argued the plaintiff established no causal liability between the actions of our staff and her mother's death. The plaintiff sought recovery for punitive damages. On May 18, 2016, the jury in this case returned a verdict in favor of the plaintiff for $20.0 million. On June 17, 2016, we filed a renewed motion for judgment as a matter of law or, in the alternative, a motion for new trial or, in the further alternative, a motion seeking reduction of the damages awarded (collectively, the \"post-judgment motions\"). The trial court denied the post-judgment motions. We appealed the verdict as well as the rulings on the post-judgment motions to the Supreme Court of Alabama on October 12, 2016. On November 8, 2017, the supreme court heard the oral argument of the appeal but has not yet rendered a decision."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Other Litigation-",
+      "text": "We posted a bond in the amount of the judgment pending resolution of our appeal. We are vigorously defending ourselves in this case. Although we continue to believe in the merit of our defenses and counterarguments, we have recorded a net charge of $5.7 million to Other operating expenses in our consolidated statements of operations for the year ended December 31, 2016. As of December 31, 2017, we maintained a liability of $20.2 million in Accrued expenses and other liabilities in our consolidated balance sheet with a corresponding receivable of $15.5 million in Other current assets for the portion of the liability we would expect to be covered through our excess insurance coverages. The portion of this liability that would be a covered claim through our captive insurance subsidiary, HCS, Ltd. is $6.0 million."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Governmental Inquiries and Investigations-"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Governmental Inquiries and Investigations-",
+      "text": "On March 4, 2013, we received document subpoenas from an office of the HHS-OIG addressed to four of our hospitals. Those subpoenas also requested complete copies of medical records for 100 patients treated at each of those hospitals between September 2008 and June 2012. The investigation is being conducted by the United States Department of Justice (the \"DOJ\"). On April 24, 2014, we received document subpoenas relating to an additional seven of our hospitals. The new subpoenas reference substantially similar investigation subject matter as the original subpoenas and request materials from the period January 2008 through December 2013. Two of the four hospitals addressed in the original set of subpoenas have received supplemental subpoenas to cover this new time period. The most recent subpoenas do not include requests for specific patient files. However, in February 2015, the DOJ requested the voluntary production of the medical records of an additional 70 patients, some of whom were treated in hospitals not subject to the subpoenas, and we provided these records. We have not received any subsequent requests for medical records from the DOJ."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Governmental Inquiries and Investigations-",
+      "text": "All of the subpoenas are in connection with an investigation of alleged improper or fraudulent claims submitted to Medicare and Medicaid and request documents and materials relating to practices, procedures, protocols and policies, of certain pre- and post-admissions activities at these hospitals including, among other things, marketing functions, pre-admission screening, post-admission physician evaluations, patient assessment instruments, individualized patient plans of care, and compliance with the Medicare 60% rule. Under the Medicare rule commonly referred to as the \"60% rule,\" an inpatient rehabilitation hospital must treat 60% or more of its patients from at least one of a specified list of medical conditions in order to be reimbursed at the inpatient rehabilitation hospital payment rates, rather than at the lower acute care hospital payment rates."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Governmental Inquiries and Investigations-",
+      "text": "We are cooperating fully with the DOJ in connection with this investigation and are currently unable to predict the timing or outcome of it. We intend to vigorously defend ourselves in this matter. Based on discussions with the DOJ, review of the current facts and circumstances as we understand them, and the nature of the investigation, it is not possible to estimate an amount of loss, if any, or range of possible loss that might result from it."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "Other Matters-"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Other Matters-",
+      "text": "The False Claims Act allows private citizens, called \"relators,\" to institute civil proceedings on behalf of the United States alleging violations of the False Claims Act. These lawsuits, also known as \"whistleblower\" or \"qui tam\" actions, can involve significant monetary damages, fines, attorneys' fees and the award of bounties to the relators who successfully prosecute or bring these suits to the government. Qui tam cases are sealed at the time of filing, which means knowledge of the information contained in the complaint typically is limited to the relator, the federal government, and the presiding court. The defendant in a qui tam action may remain unaware of the existence of a sealed complaint for years. While the complaint is under seal, the government reviews the merits of the case and may conduct a broad investigation and seek discovery from the defendant and other parties before deciding whether to intervene in the case and take the lead on litigating the claims. The court lifts the seal when the government makes its decision on whether to intervene. If the government decides not to intervene, the relator may elect to continue to pursue the lawsuit individually on behalf of the government. It is possible that qui tam lawsuits have been filed against us, which suits remain under seal, or that we are unaware of such filings or precluded by existing law or court order from discussing or disclosing the filing of such suits. We may be subject to liability under one or more undisclosed qui tam cases brought pursuant to the False Claims Act."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Other Matters-",
+      "text": "It is our obligation as a participant in Medicare and other federal healthcare programs to routinely conduct audits and reviews of the accuracy of our billing systems and other regulatory compliance matters. As a result of these reviews, we have made, and will continue to make, disclosures to the HHS-OIG and CMS relating to amounts we suspect represent over-payments from these programs, whether due to inaccurate billing or otherwise. Some of these disclosures have resulted in, or may result in, Encompass Health refunding amounts to Medicare or other federal healthcare programs."
+     },
+     {
+      "heading": true,
+      "ord": 14,
+      "text": "Other Commitments-"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Other Commitments-",
+      "text": "We are a party to service and other contracts in connection with conducting our business. Minimum amounts due under these agreements are $35.6 million in 2018, $20.5 million in 2019, $16.9 million in 2020, $8.8 million in 2021, $1.7 million in 2022, and $2.0 million thereafter. These contracts primarily relate to software licensing and support."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "17. Contingencies and Other Commitments:",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/785161/000078516118000012/ehc10k123117.htm"
+ },
+ "terms_not_found": [
+  "dallas",
+  "houston",
+  "ltch",
+  "texas"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "HHS-OIG",
+  "filings_with_mention": 8,
+  "first_mention": {
+   "accession": "0000785161-16-000117",
+   "filed_date": "2016-02-25",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "On June 24, 2011, we received a document subpoena addressed to HealthSouth Hospital of Houston, a long-term acute care hospital (\"LTCH\") we closed in August 2011, and issued from the Dallas, Texas office of the HHS-OIG. The subpoena stated it was in connection with an investigation of possible false or otherwise improper claims submitted to Medicare and Medicaid and requested documents and materials relating to patient admissions, length of stay, and discharge matters at this closed LTCH. We furnished the documents requested and have heard nothing from the HHS-OIG since December 2012.",
+   "paragraph_id": "par_170992c2a2af2ed2",
+   "paragraph_text": "On June 24, 2011, we received a document subpoena addressed to HealthSouth Hospital of Houston, a long-term acute care hospital (\"LTCH\") we closed in August 2011, and issued from the Dallas, Texas office of the HHS-OIG. The subpoena stated it was in connection with an investigation of possible false or otherwise improper claims submitted to Medicare and Medicaid and requested documents and materials relating to patient admissions, length of stay, and discharge matters at this closed LTCH. We furnished the documents requested and have heard nothing from the HHS-OIG since December 2012.",
+   "url": "https://www.sec.gov/Archives/edgar/data/785161/000078516116000117/hls10k123115.htm"
+  },
+  "id": "inq_ed6ddb29ea9264af",
+  "last_mention": [
+   {
+    "accession": "0000785161-17-000074",
+    "filed_date": "2017-10-31",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "On June 24, 2011, we received a document subpoena addressed to HealthSouth Hospital of Houston, a long-term acute care hospital (\"LTCH\") we closed in August 2011, and issued from the Dallas, Texas office of the United States Department of Health and Human Services Office of Inspector General (\"HHS-OIG\"). The subpoena stated it was in connection with an investigation of possible false or otherwise improper claims submitted to Medicare and Medicaid and requested documents and materials relating to patient admissions, length of stay, and discharge matters at this closed LTCH. We furnished the documents requested and have heard nothing from the HHS-OIG since December 2012.",
+    "paragraph_id": "par_27b73a209bf36892",
+    "paragraph_text": "On June 24, 2011, we received a document subpoena addressed to HealthSouth Hospital of Houston, a long-term acute care hospital (\"LTCH\") we closed in August 2011, and issued from the Dallas, Texas office of the United States Department of Health and Human Services Office of Inspector General (\"HHS-OIG\"). The subpoena stated it was in connection with an investigation of possible false or otherwise improper claims submitted to Medicare and Medicaid and requested documents and materials relating to patient admissions, length of stay, and discharge matters at this closed LTCH. We furnished the documents requested and have heard nothing from the HHS-OIG since December 2012.",
+    "url": "https://www.sec.gov/Archives/edgar/data/785161/000078516117000074/hls10q93017.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 8,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "HHS-OIG: Houston LTCH Medicare claims subpoena"
+ },
+ "ticker": "EHC",
+ "truncated": false,
+ "verify_version": "1"
+}

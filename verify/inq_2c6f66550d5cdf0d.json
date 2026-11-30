@@ -1,0 +1,1187 @@
+{
+ "cik": "0001004980",
+ "company_name": "PG&E Corp",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "Butte Canal Breach"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 6,
+     "sentence": "On August 9, 2023, a canal in Butte County owned by the Utility breached."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "butte"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Between November 2020 and January 2021, several governmental entities raised concerns regarding the Utility's emergency response to the 2020 CZU Lightning Complex fire, including Cal Fire, the California Coastal Commission, the Central Coast Regional Water Quality Control Board, and the Santa Cruz County Board of Supervisors alleging environmental, vegetation management, and unpermitted work violations."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The Utility continues to work with the California Coastal Commission and the Central Coast Regional Water Quality Control Board to resolve any outstanding issues."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "California courts have imposed liability under the doctrine of inverse condemnation in legal actions brought by property holders against utilities on the grounds that losses borne by the person whose property was damaged through a public use undertaking should be spread across the community that benefited from such undertaking, and based on the assumption that utilities have the ability to recover these costs through rates."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Further, California courts have determined that the doctrine of inverse condemnation is applicable regardless of whether the CPUC ultimately allows recovery by the utility for any such costs."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "Pacific Time, a wildfire began northeast of Geyserville in Sonoma County, California (the \"2019 Kincade fire\"), located in the service area of the Utility."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "Based on the current state of the law concerning inverse condemnation in California and the facts and circumstances available to PG&E Corporation and the Utility as of the date of this filing, including Cal Fire's determination of the cause and the information gathered as part of PG&E Corporation's and the Utility's investigation, PG&E Corporation and the Utility believe it is probable that they will incur a loss in connection with the 2019 Kincade fire."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 25,
+     "sentence": "On April 7, 2025, the Utility filed a petition for writ of mandate in the California First District Court of Appeal, seeking an order directing the trial court to reverse the ruling on Cal Fire's demurrer and motion to strike."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "Based on the current state of the law concerning inverse condemnation in California and the facts and circumstances available to PG&E Corporation and the Utility as of the date of this filing, including Cal Fire's determination of the cause and the information gathered as part of PG&E Corporation's and the Utility's investigation, PG&E Corporation and the Utility believe it is probable that they will incur a loss in connection with the 2021 Dixie fire."
+    }
+   ],
+   "sentences_with_term": 19,
+   "term": "california"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 80,
+     "sentence": "As further described under the headings \"Wildfire-Related Securities Claims in District Court\" and \"Wildfire-Related Securities Claims-Claims in the Bankruptcy Court Process,\" PG&E Corporation and the Utility face certain wildfire-related securities claims related to the 2017 Northern California wildfires and other claims related to the 2018 Camp fire and the PSPS program in the Chapter 11 Cases (i.e., the Subordinated Claims), and certain former directors, former officers, and underwriters of certain note offerings face wildfire-related securities claims in the District Court action."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 83,
+     "sentence": "On December 14, 2018, PERA filed a second amended consolidated complaint to add allegations regarding the 2018 Camp fire, including allegations regarding transmission line safety and the PSPS program."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "camp"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Pursuant to an agreed-upon alternative dispute resolution protocol, a voluntary process for plaintiffs to mediate their cases, when a mediation does not resolve a plaintiff's case, the plaintiff can opt to pursue a \"damages-only\" trial."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 80,
+     "sentence": "As further described under the headings \"Wildfire-Related Securities Claims in District Court\" and \"Wildfire-Related Securities Claims-Claims in the Bankruptcy Court Process,\" PG&E Corporation and the Utility face certain wildfire-related securities claims related to the 2017 Northern California wildfires and other claims related to the 2018 Camp fire and the PSPS program in the Chapter 11 Cases (i.e., the Subordinated Claims), and certain former directors, former officers, and underwriters of certain note offerings face wildfire-related securities claims in the District Court action."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 83,
+     "sentence": "On September 10, 2018, the court consolidated both cases, and the litigation is now denominated In re PG&E Corporation Securities Litigation, U.S. District Court for the Northern District of California, Case No. 18-03509."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 99,
+     "sentence": "PG&E Corporation's and the Utility's indemnification obligations to the officers, directors and underwriters may be limited or affected by the Chapter 11 Cases, among other things."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 108,
+     "sentence": "Included among these claims and lawsuits are the proofs of claim filed in the Chapter 11 Cases, except for proofs of claim discussed under \"Wildfire-Related Securities Claims-Claims in the Bankruptcy Court Process\" in Note 14 above."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "cases"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "In addition to the following proceedings, PG&E Corporation and the Utility are parties to various lawsuits and regulatory proceedings in the ordinary course of their business."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Consistent with SEC rules, each of PG&E Corporation and the Utility has elected to use $1 million as the quantitative threshold for disclosure of such proceedings."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Between November 2020 and January 2021, several governmental entities raised concerns regarding the Utility's emergency response to the 2020 CZU Lightning Complex fire, including Cal Fire, the California Coastal Commission, the Central Coast Regional Water Quality Control Board, and the Santa Cruz County Board of Supervisors alleging environmental, vegetation management, and unpermitted work violations."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The Utility continues to work with the California Coastal Commission and the Central Coast Regional Water Quality Control Board to resolve any outstanding issues."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Based on the information available, PG&E Corporation and the Utility believe it is probable that a liability has been incurred."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Accordingly, PG&E Corporation and the Utility have recorded charges for amounts that are not material."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "PG&E Corporation and the Utility do not believe that the resolution of these matters will have a material impact on their financial condition, results of operations, or cash flows."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 6,
+     "sentence": "On August 9, 2023, a canal in Butte County owned by the Utility breached."
+    }
+   ],
+   "sentences_with_term": 210,
+   "term": "utility"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001004980-26-000009",
+  "filed_date": "2026-02-12",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 2562,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 8,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "In addition to the following proceedings, PG&E Corporation and the Utility are parties to various lawsuits and regulatory proceedings in the ordinary course of their business. For more information regarding material lawsuits and proceedings, see \"Litigation and Other Matters\" in Item 7. MD&A, Item 1A. Risk Factors and Notes 9, 14, and 15 of the Notes to the Consolidated Financial Statements in Item 8."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "SEC rules require disclosure of certain environmental matters when a governmental authority is a party to the proceedings and such proceedings involve potential monetary sanctions that the company reasonably believes will exceed a specified threshold. Consistent with SEC rules, each of PG&E Corporation and the Utility has elected to use $1 million as the quantitative threshold for disclosure of such proceedings."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "CZU Lightning Complex Fire Notices of Violation"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "CZU Lightning Complex Fire Notices of Violation",
+      "text": "Between November 2020 and January 2021, several governmental entities raised concerns regarding the Utility's emergency response to the 2020 CZU Lightning Complex fire, including Cal Fire, the California Coastal Commission, the Central Coast Regional Water Quality Control Board, and the Santa Cruz County Board of Supervisors alleging environmental, vegetation management, and unpermitted work violations. The Utility continues to work with the California Coastal Commission and the Central Coast Regional Water Quality Control Board to resolve any outstanding issues. Violations can result in penalties, remediation, and other relief."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "CZU Lightning Complex Fire Notices of Violation",
+      "text": "Based on the information available, PG&E Corporation and the Utility believe it is probable that a liability has been incurred. Accordingly, PG&E Corporation and the Utility have recorded charges for amounts that are not material. PG&E Corporation and the Utility do not believe that the resolution of these matters will have a material impact on their financial condition, results of operations, or cash flows."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Butte Canal Breach"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Butte Canal Breach",
+      "text": "On August 9, 2023, a canal in Butte County owned by the Utility breached. The Central Valley Regional Water Quality Control Board has alleged environmental violations in connection with the breach. Violations can result in penalties, remediation, and other relief."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Butte Canal Breach",
+      "text": "Based on the information available, PG&E Corporation and the Utility believe it is probable that a liability has been incurred, but the amount of the liability is not reasonably estimable. PG&E Corporation and the Utility do not believe that the resolution of this matter will have a material impact on their financial condition, results of operations, or cash flows."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 71244,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 153,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Liability Overview"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Liability Overview",
+      "text": "PG&E Corporation and the Utility have significant contingencies arising from their operations, including contingencies related to wildfires. PG&E Corporation and the Utility record a provision for a loss contingency when they determine that it is both probable that a liability has been incurred and the amount of the liability can be reasonably estimated. PG&E Corporation and the Utility record a wildfire-related liability when they determine that a loss is probable, and they can reasonably estimate the loss or a range of losses. The provision is based on the lower end of the range, unless an amount within the range is a better estimate than any other amount."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Liability Overview",
+      "text": "Assessing whether a loss is probable or reasonably possible, whether the loss or a range of losses is estimable, and the amount of the accrual often requires management to exercise significant judgment about future events. Management makes these assessments based on a number of assumptions and subjective factors, including negotiations (including those during mediations with claimants), discovery, settlements and payments, rulings, advice of legal counsel, and other information and events pertaining to a particular matter, and estimates based on currently available information and prior experience with wildfires. Unless expressly noted otherwise, the estimated liabilities in this Note reflect the lower end of the range of the reasonably estimable range of losses. PG&E Corporation and the Utility believe that it is reasonably possible that the amount of loss could be greater than the accrued estimated amounts but are unable to reasonably estimate the additional loss or the upper end of the range because, as described below, there are a number of unknown facts and legal considerations that may impact the amount of any potential liability, including the total scope and nature of claims that may be asserted against PG&E Corporation and the Utility."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Liability Overview",
+      "text": "Loss contingencies are reviewed quarterly, and estimates are adjusted to reflect the impact of all known information. As more information becomes available, including from potential claimants as litigation or resolution efforts progress, management estimates and assumptions regarding the potential financial impacts of wildfire events may change. For instance, PG&E Corporation and the Utility receive additional information with respect to damages claimed as the claims mediation and trial processes progress. PG&E Corporation's and the Utility's provision for loss and expense excludes anticipated outside counsel costs, which are expensed as incurred. PG&E Corporation's and the Utility's financial condition, results of operations, liquidity, and cash flows may be materially affected by the outcome of the following matters."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Liability Overview",
+      "text": "Potential liabilities related to wildfires depend on various factors, including the cause of the fire, contributing causes of the fire (including alternative potential origins, weather- and climate-related issues, and forest management and fire suppression practices), the number, size and type of structures damaged or destroyed, the contents of such structures and other personal property damage, the number and types of trees damaged or destroyed, attorneys' fees for claimants, the nature and extent of any personal injuries, including the loss of lives, the amount of fire suppression and clean-up costs, other damages the Utility may be responsible for if found negligent, and the amount of any penalties, fines, or restitution that may be imposed by courts or other governmental entities."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Liability Overview",
+      "text": "The complaints include claims based on multiple theories of liability, including inverse condemnation, negligence, violations of the Public Utilities Code, violations of the Health & Safety Code, premises liability, trespass, public nuisance, and private nuisance. The plaintiffs in each action principally assert that PG&E Corporation's and the Utility's alleged failure to properly maintain, inspect, and de-energize their power lines and equipment was the cause of the relevant wildfire. The timing and outcome for resolution of any such claims or investigations are uncertain. The Utility believes it will continue to receive additional information from potential claimants in connection with these wildfire events as litigation or resolution efforts progress. Although PG&E Corporation and the Utility may receive further complaints, the applicable statutes of limitations have expired, except for the statutes of limitations applicable to federal fire suppression claims for the 2021 Dixie fire and the 2022 Mosquito fire, which expire in 2027 and 2028, respectively. Any such additional information may potentially allow PG&E Corporation and the Utility to refine the estimates of their accrued losses and may result in changes to the accrual depending on the information received. PG&E Corporation and the Utility intend to vigorously defend themselves against both criminal charges and civil complaints."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Liability Overview",
+      "text": "If the Utility's facilities, such as its electric distribution and transmission lines, are judicially determined to be the substantial cause of the following matters, and the doctrine of inverse condemnation applies, the Utility could be liable for property damage, business interruption, interest, and attorneys' fees without having been found negligent. California courts have imposed liability under the doctrine of inverse condemnation in legal actions brought by property holders against utilities on the grounds that losses borne by the person whose property was damaged through a public use undertaking should be spread across the community that benefited from such undertaking, and based on the assumption that utilities have the ability to recover these costs through rates. Further, California courts have determined that the doctrine of inverse condemnation is applicable regardless of whether the CPUC ultimately allows recovery by the utility for any such costs. The CPUC may decide not to authorize cost recovery even if a court decision were to determine that the Utility is liable as a result of the application of the doctrine of inverse condemnation. In addition to claims for property damage, business interruption, interest, and attorneys' fees under inverse condemnation, PG&E Corporation and the Utility could be liable for fire suppression costs, evacuation costs, medical expenses, personal injury damages, punitive damages and other damages under other theories of liability in connection with the following wildfire events, including if PG&E Corporation or the Utility were found to have been negligent."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Liability Overview",
+      "text": "The Utility has made claims to the Wildfire Fund for claims paid in excess of $1.0 billion. Claims related to the 2019 Kincade fire are subject to the 40% limitation on the allowed amount of claims arising before emergence from bankruptcy. PG&E Corporation and the Utility intend to continue to review the available information and other information as it becomes available, including evidence in the possession of Cal Fire, USFS, or the relevant district attorney's office, evidence from or held by other parties, claims that have not yet been submitted, and additional information about the nature and extent of personal and business property damages and losses, the nature, number and severity of personal injuries, and information made available through the discovery process."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Liability Overview",
+      "text": "The following table presents the cumulative amounts PG&E Corporation and the Utility have paid through December 31, 2025."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Liability Overview",
+      "text": "Payments (in millions)\n2019 Kincade Fire | $ | 1,287\n2021 Dixie Fire | 1,908\n2022 Mosquito Fire | 107\nTotal at December 31, 2025 | $ | 3,302"
+     },
+     {
+      "heading": true,
+      "ord": 10,
+      "text": "2019 Kincade Fire"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "2019 Kincade Fire",
+      "text": "According to Cal Fire, on October 23, 2019 at approximately 9:27 p.m. Pacific Time, a wildfire began northeast of Geyserville in Sonoma County, California (the \"2019 Kincade fire\"), located in the service area of the Utility. According to a Cal Fire incident update dated March 3, 2020, 3:35 p.m. Pacific Time, the 2019 Kincade fire consumed 77,758 acres and resulted in no fatalities, four first responder injuries, 374 structures destroyed, and 60 structures damaged. In connection with the 2019 Kincade fire, state and local officials issued numerous mandatory evacuation orders and evacuation warnings. Based on County of Sonoma information, PG&E Corporation and the Utility understand that the geographic zones subject to either a mandatory evacuation order or an evacuation warning between October 23, 2019 and November 4, 2019 included approximately 200,000 persons."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "2019 Kincade Fire",
+      "text": "On July 16, 2020, Cal Fire issued a press release with its determination that the Utility's equipment caused the 2019 Kincade fire."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "2019 Kincade Fire",
+      "text": "As of February 4, 2026, PG&E Corporation and the Utility are aware of approximately 135 complaints on behalf of at least 3,014 plaintiffs related to the 2019 Kincade fire. The plaintiffs filed master complaints on July 16, 2021; PG&E Corporation's and the Utility's response was filed on August 16, 2021; and PG&E Corporation and the Utility filed a demurrer with respect to the plaintiffs' inverse condemnation claims. On December 10, 2021, the court overruled the demurrer. On July 20, 2022, PG&E Corporation and the Utility filed a motion for summary adjudication on individual plaintiffs' claims for punitive damages. On July 14, 2024, the court vacated the bellwether trial date that had been scheduled for August 26, 2024, as well as the hearing on the motion for summary adjudication."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "2019 Kincade Fire",
+      "text": "On October 11, 2022, the Utility entered into a tolling agreement with Cal OES, extending their time to file a complaint."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "2019 Kincade Fire",
+      "text": "Based on the current state of the law concerning inverse condemnation in California and the facts and circumstances available to PG&E Corporation and the Utility as of the date of this filing, including Cal Fire's determination of the cause and the information gathered as part of PG&E Corporation's and the Utility's investigation, PG&E Corporation and the Utility believe it is probable that they will incur a loss in connection with the 2019 Kincade fire. PG&E Corporation and the Utility recorded a liability in the aggregate amount of $1.225 billion as of December 31, 2024 (before available insurance). In each of the first and second quarters of 2025, PG&E Corporation and the Utility recorded additional charges of $50 million, for an aggregate liability of $1.325 billion (before available insurance)."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "2019 Kincade Fire",
+      "text": "PG&E Corporation's and the Utility's accrued estimated losses represent the best estimate of the liability and do not include any claims related to Cal OES or any punitive damages."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "2019 Kincade Fire",
+      "text": "The following table presents changes in the best estimate of PG&E Corporation's and the Utility's reasonably estimable losses, net of payments, for claims arising from the 2019 Kincade fire since December 31, 2024."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "2019 Kincade Fire",
+      "text": "Loss Accrual (in millions)\nBalance at December 31, 2024 | $ | 267\nAccrued Losses | 100\nPayments | (329)\nBalance at December 31, 2025 | $ | 38"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "2019 Kincade Fire",
+      "text": "The Utility has fully collected its liability insurance coverage for third-party liability attributable to the 2019 Kincade fire, which was for an aggregate amount of $430 million."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "2019 Kincade Fire",
+      "text": "As of December 31, 2025, the Utility received $111 million from the Wildfire Fund related to the 2019 Kincade fire. The Utility has recorded a deferred gain for this amount, which is included in Other noncurrent liabilities in PG&E Corporation's and the Utility's Consolidated Balance Sheets. See \"Wildfire Fund Recoveries under AB 1054 and SB 254\" below."
+     },
+     {
+      "heading": true,
+      "ord": 21,
+      "text": "2021 Dixie Fire"
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "2021 Dixie Fire",
+      "text": "According to the Cal Fire Investigation Report on the 2021 Dixie fire (the \"Cal Fire Investigation Report\"), on July 13, 2021, at approximately 5:07 p.m. Pacific Time, a wildfire began in the Feather River Canyon near Cresta Dam (the \"2021 Dixie fire\"), located in the service area of the Utility. According to the Cal Fire Investigation Report, the 2021 Dixie fire consumed 963,309 acres and resulted in 1,311 structures destroyed and 94 structures damaged (including 763 residential homes, 12 multi-family homes, 8 commercial residential homes, 148 nonresidential commercial structures, and 466 detached structures), and four first-responder injuries. The Cal Fire Investigation Report does not attribute a fatality that was previously published in an October 25, 2021 Cal Fire incident report to the 2021 Dixie fire."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "2021 Dixie Fire",
+      "text": "On January 4, 2022, Cal Fire issued a press release with its determination that the 2021 Dixie fire was caused by a tree contacting electrical distribution lines owned and operated by the Utility. On June 7, 2022, the Utility received a copy of the Cal Fire Investigation Report, which states that the fire ignited when a tree fell and contacted electrical distribution lines owned and operated by the Utility, and the Cal Fire Investigation Report has been made publicly available. The Cal Fire Investigation Report alleges that the Utility acted negligently in its response to the initial outage and fault that caused the 2021 Dixie fire. The Cal Fire Investigation Report also alleges that the subject tree had visible outward signs of damage and decay which would have been noticeable at the ground level, and that a brief visual inspection should have discovered the decay. Based on the information currently available to the Utility, through its ongoing investigation, including its inspection records, operating and inspection protocols and procedures, implementation of those protocols and procedures, and day-of-event response, the Utility believes its personnel acted reasonably (within the meaning of the applicable prudency standard discussed under \"Regulatory Recovery\" below) given the information available at the time and followed applicable policies and protocols both before ignition and in the day-of-event response. While an intervenor in a future cost recovery proceeding may argue the Cal Fire Investigation Report itself creates serious doubt with respect to the reasonableness of the Utility's conduct, PG&E Corporation and the Utility do not believe the report identifies sufficient facts to shift the burden of proof applicable in a proceeding for cost recovery to the Utility. (See \"Regulatory Recovery\" and \"Wildfire Fund Recoveries under AB 1054 and SB 254\" below.) PG&E Corporation and the Utility disagree with many allegations in the Cal Fire Investigation Report and plan to vigorously contest them. However, if the CPUC or the FERC were to reach conclusions similar to those of the Cal Fire Investigation Report, it may determine that the Utility had been imprudent, in which case some or all of its costs recorded to the WEMA would not be recoverable, the Utility would not be able to recover costs through FERC TO rates, or the Utility would be required to reimburse the Wildfire Fund for the costs and expenses that are allocated to it."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "2021 Dixie Fire",
+      "text": "As of February 4, 2026, PG&E Corporation and the Utility are aware of approximately 189 complaints on behalf of at least 9,034 individual plaintiffs related to the 2021 Dixie fire. The plaintiffs seek damages that include wrongful death, property damage, economic loss, medical monitoring, punitive damages, exemplary damages, attorneys' fees and other damages. A trial with respect to one plaintiff has been scheduled for December 2, 2026. The court has scheduled and vacated numerous bellwether trial dates, including the previously scheduled bellwether trial date of June 23, 2025. No bellwether trial is scheduled. Pursuant to an agreed-upon alternative dispute resolution protocol, a voluntary process for plaintiffs to mediate their cases, when a mediation does not resolve a plaintiff's case, the plaintiff can opt to pursue a \"damages-only\" trial. One request for the court to set a damages-only trial is pending; the court has vacated all other previously scheduled damages-only trial dates."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "2021 Dixie Fire",
+      "text": "Cal Fire filed a complaint against the Utility to recover suppression and investigation costs on June 30, 2023. The Utility filed an amended answer to the complaint on September 30, 2024. On October 10, 2024, Cal Fire filed a demurrer and motion to strike portions of the amended answer. On February 7, 2025, the court issued a ruling sustaining Cal Fire's demurrer and striking portions of the Utility's amended answer. On April 7, 2025, the Utility filed a petition for writ of mandate in the California First District Court of Appeal, seeking an order directing the trial court to reverse the ruling on Cal Fire's demurrer and motion to strike. On April 30, 2025, in response to the Court of Appeal's request, Cal Fire filed an opposition to the Utility's writ. The Utility filed a reply to the opposition on May 9, 2025. As of February 4, 2026, the writ remains pending with the Court of Appeal."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "2021 Dixie Fire",
+      "text": "On February 7, 2023, the Utility entered into a tolling agreement with Cal OES, extending the agency's time to file a complaint. That tolling agreement remains in effect."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "2021 Dixie Fire",
+      "text": "PG&E Corporation and the Utility are aware of a separate putative class complaint, primarily seeking relief in the form of medical monitoring. On January 28, 2026, plaintiffs filed their fifth amended complaint in that case. On December 12, 2025, plaintiffs filed their motion for class certification, and the hearing date on the motion is scheduled for June 18, 2026."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "2021 Dixie Fire",
+      "text": "Based on the current state of the law concerning inverse condemnation in California and the facts and circumstances available to PG&E Corporation and the Utility as of the date of this filing, including Cal Fire's determination of the cause and the information gathered as part of PG&E Corporation's and the Utility's investigation, PG&E Corporation and the Utility believe it is probable that they will incur a loss in connection with the 2021 Dixie fire. PG&E Corporation and the Utility recorded a liability in the aggregate amount of $1.925 billion as of December 31, 2024 (before available recoveries). Based on the facts and circumstances available to PG&E Corporation and the Utility as of the date of this filing, including their experience with settlements, PG&E Corporation and the Utility recorded additional charges during 2025 of $225 million, of which $25 million was recorded in the fourth quarter, for an aggregate liability of $2.150 billion (before available recoveries)."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "2021 Dixie Fire",
+      "text": "PG&E Corporation's and the Utility's accrued estimated losses of $2.150 billion do not include, among other things: (i) any amounts for potential penalties or fines that may be imposed by courts or other governmental entities on PG&E Corporation or the Utility, (ii) any punitive damages, (iii) any amounts in respect of compensation claims by federal or state agencies other than Cal Fire, including for fire suppression costs and damages related to federal land, (iv) class action medical monitoring costs, or (v) any other amounts that are not reasonably estimable."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "2021 Dixie Fire",
+      "text": "As noted above, the aggregate estimated liability for claims in connection with the 2021 Dixie fire does not include potential claims for fire suppression costs, other than Cal Fire, or damage to land and vegetation in national parks or national forests. As to these damages, PG&E Corporation and the Utility have not concluded that a loss is probable. PG&E Corporation and the Utility are unable to reasonably estimate the range of possible losses for any such claims due to, among other factors, incomplete information as to facts pertinent to potential claims and defenses, as well as facts that would bear on the amount, type, and valuation of vegetation loss, potential reforestation, habitat loss, and other resources damaged or destroyed by the 2021 Dixie fire. PG&E Corporation and the Utility believe, however, that such losses could be significant with respect to fire suppression costs due to the size and duration of the 2021 Dixie fire and corresponding magnitude of fire suppression resources dedicated to fighting the 2021 Dixie fire and with respect to claims for damage to land and vegetation in national parks or national forests due to the very large number of acres of national parks and national forests that were affected by the 2021 Dixie fire. According to the Cal Fire Investigation Report, over $650 million of costs had been incurred in suppressing the 2021 Dixie fire. The Utility estimates that the fire burned approximately 70,000 acres of national parks and approximately 685,000 acres of national forests."
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "2021 Dixie Fire",
+      "text": "The following table presents changes in PG&E Corporation's and the Utility's reasonably estimable losses, net of payments, for claims arising from the 2021 Dixie fire since December 31, 2024."
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "2021 Dixie Fire",
+      "text": "Loss Accrual (in millions)\nBalance at December 31, 2024 | $ | 567\nAccrued Losses | 225\nPayments | (549)\nBalance at December 31, 2025 | $ | 243"
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "2021 Dixie Fire",
+      "text": "As of December 31, 2025, the Utility recorded an insurance receivable of $521 million for probable insurance recoveries in connection with the 2021 Dixie fire."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "2021 Dixie Fire",
+      "text": "The Utility recorded an aggregate Wildfire Fund receivable of $1.150 billion for probable recoveries in connection with the 2021 Dixie fire, of which it had received $851 million as of December 31, 2025. AB 1054 provides that the CPUC may allocate costs and expenses in the application for cost recovery in full or in part taking into account factors both within and beyond the utility's control that may have exacerbated the costs and expenses, including humidity, temperature, and winds. PG&E Corporation and the Utility believe that, even if it found that the Utility acted unreasonably, the CPUC would nevertheless authorize recovery in part. See \"Wildfire Fund Recoveries under AB 1054 and SB 254\" below. As of December 31, 2025, the Utility also recorded a $97 million reduction to its regulatory liability for wildfire-related claims costs that were determined to be probable of recovery through the FERC TO formula rate and a $535 million regulatory asset for costs that were determined to be probable of recovery through the WEMA. See \"Regulatory Recovery\" below. Decreases in the amount of the insurance receivable for the 2021 Dixie fire may also increase the amount that is probable of recovery through the FERC TO formula rate and the WEMA."
+     },
+     {
+      "heading": true,
+      "ord": 35,
+      "text": "2022 Mosquito Fire"
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "2022 Mosquito Fire",
+      "text": "On September 6, 2022, at approximately 6:17 p.m. Pacific Time, the Utility was notified that a wildfire had ignited near Oxbow Reservoir in Placer County, California (the \"2022 Mosquito fire\"), located in the service area of the Utility. The National Wildfire Coordinating Group's InciWeb incident overview dated November 4, 2022 at 6:30 p.m. Pacific Time indicated that the 2022 Mosquito fire had consumed approximately 76,788 acres at that time. It also indicated no fatalities, no injuries, 78 structures destroyed, and 13 structures damaged (including 44 residential homes and 40 detached structures) and that the fire was 100% contained."
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "2022 Mosquito Fire",
+      "text": "The USFS has indicated to the Utility an initial assessment that the fire started in the area of the Utility's power line on National Forest System lands and that the USFS is conducting a criminal investigation into the 2022 Mosquito fire. On September 24, 2022, the USFS removed and took possession of one of the Utility's transmission poles and attached equipment. The USFS has not issued a determination as to the cause."
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "2022 Mosquito Fire",
+      "text": "The cause of the 2022 Mosquito fire remains under investigation by the USFS, the United States Department of Justice, and the CPUC. PG&E Corporation and the Utility are cooperating with the investigations. It is uncertain when any such investigations will be complete. PG&E Corporation and the Utility are also conducting their own investigation into the cause of the 2022 Mosquito fire. This investigation is ongoing."
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "2022 Mosquito Fire",
+      "text": "As of February 4, 2026, PG&E Corporation and the Utility are aware of approximately 35 complaints on behalf of at least 2,939 individual plaintiffs related to the 2022 Mosquito fire. Placer County Water Agency (\"PCWA\"), Middle Fork Project Finance Authority, and a group of six public entities have each filed complaints. The plaintiffs seek damages that include property damage, economic loss, punitive damages, exemplary damages, attorneys' fees, and other damages. In January 2026, PG&E Corporation and the Utility entered into settlement agreements with five public entities. The court has set individual claimant bellwether trial dates for April 13, 2026."
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "2022 Mosquito Fire",
+      "text": "On May 28, 2025, the Utility executed an amendment to a tolling agreement with Cal OES, extending the agency's time to file a complaint. That tolling agreement remains in effect."
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "2022 Mosquito Fire",
+      "text": "On August 21, 2025, Cal Fire filed a complaint against the Utility for fire suppression and investigation costs."
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "2022 Mosquito Fire",
+      "text": "Based on the current state of the law concerning inverse condemnation in California and the facts and circumstances available to PG&E Corporation and the Utility as of the date of this filing, including the information gathered as part of PG&E Corporation's and the Utility's investigation, PG&E Corporation and the Utility believe it is probable that they will incur a loss in connection with the 2022 Mosquito fire. PG&E Corporation and the Utility recorded a liability in the aggregate amount of $100 million as of December 31, 2024 (before available recoveries). During 2025, PG&E Corporation and the Utility recorded additional charges of $250 million, of which $100 million was recorded in the fourth quarter, for an aggregate liability of $350 million (before available recoveries)."
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "2022 Mosquito Fire",
+      "text": "PG&E Corporation's and the Utility's accrued estimated losses do not include, among other things: (i) any amounts for potential penalties or fines that may be imposed by courts or other governmental entities on PG&E Corporation or the Utility, (ii) any punitive damages, (iii) amounts in respect of compensation claims by federal agencies for federal fire suppression costs and damages related to federal land, other than claims by PCWA or (iv) any other amounts that are not reasonably estimable."
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "2022 Mosquito Fire",
+      "text": "As noted above, the aggregate estimated liability for claims in connection with the 2022 Mosquito fire does not include potential claims for fire suppression costs from federal agencies or damage to land and vegetation in national parks or national forests. As to these damages, PG&E Corporation and the Utility have not concluded that a loss is probable. PG&E Corporation and the Utility are unable to reasonably estimate the range of possible losses for any such claims due to, among other factors, incomplete information as to facts pertinent to potential claims and defenses, as well as facts that would bear on the amount, type, and valuation of vegetation loss, potential reforestation, habitat loss, and other resources damaged or destroyed by the 2022 Mosquito fire."
+     },
+     {
+      "heading": false,
+      "ord": 45,
+      "subheading": "2022 Mosquito Fire",
+      "text": "The following table presents changes in PG&E Corporation's and the Utility's reasonably estimable losses, net of payments, for claims arising from the 2022 Mosquito fire since December 31, 2024."
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "2022 Mosquito Fire",
+      "text": "Loss Accrual (in millions)\nBalance at December 31, 2024 | $ | 82\nAccrued Losses | 250\nPayments | (89)\nBalance at December 31, 2025 | $ | 243"
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "2022 Mosquito Fire",
+      "text": "As of December 31, 2025, the Utility recorded an insurance receivable of $363 million for probable insurance recoveries in connection with the 2022 Mosquito fire, including claims and legal fees. As of December 31, 2025, the Utility also recorded a $7 million reduction to its regulatory liability for wildfire-related claims costs that were determined to be probable of recovery through the FERC TO formula rate and a $54 million regulatory asset for costs that were determined to be probable of recovery through the WEMA. See \"Regulatory Recovery\" below."
+     },
+     {
+      "heading": true,
+      "ord": 48,
+      "text": "Loss Recoveries"
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "Loss Recoveries",
+      "text": "PG&E Corporation and the Utility have recovery mechanisms available for wildfire liabilities including from insurance, through rates, and from the Wildfire Fund. PG&E Corporation and the Utility record a receivable for a recovery when it is deemed probable that recovery of a recorded loss will occur, and the Utility can reasonably estimate the amount or its range. While the Utility plans to seek recovery of all insured losses, it is unable to predict the ultimate amount and timing of such recoveries. For more information on the applicable facts and circumstances of the corresponding wildfires, see \"2019 Kincade Fire,\" \"2021 Dixie Fire,\" and \"2022 Mosquito Fire.\""
+     },
+     {
+      "heading": false,
+      "ord": 50,
+      "subheading": "Loss Recoveries",
+      "text": "Total probable recoveries for the 2021 Dixie fire and the 2022 Mosquito fire as of December 31, 2025 are:"
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "Loss Recoveries",
+      "text": "Potential Recovery Source (in millions) | 2021 Dixie fire | 2022 Mosquito fire\nInsurance | $ | 521 | $ | 363\nFERC TO rates | 97 | 7\nWEMA | 535 | 54\nWildfire Fund | 1,150 | -\nProbable recoveries at December 31, 2025 (1) | $ | 2,303 | $ | 424"
+     },
+     {
+      "heading": false,
+      "ord": 52,
+      "subheading": "Loss Recoveries",
+      "text": "(1) Includes legal costs of $148 million and $73 million related to the 2021 Dixie fire and 2022 Mosquito fire, respectively, as of December 31, 2025."
+     },
+     {
+      "heading": false,
+      "ord": 53,
+      "subheading": "Loss Recoveries",
+      "text": "The Utility could be subject to significant liability in connection with these wildfire events. If such liability is not recoverable from insurance or the other mechanisms described in this section, it could have a material impact on PG&E Corporation's and the Utility's financial condition, results of operations, liquidity, and cash flows."
+     },
+     {
+      "heading": true,
+      "ord": 54,
+      "text": "Insurance"
+     },
+     {
+      "heading": true,
+      "ord": 55,
+      "text": "Self-Insurance"
+     },
+     {
+      "heading": false,
+      "ord": 56,
+      "subheading": "Self-Insurance",
+      "text": "Since August 2023, the Utility's wildfire liability insurance for amounts up to $1.0 billion has been entirely based on self-insurance and will remain as such through at least 2026. The self-insurance program includes a 5% deductible, capped at a maximum of $50 million, on claims that are incurred each year."
+     },
+     {
+      "heading": true,
+      "ord": 57,
+      "text": "Insurance Receivable"
+     },
+     {
+      "heading": false,
+      "ord": 58,
+      "subheading": "Insurance Receivable",
+      "text": "As of December 31, 2025, PG&E Corporation and the Utility have recorded total probable insurance recoveries of $521 million and $363 million in connection with the 2021 Dixie fire and the 2022 Mosquito fire, respectively. PG&E Corporation and the Utility intend to seek full recovery for all insured losses."
+     },
+     {
+      "heading": false,
+      "ord": 59,
+      "subheading": "Insurance Receivable",
+      "text": "The balances for insurance receivables with respect to wildfires are included in Other accounts receivable in PG&E Corporation's and the Utility's Consolidated Balance Sheets. The following table presents changes in accrued insurance recoveries, net of reimbursements received, for the 2021 Dixie fire and 2022 Mosquito fire since December 31, 2024:"
+     },
+     {
+      "heading": false,
+      "ord": 60,
+      "subheading": "Insurance Receivable",
+      "text": "Insurance Receivable (in millions) | 2021 Dixie fire | 2022 Mosquito fire | Total\nBalance at December 31, 2024 | $ | 27 | $ | 90 | $ | 117\nAccrued insurance recoveries | (6) | 273 | 267\nReimbursements | (20) | (82) | (102)\nBalance at December 31, 2025 | $ | 1 | $ | 281 | $ | 282"
+     },
+     {
+      "heading": true,
+      "ord": 61,
+      "text": "Regulatory Recovery"
+     },
+     {
+      "heading": false,
+      "ord": 62,
+      "subheading": "Regulatory Recovery",
+      "text": "Section 451.1 of the Public Utilities Code provides that when determining an application to recover costs and expenses arising from a covered wildfire, the CPUC shall allow cost recovery if the costs and expenses are just and reasonable (i.e., the \"prudency standard\"). AB 1054 states that a utility with a valid safety certification for the time period in which a covered wildfire ignited \"shall be deemed to have been reasonable\" unless \"a party to the proceeding creates a serious doubt as to the reasonableness of the electrical corporation's conduct,\" in which case the burden shifts to the utility to prove its conduct was reasonable. The Utility had a valid safety certification at the time of the 2021 Dixie fire and the 2022 Mosquito fire, so any analysis of cost recovery starts with this reasonableness presumption. AB 1054 also allows the CPUC to allocate costs and expenses \"in full or in part taking into account factors both within and beyond the Utility's control that may have exacerbated the costs and expenses, including humidity, temperature, and winds.\""
+     },
+     {
+      "heading": false,
+      "ord": 63,
+      "subheading": "Regulatory Recovery",
+      "text": "The Utility's recorded receivables under the WEMA and with respect to the Wildfire Fund take into account this revised prudency standard and the presumption of reasonableness of the Utility's conduct, based on the Utility's interpretation of AB 1054 and the information currently available to the Utility. Although the concept of \"serious doubt\" has been applied in other regulatory proceedings, such as FERC proceedings, the revised prudency standard under AB 1054 has not been interpreted or applied by the CPUC and it is possible that the CPUC could interpret or apply the standard differently, in which case the Utility may not be able to recover all or a portion of expenses that it has recorded as a receivable."
+     },
+     {
+      "heading": true,
+      "ord": 64,
+      "text": "FERC TO Rates"
+     },
+     {
+      "heading": false,
+      "ord": 65,
+      "subheading": "FERC TO Rates",
+      "text": "The Utility recognizes income and reduces its regulatory liability for potential refund through future FERC TO formula rates for a portion of the third-party wildfire-related claims in excess of insurance coverage. The FERC presumes that a utility's expenditures are prudent and permits cost recovery unless a party raises a serious doubt regarding the prudency of such costs. The allocation to transmission customers was based on a FERC-approved allocation factor as determined in the formula rate. Based on information currently available to the Utility regarding the 2021 Dixie fire and the 2022 Mosquito fire, as of December 31, 2025, the Utility recorded reductions of $97 million and $7 million, respectively, to its regulatory liability for wildfire-related claims costs that were determined to be probable of recovery through the FERC TO formula rate."
+     },
+     {
+      "heading": true,
+      "ord": 66,
+      "text": "WEMA"
+     },
+     {
+      "heading": false,
+      "ord": 67,
+      "subheading": "WEMA",
+      "text": "The WEMA provides for tracking of incremental wildfire claims, outside legal costs, and insurance premiums above those authorized in rates. With respect to wildfire claims and outside legal costs, the Utility expects that the same prudency standard as applies to the Wildfire Fund would also be applied in any CPUC review of an application filed by the Utility seeking recovery of such costs recorded to the WEMA. See \"Wildfire Fund Recoveries under AB 1054 and SB 254\" below. As of December 31, 2025, based on information currently available to the Utility, incremental wildfire claims-related costs for the 2021 Dixie fire and the 2022 Mosquito fire were determined to be probable of recovery, and the Utility recorded $535 million and $54 million, respectively, as regulatory assets in the WEMA."
+     },
+     {
+      "heading": true,
+      "ord": 68,
+      "text": "Wildfire Fund Recoveries under AB 1054 and SB 254"
+     },
+     {
+      "heading": false,
+      "ord": 69,
+      "subheading": "Wildfire Fund Recoveries under AB 1054 and SB 254",
+      "text": "AB 1054 became law on July 12, 2019, and SB 254 became law on September 19, 2025. AB 1054 provides for the establishment of a statewide fund that will be available for eligible electric utility companies to pay eligible claims for liabilities arising from wildfires occurring after July 12, 2019 that are caused by the applicable electric utility company's equipment, subject to the terms and conditions of AB 1054. SB 254 provides for a Continuation Account which is designed to provide additional liquidity to reimburse catastrophic wildfire-related claims that occur after September 19, 2025, subject to the terms and conditions of SB 254. Each of California's large electric IOUs has elected to participate in the Wildfire Fund and the Continuation Account. Eligible claims are claims for third-party damages resulting from any such wildfires, limited to the portion of such claims that exceeds the greater of (i) $1.0 billion in the aggregate arising from wildfires in any coverage year and (ii) the amount of insurance coverage required to be in place for the electric utility company pursuant to Section 3293 of the Public Utilities Code, added by AB 1054. The accrued Wildfire Fund receivable as of December 31, 2025 reflects an expectation that the coverage year will be based on the calendar year."
+     },
+     {
+      "heading": false,
+      "ord": 70,
+      "subheading": "Wildfire Fund Recoveries under AB 1054 and SB 254",
+      "text": "Utilities that draw from the Wildfire Fund or the Continuation Account will only be required to reimburse amounts that are determined by the CPUC in a proceeding for cost recovery not to be just and reasonable, applying the prudency standard in AB 1054 and after allocating costs and expenses for cost recovery based on relevant factors both within and outside of a utility's control that may have exacerbated the costs and expenses. As amended by SB 254, the reimbursement requirement is subject to a disallowance cap equal to 20% of the equity portion of the utility's electric transmission and distribution rate base in the year of the ignition. A utility would not be required to reimburse the Wildfire Fund or the Continuation Account for disallowances that exceed the disallowance cap in the aggregate in a three calendar-year period. For the Continuation Account, the amount of reimbursement would also be reduced by the amount of contributions for which the utility has not claimed a reduction. For the Utility, the disallowance cap would be approximately $4.7 billion for 2025. This disallowance cap is based on the equity portion of the Utility's forecasted weighted-average 2025 electric transmission and distribution rate base, which is subject to adjustment based on changes in the Utility's electric transmission and distribution rate base. The disallowance cap is inapplicable in certain circumstances, including if the Wildfire Fund administrator determines that the electric utility company's actions or inactions that resulted in the applicable wildfire constituted \"conscious or willful disregard for the rights and safety of others,\" or the electric utility company failed to maintain a valid safety certification. Costs that the CPUC determines to be just and reasonable in accordance with the prudency standard in AB 1054 will not be reimbursed to the Wildfire Fund or the Continuation Account, resulting in a draw-down of the Wildfire Fund or Continuation Account, as applicable."
+     },
+     {
+      "heading": false,
+      "ord": 71,
+      "subheading": "Wildfire Fund Recoveries under AB 1054 and SB 254",
+      "text": "Before the expiration of any current safety certification, the Utility must request a new safety certification from the OEIS, which the Utility expects to be issued within 90 days if the Utility has provided documentation that it has satisfied the requirements for the safety certification pursuant to Section 8389(e) of the Public Utilities Code, added by AB 1054. An issued safety certification is valid for 12 months or until a timely request for a new safety certification is acted upon, whichever occurs later. The safety certification is separate from the CPUC's enforcement authority and does not preclude the CPUC from pursuing remedies for safety or other applicable violations."
+     },
+     {
+      "heading": false,
+      "ord": 72,
+      "subheading": "Wildfire Fund Recoveries under AB 1054 and SB 254",
+      "text": "The Wildfire Fund is expected to be capitalized with at least $21 billion through (i) a 15-year non-bypassable charge to customers, (ii) $7.5 billion in initial contributions from California's three large electric IOUs and (iii) $300 million in annual contributions paid by the participating utilities for a 10-year period. If the administrator determines that additional annual contributions are necessary, the Continuation Account would be capitalized with up to $18 billion, of which $9 billion would be contributed through a non-bypassable charge from customers, $5.1 billion would be contributed by the utilities, and an additional $3.9 billion would be contributed by the utilities if the administrator determines that additional contributions are needed."
+     },
+     {
+      "heading": false,
+      "ord": 73,
+      "subheading": "Wildfire Fund Recoveries under AB 1054 and SB 254",
+      "text": "The Wildfire Fund and Continuation Account will only be available for payment of eligible claims so long as they have sufficient funds remaining. Such funds could be depleted more quickly than PG&E Corporation's and the Utility's 20-year estimate for the life of the Wildfire Fund, including as a result of claims made by California's other participating utilities. The Wildfire Fund is available to pay for the Utility's eligible claims arising between July 12, 2019, the effective date of AB 1054, and September 19, 2025, the effective date of SB 254. Payments for eligible claims arising between the effective date of AB 1054 and the Utility's emergence from Chapter 11 are subject to a limit of 40% of the allowed amount of such claims. The 40% limit does not apply to eligible claims that arise after the Utility's emergence from Chapter 11."
+     },
+     {
+      "heading": false,
+      "ord": 74,
+      "subheading": "Wildfire Fund Recoveries under AB 1054 and SB 254",
+      "text": "AB 1054 authorizes the payment of funds to a participating utility where that utility has demonstrated that it exercised reasonable business judgment in the valuation and payment of third-party claims."
+     },
+     {
+      "heading": false,
+      "ord": 75,
+      "subheading": "Wildfire Fund Recoveries under AB 1054 and SB 254",
+      "text": "PG&E Corporation and the Utility's Wildfire Fund recoveries are reflected in Wildfire-related claims, net of recoveries in the Consolidated Statements of Income to the extent PG&E Corporation and the Utility determine that it is probable the CPUC will conclude that the Utility's conduct was just and reasonable or when the Utility is not otherwise required to reimburse the Wildfire Fund."
+     },
+     {
+      "heading": false,
+      "ord": 76,
+      "subheading": "Wildfire Fund Recoveries under AB 1054 and SB 254",
+      "text": "As of December 31, 2025, PG&E Corporation and the Utility recorded $295 million and $4 million in Accounts receivable - Other and Other noncurrent assets, respectively, for Wildfire Fund receivables related to the 2021 Dixie fire. The following table presents changes in accrued Wildfire Fund recoveries, net of claim payments received from the Wildfire Fund, for the 2021 Dixie fire since December 31, 2024:"
+     },
+     {
+      "heading": false,
+      "ord": 77,
+      "subheading": "Wildfire Fund Recoveries under AB 1054 and SB 254",
+      "text": "Wildfire Fund Receivable (in millions) | 2021 Dixie fire\nBalance at December 31, 2024 | $ | 756\nAccrued Wildfire Fund recoveries | 225\nClaims paid by Wildfire Fund | (682)\nBalance at December 31, 2025 | $ | 299"
+     },
+     {
+      "heading": false,
+      "ord": 78,
+      "subheading": "Wildfire Fund Recoveries under AB 1054 and SB 254",
+      "text": "For more information, see Note 2 above."
+     },
+     {
+      "heading": true,
+      "ord": 79,
+      "text": "Wildfire-Related Securities Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 80,
+      "subheading": "Wildfire-Related Securities Litigation",
+      "text": "As further described under the headings \"Wildfire-Related Securities Claims in District Court\" and \"Wildfire-Related Securities Claims-Claims in the Bankruptcy Court Process,\" PG&E Corporation and the Utility face certain wildfire-related securities claims related to the 2017 Northern California wildfires and other claims related to the 2018 Camp fire and the PSPS program in the Chapter 11 Cases (i.e., the Subordinated Claims), and certain former directors, former officers, and underwriters of certain note offerings face wildfire-related securities claims in the District Court action. The claims described under the heading \"Wildfire-Related Securities Claims in District Court\" are referred to as the \"Wildfire-Related Non-Bankruptcy Securities Claims\" and collectively with the claims described under the heading \"Wildfire-Related Securities Claims-Claims in the Bankruptcy Court Process\" are referred to in this section as the \"Wildfire-Related Securities Claims.\""
+     },
+     {
+      "heading": false,
+      "ord": 81,
+      "subheading": "Wildfire-Related Securities Litigation",
+      "text": "Based on the facts and circumstances available to PG&E Corporation and the Utility as of the date of this filing, PG&E Corporation believes it is probable that it will incur a loss in connection with these matters. PG&E Corporation has recorded a liability in the aggregate amount of $300 million, which represents its best estimate of probable losses for the Wildfire-Related Securities Claims. PG&E Corporation believes that it is reasonably possible that the amount of loss could be greater or less than the accrued estimated amount due to the number of plaintiffs and the complexity of the litigation."
+     },
+     {
+      "heading": true,
+      "ord": 82,
+      "text": "Wildfire-Related Securities Claims in District Court"
+     },
+     {
+      "heading": false,
+      "ord": 83,
+      "subheading": "Wildfire-Related Securities Claims in District Court",
+      "text": "In June 2018, two purported securities class actions were filed in the District Court, naming PG&E Corporation and certain of its former officers as defendants, entitled David C. Weston v. PG&E Corporation, et al. and Jon Paul Moretti v. PG&E Corporation, et al. The complaints alleged material misrepresentations and omissions in various PG&E Corporation public disclosures related to, among other things, vegetation management and other issues connected to the 2017 Northern California wildfires. The complaints asserted claims under Section 10(b) and Section 20(a) of the Exchange Act and Rule 10b-5 promulgated thereunder, and sought unspecified monetary relief, interest, attorneys' fees and other costs. Both complaints identified a proposed class period of April 29, 2015 to June 8, 2018. On September 10, 2018, the court consolidated both cases, and the litigation is now denominated In re PG&E Corporation Securities Litigation, U.S. District Court for the Northern District of California, Case No. 18-03509. The court also appointed the Public Employee Retirement Association of New Mexico (\"PERA\") as lead plaintiff. PERA filed a consolidated amended complaint on November 9, 2018. On December 14, 2018, PERA filed a second amended consolidated complaint to add allegations regarding the 2018 Camp fire, including allegations regarding transmission line safety and the PSPS program."
+     },
+     {
+      "heading": false,
+      "ord": 84,
+      "subheading": "Wildfire-Related Securities Claims in District Court",
+      "text": "On February 22, 2019, a third purported securities class action was filed in the District Court, entitled York County on behalf of the York County Retirement Fund, et al. v. Rambo, et al. (the \"York County Action\"). The complaint named as defendants certain former officers and directors, as well as the underwriters of four public offerings of notes from 2016 to 2018. Neither PG&E Corporation nor the Utility was named as a defendant. The complaint asserted claims under Section 11 of the Securities Act of 1933, as amended, based on alleged material misrepresentations and omissions in connection with the note offerings related to, among other things, PG&E Corporation's and the Utility's vegetation management and wildfire safety measures. On May 7, 2019, the York County Action was consolidated with In re PG&E Corporation Securities Litigation."
+     },
+     {
+      "heading": false,
+      "ord": 85,
+      "subheading": "Wildfire-Related Securities Claims in District Court",
+      "text": "On May 28, 2019, the plaintiffs in the consolidated securities actions filed a third amended consolidated class action complaint, which includes the claims asserted in the previously filed actions and names as defendants certain former officers and directors and the underwriters. While PG&E Corporation and the Utility are also named as defendants, the claims against PG&E Corporation and the Utility may only be pursued in Bankruptcy Court. On October 24, 2024, the officer, director, and underwriter defendants filed renewed motions to dismiss the third amended complaint. On September 30, 2025, the District Court granted the motions to dismiss with leave to amend. On November 14, 2025, the plaintiffs filed a fourth amended consolidated class action complaint. On December 22, 2025, the officer, director, and underwriter defendants filed motions to dismiss the fourth amended complaint."
+     },
+     {
+      "heading": false,
+      "ord": 86,
+      "subheading": "Wildfire-Related Securities Claims in District Court",
+      "text": "On January 10, 2026, PERA filed a motion for preliminary approval of a $100 million proposed settlement among PERA, the defendants, PG&E Corporation, and the Utility, to resolve the consolidated securities actions. The proposed settlement is subject to District Court approval. A hearing on the motion for preliminary approval in the District Court is scheduled for February 26, 2026. Putative class members would have the right to opt out of the proposed settlement."
+     },
+     {
+      "heading": false,
+      "ord": 87,
+      "subheading": "Wildfire-Related Securities Claims in District Court",
+      "text": "On March 21, 2023, another group of shareholders filed a separate action in the District Court against certain former officers and directors, entitled Orbis Capital Limited et al., v. Williams et al., alleging similar claims to those alleged in In re PG&E Corporation Securities Litigation."
+     },
+     {
+      "heading": true,
+      "ord": 88,
+      "text": "Wildfire-Related Securities Claims-Claims in the Bankruptcy Court Process"
+     },
+     {
+      "heading": false,
+      "ord": 89,
+      "subheading": "Wildfire-Related Securities Claims-Claims in the Bankruptcy Court Process",
+      "text": "PG&E Corporation and the Utility intend to resolve securities claims filed in the bankruptcy consistent with the Plan. These claims consist of pre-petition claims against PG&E Corporation or the Utility under the federal securities laws related to, among other things, allegedly misleading statements or omissions with respect to vegetation management and wildfire safety disclosures, and are classified into separate categories under the Plan, each of which is subject to subordination under the United States Bankruptcy Code. The first category of claims consists of pre-petition claims arising from or related to the trading of common stock of PG&E Corporation (such claims, with certain other similar claims against PG&E Corporation, the \"HoldCo Rescission or Damage Claims\"). The second category of pre-petition claims, which comprises two separate classes under the Plan, consists of claims arising from the trading of debt securities issued by PG&E Corporation and the Utility (such claims, with certain other similar claims against PG&E Corporation and the Utility, the \"Subordinated Debt Claims,\" and together with the HoldCo Rescission or Damage Claims, the \"Subordinated Claims\")."
+     },
+     {
+      "heading": false,
+      "ord": 90,
+      "subheading": "Wildfire-Related Securities Claims-Claims in the Bankruptcy Court Process",
+      "text": "While PG&E Corporation and the Utility believe they have defenses to the Subordinated Claims, these defenses may not prevail and proceeds from any insurance may not be adequate to cover the full amount of the allowed claims. In that case, PG&E Corporation and the Utility will be required, pursuant to the Plan, to satisfy any such allowed claims as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 91,
+      "subheading": "Wildfire-Related Securities Claims-Claims in the Bankruptcy Court Process",
+      "text": "*each holder of an allowed HoldCo Rescission or Damage Claim will receive a number of shares of common stock of PG&E Corporation equal to such holder's HoldCo Rescission or Damage Claim Share (as such term is defined in the Plan); and"
+     },
+     {
+      "heading": false,
+      "ord": 92,
+      "subheading": "Wildfire-Related Securities Claims-Claims in the Bankruptcy Court Process",
+      "text": "*each holder of an allowed Subordinated Debt Claim will receive payment in full, in cash."
+     },
+     {
+      "heading": false,
+      "ord": 93,
+      "subheading": "Wildfire-Related Securities Claims-Claims in the Bankruptcy Court Process",
+      "text": "PG&E Corporation and the Utility have engaged in settlement efforts with respect to the Subordinated Claims. All such settlements have been conditioned upon, among other things, resolution of that claimant's Wildfire-Related Non-Bankruptcy Securities Claims. If any of the Subordinated Claims are ultimately not settled, PG&E Corporation and the Utility expect that those Subordinated Claims will be resolved by the Bankruptcy Court in the claims reconciliation process and treated as described above under the Plan. Under the Plan, after the Emergence Date, PG&E Corporation and the Utility have the authority to compromise, settle, object to, or otherwise resolve proofs of claim, and the Bankruptcy Court retains jurisdiction to hear disputes arising in connection with disputed claims. With respect to the Subordinated Claims, the claims reconciliation process may include litigation of the merits of such claims, including the filing of motions, fact discovery, and expert discovery. The total number and amount of allowed Subordinated Claims, if any, was not determined at the Emergence Date. To the extent any such claims are allowed, the total amount of such claims could be material, and therefore could result in (a) the issuance of a material number of shares of common stock of PG&E Corporation with respect to allowed HoldCo Rescission or Damage Claims, or (b) the payment of a material amount of cash with respect to allowed Subordinated Debt Claims. Such claims could have a material adverse impact on PG&E Corporation's and the Utility's financial condition, results of operations, liquidity, and cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 94,
+      "subheading": "Wildfire-Related Securities Claims-Claims in the Bankruptcy Court Process",
+      "text": "Further, if shares are issued in respect of allowed HoldCo Rescission or Damage Claims, it may be determined that, under the Plan, the Fire Victim Trust should receive additional shares of common stock of PG&E Corporation such that it would have owned 22.19% of the outstanding common stock of reorganized PG&E Corporation on the Emergence Date, assuming that such issuance of shares in satisfaction of the HoldCo Rescission or Damage Claims had occurred on the Emergence Date."
+     },
+     {
+      "heading": false,
+      "ord": 95,
+      "subheading": "Wildfire-Related Securities Claims-Claims in the Bankruptcy Court Process",
+      "text": "On January 25, 2021, the Bankruptcy Court issued an order to approve procedures to help facilitate the resolution of the Subordinated Claims. The order, among other things, established procedures allowing PG&E Corporation and the Utility to collect trading information with respect to the Subordinated Claims, to engage in an alternative dispute resolution process for resolving disputed Subordinated Claims, and to file certain omnibus claim objections with respect to the Subordinated Claims."
+     },
+     {
+      "heading": false,
+      "ord": 96,
+      "subheading": "Wildfire-Related Securities Claims-Claims in the Bankruptcy Court Process",
+      "text": "PG&E Corporation and the Utility have worked to resolve the Subordinated Claims in accordance with procedures approved by the Bankruptcy Court, including by collecting trading information from holders of Subordinated Claims. Also, pursuant to those procedures, PG&E Corporation and the Utility have filed numerous omnibus objections in the Bankruptcy Court to certain of the Subordinated Claims. The Bankruptcy Court has entered several orders disallowing and expunging Subordinated Claims that were subject to these omnibus objections, and certain Subordinated Claims subject to these omnibus objections remain pending. PG&E Corporation and the Utility expect to continue to prosecute omnibus objections with respect to certain of the Subordinated Claims and act under the procedures approved by the Bankruptcy Court to resolve the Subordinated Claims."
+     },
+     {
+      "heading": true,
+      "ord": 97,
+      "text": "Indemnification Obligations"
+     },
+     {
+      "heading": false,
+      "ord": 98,
+      "subheading": "Indemnification Obligations",
+      "text": "To the extent permitted by law, PG&E Corporation and the Utility have obligations to indemnify directors and officers for certain events or occurrences while a director or officer is or was serving in such capacity, which indemnification obligations may extend to the claims asserted against certain directors and officers in the securities class actions."
+     },
+     {
+      "heading": false,
+      "ord": 99,
+      "subheading": "Indemnification Obligations",
+      "text": "PG&E Corporation and the Utility additionally may have indemnification obligations to the underwriters for the Utility's note offerings, pursuant to the underwriting agreements associated with those offerings. PG&E Corporation's and the Utility's indemnification obligations to the officers, directors and underwriters may be limited or affected by the Chapter 11 Cases, among other things."
+     },
+     {
+      "heading": true,
+      "ord": 100,
+      "text": "NOTE 15: OTHER CONTINGENCIES AND COMMITMENTS"
+     },
+     {
+      "heading": false,
+      "ord": 101,
+      "subheading": "NOTE 15: OTHER CONTINGENCIES AND COMMITMENTS",
+      "text": "PG&E Corporation and the Utility have significant contingencies arising from their operations, including contingencies related to enforcement and litigation matters and environmental remediation. A provision for a loss contingency is recorded when it is both probable that a loss has been incurred and the amount of the loss can be reasonably estimated. PG&E Corporation and the Utility evaluate the range of reasonably estimated losses and record a provision based on the lower end of the range, unless an amount within the range is a better estimate than any other amount. The assessments of whether a loss is probable or reasonably possible, and whether the loss or a range of loss is estimable, often involve a series of complex judgments about future events. Loss contingencies are reviewed quarterly, and estimates are adjusted to reflect the impact of all known information, such as negotiations, discovery, settlements and payments, rulings, penalties related to regulatory compliance, advice of legal counsel, and other information and events pertaining to a particular matter. PG&E Corporation and the Utility exclude anticipated legal costs from the provision for loss and expense these costs as incurred. The Utility also has substantial financial commitments in connection with agreements entered into to support its operating activities. See \"Purchase Commitments\" below. PG&E Corporation's and the Utility's financial condition, results of operations, liquidity, and cash flows may be materially affected by the outcome of the following matters."
+     },
+     {
+      "heading": true,
+      "ord": 102,
+      "text": "CPUC Matters"
+     },
+     {
+      "heading": true,
+      "ord": 103,
+      "text": "Wildfire and Gas Safety Costs Interim Rate Relief Subject to Refund"
+     },
+     {
+      "heading": false,
+      "ord": 104,
+      "subheading": "Wildfire and Gas Safety Costs Interim Rate Relief Subject to Refund",
+      "text": "On June 15, 2023, the Utility filed a WGSC application with the CPUC requesting cost recovery of approximately $2.5 billion of recorded expenditures related to wildfire mitigation costs and gas safety and electric modernization costs."
+     },
+     {
+      "heading": false,
+      "ord": 105,
+      "subheading": "Wildfire and Gas Safety Costs Interim Rate Relief Subject to Refund",
+      "text": "The recorded expenditures for wildfire mitigation consist of $726 million in expenses and $1.5 billion in capital expenditures and cover activities during the years 2020 to 2022. The recorded expenditures for gas safety and electric modernization consist of $120 million in expenses and $118 million in capital expenditures and cover activities during the years 2017 to 2022. If approved, the requested cost recovery would result in an aggregate revenue requirement of $688 million. The costs addressed in the WGSC application are incremental to those previously authorized in the Utility's 2020 GRC and other proceedings."
+     },
+     {
+      "heading": false,
+      "ord": 106,
+      "subheading": "Wildfire and Gas Safety Costs Interim Rate Relief Subject to Refund",
+      "text": "On March 7, 2024, the CPUC approved a final decision authorizing the Utility to recover $516 million in interim rates to be recovered over at least 12 months starting April 1, 2024. The remaining $172 million will be recovered to the extent it is approved after the CPUC issues a final decision. Cost recovery requested in this application is subject to the CPUC's reasonableness review, which could result in some or all of the interim rate relief being subject to refund."
+     },
+     {
+      "heading": true,
+      "ord": 107,
+      "text": "Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 108,
+      "subheading": "Other Matters",
+      "text": "PG&E Corporation and the Utility are subject to various claims and lawsuits that separately are not considered material. Estimated liabilities for contingencies related to such matters totaled $151 million and $74 million as of December 31, 2025 and 2024, respectively. These amounts were included in Other current liabilities on the Consolidated Financial Statements. Included among these claims and lawsuits are the proofs of claim filed in the Chapter 11 Cases, except for proofs of claim discussed under \"Wildfire-Related Securities Claims-Claims in the Bankruptcy Court Process\" in Note 14 above. PG&E Corporation and the Utility have resolved a significant majority of the proofs of claim. PG&E Corporation and the Utility continue their review and analysis of certain remaining claims. PG&E Corporation and the Utility do not believe it is reasonably possible that the resolution of these matters will have a material impact on their financial condition, results of operations, or cash flows."
+     },
+     {
+      "heading": true,
+      "ord": 109,
+      "text": "Environmental Remediation Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 110,
+      "subheading": "Environmental Remediation Contingencies",
+      "text": "Environmental remediation contingencies are contingent liabilities that arise from federal, state, or local regulations requiring the remediation of contamination in soil, sediment, groundwater, and surface water. Given the complexities of the legal and regulatory environment and the inherent uncertainties involved in the early stages of a remediation project, the process for estimating remediation liabilities requires significant judgment. The Utility records an environmental remediation liability when the site assessments indicate that remediation is probable, and the Utility can reasonably estimate the loss or a range of probable amounts. The Utility records an environmental remediation liability based on the lower end of the range of estimated probable costs, unless an amount within the range is a better estimate than any other amount. Key factors that inform the development of estimated costs include the extent and types of hazardous substances at a potential site, the range of technologies that can be used for remediation, the determination of the Utility's liability in proportion to other responsible parties, and the extent to which such costs are recoverable from third parties. Where possible, the Utility estimates costs using site-specific information but also considers historical experience for costs incurred at similar sites depending on the level of information available. Amounts recorded are not discounted to their present value. The Utility's environmental remediation liability is primarily included in Noncurrent liabilities on the Consolidated Balance Sheets and is comprised of the following:"
+     },
+     {
+      "heading": false,
+      "ord": 111,
+      "subheading": "Environmental Remediation Contingencies",
+      "text": "Balance at\n(in millions) | December 31, 2025 | December 31, 2024\nTopock natural gas compressor station | $ | 315 | $ | 294\nHinkley natural gas compressor station | 99 | 97\nFormer MGP sites owned by the Utility or third parties (1) | 715 | 782\nUtility-owned generation facilities (other than fossil fuel-fired), other facilities, and third-party disposal sites (2) | 71 | 76\nFossil fuel-fired generation facilities and sites (3) | 17 | 18\nTotal environmental remediation liability | $ | 1,217 | $ | 1,267"
+     },
+     {
+      "heading": false,
+      "ord": 112,
+      "subheading": "Environmental Remediation Contingencies",
+      "text": "(1) Primarily driven by the following sites: San Francisco Beach Street, San Francisco Outside East Harbor, San Francisco East Harbor, San Francisco North Beach and San Francisco Fillmore Street."
+     },
+     {
+      "heading": false,
+      "ord": 113,
+      "subheading": "Environmental Remediation Contingencies",
+      "text": "(2) Primarily driven by Geothermal Landfill and Shell Pond site."
+     },
+     {
+      "heading": false,
+      "ord": 114,
+      "subheading": "Environmental Remediation Contingencies",
+      "text": "(3) Primarily driven by the San Francisco Potrero Power Plant."
+     },
+     {
+      "heading": false,
+      "ord": 115,
+      "subheading": "Environmental Remediation Contingencies",
+      "text": "The Utility's gas compressor stations, former MGP sites, power plant sites, gas gathering sites, and sites used by the Utility for the storage, recycling, and disposal of potentially hazardous substances are subject to requirements issued by the EPA under the Federal Resource Conservation and Recovery Act in addition to other state laws relating to hazardous substances. The Utility has a comprehensive program to comply with federal, state, and local laws and regulations related to hazardous materials, waste, remediation activities, and other environmental requirements."
+     },
+     {
+      "heading": false,
+      "ord": 116,
+      "subheading": "Environmental Remediation Contingencies",
+      "text": "The Utility's environmental remediation liability as of December 31, 2025, reflects its best estimate of probable future costs for remediation based on the current assessment data and regulatory obligations, but the Utility's actual costs could materially exceed its estimates. Future costs will depend on many factors, including the extent of work necessary to implement final remediation plans, the Utility's time frame for remediation, and unanticipated claims filed against the Utility. As of December 31, 2025, the Utility expected to recover $1.0 billion of its environmental remediation liability for certain sites through various ratemaking mechanisms authorized by the CPUC."
+     },
+     {
+      "heading": false,
+      "ord": 117,
+      "subheading": "Environmental Remediation Contingencies",
+      "text": "The table below presents the high end of the range for the Utility's potential losses and whether HSMA recovery is available."
+     },
+     {
+      "heading": false,
+      "ord": 118,
+      "subheading": "Environmental Remediation Contingencies",
+      "text": "Balance at December 31, 2025\n(in millions) | Low end of the range | High end of the range | HSMA Recovery (1)\nTopock natural gas compressor station (2) | $ | 315 | $ | 518 | Available\nHinkley natural gas compressor station (2) | 99 | 221 | Unavailable\nFormer MGP sites owned by the Utility or third parties (3) | 715 | 1,292 | Available\nUtility-owned generation facilities (other than fossil fuel-fired), other facilities, and third-party disposal sites (4) | 71 | 146 | Available\nFossil fuel-fired generation facilities and sites (5) | 17 | 32 | Unavailable"
+     },
+     {
+      "heading": false,
+      "ord": 119,
+      "subheading": "Environmental Remediation Contingencies",
+      "text": "(1) For sites where HSMA recovery is available, the Utility expects to recover 90% of the costs associated with environmental remediation through rates."
+     },
+     {
+      "heading": false,
+      "ord": 120,
+      "subheading": "Environmental Remediation Contingencies",
+      "text": "(2) The Utility is legally responsible for remediating groundwater contamination caused by hexavalent chromium used in the past at the Utility's natural gas compressor stations. The Utility is also required to take measures to abate the effects of the contamination on the environment. At the Topock site, the Utility completed the initial phase of construction on an in-situ groundwater treatment system in 2021, and additional construction will continue for several years."
+     },
+     {
+      "heading": false,
+      "ord": 121,
+      "subheading": "Environmental Remediation Contingencies",
+      "text": "(3) Former MGPs used coal and oil to produce gas for use by the Utility's customers before natural gas became available. The by-products and residues of this process were often disposed of at the MGPs themselves. The Utility has a program to manage the residues left behind as a result of the manufacturing process; many of the sites in the program have been addressed."
+     },
+     {
+      "heading": false,
+      "ord": 122,
+      "subheading": "Environmental Remediation Contingencies",
+      "text": "(4) Utility-owned generation facilities and third-party disposal sites often involve long-term remediation."
+     },
+     {
+      "heading": false,
+      "ord": 123,
+      "subheading": "Environmental Remediation Contingencies",
+      "text": "(5) The Utility sold its fossil-fueled generation power plants in 1998 but retains the environmental remediation liability associated with each site."
+     },
+     {
+      "heading": true,
+      "ord": 124,
+      "text": "Nuclear Insurance"
+     },
+     {
+      "heading": false,
+      "ord": 125,
+      "subheading": "Nuclear Insurance",
+      "text": "The Utility maintains multiple insurance policies through NEIL, a mutual insurer owned by utilities with nuclear facilities, and European Mutual Association for Nuclear Insurance (\"EMANI\"), covering nuclear or non-nuclear events at the Utility's two nuclear generating units at DCPP and the Humboldt Bay independent spent fuel storage installation."
+     },
+     {
+      "heading": false,
+      "ord": 126,
+      "subheading": "Nuclear Insurance",
+      "text": "NEIL provides insurance coverage for property damages and business interruption losses incurred by the Utility if a nuclear or non-nuclear event were to occur at the Utility's two nuclear generating units at DCPP. NEIL provides property damage and business interruption coverage of up to $3.2 billion per nuclear incident and $2.5 billion per non-nuclear incident for DCPP. For Humboldt Bay independent spent fuel storage installation, NEIL provides up to $50 million of coverage for nuclear and non-nuclear property damages. NEIL also provides coverage for damages caused by acts of terrorism and cyberattacks at nuclear power plants. Through NEIL, there is up to $3.2 billion available to the membership to cover this exposure. These coverage amounts are shared by all NEIL members and all nuclear and non-nuclear property insurance policies issued by NEIL. EMANI shares losses with NEIL as part of the first $400 million of coverage within the current nuclear insurance program. EMANI also provides an additional $200 million in excess insurance for property damage and business interruption losses incurred by the Utility if a nuclear or non-nuclear event were to occur at DCPP. If NEIL losses in any policy year exceed accumulated funds, the Utility could be subject to a retrospective assessment. If NEIL were to exercise this assessment, the maximum aggregate annual retrospective premium obligation for the Utility would be approximately $43 million."
+     },
+     {
+      "heading": false,
+      "ord": 127,
+      "subheading": "Nuclear Insurance",
+      "text": "Under the Price-Anderson Act, public liability claims that arise from nuclear incidents that occur at DCPP, and that occur during the transportation of material to and from DCPP are limited to approximately $16.3 billion. The Utility purchases the maximum available public liability insurance of $500 million for DCPP. The balance of the $16.3 billion of liability protection is provided under a loss-sharing program among nuclear reactor owners. The Utility may be assessed up to $332 million per nuclear incident under this loss sharing program, with payments in each year limited to a maximum of $49 million per incident. Both the maximum assessment and the maximum yearly assessment are adjusted for inflation at least every five years."
+     },
+     {
+      "heading": false,
+      "ord": 128,
+      "subheading": "Nuclear Insurance",
+      "text": "The Price-Anderson Act does not apply to claims that arise from nuclear incidents that occur during shipping of nuclear material from the nuclear fuel enricher to a fuel fabricator or that occur at the fuel fabricator's facility. The Utility has a separate policy that provides coverage for claims arising from some of these incidents up to a maximum of $500 million per incident. In addition, the Utility has approximately $53 million of liability insurance for the Humboldt Bay independent spent fuel storage installation and has a $500 million indemnification from the NRC for public liability arising from nuclear incidents for the Humboldt Bay independent spent fuel storage installation, covering liabilities in excess of the $53 million in liability insurance."
+     },
+     {
+      "heading": true,
+      "ord": 129,
+      "text": "Purchase Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 130,
+      "subheading": "Purchase Commitments",
+      "text": "The following table shows the undiscounted future expected obligations under power purchase agreements that have been approved by the CPUC and have met specified construction milestones as well as undiscounted future expected payment obligations for natural gas supplies, natural gas transportation, natural gas storage, and nuclear fuel as of December 31, 2025:"
+     },
+     {
+      "heading": false,
+      "ord": 131,
+      "subheading": "Purchase Commitments",
+      "text": "Power Purchase Agreements\n(in millions) | Renewable Energy | Conventional Energy | Natural Gas | Other (1) | Total\n2026 | $ | 1,937 | $ | 1,058 | $ | 544 | $ | 278 | $ | 3,817\n2027 | 1,921 | 1,035 | 193 | 134 | 3,283\n2028 | 1,903 | 989 | 106 | 47 | 3,045\n2029 | 1,858 | 905 | 98 | 6 | 2,867\n2030 | 1,852 | 510 | 42 | 2 | 2,406\nThereafter | 12,828 | 4,315 | 34 | 5 | 17,182\nTotal purchase commitments | $ | 22,299 | $ | 8,812 | $ | 1,017 | $ | 472 | $ | 32,600"
+     },
+     {
+      "heading": false,
+      "ord": 132,
+      "subheading": "Purchase Commitments",
+      "text": "(1) Includes other power purchase agreements and nuclear fuel agreements."
+     },
+     {
+      "heading": true,
+      "ord": 133,
+      "text": "Third-Party Power Purchase Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 134,
+      "subheading": "Third-Party Power Purchase Agreements",
+      "text": "In the ordinary course of business, the Utility enters into various agreements, including renewable energy agreements, qualifying facilities (\"QF\") agreements, and other power purchase agreements to purchase power and electric capacity. The price of purchased power may be fixed or variable. Variable pricing is generally based on the current market price of either natural gas or electricity at the date of delivery."
+     },
+     {
+      "heading": true,
+      "ord": 135,
+      "text": "Renewable Energy Power Purchase Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 136,
+      "subheading": "Renewable Energy Power Purchase Agreements",
+      "text": "In order to comply with California's RPS requirements, the Utility is required to deliver renewable energy to its customers at a gradually increasing rate. The Utility has entered into various agreements to purchase renewable energy to help meet California's requirement. The Utility's obligations under a significant portion of these agreements are contingent on the third party's construction of new generation facilities, which are expected to grow. These renewable energy contracts expire at various dates between 2026 and 2047."
+     },
+     {
+      "heading": true,
+      "ord": 137,
+      "text": "Conventional Energy Power Purchase Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 138,
+      "subheading": "Conventional Energy Power Purchase Agreements",
+      "text": "The Utility has entered into many power purchase agreements for conventional generation resources, which include a tolling agreement and RA agreements. The Utility's obligations under a portion of these agreements are contingent on the third parties' development of new generation facilities to provide capacity and energy products to the Utility. These power purchase agreements expire at various dates between 2026 and 2044."
+     },
+     {
+      "heading": true,
+      "ord": 139,
+      "text": "Other Power Purchase Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 140,
+      "subheading": "Other Power Purchase Agreements",
+      "text": "The Utility has entered into agreements to purchase energy and capacity with independent power producers that own generation facilities that meet the definition of a QF under federal law. As of December 31, 2025, QF contracts in operation expire at various dates between 2026 and 2049. In addition, the Utility has agreements with various irrigation districts and water agencies to purchase hydroelectric power."
+     },
+     {
+      "heading": false,
+      "ord": 141,
+      "subheading": "Other Power Purchase Agreements",
+      "text": "The net costs incurred for all power purchases and electric capacity were $2.0 billion in 2025, $2.1 billion in 2024, and $2.4 billion in 2023."
+     },
+     {
+      "heading": true,
+      "ord": 142,
+      "text": "Natural Gas Supply, Transportation, and Storage Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 143,
+      "subheading": "Natural Gas Supply, Transportation, and Storage Commitments",
+      "text": "The Utility purchases natural gas directly from producers and marketers in both Canada and the United States to serve its core customers, and to fuel its owned-generation facilities along with a facility associated with a third party tolling agreement. The Utility also contracts for natural gas transportation from the points at which the Utility takes delivery (typically in Canada, the United States Rocky Mountain supply area, and the southwestern United States) to the points at which the Utility's natural gas transportation system begins. These agreements expire at various dates between 2026 and 2035. In addition, the Utility has contracted for natural gas storage services in Northern California and Canada to more reliably meet customers' loads."
+     },
+     {
+      "heading": false,
+      "ord": 144,
+      "subheading": "Natural Gas Supply, Transportation, and Storage Commitments",
+      "text": "Costs incurred for natural gas purchases, natural gas transportation services, and natural gas storage, which include contracts with terms of less than 1 year, were $1.0 billion in 2025, $0.8 billion in 2024, and $2.5 billion in 2023."
+     },
+     {
+      "heading": true,
+      "ord": 145,
+      "text": "Nuclear Fuel Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 146,
+      "subheading": "Nuclear Fuel Agreements",
+      "text": "The Utility has entered into several purchase agreements for nuclear fuel. These agreements expire at various dates between 2026 and 2030 and are intended to ensure long-term nuclear fuel supply. The Utility relies on a number of international producers of nuclear fuel in order to diversify its sources and provide security of supply. Pricing terms are also diversified, ranging from market-based prices to base prices that are escalated using published indices."
+     },
+     {
+      "heading": false,
+      "ord": 147,
+      "subheading": "Nuclear Fuel Agreements",
+      "text": "Payments for nuclear fuel were $134 million in 2025, $294 million in 2024, and $180 million in 2023."
+     },
+     {
+      "heading": true,
+      "ord": 148,
+      "text": "Other Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 149,
+      "subheading": "Other Commitments",
+      "text": "PG&E Corporation and the Utility have other commitments primarily related to office facilities leases and land leases which expire at various dates between 2026 and 2054, as well as other multi-year agreements. At December 31, 2025, the future minimum payments related to these commitments were as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 150,
+      "subheading": "Other Commitments",
+      "text": "(in millions) | Other Commitments\n2026 | $ | 82\n2027 | 51\n2028 | 41\n2029 | 39\n2030 | 13\nThereafter | 65\nTotal minimum payments | $ | 291"
+     },
+     {
+      "heading": false,
+      "ord": 151,
+      "subheading": "Other Commitments",
+      "text": "Payments for other commitments were $63 million in 2025, $105 million in 2024, and $106 million in 2023. Certain office facility leases contain escalation clauses requiring annual increases in rent. The rents may increase by a fixed amount each year, a percentage of the base rent, or the consumer price index. There are options to extend these leases for one to five years."
+     },
+     {
+      "heading": false,
+      "ord": 152,
+      "subheading": "Other Commitments",
+      "text": "In addition to the commitments in the table above, if the CPUC determines that it is needed, the Utility will make a supplemental shareholder contribution to the customer credit trust of up to $775 million in 2040. The Utility also will share with customers 25% of any surplus of shareholder assets in the customer credit trust at the end of the life of the trust."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498026000009/pcg-20251231.htm"
+ },
+ "terms_not_found": [],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "Butte County DA; California AG",
+  "filings_with_mention": 26,
+  "first_mention": {
+   "accession": "0001004980-19-000028",
+   "filed_date": "2019-08-09",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "In addition, the Butte County District Attorney's Office and the California Attorney General's Office have opened a criminal investigation of the 2018 Camp fire. PG&E Corporation and the Utility have been informed by the Butte County District Attorney's Office and the California Attorney General's Office that a grand jury has been empaneled in Butte County, and the Utility was served with subpoenas in the grand jury investigation. The Utility has produced documents and continues to produce documents and respond to other requests for information in connection with the criminal investigation of the 2018 Camp fire, including, but not limited to, documents related to the operation and maintenance of equipment owned or operated by the Utility. The Utility has also cooperated with the Butte County District Attorney's Office and the California Attorney General's Office in the collection of physical evidence from equipment owned or operated by the Utility. PG&E Corporation and the Utility are unable to predict the outcome of the criminal investigation into the 2018 Camp fire. The Utility could be subject to material fines, penalties, or restitution if it is determined that the Utility failed to comply with applicable laws and regulations, as well as non-monetary remedies such as oversight requirements. The criminal investigation is not subject to the automatic stay imposed as a result of the commencement of the Chapter 11 Cases.",
+   "paragraph_id": "par_a29951c40c9741d3",
+   "paragraph_text": "In addition, the Butte County District Attorney's Office and the California Attorney General's Office have opened a criminal investigation of the 2018 Camp fire. PG&E Corporation and the Utility have been informed by the Butte County District Attorney's Office and the California Attorney General's Office that a grand jury has been empaneled in Butte County, and the Utility was served with subpoenas in the grand jury investigation. The Utility has produced documents and continues to produce documents and respond to other requests for information in connection with the criminal investigation of the 2018 Camp fire, including, but not limited to, documents related to the operation and maintenance of equipment owned or operated by the Utility. The Utility has also cooperated with the Butte County District Attorney's Office and the California Attorney General's Office in the collection of physical evidence from equipment owned or operated by the Utility. PG&E Corporation and the Utility are unable to predict the outcome of the criminal investigation into the 2018 Camp fire. The Utility could be subject to material fines, penalties, or restitution if it is determined that the Utility failed to comply with applicable laws and regulations, as well as non-monetary remedies such as oversight requirements. The criminal investigation is not subject to the automatic stay imposed as a result of the commencement of the Chapter 11 Cases.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498019000028/pge-063019x10q.htm"
+  },
+  "id": "inq_2c6f66550d5cdf0d",
+  "last_mention": [
+   {
+    "accession": "0001004980-25-000148",
+    "filed_date": "2025-10-23",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "Following the 2018 Camp fire, the Butte County District Attorney's Office and the California Attorney General's Office opened a criminal investigation of the 2018 Camp fire.",
+    "paragraph_id": "par_97534276f185f1d7",
+    "paragraph_text": "Following the 2018 Camp fire, the Butte County District Attorney's Office and the California Attorney General's Office opened a criminal investigation of the 2018 Camp fire.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498025000148/pcg-20250930.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 28,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Butte County DA and State AG: 2018 Camp fire criminal investigation"
+ },
+ "ticker": "PCG",
+ "truncated": false,
+ "verify_version": "1"
+}

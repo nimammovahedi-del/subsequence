@@ -1,0 +1,290 @@
+{
+ "cik": "0000024741",
+ "company_name": "CORNING INC /NY",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Corning is a defendant in cases alleging injuries from asbestos which had been stayed pending the confirmation of the PCC Plan."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Corning has been named by the Environmental Protection Agency (the Agency) under the Superfund Act, or by state governments under similar state laws, as a potentially responsible party for 17 active hazardous waste sites."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "It is Corning's policy to accrue for its estimated liability related to Superfund sites and other environmental liabilities related to property owned by Corning based on expert analysis and continual monitoring by both internal and external consultants."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "At December 31, 2016 and December 31, 2015, Corning had accrued approximately $43 million (undiscounted) and $37 million (undiscounted), respectively, for the estimated liability for environmental cleanup and related litigation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Generally, third-party guarantees provided by Corning are limited to certain financial guarantees, including stand-by letters of credit and performance bonds, and the incurrence of contingent liabilities in the form of purchase price adjustments related to attainment of milestones."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "Corning is a defendant in various lawsuits and is subject to various claims that arise in the normal course of business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "In the opinion of management, the likelihood that the ultimate disposition of these matters will have a material adverse effect on Corning's consolidated financial position, liquidity, or results of operations, is remote."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "Corning has been named by the Environmental Protection Agency (the Agency) under the Superfund Act, or by state governments under similar state laws, as a potentially responsible party for 17 active hazardous waste sites."
+    }
+   ],
+   "sentences_with_term": 10,
+   "term": "corning"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Generally, third-party guarantees provided by Corning are limited to certain financial guarantees, including stand-by letters of credit and performance bonds, and the incurrence of contingent liabilities in the form of purchase price adjustments related to attainment of milestones."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "form"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "grand"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "jury"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000024741-17-000011",
+  "filed_date": "2017-02-06",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 1543,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 2,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Non-PCC Asbestos Litigation. Corning is a defendant in cases alleging injuries from asbestos which had been stayed pending the confirmation of the PCC Plan. The stay was lifted on August 25, 2016. For additional information and updates to estimated liabilities as of December 31, 2016, see Note 7 (Investments) to the Consolidated Financial Statements."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Environmental Litigation. Corning has been named by the Environmental Protection Agency (the Agency) under the Superfund Act, or by state governments under similar state laws, as a potentially responsible party for 17 active hazardous waste sites. Under the Superfund Act, all parties who may have contributed any waste to a hazardous waste site, identified by the Agency, are jointly and severally liable for the cost of cleanup unless the Agency agrees otherwise. It is Corning's policy to accrue for its estimated liability related to Superfund sites and other environmental liabilities related to property owned by Corning based on expert analysis and continual monitoring by both internal and external consultants. At December 31, 2016 and December 31, 2015, Corning had accrued approximately $43 million (undiscounted) and $37 million (undiscounted), respectively, for the estimated liability for environmental cleanup and related litigation. Based upon the information developed to date, management believes that the accrued reserve is a reasonable estimate of the Company's liability and that the risk of an additional loss in an amount materially higher than that accrued is remote."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   },
+   {
+    "characters": 5483,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 18,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The amounts of our obligations follow (in millions):"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Amount of commitment and contingency expiration per period\nTotal | Less than 1 year | 1 to 3 years | 3 to 5 years | 5 years and thereafter\nPerformance bonds and guarantees | $ | 178 | $ | 102 | $ | 2 | $ | 74\nStand-by letters of credit (1) | 51 | 44 | $ | 1 | 6\nCredit facility to equity company | 30 | 30\nLoan guarantees | 8 | 1 | 7\nSubtotal of commitment expirations per period | $ | 267 | $ | 176 | $ | 3 | $ | 1 | $ | 87\nPurchase obligations (6) | $ | 231 | $ | 127 | $ | 81 | $ | 20 | $ | 3\nCapital expenditure obligations (2) | 378 | 378\nTotal debt (3) | 3,557 | 250 | 625 | 362 | 2,320\nInterest on long-term debt (4) | 2,222 | 162 | 299 | 259 | 1,502\nCapital leases and financing obligations | 359 | 6 | 8 | 10 | 335\nImputed interest on capital leases and financing obligations | 231 | 18 | 36 | 36 | 141\nMinimum rental commitments | 545 | 68 | 111 | 76 | 290\nAmended PCC Plan (7) | 290 | 70 | 85 | 85 | 50\nUncertain tax positions (5) | 48\nSubtotal of contractual obligation payments due by period (5) | $ | 7,861 | $ | 1,079 | $ | 1,245 | $ | 848 | $ | 4,641\nTotal commitments and contingencies (5) | $ | 8,128 | $ | 1,255 | $ | 1,248 | $ | 849 | $ | 4,728"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "(1) | At December 31, 2016, $39 million of the $51 million was included in other accrued liabilities on our consolidated balance sheets."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "(2) | Capital expenditure obligations primarily reflect amounts associated with our capital expansion activities."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "(3) | Total debt above is stated at maturity value, and excludes interest rate swap gains/losses and bond discounts."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "(4) | The estimate of interest payments assumes interest is paid through the date of maturity or expiration of the related debt, based upon stated rates in the respective debt instruments."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "(5) | At December 31, 2016, $48 million was included on our balance sheet related to uncertain tax positions. Of this amount, we are unable to estimate when any of that amount will become payable."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "(6) | Purchase obligations are enforceable and legally binding obligations which primarily consist of raw material and energy-related take-or-pay contracts."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "",
+      "text": "(7) | See Note 7 (Investments) to the Consolidated Financial Statements for additional details."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "",
+      "text": "We are required, at the time a guarantee is issued, to recognize a liability for the fair value or market value of the obligation it assumes. In the normal course of our business, we do not routinely provide significant third-party guarantees. Generally, third-party guarantees provided by Corning are limited to certain financial guarantees, including stand-by letters of credit and performance bonds, and the incurrence of contingent liabilities in the form of purchase price adjustments related to attainment of milestones. These guarantees have various terms, and none of these guarantees are individually significant."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "",
+      "text": "We believe a significant majority of these guarantees and contingent liabilities will expire without being funded."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "",
+      "text": "Minimum rental commitments under leases outstanding at December 31, 2016 follow (in millions):"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "",
+      "text": "2017 | 2018 | 2019 | 2020 | 2021 | 2022 and thereafter\n$68 | $63 | $48 | $40 | $36 | $290"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "",
+      "text": "Total rental expense was $105 million for 2016, $94 million for 2015 and $92 million for 2014."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "",
+      "text": "Product warranty liability accruals at December 31, 2016 and December 31, 2015 are insignificant."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "",
+      "text": "Corning is a defendant in various lawsuits and is subject to various claims that arise in the normal course of business. In the opinion of management, the likelihood that the ultimate disposition of these matters will have a material adverse effect on Corning's consolidated financial position, liquidity, or results of operations, is remote. Other than certain asbestos related claims, there are no other material loss contingencies related to litigation."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "",
+      "text": "Corning has been named by the Environmental Protection Agency (the Agency) under the Superfund Act, or by state governments under similar state laws, as a potentially responsible party for 17 active hazardous waste sites. Under the Superfund Act, all parties who may have contributed any waste to a hazardous waste site, identified by the Agency, are jointly and severally liable for the cost of cleanup unless the Agency agrees otherwise. It is Corning's policy to accrue for its estimated liability related to Superfund sites and other environmental liabilities related to property owned by Corning based on expert analysis and continual monitoring by both internal and external consultants. At December 31, 2016 and December 31, 2015, Corning had accrued approximately $43 million (undiscounted) and $37 million (undiscounted), respectively, for the estimated liability for environmental cleanup and related litigation. Based upon the information developed to date, management believes that the accrued reserve is a reasonable estimate of the Company's liability and that the risk of an additional loss in an amount materially higher than that accrued is remote."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "",
+      "text": "The ability of certain subsidiaries and affiliated companies to transfer funds is limited by provisions of foreign government regulations, affiliate agreements and certain loan agreements. At December 31, 2016, the amount of equity subject to such restrictions for consolidated subsidiaries and affiliated companies was not significant. While this amount is legally restricted, it does not result in operational difficulties since we have generally permitted subsidiaries to retain a majority of equity to support their growth programs."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "14. Commitments, Contingencies and Guarantees",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474117000011/q4201610k.htm"
+ },
+ "terms_not_found": [
+  "grand",
+  "jury"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "DOJ",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0000024741-16-000077",
+   "filed_date": "2016-02-12",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "In November 2012, Corning received another subpoena from the Department of Justice, with the same scope, but extending the time frame for the documents to be produced back to January 1, 1988. Corning's policy is to comply with all laws and regulations, including all antitrust and competition laws. Antitrust investigations can result in substantial liability for the Company. Currently, Corning cannot estimate the ultimate financial impact, if any, resulting from the investigation. Such potential impact, if an antitrust violation by Corning is found, could however, be material to the results of operations of Corning in a particular period.",
+   "paragraph_id": "par_f1ad895adec3f059",
+   "paragraph_text": "Department of Justice Grand Jury Subpoena. In March 2012, Corning received a grand jury subpoena issued in the United States District Court for the Eastern District of Michigan from the U.S. Department of Justice in connection with an investigation into conduct relating to possible antitrust law violations involving certain automotive products, including catalytic converters, diesel particulate filters, substrates and monoliths. The subpoena required Corning to produce to the Department of Justice certain documents from the period January 1999 to March 2012. In November 2012, Corning received another subpoena from the Department of Justice, with the same scope, but extending the time frame for the documents to be produced back to January 1, 1988. Corning's policy is to comply with all laws and regulations, including all antitrust and competition laws. Antitrust investigations can result in substantial liability for the Company. Currently, Corning cannot estimate the ultimate financial impact, if any, resulting from the investigation. Such potential impact, if an antitrust violation by Corning is found, could however, be material to the results of operations of Corning in a particular period.",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474116000077/form10k2015.htm"
+  },
+  "id": "inq_0a8103dd971e2713",
+  "last_mention": [
+   {
+    "accession": "0000024741-16-000086",
+    "filed_date": "2016-04-29",
+    "form": "10-Q",
+    "kind": "legal_proceedings",
+    "matter_text": "Department of Justice Grand Jury Subpoena. See our 2015 Form 10-K, Part I, Item 3.",
+    "paragraph_id": "par_6bf69e1e9a23a2ab",
+    "paragraph_text": "Department of Justice Grand Jury Subpoena. See our 2015 Form 10-K, Part I, Item 3.",
+    "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474116000086/q1201610q.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 2,
+  "merged_from": [
+   "inq_2e0bc86995c17c2b",
+   "inq_eab2bad1928cde24"
+  ],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "DOJ: automotive products antitrust grand jury subpoena"
+ },
+ "ticker": "GLW",
+ "truncated": false,
+ "verify_version": "1"
+}

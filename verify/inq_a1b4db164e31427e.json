@@ -1,0 +1,473 @@
+{
+ "cik": "0000092380",
+ "company_name": "SOUTHWEST AIRLINES CO",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "1380"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "On August 2, 2010, the Court dismissed plaintiffs' claims that AirTran and Delta had violated Section 2 of the Sherman Act; the Court let stand the claims of a conspiracy with respect to the imposition of a first bag fee and the airlines' capacity and pricing decisions."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Further, on July 1, 2015, a complaint was filed in the United States District Court for the Southern District of New York on behalf of putative classes of consumers alleging collusion among the Company, American Airlines, Delta Air Lines, and United Airlines to limit capacity and maintain higher fares in violation of Section 1 of the Sherman Act."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "The plaintiffs seek to bring their claims on behalf of a class of persons who purchased tickets for domestic airline travel on the defendants' airlines from July 1, 2011 to present."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "In addition, on July 8, 2015, the Company was named as a defendant in a putative class action filed in the Federal Court in Canada alleging that the Company, Air Canada, American Airlines, Delta Air Lines, and United Airlines colluded to restrict capacity and maintain higher fares for Canadian residents traveling in the United States and for travel between the United States and Canada."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "airlines"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cfm"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cfm56"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "customer"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "customers"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "Dallas Love Field"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "During 2008, the City of Dallas approved the Love Field Modernization Program (the \"LFMP\"), a project to reconstruct Dallas Love Field with modern, convenient air travel facilities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Pursuant to a Program Development Agreement with the City of Dallas and the Love Field Airport Modernization Corporation (or the \"LFAMC,\" a Texas non-profit \"local government corporation\" established by the City of Dallas to act on the City of Dallas' behalf to facilitate the development of the LFMP), the Company managed this project."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "Although the City of Dallas received commitments from various sources that helped to fund portions of the LFMP project, including the Federal Aviation Administration, the Transportation Security Administration, and the City of Dallas' Aviation Fund, the majority of the funds used were from the issuance of bonds."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "The corresponding LFMP liabilities are being reduced primarily through the Company's airport rental payments to the City of Dallas, as the construction costs of this project are passed through to the Company via recurring airport rates and charges."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "During second quarter 2017, the City of Dallas approved using the remaining bond funds for additional terminal construction projects which were effectively completed in 2018."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "During 2015, the City of Dallas issued additional bonds for the construction of a new parking garage at Dallas Love Field, which was completed and operational in fourth quarter 2018."
+    }
+   ],
+   "sentences_with_term": 7,
+   "term": "dallas"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "Dallas Love Field"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "During 2008, the City of Dallas approved the Love Field Modernization Program (the \"LFMP\"), a project to reconstruct Dallas Love Field with modern, convenient air travel facilities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Pursuant to a Program Development Agreement with the City of Dallas and the Love Field Airport Modernization Corporation (or the \"LFAMC,\" a Texas non-profit \"local government corporation\" established by the City of Dallas to act on the City of Dallas' behalf to facilitate the development of the LFMP), the Company managed this project."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "During 2015, the City of Dallas issued additional bonds for the construction of a new parking garage at Dallas Love Field, which was completed and operational in fourth quarter 2018."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "field"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "flight"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "laguardia"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "Dallas Love Field"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "During 2008, the City of Dallas approved the Love Field Modernization Program (the \"LFMP\"), a project to reconstruct Dallas Love Field with modern, convenient air travel facilities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Pursuant to a Program Development Agreement with the City of Dallas and the Love Field Airport Modernization Corporation (or the \"LFAMC,\" a Texas non-profit \"local government corporation\" established by the City of Dallas to act on the City of Dallas' behalf to facilitate the development of the LFMP), the Company managed this project."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "During 2015, the City of Dallas issued additional bonds for the construction of a new parking garage at Dallas Love Field, which was completed and operational in fourth quarter 2018."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "love"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Further, on July 1, 2015, a complaint was filed in the United States District Court for the Southern District of New York on behalf of putative classes of consumers alleging collusion among the Company, American Airlines, Delta Air Lines, and United Airlines to limit capacity and maintain higher fares in violation of Section 1 of the Sherman Act."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Since then, a number of similar class action complaints were filed in the United States District Courts for the Central District of California, the Northern District of California, the District of Columbia, the Middle District of Florida, the Southern District of Florida, the Northern District of Georgia, the Northern District of Illinois, the Southern District of Indiana, the Eastern District of Louisiana, the District of Minnesota, the District of New Jersey, the Eastern District of New York, the Southern District of New York, the Middle District of North Carolina, the District of Oklahoma, the Eastern District of Pennsylvania, the Northern District of Texas, the District of Vermont, and [TRUNCATED: 698 of 733 characters shown]"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "During the year ended December 31, 2018, the Company purchased 18 new 737 MAX 8 aircraft and 26 new 737-800 aircraft from Boeing and acquired one used 737-700 aircraft from a third party under a capital lease."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "In addition to significant improvements to the existing Terminal 1, the project included the design and construction of a new five-gate Concourse A with an international processing facility."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "During 2015, the City of Dallas issued additional bonds for the construction of a new parking garage at Dallas Love Field, which was completed and operational in fourth quarter 2018."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "new"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "southwest"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Further, on July 1, 2015, a complaint was filed in the United States District Court for the Southern District of New York on behalf of putative classes of consumers alleging collusion among the Company, American Airlines, Delta Air Lines, and United Airlines to limit capacity and maintain higher fares in violation of Section 1 of the Sherman Act."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Since then, a number of similar class action complaints were filed in the United States District Courts for the Central District of California, the Northern District of California, the District of Columbia, the Middle District of Florida, the Southern District of Florida, the Northern District of Georgia, the Northern District of Illinois, the Southern District of Indiana, the Eastern District of Louisiana, the District of Minnesota, the District of New Jersey, the Eastern District of New York, the Southern District of New York, the Middle District of North Carolina, the District of Oklahoma, the Eastern District of Pennsylvania, the Northern District of Texas, the District of Vermont, and [TRUNCATED: 698 of 733 characters shown]"
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "york"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000092380-19-000022",
+  "filed_date": "2019-02-05",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 8936,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 6,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "A complaint alleging violations of federal antitrust laws and seeking certification as a class action was filed against Delta Air Lines, Inc. and AirTran Holdings, Inc. and its subsidiary AirTran Airways, Inc. (collectively with AirTran Holdings, Inc., \"AirTran\") in the United States District Court for the Northern District of Georgia in Atlanta on May 22, 2009. The complaint alleged, among other things, that AirTran attempted to monopolize air travel in violation of Section 2 of the Sherman Act, and conspired with Delta in imposing $15-per-bag fees for the first item of checked luggage in violation of Section 1 of the Sherman Act. The initial complaint sought treble damages on behalf of a putative class of persons or entities in the United States who directly paid Delta and/or AirTran such fees on domestic flights beginning December 5, 2008. After the filing of the May 2009 complaint, various other nearly identical complaints also seeking certification as class actions were filed in federal district courts in Atlanta, Georgia; Orlando, Florida; and Las Vegas, Nevada. All of the cases were consolidated before a single federal district court judge in Atlanta. A Consolidated Amended Complaint was filed in the consolidated action on February 1, 2010, which broadened the allegations to add claims that Delta and AirTran conspired to reduce capacity on competitive routes and to raise prices in violation of Section 1 of the Sherman Act. In addition to treble damages for the amount of first baggage fees paid to AirTran and to Delta, the Consolidated Amended Complaint sought injunctive relief against a broad range of alleged anticompetitive activities, as well as attorneys' fees. On August 2, 2010, the Court dismissed plaintiffs' claims that AirTran and Delta had violated Section 2 of the Sherman Act; the Court let stand the claims of a conspiracy with respect to the imposition of a first bag fee and the airlines' capacity and pricing decisions. On July 12, 2016, the Court granted plaintiffs' motion to certify a class of all persons who paid first bag fees to AirTran or Delta from December 8, 2008 to November 1, 2014 (the date on which AirTran stopped charging first bag fees). Defendants appealed that decision. On March 29, 2017, the Court granted defendants' motion for summary judgment and dismissed all claims against AirTran. On March 9, 2018, the Court of Appeals affirmed the district court's order granting summary judgment to AirTran and Delta, and on June 8, 2018, the Court of Appeals denied plaintiffs' petition for rehearing and rehearing en banc. On November 5, 2018, the plaintiffs petitioned the Supreme Court for a writ of certiorari, which the Supreme Court denied on January 7, 2019. AirTran denies all allegations of wrongdoing, including those in the Consolidated Amended Complaint."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Also, on June 30, 2015, the U.S. Department of Justice (\"DOJ\") issued a Civil Investigative Demand (\"CID\") to the Company. The CID seeks information and documents about the Company's capacity from January 2010 to the date of the CID, including public statements and communications with third parties about capacity. In June 2015, the Company also received a letter from the Connecticut Attorney General requesting information about capacity. The Company is cooperating fully with the DOJ CID and the state inquiry."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Further, on July 1, 2015, a complaint was filed in the United States District Court for the Southern District of New York on behalf of putative classes of consumers alleging collusion among the Company, American Airlines, Delta Air Lines, and United Airlines to limit capacity and maintain higher fares in violation of Section 1 of the Sherman Act. Since then, a number of similar class action complaints were filed in the United States District Courts for the Central District of California, the Northern District of California, the District of Columbia, the Middle District of Florida, the Southern District of Florida, the Northern District of Georgia, the Northern District of Illinois, the Southern District of Indiana, the Eastern District of Louisiana, the District of Minnesota, the District of New Jersey, the Eastern District of New York, the Southern District of New York, the Middle District of North Carolina, the District of Oklahoma, the Eastern District of Pennsylvania, the Northern District of Texas, the District of Vermont, and the Eastern District of Wisconsin. On October 13, 2015, the Judicial Panel on Multi-District Litigation centralized the cases to the United States District Court in the District of Columbia. On March 25, 2016, the plaintiffs filed a Consolidated Amended Complaint in the consolidated cases alleging that the defendants conspired to restrict capacity from 2009 to present. The plaintiffs seek to bring their claims on behalf of a class of persons who purchased tickets for domestic airline travel on the defendants' airlines from July 1, 2011 to present. They seek treble damages, injunctive relief, and attorneys' fees and expenses. On May 11, 2016, the defendants moved to dismiss the Consolidated Amended Complaint, and on October 28, 2016, the Court denied this motion. On December 20, 2017, the Company reached an agreement to settle these cases with a proposed class of all persons who purchased domestic airline transportation services from July 1, 2011, to the date of the settlement. The Company agreed to pay $15 million and to provide certain cooperation with the plaintiffs as set forth in the settlement agreement. The Court granted preliminary approval of the settlement on January 3, 2018. The plaintiffs provided notice to the settlement class pursuant to a notice program approved by the Court, and the deadline for class members to opt out or object was January 4, 2019. The fairness hearing for the settlement is scheduled for March 22, 2019. The Company denies all allegations of wrongdoing."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "In addition, on July 8, 2015, the Company was named as a defendant in a putative class action filed in the Federal Court in Canada alleging that the Company, Air Canada, American Airlines, Delta Air Lines, and United Airlines colluded to restrict capacity and maintain higher fares for Canadian residents traveling in the United States and for travel between the United States and Canada. Similar lawsuits were filed in the Supreme Court of British Columbia on July 15, 2015, Court of Queen's Bench for Saskatchewan on August 4, 2015, Superior Court of the Province of Quebec on September 21, 2015, and Ontario Superior Court of Justice on October 6, 2015. In December 2015, the Company entered into Tolling and Discontinuance agreements with putative class counsel in the Federal Court, British Columbia, and Ontario proceedings and a discontinuance agreement with putative class counsel in the Quebec proceeding. The other defendants entered into an agreement with the same putative class counsel to stay the Federal Court, British Columbia, and Quebec proceedings and to proceed in Ontario. On June 10, 2016, the Federal Court granted plaintiffs' motion to discontinue that action against the Company without prejudice and stayed the action against the other defendants. On July 13, 2016, the plaintiff unilaterally discontinued the action against the Company in British Columbia. On February 14, 2017, the Quebec Court granted the plaintiff's motion to discontinue the Quebec proceeding against the Company and to stay that proceeding against the other defendants. On March 10, 2017, the Ontario Court granted the plaintiff's motion to discontinue that proceeding as to the Company. On September 29, 2017, the Company and the other defendants entered into a tolling agreement suspending any limitations periods that may apply to possible claims among them for contribution and indemnity arising from the Canadian litigation. The Saskatchewan claim has not been served on the Company, and the time for the Company to respond to that complaint has not yet begun to run. The plaintiff in that case generally seeks damages (including punitive damages in certain cases), prejudgment interest, disgorgement of any benefits accrued by the defendants as a result of the allegations, injunctive relief, and attorneys' fees and other costs. The Company denies all allegations of wrongdoing and intends to vigorously defend this civil case in Canada. The Company does not currently serve Canada."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "The Company is from time to time subject to various legal proceedings and claims arising in the ordinary course of business, including, but not limited to, examinations by the Internal Revenue Service."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "The Company's management does not expect that the outcome in any of its currently ongoing legal proceedings or the outcome of any proposed adjustments presented to date by the Internal Revenue Service, individually or collectively, will have a material adverse effect on the Company's financial condition, results of operations, or cash flow."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   },
+   {
+    "characters": 9336,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 20,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Commitments",
+      "text": "The Company has contractual obligations and commitments primarily with regard to future purchases of aircraft, repayment of debt (see Note 6), and lease arrangements (see Note 7). During the year ended December 31, 2018, the Company purchased 18 new 737 MAX 8 aircraft and 26 new 737-800 aircraft from Boeing and acquired one used 737-700 aircraft from a third party under a capital lease. The Company has firm orders in place with Boeing for 219 737 MAX 8 aircraft and 30 737 MAX 7 aircraft, as well as options for 115 737 MAX 8 aircraft as of December 31, 2018. The Company's capital commitments associated with these firm orders and additional aircraft are as follows: $924 million in 2019, $1.4 billion in 2020, $1.7 billion in 2021, $1.2 billion in 2022, $1.6 billion in 2023, and $3.4 billion thereafter."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Fort Lauderdale-Hollywood International Airport"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Fort Lauderdale-Hollywood International Airport",
+      "text": "In December 2013, the Company entered into an agreement with Broward County, Florida, which owns and operates Fort Lauderdale-Hollywood International Airport (\"FLL\"), to oversee and manage the design and construction of the airport's Terminal 1 Modernization Project. Pursuant to an addendum entered into during 2016, the cost of the project could not exceed $333 million. In addition to significant improvements to the existing Terminal 1, the project included the design and construction of a new five-gate Concourse A with an international processing facility. Funding for the project has come directly from Broward County aviation sources, but flows through the Company in its capacity as manager of the project. Major construction on the project began during third quarter 2015. Construction of Concourse A was completed during second quarter 2017, and construction on Terminal 1 was substantially complete and operational as of the end of third quarter 2018. The Company has determined that due to its agreed upon role in overseeing and managing the project, it is considered the owner of the project for accounting purposes. As such, during construction the Company records expenditures as Assets constructed for others (\"ACFO\") in the Consolidated Balance Sheet, along with a corresponding outflow within Assets constructed for others in the Consolidated Statement of Cash Flows, and an increase to Construction obligation (with a corresponding cash inflow from Financing activities in the Consolidated Statement of Cash Flows) as reimbursements are received from Broward County. Upon completion of different phases of the project, the Company has placed the associated assets in service and has begun depreciating the assets over their estimated useful lives."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "Los Angeles International Airport"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Los Angeles International Airport",
+      "text": "In March 2013, the Company executed a lease agreement (the \"T1 Lease\") with Los Angeles World Airports (\"LAWA\"), which owns and operates Los Angeles International Airport (\"LAX\"). Under the T1 Lease, which was amended in June 2014 and September 2017, the Company oversaw and managed the design, development, financing, construction, and commissioning of the airport's Terminal 1 Modernization Project at a cost that did not exceed $526 million (including proprietary renovations, or $510 million excluding proprietary renovations). In October 2017, the Company executed a separate lease agreement with LAWA (the \"T1.5 Lease\"). Under the T1.5 Lease, the Company is overseeing and managing the design, development, financing, construction, and commissioning of a passenger processing facility between Terminal 1 and 2 (the \"Terminal 1.5 Project\"). The Terminal 1.5 Project is expected to include ticketing, baggage claim, passenger screening, and a bus gate at a cost not to exceed $479 million for site improvements and non-proprietary improvements."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Los Angeles International Airport",
+      "text": "These projects are being funded primarily using the Regional Airports Improvement Corporation (the \"RAIC\"), which is a quasi-governmental special purpose entity that acts as a conduit borrower under syndicated credit facilities provided by groups of lenders. Loans made under the separate credit facilities for the Terminal 1 Modernization Project and the Terminal 1.5 Project are being used to fund the development of each of these projects, and the outstanding loans will be repaid with the proceeds of LAWA's payments to purchase completed construction phases. The Company has guaranteed the obligations of the RAIC under each of the credit facilities associated with the respective lease agreements. At December 31, 2018, the Company's outstanding remaining guaranteed obligations under the credit facilities for the Terminal 1 Modernization Project and the Terminal 1.5 Project were $111 million and $106 million, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Los Angeles International Airport",
+      "text": "Construction on the Terminal 1 Modernization Project began during 2014 and was substantially complete and operational during fourth quarter 2018. Construction on the Terminal 1.5 Project began during third quarter 2017 and is estimated to be completed during 2020. The Company has determined that due to its agreed upon role in overseeing and managing these projects, it is considered the owner of these projects for accounting purposes. LAWA is reimbursing the Company (through the RAIC credit facilities) for the site improvements and non-proprietary improvements, while proprietary improvements will not be reimbursed. As a result, the costs incurred to fund these projects are included within ACFO and all amounts that have been or will be reimbursed will be included within Construction obligation on the accompanying Consolidated Balance Sheet. This transaction has no impact on the Company's Consolidated Statement of Cash Flows."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Dallas Love Field"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Dallas Love Field",
+      "text": "During 2008, the City of Dallas approved the Love Field Modernization Program (the \"LFMP\"), a project to reconstruct Dallas Love Field with modern, convenient air travel facilities. Pursuant to a Program Development Agreement with the City of Dallas and the Love Field Airport Modernization Corporation (or the \"LFAMC,\" a Texas non-profit \"local government corporation\" established by the City of Dallas to act on the City of Dallas' behalf to facilitate the development of the LFMP), the Company managed this project."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Dallas Love Field",
+      "text": "Although the City of Dallas received commitments from various sources that helped to fund portions of the LFMP project, including the Federal Aviation Administration, the Transportation Security Administration, and the City of Dallas' Aviation Fund, the majority of the funds used were from the issuance of bonds. The Company guaranteed principal and interest payments on $456 million of such bonds issued by the LFAMC. As of December 31, 2018, $416 million of principal remained outstanding. The Company utilized the accounting guidance provided for lessees involved in asset construction. Upon completion of different phases of the LFMP project, the Company has placed the associated assets in service and has begun depreciating the assets over their estimated useful lives. The corresponding LFMP liabilities are being reduced primarily through the Company's airport rental payments to the City of Dallas, as the construction costs of this project are passed through to the Company via recurring airport rates and charges. Major construction was effectively completed by December 31, 2014. During second quarter 2017, the City of Dallas approved using the remaining bond funds for additional terminal construction projects which were effectively completed in 2018."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Dallas Love Field",
+      "text": "During 2015, the City of Dallas issued additional bonds for the construction of a new parking garage at Dallas Love Field, which was completed and operational in fourth quarter 2018. The Company has not guaranteed the principal or interest payments on these bonds, but remains the accounting owner of this project."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Dallas Love Field",
+      "text": "Construction costs recorded in ACFO for the Company's various projects as of December 31, 2018, and December 31, 2017, were as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Dallas Love Field",
+      "text": "December 31, 2018 | December 31, 2017\n(in millions) | ACFO | ACFO, Net (a) | Construction Obligation (b) | ACFO | ACFO, Net (a) | Construction Obligation (b)\nFLL Terminal | $ | 313 | $ | 304 | $ | 308 | $ | 258 | $ | 256 | $ | 258\nLAX Terminal 1 | 485 | 459 | 476 | 433 | 417 | 433\nLAX Terminal 1.5 | (c) | 99 | 99 | 99 | 31 | 31 | 31\nLFMP - Terminal | 545 | 460 | 502 | 543 | 474 | 516\nLFMP - Parking Garage | 200 | 200 | 200 | 152 | 152 | 152\nHOU International Terminal | (d) | 126 | 115 | 116 | 126 | 118 | -\n$ | 1,768 | $ | 1,637 | $ | 1,701 | $ | 1,543 | $ | 1,448 | $ | 1,390"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Dallas Love Field",
+      "text": "(a) Net of accumulated depreciation."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Dallas Love Field",
+      "text": "(b) Construction obligation will be reduced through future facility rent payments. These future payments are not fixed per the lease agreement, but are variable and fluctuate based on various market and other factors outside the control of the Company."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Dallas Love Field",
+      "text": "(c) Project still in progress."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Dallas Love Field",
+      "text": "(d) Project completed in 2015 at Houston William P. Hobby Airport (\"HOU\")."
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Contingencies",
+      "text": "The Company is from time to time subject to various legal proceedings and claims arising in the ordinary course of business, including, but not limited to, examinations by the Internal Revenue Service (\"IRS\"). The Company's management does not expect that the outcome of any of its currently ongoing legal proceedings or the outcome of any adjustments presented by the IRS, individually or collectively, will have a material adverse effect on the Company's financial condition, results of operations, or cash flow."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "4. COMMITMENTS AND CONTINGENCIES",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238019000022/luv-12312018x10k.htm"
+ },
+ "terms_not_found": [
+  "1380",
+  "cfm",
+  "cfm56",
+  "customer",
+  "customers",
+  "flight",
+  "laguardia",
+  "southwest"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "FAA",
+  "filings_with_mention": 1,
+  "first_mention": {
+   "accession": "0000092380-18-000073",
+   "filed_date": "2018-05-01",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "On April 17, 2018, Southwest Airlines Flight 1380 (\"Flight 1380\") from New York-LaGuardia to Dallas Love Field suffered an uncontained failure of its port CFM56-7B engine, resulting in a Customer fatality, potential injuries to other Customers, and damage to the aircraft. While the cause of the failure is under investigation, the FAA has ordered inspections of all CFM56-7B engines in operation. On April 23, 2018, the Company announced that it was voluntarily going beyond the FAA requirement and performing ultrasonic inspections on all CFM engines in its fleet. The Company is cooperating with all federal, state, and local regulatory and investigatory agencies to determine the cause of this accident. The Company is unable to predict the full effects relating to this accident, which may include increased maintenance and replacement costs, increased litigation or regulatory costs, reduced revenues or reduced revenue growth, and harm to its brand.",
+   "paragraph_id": "par_2c988e602ef97d11",
+   "paragraph_text": "On April 17, 2018, Southwest Airlines Flight 1380 (\"Flight 1380\") from New York-LaGuardia to Dallas Love Field suffered an uncontained failure of its port CFM56-7B engine, resulting in a Customer fatality, potential injuries to other Customers, and damage to the aircraft. While the cause of the failure is under investigation, the FAA has ordered inspections of all CFM56-7B engines in operation. On April 23, 2018, the Company announced that it was voluntarily going beyond the FAA requirement and performing ultrasonic inspections on all CFM engines in its fleet. The Company is cooperating with all federal, state, and local regulatory and investigatory agencies to determine the cause of this accident. The Company is unable to predict the full effects relating to this accident, which may include increased maintenance and replacement costs, increased litigation or regulatory costs, reduced revenues or reduced revenue growth, and harm to its brand.",
+   "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238018000073/luv-3312018x10q.htm"
+  },
+  "id": "inq_a1b4db164e31427e",
+  "last_mention": [
+   {
+    "accession": "0000092380-18-000073",
+    "filed_date": "2018-05-01",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "On April 17, 2018, Southwest Airlines Flight 1380 (\"Flight 1380\") from New York-LaGuardia to Dallas Love Field suffered an uncontained failure of its port CFM56-7B engine, resulting in a Customer fatality, potential injuries to other Customers, and damage to the aircraft. While the cause of the failure is under investigation, the FAA has ordered inspections of all CFM56-7B engines in operation. On April 23, 2018, the Company announced that it was voluntarily going beyond the FAA requirement and performing ultrasonic inspections on all CFM engines in its fleet. The Company is cooperating with all federal, state, and local regulatory and investigatory agencies to determine the cause of this accident. The Company is unable to predict the full effects relating to this accident, which may include increased maintenance and replacement costs, increased litigation or regulatory costs, reduced revenues or reduced revenue growth, and harm to its brand.",
+    "paragraph_id": "par_2c988e602ef97d11",
+    "paragraph_text": "On April 17, 2018, Southwest Airlines Flight 1380 (\"Flight 1380\") from New York-LaGuardia to Dallas Love Field suffered an uncontained failure of its port CFM56-7B engine, resulting in a Customer fatality, potential injuries to other Customers, and damage to the aircraft. While the cause of the failure is under investigation, the FAA has ordered inspections of all CFM56-7B engines in operation. On April 23, 2018, the Company announced that it was voluntarily going beyond the FAA requirement and performing ultrasonic inspections on all CFM engines in its fleet. The Company is cooperating with all federal, state, and local regulatory and investigatory agencies to determine the cause of this accident. The Company is unable to predict the full effects relating to this accident, which may include increased maintenance and replacement costs, increased litigation or regulatory costs, reduced revenues or reduced revenue growth, and harm to its brand.",
+    "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238018000073/luv-3312018x10q.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 1,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "FAA: Flight 1380 engine failure"
+ },
+ "ticker": "LUV",
+ "truncated": false,
+ "verify_version": "1"
+}

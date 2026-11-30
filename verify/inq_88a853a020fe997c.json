@@ -1,0 +1,598 @@
+{
+ "cik": "0000064803",
+ "company_name": "CVS HEALTH Corp",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "advanced"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "anti"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "We believe COVID-19's impact on our businesses, operating results, cash flows and/or financial condition primarily will be driven by the geographies impacted and the severity and duration of the pandemic; the pandemic's impact on the U.S. and global economies and consumer behavior and health care utilization patterns; and the timing, scope and impact of stimulus legislation as well as other federal, state and local governmental responses to the pandemic."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "The life and health insurance guaranty associations in which the Company participates that operate under these laws respond to insolvencies of long-term care insurers and life insurers as well as health insurers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "The Company's assessments generally are based on a formula relating to the Company's health care premiums in the state compared to the premiums of other insurers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "In 2009, the Pennsylvania Insurance Commissioner placed long-term care insurer Penn Treaty Network America Insurance Company and one of its subsidiaries (collectively, \"Penn Treaty\") in rehabilitation, an intermediate action before insolvency, and subsequently petitioned a state court to convert the rehabilitation into a liquidation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "It is reasonably possible that in the future the Company may record a liability and expense relating to other insolvencies which could have a material adverse effect on the Company's operating results, financial condition and cash flows, and the risk is heightened by any significant adverse impact of the COVID-19 pandemic on the solvency of other insurers, including long-term care and life insurers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 46,
+     "sentence": "Awards to the Company and others of certain government contracts, particularly Medicaid contracts and other contracts with government customers in the Company's Health Care Benefits segment, frequently are subject to protests by unsuccessful bidders."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 47,
+     "sentence": "There also continues to be a heightened level of review and/or audit by regulatory authorities and legislators of, and increased litigation regarding, the Company's and the rest of the health care and related benefits industry's business and reporting practices, including premium rate increases, utilization management, development and application of medical policies, complaint, grievance and appeal processing, information privacy, provider network structure (including provider network adequacy, the use of performance-based networks and termination of provider contracts), provider directory accuracy, calculation of minimum medical loss ratios and/or payment of related rebates, delegated [TRUNCATED: 694 of 1097 characters shown]"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 48,
+     "sentence": "As a leading national health care company, the Company regularly is the subject of government actions of the types described above."
+    }
+   ],
+   "sentences_with_term": 12,
+   "term": "care"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "kickback"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "The relator alleges that the Company submitted, or caused to be submitted, to Part D of the Medicare program Prescription Drug Event data and/or Direct and Indirect Remuneration reports that misrepresented true prices paid by the Company's PBM to pharmacies for drugs dispensed to Part D beneficiaries with prescription benefits administered by the Company's PBM."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 30,
+     "sentence": "In December 2016, the Company received a CID from the U.S. Attorney's Office for the Northern District of New York requesting documents and information in connection with a federal False Claims Act investigation concerning whether the Company's retail pharmacies improperly submitted certain insulin claims to Part D of the Medicare program rather than Part B of the Medicare program."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "CMS regularly audits the Company's performance to determine its compliance with CMS's regulations and its contracts with CMS and to assess the quality of services it provides to Medicare beneficiaries."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "CMS uses various payment mechanisms to allocate and adjust premium payments to the Company's and other companies' Medicare plans by considering the applicable health status of Medicare members as supported by information prepared, maintained and provided by providers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "CMS pays increased premiums to Medicare Advantage plans and Medicare PDP plans for members who have certain medical conditions identified with specific diagnosis codes."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "In that regard, CMS has instituted risk adjustment data validation (\"RADV\") audits of various Medicare Advantage plans, including certain of the Company's plans, to validate coding practices and supporting medical record documentation maintained by providers and the resulting risk adjusted premium payments to the plans."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 36,
+     "sentence": "In 2012, CMS revised its audit methodology for RADV audits to determine refunds payable by Medicare Advantage plans for contract year 2011 and forward."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 36,
+     "sentence": "Since 2013, CMS has selected certain of the Company's Medicare Advantage contracts for various contract years for RADV audit, and the number of RADV audits continues to increase."
+    }
+   ],
+   "sentences_with_term": 12,
+   "term": "medicare"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "Bassan et al. v. Omnicare, Inc. and CVS Health Corp. and U.S. ex rel."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "Mohajer et al. v. Omnicare, Inc. and CVS Health Corp. (U.S. District Court for the Southern District of New York)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "The government's investigation related to these complaints included the previously disclosed CID that the Company received in October 2015 from the SDNY concerning the Company's Omnicare pharmacies' cycle fill process for assisted living facilities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "The complaints allege that for certain non-skilled nursing facilities, Omnicare improperly filled prescriptions beyond one year where a valid prescription did not exist and that these dispensing events violated the federal False Claims Act."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 29,
+     "sentence": "In July 2017, the Company also received a subpoena from the California Department of Insurance requesting documents concerning the Company's Omnicare pharmacies' cycle fill process for assisted living facilities."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "omnicare"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "PBM Litigation and Investigations"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "The Company is named as a defendant in a number of lawsuits and is subject to a number of investigations concerning its PBM practices."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "The Company has also received subpoenas, civil investigative demands (\"CIDs\") and other requests for documents and information from, and is being investigated by, Attorneys General of several states and the District of Columbia regarding its PBM practices, including pricing and rebates."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "The relator alleges that the Company submitted, or caused to be submitted, to Part D of the Medicare program Prescription Drug Event data and/or Direct and Indirect Remuneration reports that misrepresented true prices paid by the Company's PBM to pharmacies for drugs dispensed to Part D beneficiaries with prescription benefits administered by the Company's PBM."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "pbm"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "scripts"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "statute"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000064803-21-000011",
+  "filed_date": "2021-02-16",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 755,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 5,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "I. Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "I. Legal Proceedings",
+      "text": "The information contained in Note 16 ''Commitments and Contingencies'' included in Item 8 of this 10-K is incorporated herein by reference."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "II. Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "II. Environmental Matters",
+      "text": "Item 103 of SEC Regulation S-K requires disclosure of environmental legal proceedings with a governmental authority if management reasonably believes that the proceedings involve potential monetary sanctions of $1 million or more."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "II. Environmental Matters",
+      "text": "The Company is in the process of negotiating with the New York State Department of Environmental Conservation to resolve claims of alleged historical noncompliance with hazardous waste regulations in connection with LTC pharmacies in the State of New York. These proceedings are not material to the Company's business or financial condition."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": "Note 16"
+   },
+   {
+    "characters": 29839,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 50,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "COVID-19"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "COVID-19",
+      "text": "The COVID-19 pandemic continues to evolve. We believe COVID-19's impact on our businesses, operating results, cash flows and/or financial condition primarily will be driven by the geographies impacted and the severity and duration of the pandemic; the pandemic's impact on the U.S. and global economies and consumer behavior and health care utilization patterns; and the timing, scope and impact of stimulus legislation as well as other federal, state and local governmental responses to the pandemic. Those primary drivers are beyond our knowledge and control. As a result, the impact COVID-19 will have on our businesses, operating results, cash flows and/or financial condition is uncertain, but the impact could be adverse and material. COVID-19 also may result in legal and regulatory proceedings, investigations and claims against us."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Guarantees",
+      "text": "The Company has the following significant guarantee arrangements at December 31, 2020:"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Guarantees",
+      "text": "*ASC Claim Funding Accounts - The Company has arrangements with certain banks for the processing of claim payments for its ASC customers. The banks maintain accounts to fund claims of the Company's ASC customers. The customer is responsible for funding the amount paid by the bank each day. In these arrangements, the Company guarantees that the banks will not sustain losses if the responsible ASC customer does not properly fund its account. The aggregate maximum exposure under these arrangements is generally limited to $250 million. The Company can limit its exposure to these guarantees by suspending the payment of claims for ASC customers that have not adequately funded the amount paid by the bank."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Guarantees",
+      "text": "*Separate Accounts Assets - Certain Separate Accounts assets associated with the large case pensions business in the Corporate/Other segment represent funds maintained as a contractual requirement to fund specific pension annuities that the Company has guaranteed. Minimum contractual obligations underlying the guaranteed benefits in these Separate Accounts were approximately $1.4 billion at both December 31, 2020 and 2019. See Note 1 ''Significant Accounting Policies'' for additional information on Separate Accounts. Contract holders assume all investment and mortality risk and are required to maintain Separate Accounts balances at or above a specified level. The level of required funds is a function of the risk underlying the Separate Account's investment strategy. If contract holders do not maintain the required level of Separate Accounts assets to meet the annuity guarantees, the Company would establish an additional liability. Contract holders' balances in the Separate Accounts at December 31, 2020 exceeded the value of the guaranteed benefit obligation. As a result, the Company was not required to maintain any additional liability for its related guarantees at December 31, 2020."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Lease Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Lease Guarantees",
+      "text": "Between 1995 and 1997, the Company sold or spun off a number of subsidiaries, including Bob's Stores and Linens 'n Things, each of which subsequently filed for bankruptcy, and Marshalls. In many cases, when a former subsidiary leased a store, the Company provided a guarantee of the former subsidiary's lease obligations for the initial lease term and any extension thereof pursuant to a renewal option provided for in the lease prior to the time of the disposition. When the subsidiaries were disposed of and accounted for as discontinued operations, the Company's guarantees remained in place, although each initial purchaser agreed to indemnify the Company for any lease obligations the Company was required to satisfy. If any of the purchasers or any of the former subsidiaries fail to make the required payments under a store lease, the Company could be required to satisfy those obligations, and any significant adverse impact of COVID-19 on such purchasers and/or former subsidiaries increases the risk that the Company will be required to satisfy those obligations. As of December 31, 2020, the Company guaranteed 76 such store leases (excluding the lease guarantees related to Linens 'n Things, which have been recorded as a liability on the consolidated balance sheets), with the maximum remaining lease term extending through 2030."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Lease Guarantees",
+      "text": "Guaranty Fund Assessments, Market Stabilization and Other Non-Voluntary Risk Sharing Pools"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Lease Guarantees",
+      "text": "Under guaranty fund laws existing in all states, insurers doing business in those states can be assessed (in most states up to prescribed limits) for certain obligations of insolvent insurance companies to policyholders and claimants. The life and health insurance guaranty associations in which the Company participates that operate under these laws respond to insolvencies of long-term care insurers and life insurers as well as health insurers. The Company's assessments generally are based on a formula relating to the Company's health care premiums in the state compared to the premiums of other insurers. Certain states allow assessments to be recovered over time as offsets to premium taxes. Some states have similar laws relating to HMOs and/or other payors such as not-for-profit consumer-governed health plans established under the ACA."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Lease Guarantees",
+      "text": "In 2009, the Pennsylvania Insurance Commissioner placed long-term care insurer Penn Treaty Network America Insurance Company and one of its subsidiaries (collectively, \"Penn Treaty\") in rehabilitation, an intermediate action before insolvency, and subsequently petitioned a state court to convert the rehabilitation into a liquidation. Penn Treaty was placed in liquidation in March 2017. The Company has recorded a liability for its estimated share of future assessments by applicable life and health insurance guaranty associations. It is reasonably possible that in the future the Company may record a liability and expense relating to other insolvencies which could have a material adverse effect on the Company's operating results, financial condition and cash flows, and the risk is heightened by any significant adverse impact of the COVID-19 pandemic on the solvency of other insurers, including long-term care and life insurers. While historically the Company has ultimately recovered more than half of guaranty fund assessments through statutorily permitted premium tax offsets, significant increases in assessments could lead to legislative and/or regulatory actions that limit future offsets."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Lease Guarantees",
+      "text": "HMOs in certain states in which the Company does business are subject to assessments, including market stabilization and other risk-sharing pools, for which the Company is assessed charges based on incurred claims, demographic membership mix and other factors. The Company establishes liabilities for these assessments based on applicable laws and regulations. In certain states, the ultimate assessments the Company pays are dependent upon the Company's experience relative to other entities subject to the assessment, and the ultimate liability is not known at the financial statement date. While the ultimate amount of the assessment is dependent upon the experience of all pool participants, the Company believes it has adequate reserves to cover such assessments."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Lease Guarantees",
+      "text": "The Company's total guaranty fund assessments liability was $78 million and $84 million at December 31, 2020 and 2019, respectively, and was recorded in accrued expenses on the consolidated balance sheets."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Litigation and Regulatory Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "The Company has been involved or is currently involved in numerous legal proceedings, including litigation, arbitration, government investigations, audits, reviews and claims. These include routine, regular and special investigations, audits and reviews by CMS, state insurance and health and welfare departments, state attorneys general, the U.S. Drug Enforcement Administration (the \"DEA\") and other governmental authorities."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "Legal proceedings, in general, and securities, class action and multi-district litigation, in particular, and governmental special investigations, audits and reviews can be expensive and disruptive. Some of the litigation matters may purport or be determined to be class actions and/or involve parties seeking large and/or indeterminate amounts, including punitive or exemplary damages, and may remain unresolved for several years. The Company also may be named from time to time in qui tam actions initiated by private third parties that could also be separately pursued by a governmental body. The results of legal proceedings, including government investigations, are often uncertain and difficult to predict, and the costs incurred in these matters can be substantial, regardless of the outcome."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "The Company records accruals for outstanding legal matters when it believes it is probable that a loss will be incurred and the amount can be reasonably estimated. The Company evaluates, on a quarterly basis, developments in legal matters that could affect the amount of any accrual and developments that would make a loss contingency both probable and reasonably estimable. If a loss contingency is not both probable and reasonably estimable, the Company does not establish an accrued liability. None of the Company's accruals for outstanding legal matters are material individually or in the aggregate to the Company's financial condition."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "Except as otherwise noted, the Company cannot predict with certainty the timing or outcome of the legal matters described below, and the Company is unable to reasonably estimate a possible loss or range of possible loss in excess of amounts already accrued for these matters. The Company believes that its defenses and assertions in pending legal proceedings have merit and does not believe that any of these pending matters, after consideration of applicable reserves and rights to indemnification, will have a material adverse effect on the Company's financial position. Substantial unanticipated verdicts, fines and rulings, however, do sometimes occur, which could result in judgments against the Company, entry into settlements or a revision to its expectations regarding the outcome of certain matters, and such developments could have a material adverse effect on its results of operations. In addition, as a result of governmental investigations or proceedings, the Company may be subject to damages, civil or criminal fines or penalties, or other sanctions including possible suspension or loss of licensure and/or exclusion from participating in government programs. The outcome of such governmental investigations of proceedings could be material to the Company."
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "Usual and Customary Pricing Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Usual and Customary Pricing Litigation",
+      "text": "The Company and certain current and former directors and officers are named as a defendant in a number of lawsuits that allege that the Company's retail pharmacies overcharged for prescription drugs by not submitting the correct usual and customary price during the claims adjudication process. These actions are brought by a number of different types of plaintiffs, including plan members, private payors, government payors, and shareholders based on different legal theories. Some of these cases are brought as putative class actions, and in some instances, classes have been certified. The Company is defending itself against these claims."
+     },
+     {
+      "heading": true,
+      "ord": 20,
+      "text": "PBM Litigation and Investigations"
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "PBM Litigation and Investigations",
+      "text": "The Company is named as a defendant in a number of lawsuits and is subject to a number of investigations concerning its PBM practices."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "PBM Litigation and Investigations",
+      "text": "The Company is facing multiple lawsuits, including several putative class actions, regarding drug pricing and its rebate arrangements with drug manufacturers. These complaints, brought under a variety of legal theories, generally allege that rebate agreements between the drug manufacturers and PBMs caused inflated prices for certain drug products. The Company is defending itself against these claims. The Company has also received subpoenas, civil investigative demands (\"CIDs\") and other requests for documents and information from, and is being investigated by, Attorneys General of several states and the District of Columbia regarding its PBM practices, including pricing and rebates. The Company has been providing documents and information in response to these subpoenas, CIDs and requests for information."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "PBM Litigation and Investigations",
+      "text": "United States ex rel. Behnke v. CVS Caremark Corporation, et al. (U.S. District Court for the Eastern District of Pennsylvania). In April 2018, the Court unsealed a complaint filed in February 2014. The government has declined to intervene in this case. The relator alleges that the Company submitted, or caused to be submitted, to Part D of the Medicare program Prescription Drug Event data and/or Direct and Indirect Remuneration reports that misrepresented true prices paid by the Company's PBM to pharmacies for drugs dispensed to Part D beneficiaries with prescription benefits administered by the Company's PBM. The Company is defending itself against these claims."
+     },
+     {
+      "heading": true,
+      "ord": 24,
+      "text": "Controlled Substances Litigation, Audits and Subpoenas"
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Controlled Substances Litigation, Audits and Subpoenas",
+      "text": "In December 2017, the U.S. Judicial Panel on Multidistrict Litigation consolidated numerous cases filed against various defendants by plaintiffs such as counties, cities, hospitals, Indian tribes and third-party payors, alleging claims generally concerning the impacts of widespread prescription opioid abuse. The consolidated multidistrict litigation captioned In re National Prescription Opiate Litigation (MDL No. 2804) is pending in the U.S. District Court for the Northern District of Ohio. This multidistrict litigation presumptively includes hundreds of relevant federal court cases that name the Company as a defendant. A significant number of similar cases that name the Company as a defendant in some capacity are pending in state courts. In addition, the Company has been named as a defendant in similar cases brought by certain state Attorneys General. The Company is defending itself against all such claims. Additionally, the Company has received subpoenas, CIDs and/or other requests for information regarding opioids from state Attorneys General and insurance and other regulators of several U.S. jurisdictions. The Company has been cooperating with the government with respect to these subpoenas, CIDs and other requests for information."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Controlled Substances Litigation, Audits and Subpoenas",
+      "text": "In January 2020, the U.S. Department of Justice (the \"DOJ\") served the Company with a DEA administrative subpoena. The subpoena seeks documents relating to practices with respect to prescription opioids and other controlled substances at CVS Pharmacy locations in connection with an investigation concerning potential violations of the federal Controlled Substances Act and the federal False Claims Act. The Company has been cooperating with the government with respect to this subpoena."
+     },
+     {
+      "heading": true,
+      "ord": 27,
+      "text": "Prescription Processing Litigation and Investigations"
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Prescription Processing Litigation and Investigations",
+      "text": "U.S. ex rel. Bassan et al. v. Omnicare, Inc. and CVS Health Corp. and U.S. ex rel. Mohajer et al. v. Omnicare, Inc. and CVS Health Corp. (U.S. District Court for the Southern District of New York). In December 2019, the U.S. Attorney's Office for the Southern District of New York (the \"SDNY\") filed complaints-in-intervention in these two previously sealed qui tam cases. With respect to the Bassan complaint, all states and Washington, D.C. have declined to intervene at this time. The government's investigation related to these complaints included the previously disclosed CID that the Company received in October 2015 from the SDNY concerning the Company's Omnicare pharmacies' cycle fill process for assisted living facilities. The complaints allege that for certain non-skilled nursing facilities, Omnicare improperly filled prescriptions beyond one year where a valid prescription did not exist and that these dispensing events violated the federal False Claims Act. The Mohajer relators have amended their complaint to include claims based on similar theories related to certain skilled nursing facilities. The Company is defending itself against these claims."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Prescription Processing Litigation and Investigations",
+      "text": "In July 2017, the Company also received a subpoena from the California Department of Insurance requesting documents concerning the Company's Omnicare pharmacies' cycle fill process for assisted living facilities. The Company has been cooperating with the California Department of Insurance and providing documents and information in response to this subpoena.."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Prescription Processing Litigation and Investigations",
+      "text": "In December 2016, the Company received a CID from the U.S. Attorney's Office for the Northern District of New York requesting documents and information in connection with a federal False Claims Act investigation concerning whether the Company's retail pharmacies improperly submitted certain insulin claims to Part D of the Medicare program rather than Part B of the Medicare program. The Company has been cooperating with the government and providing documents and information in response to this CID."
+     },
+     {
+      "heading": true,
+      "ord": 31,
+      "text": "Provider Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Provider Proceedings",
+      "text": "The Company is named as a defendant in purported class actions and individual lawsuits arising out of its practices related to the payment of claims for services rendered to its members by providers with whom the Company has a contract and with whom the Company does not have a contract (\"out-of-network providers\"). Among other things, these lawsuits allege that the Company paid too little to its health plan members and/or providers for out-of-network services and/or otherwise allege that the Company failed to timely or appropriately pay or administer out-of-network claims and benefits (including the Company's post-payment audit and collection practices and reductions in payments to providers due to sequestration). Other major health insurers are the subject of similar litigation or have settled similar litigation."
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Provider Proceedings",
+      "text": "The Company also has received subpoenas and/or requests for documents and other information from, and been investigated by, state Attorneys General and other state and/or federal regulators, legislators and agencies relating to, and the Company is involved in other litigation regarding, its out-of-network benefit payment and administration practices. It is reasonably possible that others could initiate additional litigation or additional regulatory action against the Company with respect to its out-of-network benefit payment and/or administration practices."
+     },
+     {
+      "heading": true,
+      "ord": 34,
+      "text": "CMS Actions"
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "CMS Actions",
+      "text": "CMS regularly audits the Company's performance to determine its compliance with CMS's regulations and its contracts with CMS and to assess the quality of services it provides to Medicare beneficiaries. CMS uses various payment mechanisms to allocate and adjust premium payments to the Company's and other companies' Medicare plans by considering the applicable health status of Medicare members as supported by information prepared, maintained and provided by providers. The Company collects claim and encounter data from providers and generally relies on providers to appropriately code their submissions to the Company and document their medical records, including the diagnosis data submitted to the Company with claims. CMS pays increased premiums to Medicare Advantage plans and Medicare PDP plans for members who have certain medical conditions identified with specific diagnosis codes. Federal regulators review and audit the providers' medical records to determine whether those records support the related diagnosis codes that determine the members' health status and the resulting risk-adjusted premium payments to the Company. In that regard, CMS has instituted risk adjustment data validation (\"RADV\") audits of various Medicare Advantage plans, including certain of the Company's plans, to validate coding practices and supporting medical record documentation maintained by providers and the resulting risk adjusted premium payments to the plans. CMS may require the Company to refund premium payments if the Company's risk adjusted premiums are not properly supported by medical record data. The Office of the Inspector General of the U.S. Department of Health and Human Services (\"HHS-OIG\") also is auditing the Company's risk adjustment-related data and that of other companies. The Company expects CMS and the OIG to continue these types of audits."
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "CMS Actions",
+      "text": "In 2012, CMS revised its audit methodology for RADV audits to determine refunds payable by Medicare Advantage plans for contract year 2011 and forward. Under the revised methodology, among other things, CMS will extrapolate the error rate identified in the audit sample of approximately 200 members to all risk adjusted premium payments made under the contract being audited. For contract years prior to 2011, CMS did not extrapolate sample error rates to the entire contract. As a result, the revised methodology may increase the Company's exposure to premium refunds to CMS based on incomplete medical records maintained by providers. Since 2013, CMS has selected certain of the Company's Medicare Advantage contracts for various contract years for RADV audit, and the number of RADV audits continues to increase. The Company is currently unable to predict which of its Medicare Advantage contracts will be selected for future audit, the amounts of any retroactive refunds of, or prospective adjustments to, Medicare Advantage premium payments made to the Company, the effect of any such refunds or adjustments on the actuarial soundness of the Company's Medicare Advantage bids, or whether any RADV audit findings would require the Company to change its method of estimating future premium revenue in future bid submissions to CMS or compromise premium assumptions made in the Company's bids for prior contract years, the current contract year or future contract years. Any premium or fee refunds or adjustments resulting from regulatory audits, whether as a result of RADV, Public Exchange-related or other audits by CMS, HHS-OIG or otherwise, including audits of the Company's MLR rebates, methodology and/or reports, could be material and could adversely affect the Company's operating results, cash flows and/or financial condition."
+     },
+     {
+      "heading": true,
+      "ord": 37,
+      "text": "Medicare and Medicaid CIDs"
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "Medicare and Medicaid CIDs",
+      "text": "The Company has received CIDs from the Civil Division of the DOJ in connection with a current investigation of the Company's patient chart review processes in connection with risk adjustment data submissions under Parts C and D of the Medicare program. The Company has been cooperating with the government and providing documents and information in response to these CIDs."
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Medicare and Medicaid CIDs",
+      "text": "In May 2017, the Company received a CID from the SDNY requesting documents and information concerning possible false claims submitted to Medicare in connection with reimbursements for prescription drugs under the Medicare Part D program. The Company has been cooperating with the government and providing documents and information in response to this CID."
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "Medicare and Medicaid CIDs",
+      "text": "In April 2020, the Company received a CID from the Office of the Washington Attorney General, Medicaid Fraud Control Division, on behalf of the State of Washington and all other states, as well as the District of Columbia, Puerto Rico and the U.S. Virgin Islands. The investigation involves, among other things, possible retention of overpayments and possible submission of false claims for Medicaid reimbursement relating to drugs prescribed by providers who were excluded by the applicable federal and/or state Medicaid programs. The Company is cooperating with the government with respect to this investigation."
+     },
+     {
+      "heading": true,
+      "ord": 41,
+      "text": "Stockholder Matters"
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "Stockholder Matters",
+      "text": "Beginning in February 2019, multiple class action complaints, as well as a derivative complaint were filed by putative plaintiffs against the Company and certain current and former officers and directors. The plaintiffs in these cases assert a variety of causes of action under federal securities laws that are premised on allegations that the defendants made certain omissions and misrepresentations relating to the performance of the Company's LTC business unit. Since filing, several of the cases have been consolidated, and the first-filed federal case, City of Miami Fire Fighters' and Police Officers' Retirement Trust, et al. (formerly known as Anarkat), was recently dismissed with prejudice. The Company and its current and former officers and directors are defending themselves against these claims."
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "Stockholder Matters",
+      "text": "In August and September 2020, two ERISA class actions were filed in the U.S. District Court for the District of Connecticut against CVS Health, Aetna, and several current and former executives, directors and/or members of Aetna's Compensation and Talent Management Committee: Radcliffe v. Aetna Inc., et al. and Flaim v. Aetna Inc., et al. The plaintiffs in these cases assert a variety of causes of action premised on allegations that the defendants breached fiduciary duties and engaged in prohibited transactions relating to participants in the Aetna 401(k) Plan's investment in company stock between December 3, 2017 and February 20, 2019, claiming losses related to the performance of the Company's LTC business unit. The district court consolidated the actions and the Company has moved to dismiss the amended and consolidated class action complaint. The Company also received a related document request pursuant to ERISA § 104(b), to which the Company has responded."
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "Stockholder Matters",
+      "text": "Other Legal and Regulatory Proceedings."
+     },
+     {
+      "heading": false,
+      "ord": 45,
+      "subheading": "Stockholder Matters",
+      "text": "The Company is also a party to other legal proceedings and is subject to government investigations, inquiries and audits and has received and is cooperating with the government in response to CIDs, subpoenas or similar process from various governmental agencies requesting information. These other legal proceedings and government actions include claims of or relating to bad faith, medical or professional malpractice, claims processing, dispensing of medications, non-compliance with state and federal regulatory regimes, marketing misconduct, failure to timely or appropriately pay or administer claims and benefits, provider network structure (including the use of performance-based networks and termination of provider contracts), rescission of insurance coverage, improper disclosure or use of personal information, anticompetitive practices, general contractual matters, product liability, intellectual property litigation and employment litigation. Some of these other legal proceedings are or are purported to be class actions or derivative claims. The Company is defending itself against the claims brought in these matters."
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "Stockholder Matters",
+      "text": "Awards to the Company and others of certain government contracts, particularly Medicaid contracts and other contracts with government customers in the Company's Health Care Benefits segment, frequently are subject to protests by unsuccessful bidders. These protests may result in awards to the Company being reversed, delayed or modified. The loss or delay in implementation of any government contract could adversely affect the Company's operating results. The Company will continue to defend contract awards it receives."
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "Stockholder Matters",
+      "text": "There also continues to be a heightened level of review and/or audit by regulatory authorities and legislators of, and increased litigation regarding, the Company's and the rest of the health care and related benefits industry's business and reporting practices, including premium rate increases, utilization management, development and application of medical policies, complaint, grievance and appeal processing, information privacy, provider network structure (including provider network adequacy, the use of performance-based networks and termination of provider contracts), provider directory accuracy, calculation of minimum medical loss ratios and/or payment of related rebates, delegated arrangements, rescission of insurance coverage, limited benefit health products, student health products, pharmacy benefit management practices (including manufacturers' rebates, pricing, the use of narrow networks and the placement of drugs in formulary tiers), sales practices, customer service practices, vendor oversight and claim payment practices (including payments to out-of-network providers)."
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "Stockholder Matters",
+      "text": "As a leading national health care company, the Company regularly is the subject of government actions of the types described above. These government actions may prevent or delay the Company from implementing planned premium rate increases and may result, and have resulted, in restrictions on the Company's businesses, changes to or clarifications of the Company's business practices, retroactive adjustments to premiums, refunds or other payments to members, beneficiaries, states or the federal government, withholding of premium payments to the Company by government agencies, assessments of damages, civil or criminal fines or penalties, or other sanctions, including the possible suspension or loss of licensure and/or suspension or exclusion from participation in government programs."
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "Stockholder Matters",
+      "text": "The Company can give no assurance that its businesses, financial condition, operating results and/or cash flows will not be materially adversely affected, or that the Company will not be required to materially change its business practices, based on: (i) future enactment of new health care or other laws or regulations; (ii) the interpretation or application of existing laws or regulations as they may relate to one or more of the Company's businesses, one or more of the industries in which the Company competes and/or the health care industry generally; (iii) pending or future federal or state government investigations of one or more of the Company's businesses, one or more of the industries in which the Company competes and/or the health care industry generally; (iv) pending or future government audits, investigations or enforcement actions against the Company; (v) adverse developments in any pending qui tam lawsuit against the Company, whether sealed or unsealed, or in any future qui tam lawsuit that may be filed against the Company; or (vi) adverse developments in pending or future legal proceedings against the Company or affecting one or more of the industries in which the Company competes and/or the health care industry generally."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480321000011/cvs-20201231.htm"
+ },
+ "terms_not_found": [
+  "advanced",
+  "anti",
+  "kickback",
+  "scripts",
+  "statute"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "DOJ",
+  "filings_with_mention": 3,
+  "first_mention": {
+   "accession": "0000064803-20-000007",
+   "filed_date": "2020-02-18",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "In March 2017, Advanced Care Scripts, a subsidiary acquired in the Omnicare transaction that is now part of the Company's PBM specialty operations, received a subpoena from the U.S. Department of Justice (the \"DOJ\") requesting documents concerning its work with pharmaceutical manufacturers and charitable foundations that provide payment assistance to Medicare patients in connection with an investigation concerning potential violations of the federal Anti-Kickback Statute and/or federal False Claims Act. The Company has been cooperating with the government with respect to this subpoena and additional requests for information.",
+   "paragraph_id": "par_ca1bd0ad3ee8e71a",
+   "paragraph_text": "In March 2017, Advanced Care Scripts, a subsidiary acquired in the Omnicare transaction that is now part of the Company's PBM specialty operations, received a subpoena from the U.S. Department of Justice (the \"DOJ\") requesting documents concerning its work with pharmaceutical manufacturers and charitable foundations that provide payment assistance to Medicare patients in connection with an investigation concerning potential violations of the federal Anti-Kickback Statute and/or federal False Claims Act. The Company has been cooperating with the government with respect to this subpoena and additional requests for information.",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480320000007/a2019form10-k.htm"
+  },
+  "id": "inq_88a853a020fe997c",
+  "last_mention": [
+   {
+    "accession": "0000064803-20-000030",
+    "filed_date": "2020-08-05",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In March 2017, Advanced Care Scripts, a subsidiary acquired in the Omnicare transaction that is now part of the Company's PBM specialty operations, received a subpoena from the U.S. Department of Justice (the \"DOJ\") requesting documents concerning its work with pharmaceutical manufacturers and charitable foundations that provide payment assistance to Medicare patients in connection with an investigation concerning potential violations of the federal Anti-Kickback Statute and/or federal False Claims Act. The Company has been cooperating with the government with respect to this subpoena and additional requests for information.",
+    "paragraph_id": "par_ee04684dca61585b",
+    "paragraph_text": "In March 2017, Advanced Care Scripts, a subsidiary acquired in the Omnicare transaction that is now part of the Company's PBM specialty operations, received a subpoena from the U.S. Department of Justice (the \"DOJ\") requesting documents concerning its work with pharmaceutical manufacturers and charitable foundations that provide payment assistance to Medicare patients in connection with an investigation concerning potential violations of the federal Anti-Kickback Statute and/or federal False Claims Act. The Company has been cooperating with the government with respect to this subpoena and additional requests for information.",
+    "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480320000030/a0630202010-q.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 3,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "DOJ: Advanced Care Scripts charitable foundation subpoena"
+ },
+ "ticker": "CVS",
+ "truncated": false,
+ "verify_version": "1"
+}

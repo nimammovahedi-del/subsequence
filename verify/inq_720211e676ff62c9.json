@@ -1,0 +1,455 @@
+{
+ "cik": "0000040729",
+ "company_name": "Ally Financial Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Refer to Note 29 to the Consolidated Financial Statements for a discussion related to our legal proceedings."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "While we are continuing to diversify our automotive finance and insurance businesses and to expand into other financial services, General Motors Company (GM) and Fiat Chrysler Automobiles US LLC (Chrysler) dealers and their retail customers continue to constitute a significant portion of our customer base."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Any future reductions in GM and Chrysler business that we are not able to offset could adversely affect our business and financial results."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "When a probable or reasonably possible loss on a legal matter could be material to our consolidated financial condition, results of operations, or cash flows, we provide disclosure in this note as prescribed by ASC 450, Contingencies."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "In October 2016, a purported class action-Bucks County Employees Retirement Fund v. Ally Financial Inc. et al.-was filed in the Circuit Court for Wayne County in the State of Michigan (Case No. 16-013616-CZ)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "In January 2017, another purported class action-National Shopmen Pension Fund v. Ally Financial Inc. et al.-was filed in the Circuit Court for Oakland County in the State of Michigan (Case No. 2017-156719-CB)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "In March 2017, a third purported class action-James McIntire v. Ally Financial Inc. et al.-was filed in the Circuit Court for Wayne County in the State of Michigan (Case No. 17-003811-CZ)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "All three matters were initially removed to the U.S. District Court for the Eastern District of Michigan, were then remanded back to the state circuit courts, and were consolidated for discovery in Wayne County Circuit Court as In re Ally Financial, Inc. Securities Litigation (Case No. 16-013616-CB)."
+    }
+   ],
+   "sentences_with_term": 9,
+   "term": "financial"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "new"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "york"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "activities"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Further, a significant adverse change in GM's or Chrysler's business-including, for example, in the production or sale of GM or Chrysler vehicles, the quality or resale value of GM or Chrysler vehicles, GM's or Chrysler's relationships with its key suppliers, or the rate or volume of recalls of GM or Chrysler vehicles-could negatively impact our GM and Chrysler dealer and retail customer bases and the value of collateral securing our extensions of credit to them."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "adverse"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "agencies"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "While we are continuing to diversify our automotive finance and insurance businesses and to expand into other financial services, General Motors Company (GM) and Fiat Chrysler Automobiles US LLC (Chrysler) dealers and their retail customers continue to constitute a significant portion of our customer base."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "The complaint alleged material misstatements and omissions in connection with Ally's initial public offering in April 2014, including a failure to adequately disclose the severity of rising subprime automotive loan delinquency rates, deficient underwriting measures employed in the origination of subprime automotive loans, and aggressive tactics used with low-income borrowers."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "automotive"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "consequences"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cooperated"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "While we are continuing to diversify our automotive finance and insurance businesses and to expand into other financial services, General Motors Company (GM) and Fiat Chrysler Automobiles US LLC (Chrysler) dealers and their retail customers continue to constitute a significant portion of our customer base."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "GM, Chrysler, and their captive finance companies compete vigorously with us and could take further actions that negatively impact the amount of business that we do with GM and Chrysler dealers and their customers."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "finance"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "fines"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "injunctions"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "judgments"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "limitation"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "When a probable or reasonably possible loss on a legal matter could be material to our consolidated financial condition, results of operations, or cash flows, we provide disclosure in this note as prescribed by ASC 450, Contingencies."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Descriptions of our material legal matters follow."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "The complaint alleged material misstatements and omissions in connection with Ally's initial public offering in April 2014, including a failure to adequately disclose the severity of rising subprime automotive loan delinquency rates, deficient underwriting measures employed in the origination of subprime automotive loans, and aggressive tactics used with low-income borrowers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "On the basis of information currently available, we do not believe that these other contingent exposures will be material to our consolidated financial condition, results of operations, or cash flows."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "material"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "penalties"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "securitization"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "separately"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "While we are continuing to diversify our automotive finance and insurance businesses and to expand into other financial services, General Motors Company (GM) and Fiat Chrysler Automobiles US LLC (Chrysler) dealers and their retail customers continue to constitute a significant portion of our customer base."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "services"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "settlements"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "While we are continuing to diversify our automotive finance and insurance businesses and to expand into other financial services, General Motors Company (GM) and Fiat Chrysler Automobiles US LLC (Chrysler) dealers and their retail customers continue to constitute a significant portion of our customer base."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Further, a significant adverse change in GM's or Chrysler's business-including, for example, in the production or sale of GM or Chrysler vehicles, the quality or resale value of GM or Chrysler vehicles, GM's or Chrysler's relationships with its key suppliers, or the rate or volume of recalls of GM or Chrysler vehicles-could negatively impact our GM and Chrysler dealer and retail customer bases and the value of collateral securing our extensions of credit to them."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "This is especially so when a matter is still in its early stages, the damages sought are indeterminate or unsupported, significant facts are unclear or disputed, novel questions of law or other meaningful legal uncertainties exist, a request to certify a proceeding as a class action is outstanding or granted, multiple parties are named, or regulatory or other governmental entities are involved."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Actual losses may be higher or lower than any amounts accrued or estimated for those matters, possibly to a significant degree."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "No assurance exists that our accruals will not need to be adjusted in the future, and actual losses may be higher or lower than any amounts accrued or estimated for those exposures, possibly to a significant degree."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "significant"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "The allegations and requested relief in the National Shopmen Pension Fund and James McIntire complaints were substantially similar to those included in the complaint filed by Bucks County Employees Retirement Fund."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "similar"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "The complaint alleged material misstatements and omissions in connection with Ally's initial public offering in April 2014, including a failure to adequately disclose the severity of rising subprime automotive loan delinquency rates, deficient underwriting measures employed in the origination of subprime automotive loans, and aggressive tactics used with low-income borrowers."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "subprime"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "timely"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000040729-19-000010",
+  "filed_date": "2019-02-20",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 108,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Refer to Note 29 to the Consolidated Financial Statements for a discussion related to our legal proceedings."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 29"
+   },
+   {
+    "characters": 6623,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 11,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Concentration with GM and Chrysler"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Concentration with GM and Chrysler",
+      "text": "While we are continuing to diversify our automotive finance and insurance businesses and to expand into other financial services, General Motors Company (GM) and Fiat Chrysler Automobiles US LLC (Chrysler) dealers and their retail customers continue to constitute a significant portion of our customer base. GM, Chrysler, and their captive finance companies compete vigorously with us and could take further actions that negatively impact the amount of business that we do with GM and Chrysler dealers and their customers. Further, a significant adverse change in GM's or Chrysler's business-including, for example, in the production or sale of GM or Chrysler vehicles, the quality or resale value of GM or Chrysler vehicles, GM's or Chrysler's relationships with its key suppliers, or the rate or volume of recalls of GM or Chrysler vehicles-could negatively impact our GM and Chrysler dealer and retail customer bases and the value of collateral securing our extensions of credit to them. Any future reductions in GM and Chrysler business that we are not able to offset could adversely affect our business and financial results."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Legal Matters"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Legal Matters",
+      "text": "Ally and its subsidiaries, including Ally Bank, are or may be subject to potential liability in connection with pending or threatened legal proceedings and other matters. These legal matters may be formal or informal and include litigation and arbitration with one or more identified claimants, certified or purported class actions with yet-to-be-identified claimants, and regulatory or other governmental information-gathering requests, examinations, investigations, and enforcement proceedings. Our legal matters exist in varying stages of adjudication, arbitration, negotiation, or investigation and span our business lines and operations. Claims may be based in law or equity-such as those arising under contracts or in tort and those involving banking, consumer-protection, securities, tax, employment, and other laws-and some can present novel legal theories and allege substantial or indeterminate damages."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Legal Matters",
+      "text": "We accrue for a legal matter when a loss becomes probable and the amount of loss can be reasonably estimated. Accruals are evaluated each quarter and may be adjusted, upward or downward, based on our best judgment after consultation with counsel. No assurance exists that our accruals will not need to be adjusted in the future. When a probable or reasonably possible loss on a legal matter could be material to our consolidated financial condition, results of operations, or cash flows, we provide disclosure in this note as prescribed by ASC 450, Contingencies."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Legal Matters",
+      "text": "The course and outcome of legal matters are inherently unpredictable. This is especially so when a matter is still in its early stages, the damages sought are indeterminate or unsupported, significant facts are unclear or disputed, novel questions of law or other meaningful legal uncertainties exist, a request to certify a proceeding as a class action is outstanding or granted, multiple parties are named, or regulatory or other governmental entities are involved. As a result, we often are unable to determine how or when threatened or pending legal matters will be resolved and what losses may be incurred. Actual losses may be higher or lower than any amounts accrued or estimated for those matters, possibly to a significant degree."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Legal Matters",
+      "text": "Descriptions of our material legal matters follow. We do not believe, however, that an estimate of reasonably possible losses or a range of reasonably possible losses-whether in excess of any related accrual or where no accrual exists-can be made for any of these matters for some or all of the reasons identified in the preceding paragraph."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Securities Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Securities Litigation",
+      "text": "In October 2016, a purported class action-Bucks County Employees Retirement Fund v. Ally Financial Inc. et al.-was filed in the Circuit Court for Wayne County in the State of Michigan (Case No. 16-013616-CZ). The complaint alleged material misstatements and omissions in connection with Ally's initial public offering in April 2014, including a failure to adequately disclose the severity of rising subprime automotive loan delinquency rates, deficient underwriting measures employed in the origination of subprime automotive loans, and aggressive tactics used with low-income borrowers. The request for relief included an indeterminate amount of damages, fees, and costs and other remedies. In January 2017, another purported class action-National Shopmen Pension Fund v. Ally Financial Inc. et al.-was filed in the Circuit Court for Oakland County in the State of Michigan (Case No. 2017-156719-CB). In March 2017, a third purported class action-James McIntire v. Ally Financial Inc. et al.-was filed in the Circuit Court for Wayne County in the State of Michigan (Case No. 17-003811-CZ). The allegations and requested relief in the National Shopmen Pension Fund and James McIntire complaints were substantially similar to those included in the complaint filed by Bucks County Employees Retirement Fund. All three matters were initially removed to the U.S. District Court for the Eastern District of Michigan, were then remanded back to the state circuit courts, and were consolidated for discovery in Wayne County Circuit Court as In re Ally Financial, Inc. Securities Litigation (Case No. 16-013616-CB). In November 2017, the plaintiffs filed a consolidated amended complaint. In January 2019, the Wayne County Circuit Court entered an order granting a motion by the defendants to dismiss the complaint. The order was not appealed, and the case has been closed."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Other Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Other Contingencies",
+      "text": "Ally and its subsidiaries, including Ally Bank, are or may be subject to potential liability under various other contingent exposures, including indemnification, tax, self-insurance, and other miscellaneous contingencies. We accrue for a contingent exposure when a loss becomes probable and the amount of loss can be reasonably estimated. Accruals are evaluated each quarter and may be adjusted, upward or downward, based on our best judgment. No assurance exists that our accruals will not need to be adjusted in the future, and actual losses may be higher or lower than any amounts accrued or estimated for those exposures, possibly to a significant degree. On the basis of information currently available, we do not believe that these other contingent exposures will be material to our consolidated financial condition, results of operations, or cash flows. Refer to Note 1 for additional information related to our policy for establishing reserves for legal and regulatory matters."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "29. Contingencies and Other Risks",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/40729/000004072919000010/ally2018123110-k.htm"
+ },
+ "terms_not_found": [
+  "new",
+  "york",
+  "activities",
+  "agencies",
+  "consequences",
+  "cooperated",
+  "fines",
+  "injunctions",
+  "judgments",
+  "limitation",
+  "penalties",
+  "securitization",
+  "separately",
+  "settlements",
+  "timely"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "SEC; DOJ; NYDFS",
+  "filings_with_mention": 12,
+  "first_mention": {
+   "accession": "0000040729-16-000473",
+   "filed_date": "2016-02-24",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "In October 2014, we received a document request from the SEC in connection with its investigation related to subprime automotive finance and related securitization activities. Separately, in December 2014, we received a subpoena from the DOJ requesting similar information. In May 2015, we received an information request from the New York Department of Financial Services requesting similar information. We have cooperated with each of these agencies with respect to these matters. These matters could result in material adverse consequences including, without limitation, adverse judgments, significant settlements, fines, penalties, injunctions, or other actions.",
+   "paragraph_id": "par_abc0ba24b6d78545",
+   "paragraph_text": "In October 2014, we received a document request from the SEC in connection with its investigation related to subprime automotive finance and related securitization activities. Separately, in December 2014, we received a subpoena from the DOJ requesting similar information. In May 2015, we received an information request from the New York Department of Financial Services requesting similar information. We have cooperated with each of these agencies with respect to these matters. These matters could result in material adverse consequences including, without limitation, adverse judgments, significant settlements, fines, penalties, injunctions, or other actions.",
+   "url": "https://www.sec.gov/Archives/edgar/data/40729/000004072916000473/ally2015123110k.htm"
+  },
+  "id": "inq_720211e676ff62c9",
+  "last_mention": [
+   {
+    "accession": "0000040729-18-000138",
+    "filed_date": "2018-11-01",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In October 2014, we received a document request from the SEC in connection with its investigation related to subprime automotive finance and related securitization activities. Separately, in December 2014, we received a subpoena from the U.S. Department of Justice requesting similar information. In May 2015 and December 2016, we received information requests from the New York Department of Financial Services requesting similar information. We responded timely to each of the requests.",
+    "paragraph_id": "par_de35127264fa7e06",
+    "paragraph_text": "In October 2014, we received a document request from the SEC in connection with its investigation related to subprime automotive finance and related securitization activities. Separately, in December 2014, we received a subpoena from the U.S. Department of Justice requesting similar information. In May 2015 and December 2016, we received information requests from the New York Department of Financial Services requesting similar information. We responded timely to each of the requests.",
+    "url": "https://www.sec.gov/Archives/edgar/data/40729/000004072918000138/ally201893010-q.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 12,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "SEC, DOJ and NYDFS: subprime automotive finance requests"
+ },
+ "ticker": "ALLY",
+ "truncated": false,
+ "verify_version": "1"
+}

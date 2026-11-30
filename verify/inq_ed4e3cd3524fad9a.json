@@ -1,0 +1,305 @@
+{
+ "cik": "0001571996",
+ "company_name": "Dell Technologies Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "aircraft"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "The Company markets and sells its products and services to large corporate clients, governmental agencies, and health care and education accounts, as well as to small and medium-sized businesses and individuals."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "corporate"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "division"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "enforcement"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "fully"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The Company is involved in various claims, suits, assessments, investigations, and legal proceedings that arise from time to time in the ordinary course of its business, including those identified below, consisting of matters involving consumer, antitrust, tax, intellectual property, and other issues on a global basis."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "involving"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "persons"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Purchase obligations are primarily related to commitments with suppliers and software maintenance and support services."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "Such receivables were $5.4 billion and $3.4 billion as of January 31, 2025 and February 2, 2024, respectively, and primarily consisted of receivables from the Company's three largest contract manufacturers."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "primarily"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "staff"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "Cash flows related to such transactions are recorded within cash flows from operating activities."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "transactions"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001571996-25-000034",
+  "filed_date": "2025-03-25",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 281,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The information required by this Item 3 is incorporated herein by reference to the information set forth under the caption \"Legal Matters\" in Note 11 of the Notes to the Consolidated Financial Statements included in \"Part II - Item 8 - Financial Statements and Supplementary Data.\""
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 11"
+   },
+   {
+    "characters": 11418,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 19,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Purchase Obligations"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Purchase Obligations",
+      "text": "The Company has contractual obligations to purchase goods or services, which specify significant terms (including fixed or minimum quantities to be purchased), fixed, minimum, or variable price provisions, and the approximate timing of the transaction. Purchase obligations are primarily related to commitments with suppliers and software maintenance and support services. As of January 31, 2025, such purchase obligations were $5.0 billion for Fiscal 2026, $0.6 billion for Fiscal 2027, and $0.9 billion for Fiscal 2028 and thereafter."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Legal Matters"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Legal Matters",
+      "text": "The Company is involved in various claims, suits, assessments, investigations, and legal proceedings that arise from time to time in the ordinary course of its business, including those identified below, consisting of matters involving consumer, antitrust, tax, intellectual property, and other issues on a global basis."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Legal Matters",
+      "text": "The Company accrues a liability when it believes that it is both probable that a liability has been incurred and that it can reasonably estimate the amount of the loss. The Company reviews these accruals at least quarterly and adjusts them to reflect ongoing negotiations, settlements, rulings, advice of legal counsel, and other relevant information. To the extent new information is obtained and the Company's views on the probable outcomes of claims, suits, assessments, investigations, or legal proceedings change, changes in the Company's accrued liabilities are recorded in the period in which such a determination is made. For some matters, the incurrence of a liability is not probable or the amount cannot be reasonably estimated and therefore accruals have not been made."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Legal Matters",
+      "text": "The following is a discussion of the Company's significant legal matters and other proceedings:"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Legal Matters",
+      "text": "Class Actions Related to the Class V Transaction - On December 28, 2018, the Company completed a transaction (the \"Class V transaction\") in which it paid $14.0 billion in cash and issued 149,387,617 shares of its Class C Common Stock to holders of its Class V Common Stock in exchange for all outstanding shares of Class V Common Stock. As a result of the Class V transaction, the tracking stock feature of the Company's capital structure associated with the Class V Common Stock was terminated. Certain stockholders of the Company subsequently brought class action complaints arising out of the Class V transaction in which they named as defendants (collectively, the \"defendants\") Michael S. Dell and certain other directors serving on the Company's board of directors at the time of the Class V transaction (collectively, the \"director defendants\"), certain stockholders of the Company, consisting of Mr. Dell and Silver Lake Group, L.L.C. and certain of its affiliated funds (collectively, the \"stockholder defendants\"), and Goldman Sachs & Co. LLC, which served as financial advisor to the Company in connection with the transaction. The plaintiffs generally alleged that the director defendants and the stockholder defendants breached their fiduciary duties under Delaware law to the former holders of the Class V Common Stock in connection with the Class V transaction by offering a transaction value that was allegedly billions of dollars below fair value."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Legal Matters",
+      "text": "As previously reported, during the fourth quarter of the fiscal year ended February 3, 2023, the plaintiffs and the defendants entered into an agreement to settle the lawsuit. Under the terms of the settlement, the plaintiffs agreed to the dismissal of all claims upon payment of a total of $1.0 billion (the \"settlement amount\"), which included all costs, expenses and fees of the plaintiff class relating to the action and its resolution. On May 16, 2023, during the fiscal year ended February 2, 2024, the Company paid the settlement amount following approval of the settlement by the Delaware Court of Chancery. This matter is no longer material to the Company."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Legal Matters",
+      "text": "R2 Semiconductor Patent Litigation - In November 2022, R2 Semiconductor, Inc. (\"R2\") filed a lawsuit in the Dusseldorf Regional Court in Germany against Intel Deutschland GmbH, Dell GmbH, and certain other customers of Intel Corporation. R2 asserted that one European patent is infringed by certain Intel processors and those of the Company's products that incorporate those processors. R2 sought an injunction prohibiting the sale of the allegedly infringing products and damages for the alleged infringement. The court conducted a trial on December 7, 2023 and, on February 7, 2024, issued a decision in favor of R2 and imposed an injunction prohibiting the sale and use of such products in Germany by Dell GmbH, and requiring Dell GmbH to issue a communication to certain customers recalling the covered products sold since March 5, 2020. On February 8, 2024, the Company filed an appeal. In April and May 2024, R2 filed lawsuits in Paris, France and Milan, Italy, against affiliates of Intel Corporation (\"Intel\") and of the Company, raising similar allegations. Intel agreed to defend the foregoing actions and indemnify the Company and its affiliates against certain losses incurred by the Company in connection with R2's claims. On August 30, 2024, Intel and R2 publicly announced an agreement to dismiss all litigation between the two companies that would include dismissal of all litigation against all subsidiaries of Dell Technologies named in the foregoing actions. Pursuant to that agreement, the Italian lawsuit was dismissed on September 2, 2024, the German lawsuit was dismissed on September 4, 2024, and the French lawsuit was dismissed on September 6, 2024."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Legal Matters",
+      "text": "Other Litigation - Dell does not currently anticipate that any of the other legal proceedings it is involved in will have a material adverse effect on its business, financial condition, results of operations, or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Legal Matters",
+      "text": "In accordance with the relevant accounting guidance, the Company provides disclosures of matters where it is at least reasonably possible that the Company could experience a material loss exceeding the amounts already accrued for these or other proceedings or matters. In addition, the Company also discloses matters based on its consideration of other matters and qualitative factors, including the experience of other companies in the industry, and investor, customer, and employee relations considerations. As of January 31, 2025, the Company does not believe there is a reasonable possibility that a material loss exceeding the amounts already accrued for these or other proceedings or matters has been incurred. However, since the ultimate resolution of any such proceedings and matters is inherently unpredictable, the Company's business, financial condition, results of operations, or cash flows could be materially affected in any particular period by unfavorable outcomes in one or more of these proceedings or matters. Whether the outcome of any claim, suit, assessment, investigation, or legal proceeding, individually or collectively, could have a material adverse effect on the Company's business, financial condition, results of operations, or cash flows will depend on a number of factors, including the nature, timing, and amount of any associated expenses, amounts paid in settlement, damages, or other remedies or consequences."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "Indemnifications Obligations"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Indemnifications Obligations",
+      "text": "In the ordinary course of business, the Company enters into various contracts under which it may agree to indemnify other parties for losses incurred from certain events as defined in the relevant contract, such as litigation, regulatory penalties, or claims relating to past performance. Such indemnification obligations may not be subject to maximum loss clauses. Historically, payments related to these indemnification obligations have not been material to the Company."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Indemnifications Obligations",
+      "text": "Under the Separation and Distribution Agreement entered into with VMware, Inc. upon completion of the spin-off of VMware, Inc. on November 1, 2021 (the \"VMware Spin-off\"), Dell Technologies agreed to indemnify VMware, Inc., each of its subsidiaries and each of their respective directors, officers, employees, as well as any successors and assigns of the foregoing, from and against all liabilities relating to, arising out of or resulting from, among other matters, the liabilities allocated to Dell Technologies as part of the separation of Dell Technologies and VMware, Inc. (currently operating under the name VMware LLC, and individually and together with its subsidiaries, \"VMware\") and their respective businesses (the \"Separation\"). VMware similarly agreed to indemnify Dell Technologies Inc., each of its subsidiaries and each of their respective directors, officers, and employees from and against all liabilities relating to, arising out of or resulting from, among other matters, the liabilities allocated to VMware as part of the Separation. The amounts that VMware and Dell Technologies may be obligated to pay each other could vary depending on the outcome of certain unresolved tax matters, which may not be resolved for several years. Net income tax indemnification receivables from VMware were immaterial as of January 31, 2025 and February 2, 2024."
+     },
+     {
+      "heading": true,
+      "ord": 14,
+      "text": "Certain Concentrations"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Certain Concentrations",
+      "text": "The Company maintains cash and cash equivalents, derivatives, and certain other financial instruments with various financial institutions that potentially subject it to concentration of credit risk. As part of its risk management processes, the Company performs periodic evaluations of the relative credit standing of these financial institutions. The Company has not sustained material credit losses from instruments held at these financial institutions. Further, the Company does not anticipate nonperformance by any of the counterparties."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Certain Concentrations",
+      "text": "The Company markets and sells its products and services to large corporate clients, governmental agencies, and health care and education accounts, as well as to small and medium-sized businesses and individuals. No single customer accounted for more than 10% of the Company's consolidated net revenue during the fiscal years ended January 31, 2025, February 2, 2024, and February 3, 2023."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Certain Concentrations",
+      "text": "The Company utilizes a limited number of contract manufacturers that assemble a portion of its products. The Company purchases components from suppliers and sells those components to such contract manufacturers. The Company reflects the sale of such components by recognizing non-trade receivables from the contract manufacturers and a reduction in inventory when title and risk of loss pass to the manufacturer. Cash flows related to such transactions are recorded within cash flows from operating activities. The Company does not reflect the sale of the components in revenue and does not recognize any profit on the component sales until the related products are sold to a customer."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Certain Concentrations",
+      "text": "The agreements with the majority of the contract manufacturers permit the Company to offset its payables against the receivables, thus mitigating the credit risk wholly or in part. Such receivables were $5.4 billion and $3.4 billion as of January 31, 2025 and February 2, 2024, respectively, and primarily consisted of receivables from the Company's three largest contract manufacturers. The Company offset its corresponding payables against $4.7 billion and $2.7 billion of such receivables as of January 31, 2025 and February 2, 2024, respectively. The portion of receivables not offset is included in other current assets in the Consolidated Statements of Financial Position."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm"
+ },
+ "terms_not_found": [
+  "aircraft",
+  "division",
+  "enforcement",
+  "fully",
+  "persons",
+  "staff"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "SEC",
+  "filings_with_mention": 1,
+  "first_mention": {
+   "accession": "0001571996-24-000036",
+   "filed_date": "2024-03-25",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "In February 2024, the Company received a subpoena from the staff of the Enforcement Division of the Securities and Exchange Commission requesting documents and information with respect to transactions involving related persons primarily concerning use of corporate and other aircraft. We are fully cooperating with the SEC staff.",
+   "paragraph_id": "par_ea12086350da31f1",
+   "paragraph_text": "In February 2024, the Company received a subpoena from the staff of the Enforcement Division of the Securities and Exchange Commission requesting documents and information with respect to transactions involving related persons primarily concerning use of corporate and other aircraft. We are fully cooperating with the SEC staff.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199624000036/dell-20240202.htm"
+  },
+  "id": "inq_ed4e3cd3524fad9a",
+  "last_mention": [
+   {
+    "accession": "0001571996-24-000036",
+    "filed_date": "2024-03-25",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "In February 2024, the Company received a subpoena from the staff of the Enforcement Division of the Securities and Exchange Commission requesting documents and information with respect to transactions involving related persons primarily concerning use of corporate and other aircraft. We are fully cooperating with the SEC staff.",
+    "paragraph_id": "par_ea12086350da31f1",
+    "paragraph_text": "In February 2024, the Company received a subpoena from the staff of the Enforcement Division of the Securities and Exchange Commission requesting documents and information with respect to transactions involving related persons primarily concerning use of corporate and other aircraft. We are fully cooperating with the SEC staff.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199624000036/dell-20240202.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 1,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "SEC: related person transactions subpoena"
+ },
+ "ticker": "DELL",
+ "truncated": false,
+ "verify_version": "1"
+}

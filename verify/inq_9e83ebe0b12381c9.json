@@ -1,0 +1,524 @@
+{
+ "cik": "0000354950",
+ "company_name": "HOME DEPOT, INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "alameda"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "In January 2019, we received a letter from the California South Coast Air Quality Management District (\"SCAQMD\") regarding allegations that we have sold denatured alcohol since 2015 in a manner that is not compliant with applicable rules."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "california"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$21m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "activities"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Although we cannot predict the outcome of this matter, we do not expect the outcome to have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "In management's opinion, any such litigation is not expected to have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "adverse"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "aggregate"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "agreement"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "approved"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "changes"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "collectively"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "As previously reported, in January 2017, we became aware of an investigation by the EPA's criminal investigation division into our compliance with lead-safe work practices for certain jobs performed through our installation services business."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "compliance"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Although we cannot predict the outcome of this matter, we do not expect the outcome to have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "In management's opinion, any such litigation is not expected to have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "condition"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Although we cannot predict the outcome of this matter, we do not expect the outcome to have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "In management's opinion, any such litigation is not expected to have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "consolidated"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "costs"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "county"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "disposal"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "In January 2019, we received a letter from the California South Coast Air Quality Management District (\"SCAQMD\") regarding allegations that we have sold denatured alcohol since 2015 in a manner that is not compliant with applicable rules."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "district"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Although we cannot predict the outcome of this matter, we do not expect the outcome to have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "In management's opinion, any such litigation is not expected to have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "effect"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "SEC regulations require us to disclose certain information about proceedings arising under federal, state or local environmental regulations if we reasonably believe that such proceedings may result in monetary sanctions of $100,000 or more."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "environmental"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Although we cannot predict the outcome of this matter, we do not expect the outcome to have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "expect"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "facilities"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Although we cannot predict the outcome of this matter, we do not expect the outcome to have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "In management's opinion, any such litigation is not expected to have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "financial"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "first"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "In the second quarter of fiscal 2018, we received a subpoena for documents from the EPA civil enforcement division."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "fiscal"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Although we cannot predict the outcome of this matter, we do not expect the outcome to have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "In management's opinion, any such litigation is not expected to have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "flows"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "hazardous"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "injunctive"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Although we cannot predict the outcome of this matter, we do not expect the outcome to have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "In management's opinion, any such litigation is not expected to have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "material"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "SEC regulations require us to disclose certain information about proceedings arising under federal, state or local environmental regulations if we reasonably believe that such proceedings may result in monetary sanctions of $100,000 or more."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "monetary"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "obligation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "penalties"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "perform"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "As previously reported, in January 2017, we became aware of an investigation by the EPA's criminal investigation division into our compliance with lead-safe work practices for certain jobs performed through our installation services business."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "We have also previously responded to civil document requests from several EPA regions."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "previously"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "proceeding"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "projects"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "relief"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "As previously reported, in January 2017, we became aware of an investigation by the EPA's criminal investigation division into our compliance with lead-safe work practices for certain jobs performed through our installation services business."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "reported"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "resolve"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "settlement"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "superior"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000354950-19-000010",
+  "filed_date": "2019-03-28",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 1211,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 3,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "SEC regulations require us to disclose certain information about proceedings arising under federal, state or local environmental regulations if we reasonably believe that such proceedings may result in monetary sanctions of $100,000 or more."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "As previously reported, in January 2017, we became aware of an investigation by the EPA's criminal investigation division into our compliance with lead-safe work practices for certain jobs performed through our installation services business. We have also previously responded to civil document requests from several EPA regions. In the second quarter of fiscal 2018, we received a subpoena for documents from the EPA civil enforcement division. We are continuing to cooperate with the EPA."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "In January 2019, we received a letter from the California South Coast Air Quality Management District (\"SCAQMD\") regarding allegations that we have sold denatured alcohol since 2015 in a manner that is not compliant with applicable rules. We are currently in discussions with SCAQMD. Although we cannot predict the outcome of this matter, we do not expect the outcome to have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": null
+   },
+   {
+    "characters": 452,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 2,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "At February 3, 2019, we had outstanding letters of credit totaling $421 million, primarily related to certain business transactions, including insurance programs, trade contracts, and construction contracts."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "We are involved in litigation arising in the normal course of business. In management's opinion, any such litigation is not expected to have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "11. COMMITMENTS AND CONTINGENCIES",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495019000010/hd_10kx02032019.htm"
+ },
+ "terms_not_found": [
+  "alameda",
+  "$21m",
+  "activities",
+  "aggregate",
+  "agreement",
+  "approved",
+  "changes",
+  "collectively",
+  "costs",
+  "county",
+  "disposal",
+  "facilities",
+  "first",
+  "hazardous",
+  "injunctive",
+  "obligation",
+  "penalties",
+  "perform",
+  "proceeding",
+  "projects",
+  "relief",
+  "resolve",
+  "settlement",
+  "superior"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "Alameda County District Attorney; California Attorney General",
+  "filings_with_mention": 3,
+  "first_mention": {
+   "accession": "0000354950-16-000060",
+   "filed_date": "2016-03-24",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "As previously reported, in November 2013, the Company received subpoenas from the District Attorney of Alameda County, California, working with various District Attorneys and the California Attorney General's office (collectively, the \"District Attorneys\"), seeking documents and information relating to the Company's disposal of hazardous waste at its California facilities. The District Attorneys are currently seeking monetary penalties and certain changes to our operations with respect to the disposal of hazardous waste in California. The Company is cooperating with the District Attorneys in their investigation. Although the Company cannot predict the outcome of this proceeding, it does not expect the outcome to have a material adverse effect on its consolidated financial condition, results of operations or cash flows.",
+   "paragraph_id": "par_7dbdca5922290cd4",
+   "paragraph_text": "As previously reported, in November 2013, the Company received subpoenas from the District Attorney of Alameda County, California, working with various District Attorneys and the California Attorney General's office (collectively, the \"District Attorneys\"), seeking documents and information relating to the Company's disposal of hazardous waste at its California facilities. The District Attorneys are currently seeking monetary penalties and certain changes to our operations with respect to the disposal of hazardous waste in California. The Company is cooperating with the District Attorneys in their investigation. Although the Company cannot predict the outcome of this proceeding, it does not expect the outcome to have a material adverse effect on its consolidated financial condition, results of operations or cash flows.",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495016000060/hd-1312016x10xk.htm"
+  },
+  "id": "inq_9e83ebe0b12381c9",
+  "last_mention": [
+   {
+    "accession": "0000354950-18-000019",
+    "filed_date": "2018-03-22",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "As previously reported, in November 2013, we received subpoenas from the District Attorney of Alameda County, California, working with various District Attorneys and the California Attorney General's office (collectively, the \"District Attorneys\"), seeking documents and information relating to our disposal of hazardous waste at our California facilities. The District Attorneys sought monetary penalties and certain changes to our operations with respect to the disposal of hazardous waste in California. In the first quarter of fiscal 2018, the Alameda County Superior Court approved a settlement agreement among the parties to resolve this matter for an aggregate of $21 million in penalties, costs, and supplemental environmental projects; the obligation to perform other environmental compliance activities in lieu of additional penalties; and certain injunctive relief.",
+    "paragraph_id": "par_4596ec414177b8f6",
+    "paragraph_text": "As previously reported, in November 2013, we received subpoenas from the District Attorney of Alameda County, California, working with various District Attorneys and the California Attorney General's office (collectively, the \"District Attorneys\"), seeking documents and information relating to our disposal of hazardous waste at our California facilities. The District Attorneys sought monetary penalties and certain changes to our operations with respect to the disposal of hazardous waste in California. In the first quarter of fiscal 2018, the Alameda County Superior Court approved a settlement agreement among the parties to resolve this matter for an aggregate of $21 million in penalties, costs, and supplemental environmental projects; the obligation to perform other environmental compliance activities in lieu of additional penalties; and certain injunctive relief.",
+    "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495018000019/hd_10k01282018.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 3,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "California DAs and AG: hazardous waste disposal subpoenas"
+ },
+ "ticker": "HD",
+ "truncated": false,
+ "verify_version": "1"
+}

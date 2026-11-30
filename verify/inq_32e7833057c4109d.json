@@ -1,0 +1,561 @@
+{
+ "cik": "0001090727",
+ "company_name": "UNITED PARCEL SERVICE INC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In August 2016, Spain's National Markets and Competition Commission (\"CNMC\") announced an investigation into 10 companies in the commercial delivery and parcel industry, including UPS, related to alleged nonaggression agreements to allocate customers."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "competition"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "turkish"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "One of these matters, Hughes v. UPS Supply Chain Solutions, Inc. and United Parcel Service, Inc. had previously been certified as a class action in Kentucky state court."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In August 2016, Spain's National Markets and Competition Commission (\"CNMC\") announced an investigation into 10 companies in the commercial delivery and parcel industry, including UPS, related to alleged nonaggression agreements to allocate customers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In May 2017, UPS received a Statement of Objections issued by the CNMC."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In July 2017, UPS received a Proposed Decision from the CNMC."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "On March 8, 2018, the CNMC adopted a final decision, finding an infringement and imposing an immaterial fine on UPS."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "UPS appealed the decision and in September 2018, obtained a suspension of the implementation of the decision (including payment of the fine)."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "ups"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "adverse"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "allocations"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In August 2016, Spain's National Markets and Competition Commission (\"CNMC\") announced an investigation into 10 companies in the commercial delivery and parcel industry, including UPS, related to alleged nonaggression agreements to allocate customers."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "announced"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "We accrue amounts associated with legal proceedings when and to the extent a loss becomes probable and can be reasonably estimated."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "At this time, we do not believe that any loss associated with any such matter will have a material impact on our operations or financial condition."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "associated"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "authority"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "For matters as to which we are not able to estimate a possible loss or range of losses, we are not able to determine whether any such loss will have a material impact on our operations or financial condition."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "At this time, we do not believe that any loss associated with any such matter will have a material impact on our operations or financial condition."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "We do not believe that any loss from this matter would have a material impact on our operations or financial condition, although we are unable to predict what action, if any, might be taken in the future by any government authorities as a result of their investigation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "We do not believe that any loss from this matter would have a material impact on our operations or financial condition."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "We do not believe that the eventual resolution of these other matters (either individually or in the aggregate), including any reasonably possible losses in excess of current accruals, will have a material impact on our operations or financial condition."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "condition"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "See note 6 to the audited, consolidated financial statements for a discussion of pension related matters and note 10 to the audited, consolidated financial statements for a discussion of judicial proceedings and other matters arising from the conduct of our business activities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "An immaterial accrual with respect to this matter is included in our consolidated balance sheets."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "consolidated"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "customer"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "The plaintiffs have appealed this decision."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In July 2017, UPS received a Proposed Decision from the CNMC."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "On March 8, 2018, the CNMC adopted a final decision, finding an infringement and imposing an immaterial fine on UPS."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "UPS appealed the decision and in September 2018, obtained a suspension of the implementation of the decision (including payment of the fine)."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "decision"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "effect"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "See note 6 to the audited, consolidated financial statements for a discussion of pension related matters and note 10 to the audited, consolidated financial statements for a discussion of judicial proceedings and other matters arising from the conduct of our business activities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "For matters as to which we are not able to estimate a possible loss or range of losses, we are not able to determine whether any such loss will have a material impact on our operations or financial condition."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "At this time, we do not believe that any loss associated with any such matter will have a material impact on our operations or financial condition."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "We do not believe that any loss from this matter would have a material impact on our operations or financial condition, although we are unable to predict what action, if any, might be taken in the future by any government authorities as a result of their investigation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "We do not believe that any loss from this matter would have a material impact on our operations or financial condition."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "We do not believe that the eventual resolution of these other matters (either individually or in the aggregate), including any reasonably possible losses in excess of current accruals, will have a material impact on our operations or financial condition."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "financial"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "On March 8, 2018, the CNMC adopted a final decision, finding an infringement and imposing an immaterial fine on UPS."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "finding"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "hearing"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "An immaterial accrual with respect to this matter is included in our consolidated balance sheets."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "On March 8, 2018, the CNMC adopted a final decision, finding an infringement and imposing an immaterial fine on UPS."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "We have settled this matter with the payment of an immaterial amount."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "immaterial"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "On March 8, 2018, the CNMC adopted a final decision, finding an infringement and imposing an immaterial fine on UPS."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "imposing"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "In October 2015, the Department of Justice (\"DOJ\") informed us of an industry-wide inquiry into the transportation of mail under the United States Postal Service (\"USPS\") International Commercial Air contracts."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In August 2016, Spain's National Markets and Competition Commission (\"CNMC\") announced an investigation into 10 companies in the commercial delivery and parcel industry, including UPS, related to alleged nonaggression agreements to allocate customers."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "industry"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "On March 8, 2018, the CNMC adopted a final decision, finding an infringement and imposing an immaterial fine on UPS."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "infringement"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "involves"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "involving"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "liquidity"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "For matters as to which we are not able to estimate a possible loss or range of losses, we are not able to determine whether any such loss will have a material impact on our operations or financial condition."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "At this time, we do not believe that any loss associated with any such matter will have a material impact on our operations or financial condition."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "We do not believe that any loss from this matter would have a material impact on our operations or financial condition, although we are unable to predict what action, if any, might be taken in the future by any government authorities as a result of their investigation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "We do not believe that any loss from this matter would have a material impact on our operations or financial condition."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "We do not believe that the eventual resolution of these other matters (either individually or in the aggregate), including any reasonably possible losses in excess of current accruals, will have a material impact on our operations or financial condition."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "material"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "package"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "similar"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "small"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "summary"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "violation"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001090727-21-000013",
+  "filed_date": "2021-02-22",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 278,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "See note 6 to the audited, consolidated financial statements for a discussion of pension related matters and note 10 to the audited, consolidated financial statements for a discussion of judicial proceedings and other matters arising from the conduct of our business activities."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 6"
+   },
+   {
+    "characters": 4227,
+    "kind": "contingencies",
+    "method": "ixbrl:LegalMattersAndContingenciesTextBlock",
+    "paragraph_count": 10,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We are involved in a number of judicial proceedings and other matters arising from the conduct of our business."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Although there can be no assurance as to the ultimate outcome, we have generally denied, or believe we have meritorious defenses and will deny, liability in all pending matters, including (except as otherwise noted herein) the matters described below, and we intend to vigorously defend each matter. We accrue amounts associated with legal proceedings when and to the extent a loss becomes probable and can be reasonably estimated. The actual costs of resolving legal proceedings may be substantially higher or lower than the amounts accrued on those claims."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "For matters as to which we are not able to estimate a possible loss or range of losses, we are not able to determine whether any such loss will have a material impact on our operations or financial condition. For these matters, we have described the reasons that we are unable to estimate a possible loss or range of losses."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Judicial Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Judicial Proceedings",
+      "text": "We are a defendant in a number of lawsuits filed in state and federal courts containing various class action allegations under state wage-and-hour laws. At this time, we do not believe that any loss associated with any such matter will have a material impact on our operations or financial condition. One of these matters, Hughes v. UPS Supply Chain Solutions, Inc. and United Parcel Service, Inc. had previously been certified as a class action in Kentucky state court. In the second quarter of 2019, the court granted our motion for judgment on the pleadings related to the wage-and-hour claims. The plaintiffs have appealed this decision."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Other Matters",
+      "text": "In October 2015, the Department of Justice (\"DOJ\") informed us of an industry-wide inquiry into the transportation of mail under the United States Postal Service (\"USPS\") International Commercial Air contracts. In October 2017, we received a Civil Investigative Demand seeking certain information relating to our contracts. The DOJ has indicated it is investigating potential violations of the False Claims Act or other statutes. We are cooperating with the DOJ. An immaterial accrual with respect to this matter is included in our consolidated balance sheets. We do not believe that any loss from this matter would have a material impact on our operations or financial condition, although we are unable to predict what action, if any, might be taken in the future by any government authorities as a result of their investigation."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Other Matters",
+      "text": "In August 2016, Spain's National Markets and Competition Commission (\"CNMC\") announced an investigation into 10 companies in the commercial delivery and parcel industry, including UPS, related to alleged nonaggression agreements to allocate customers. In May 2017, UPS received a Statement of Objections issued by the CNMC. In July 2017, UPS received a Proposed Decision from the CNMC. On March 8, 2018, the CNMC adopted a final decision, finding an infringement and imposing an immaterial fine on UPS. UPS appealed the decision and in September 2018, obtained a suspension of the implementation of the decision (including payment of the fine). The appeal is pending. We do not believe that any loss from this matter would have a material impact on our operations or financial condition. We are vigorously defending ourselves and believe that we have a number of meritorious legal defenses. There are also unresolved questions of law and fact that could be important to the ultimate resolution of this matter."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Other Matters",
+      "text": "In May 2020, the Environmental Protection Agency (\"EPA\") sent us an information request related to hazardous waste regulatory compliance at certain of our facilities. The EPA indicated that it was investigating potential recordkeeping violations of the Resource Conservation and Recovery Act at those facilities. We have settled this matter with the payment of an immaterial amount."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Other Matters",
+      "text": "We are a party in various other matters that arose in the normal course of business. We do not believe that the eventual resolution of these other matters (either individually or in the aggregate), including any reasonably possible losses in excess of current accruals, will have a material impact on our operations or financial condition."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072721000013/ups-20201231.htm"
+ },
+ "terms_not_found": [
+  "turkish",
+  "adverse",
+  "allocations",
+  "authority",
+  "customer",
+  "effect",
+  "hearing",
+  "involves",
+  "involving",
+  "liquidity",
+  "package",
+  "similar",
+  "small",
+  "summary",
+  "violation"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "Turkish Competition Authority",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0001090727-20-000005",
+   "filed_date": "2020-02-20",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "In February 2018, the Turkish Competition Authority (\"Authority\") opened an investigation into nine companies in the small package industry, including UPS, related to alleged customer allocations in violation of Turkish competition law. In April 2018, the Authority consolidated this investigation with two other investigations involving similar allegations. The consolidated investigation involves over 30 companies. In January 2020, the Authority held a hearing and announced a summary decision, finding an infringement and imposing an immaterial fine on UPS. We do not believe that any loss associated with this matter will have a material adverse effect on our financial condition, results of operations or liquidity.",
+   "paragraph_id": "par_0567fcc8a46c197c",
+   "paragraph_text": "In February 2018, the Turkish Competition Authority (\"Authority\") opened an investigation into nine companies in the small package industry, including UPS, related to alleged customer allocations in violation of Turkish competition law. In April 2018, the Authority consolidated this investigation with two other investigations involving similar allegations. The consolidated investigation involves over 30 companies. In January 2020, the Authority held a hearing and announced a summary decision, finding an infringement and imposing an immaterial fine on UPS. We do not believe that any loss associated with this matter will have a material adverse effect on our financial condition, results of operations or liquidity.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072720000005/ups-12312019x10k.htm"
+  },
+  "id": "inq_32e7833057c4109d",
+  "last_mention": [
+   {
+    "accession": "0001090727-20-000023",
+    "filed_date": "2020-05-08",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In February 2018, the Turkish Competition Authority (\"Authority\") opened an investigation into nine companies in the small package industry, including UPS, related to alleged customer allocations in violation of Turkish competition law. In April 2018, the Authority consolidated this investigation with two other investigations involving similar allegations. The consolidated investigation involves over 30 companies. In January 2020, the Authority held a hearing and announced a summary decision, finding an infringement and imposing an immaterial fine on UPS. We do not believe that any loss associated with this matter will have a material adverse effect on our financial condition, results of operations or liquidity.",
+    "paragraph_id": "par_e0aa0a6b8e175a9f",
+    "paragraph_text": "In February 2018, the Turkish Competition Authority (\"Authority\") opened an investigation into nine companies in the small package industry, including UPS, related to alleged customer allocations in violation of Turkish competition law. In April 2018, the Authority consolidated this investigation with two other investigations involving similar allegations. The consolidated investigation involves over 30 companies. In January 2020, the Authority held a hearing and announced a summary decision, finding an infringement and imposing an immaterial fine on UPS. We do not believe that any loss associated with this matter will have a material adverse effect on our financial condition, results of operations or liquidity.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072720000023/ups-20200331.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Turkish Competition Authority: small package customer allocation"
+ },
+ "ticker": "UPS",
+ "truncated": false,
+ "verify_version": "1"
+}

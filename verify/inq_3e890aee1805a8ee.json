@@ -1,0 +1,302 @@
+{
+ "cik": "0000927628",
+ "company_name": "CAPITAL ONE FINANCIAL CORP",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "d:southern new york"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "Beginning January 1, 2020, we elected the fair value option on new loss sharing agreements entered into."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "The lawsuits were consolidated before the U.S. District Court for the Eastern District of New York for certain purposes and were settled in 2012."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "new"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "The lawsuits were consolidated before the U.S. District Court for the Eastern District of New York for certain purposes and were settled in 2012."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "york"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "divisions"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000927628-23-000117",
+  "filed_date": "2023-02-24",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 191,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The information required by Item 103 of Regulation S-K is included in \"Part II-Item 8. Financial Statements and Supplementary Data -Note 18-Commitments, Contingencies, Guarantees and Others.\""
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 18"
+   },
+   {
+    "characters": 12817,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsContingenciesAndGuaranteesTextBlock",
+    "paragraph_count": 28,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Commitments to Lend"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Commitments to Lend",
+      "text": "Our unfunded lending commitments primarily consist of credit card lines, loan commitments to customers of both our Commercial Banking and Consumer Banking businesses, as well as standby and commercial letters of credit. These commitments, other than credit card lines and certain other unconditionally cancellable lines of credit, are legally binding conditional agreements that have fixed expirations or termination dates and specified interest rates and purposes. The contractual amount of these commitments represents the maximum possible credit risk to us should the counterparty draw upon the commitment. We generally manage the potential risk of unfunded lending commitments by limiting the total amount of arrangements, monitoring the size and maturity structure of these portfolios and applying the same credit standards for all of our credit activities."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Commitments to Lend",
+      "text": "For unused credit card lines, we have not experienced and do not anticipate that all of our customers will access their entire available line at any given point in time. Commitments to extend credit other than credit card lines generally require customers to maintain certain credit standards. Collateral requirements and loan-to-value (\"LTV\") ratios are the same as those for funded transactions and are established based on management's credit assessment of the customer. These commitments may expire without being drawn upon; therefore, the total commitment amount does not necessarily represent future funding requirements."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Commitments to Lend",
+      "text": "We also issue letters of credit, such as financial standby, performance standby and commercial letters of credit, to meet the financing needs of our customers. Standby letters of credit are conditional commitments issued by us to guarantee the performance of a customer to a third party in a borrowing arrangement. Commercial letters of credit are short-term commitments issued primarily to facilitate trade finance activities for customers and are generally collateralized by the goods being shipped to the customer. These collateral requirements are similar to those for funded transactions and are established based on management's credit assessment of the customer. Management conducts regular reviews of all outstanding letters of credit and the results of these reviews are considered in assessing the adequacy of reserves for unfunded lending commitments."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Commitments to Lend",
+      "text": "The following table presents the contractual amount and carrying value of our unfunded lending commitments as of December 31, 2022 and 2021. The carrying value represents our reserve and deferred revenue on legally binding commitments."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Table 18.1: Unfunded Lending Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Table 18.1: Unfunded Lending Commitments",
+      "text": "Contractual Amount | Carrying Value\n(Dollars in millions) | December 31, 2022 | December 31, 2021 | December 31, 2022 | December 31, 2021\nCredit card lines | $ | 359,507 | $ | 368,508 | N/A | N/A\nOther loan commitments(1) | 48,405 | 44,572 | $ | 176 | $ | 125\nStandby letters of credit and commercial letters of credit(2) | 1,402 | 1,419 | 28 | 24\nTotal unfunded lending commitments | $ | 409,314 | $ | 414,499 | $ | 204 | $ | 149"
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "__________"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "__________",
+      "text": "(1)Includes $4.4 billion and $3.9 billion of advised lines of credit as of December 31, 2022 and 2021, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "__________",
+      "text": "(2)These financial guarantees have expiration dates that range from 2022 to 2027 as of December 31, 2022."
+     },
+     {
+      "heading": true,
+      "ord": 10,
+      "text": "Loss Sharing Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Loss Sharing Agreements",
+      "text": "Within our Commercial Banking business, we originate multifamily commercial real estate loans with the intent to sell them to the GSEs. We enter into loss sharing agreements with the GSEs upon the sale of these originated loans. Beginning January 1, 2020, we elected the fair value option on new loss sharing agreements entered into. Unrealized gains and losses are recorded in other non-interest income in our consolidated statements of income. For those loss sharing agreements entered into as of and prior to December 31, 2019, we amortize the liability recorded at inception into non-interest income as we are released from risk of having to make a payment and record our estimate of expected credit losses each period in provision for credit losses in our consolidated statements of income. The liability recognized on our consolidated balance sheets for these loss sharing agreements was $82 million and $90 million as of December 31, 2022 and 2021, respectively. See \"Note 4-Allowance for Credit Losses and Reserve for Unfunded Lending Commitments\" for more information related to our credit card partnership loss sharing arrangements."
+     },
+     {
+      "heading": true,
+      "ord": 12,
+      "text": "Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Litigation",
+      "text": "In accordance with the current accounting standards for loss contingencies, we establish reserves for litigation-related matters that arise from the ordinary course of our business activities when it is probable that a loss associated with a claim or proceeding has been incurred and the amount of the loss can be reasonably estimated. None of the amounts we currently have recorded individually or in the aggregate are considered to be material to our financial condition. Litigation claims and proceedings of all types are subject to many uncertain factors that generally cannot be predicted with assurance. Below we provide a description of potentially material legal proceedings and claims."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Litigation",
+      "text": "For some of the matters disclosed below, we are able to estimate reasonably possible losses above existing reserves, and for other disclosed matters, such an estimate is not possible at this time. For those matters below where an estimate is possible, management currently estimates the reasonably possible future losses beyond our reserves as of December 31, 2022 are approximately $200 million. Our reserve and reasonably possible loss estimates involve considerable judgment and reflect that there is still significant uncertainty regarding numerous factors that may impact the ultimate loss levels. Notwithstanding, our attempt to estimate a reasonably possible range of loss beyond our current accrual levels for some litigation matters based on current information, it is possible that actual future losses will exceed both the current accrual level and the range of reasonably possible losses disclosed here. Given the inherent uncertainties involved in these matters, especially those involving governmental agencies, and the very large or indeterminate damages sought in some of these matters, there is significant uncertainty as to the ultimate liability we may incur from these litigation matters and an adverse outcome in one or more of these matters could be material to our results of operations or cash flows for any particular reporting period."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "Interchange"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Interchange",
+      "text": "In 2005, a putative class of retail merchants filed antitrust lawsuits against MasterCard and Visa and several issuing banks, including Capital One, seeking both injunctive relief and monetary damages for an alleged conspiracy by defendants to fix the level of interchange fees. Other merchants have asserted similar claims in separate lawsuits, and while these separate cases did not name any issuing banks, Visa, MasterCard and issuers, including Capital One, have entered settlement and judgment sharing agreements allocating the liabilities of any judgment or settlement arising from all interchange-related cases."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Interchange",
+      "text": "The lawsuits were consolidated before the U.S. District Court for the Eastern District of New York for certain purposes and were settled in 2012. The class settlement, however, was invalidated by the United States Court of Appeals for the Second Circuit in June 2016, and the suit was bifurcated into separate class actions seeking injunctive and monetary relief, respectively. In addition, numerous merchant groups opted out of the 2012 settlement and have pursued their own claims. The claims by the injunctive relief class have not been resolved, but the settlement of $5.5 billion for the monetary damages class received final approval from the trial court, and has been appealed to the U.S. Court of Appeals for the Second Circuit. Visa and MasterCard have also settled a number of the opt-out cases, which required non-material payments from issuing banks, including Capital One. Visa created a litigation escrow account following its initial public offering of stock in 2008 that funds settlements for its member banks, and any settlements related to MasterCard-allocated losses have either already been paid or are reflected in our reserves."
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "Cybersecurity Incident"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Cybersecurity Incident",
+      "text": "On July 29, 2019, we announced that on March 22 and 23, 2019 an outside individual gained unauthorized access to our systems. This individual obtained certain types of personal information relating to people who had applied for our credit card products and to our credit card customers (the \"Cybersecurity Incident\"). As a result of the Cybersecurity Incident, we are subject to numerous legal proceedings and other inquiries and could be the subject of additional proceedings and inquiries in the future."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Cybersecurity Incident",
+      "text": "Consumer class actions. We were named as a defendant in approximately 75 putative consumer class action cases (primarily in U.S. courts with cases also in Canadian courts) alleging harm from the Cybersecurity Incident and seeking various remedies, including monetary and injunctive relief. The lawsuits allege breach of contract, negligence, violations of various privacy laws and a variety of other legal causes of action. The U.S. consumer class actions were consolidated for pretrial proceedings before a multi-district litigation (\"MDL\") panel in the U.S. District Court for the Eastern District of Virginia, Alexandria Division. In the fourth quarter of 2021, the parties agreed to a settlement of the U.S. consumer class action cases for an amount within existing reserves. The MDL court approved the settlement in September 2022, and the approval became final in the fourth quarter of 2022. The balance of the settlement was paid after the court approval became final in the fourth quarter of 2022, and the U.S. consumer class action is now concluded. Capital One maintained cyber insurance that covered this settlement. In Canada, a trial court in British Columbia preliminarily certified a class of all impacted Canadian consumers except those in Quebec in the second quarter of 2022, which would allow the case to proceed with discovery on a classwide basis under Canadian law. The preliminary certification decision has been appealed."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Cybersecurity Incident",
+      "text": "Securities class action. The Company and certain officers were also named as defendants in a putative class action pending in the MDL alleging violations of certain federal securities laws in connection with statements and alleged omissions in securities filings relating to our information security standards and practices. The complaint sought certification of a class of all persons who purchased or otherwise acquired Capital One securities from July 23, 2015 to July 29, 2019, as well as unspecified monetary damages, costs and other relief. The MDL court granted the Company's motion to dismiss in September 2022, and the dismissal became final in the fourth quarter of 2022. The securities class action is now concluded."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Cybersecurity Incident",
+      "text": "Governmental inquiries. We have received inquiries and requests for information relating to the Cybersecurity Incident from Congress, federal regulators, relevant Canadian regulators, the Department of Justice, and the offices of approximately fourteen state Attorneys General. We have cooperated with these offices and responded to their inquiries."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Cybersecurity Incident",
+      "text": "In August 2020, we entered into consent orders with the Federal Reserve and OCC resulting from regulatory reviews of the Cybersecurity Incident and relating to ongoing enhancements of our cybersecurity and operational risk management processes. We paid an $80 million penalty to the U.S. Treasury as part of the OCC agreement. The Federal Reserve agreement did not contain a monetary penalty. The OCC lifted its consent order on August 31, 2022."
+     },
+     {
+      "heading": true,
+      "ord": 24,
+      "text": "U.K. PPI Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "U.K. PPI Litigation",
+      "text": "In the U.K., we previously sold payment protection insurance (\"PPI\"). For several years leading up to the claims submission deadline of August 29, 2019 (as set by the U.K. Financial Conduct Authority), we received customer complaints and regulatory claims relating to PPI. COEP has materially resolved the PPI complaints and regulatory claims received prior to the deadline. Some of the claimants in the U.K. PPI regulatory claims process have subsequently initiated legal proceedings, seeking additional redress. We are responding to these proceedings as we receive them."
+     },
+     {
+      "heading": true,
+      "ord": 26,
+      "text": "Other Pending and Threatened Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Other Pending and Threatened Litigation",
+      "text": "In addition, we are commonly subject to various pending and threatened legal actions relating to the conduct of our normal business activities. In the opinion of management, the ultimate aggregate liability, if any, arising out of all such other pending or threatened legal actions is not expected to be material to our consolidated financial position or our results of operations."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762823000117/cof-20221231.htm"
+ },
+ "terms_not_found": [
+  "d:southern new york",
+  "divisions"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "New York AG; DOJ",
+  "filings_with_mention": 13,
+  "first_mention": {
+   "accession": "0000927628-19-000312",
+   "filed_date": "2019-10-31",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "We received a subpoena from the New York Attorney General's office in August 2019 and a subpoena from the U.S. Attorney's Office for the Southern District of New York, Civil Division, in October 2019 relating to investigations of the taxi medallion finance industry we exited beginning in 2015. The subpoenas seek, among other things, information regarding our lending counterparties and practices. We are cooperating with these investigations.",
+   "paragraph_id": "par_ef95882dfa53da78",
+   "paragraph_text": "We received a subpoena from the New York Attorney General's office in August 2019 and a subpoena from the U.S. Attorney's Office for the Southern District of New York, Civil Division, in October 2019 relating to investigations of the taxi medallion finance industry we exited beginning in 2015. The subpoenas seek, among other things, information regarding our lending counterparties and practices. We are cooperating with these investigations.",
+   "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762819000312/cof-09302019x10q.htm"
+  },
+  "id": "inq_3e890aee1805a8ee",
+  "last_mention": [
+   {
+    "accession": "0000927628-22-000306",
+    "filed_date": "2022-11-04",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "Beginning in 2019, we have received subpoenas from the New York Attorney General's office and from the U.S. Attorney's Office for the Southern District of New York, Civil and Criminal Divisions, relating to investigations of the taxi medallion finance industry we exited beginning in 2015. The subpoenas seek, among other things, information regarding our lending counterparties and practices. We have cooperated with these investigations.",
+    "paragraph_id": "par_0aa6970f28c90135",
+    "paragraph_text": "Beginning in 2019, we have received subpoenas from the New York Attorney General's office and from the U.S. Attorney's Office for the Southern District of New York, Civil and Criminal Divisions, relating to investigations of the taxi medallion finance industry we exited beginning in 2015. The subpoenas seek, among other things, information regarding our lending counterparties and practices. We have cooperated with these investigations.",
+    "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762822000306/cof-20220930.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 13,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "NY AG and SDNY: taxi medallion lending subpoenas"
+ },
+ "ticker": "COF",
+ "truncated": false,
+ "verify_version": "1"
+}

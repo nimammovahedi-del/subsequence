@@ -1,0 +1,401 @@
+{
+ "cik": "0001090727",
+ "company_name": "UNITED PARCEL SERVICE INC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "brasil"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "brazil"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "scs"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "transportes"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Our reporting units are comprised of the U.S. Domestic Package, Europe, Asia, Americas and ISMEA (Indian Subcontinent, Middle East and Africa) reporting units in the International Package reporting segment, and the Forwarding, Logistics, UPS Mail Innovations, UPS Freight, The UPS Store, UPS Capital, Marken and Coyote Logistics reporting units in the Supply Chain & Freight reporting segment."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "The primary factors contributing to actuarial gains and losses each year are (1) changes in the discount rate used to value pension and postretirement benefit obligations as of the measurement date, (2) differences between the expected and the actual return on plan assets, (3) changes in demographic assumptions including mortality, (4) participant experience different from demographic assumptions and (5) changes in coordinating benefits with plans not sponsored by UPS."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "UPS was a contributing employer to the Central State Pensions Fund (\"CSPF\") until 2007 when we withdrew from the plan and fully funded our allocable shares of unfunded vested benefits by paying a $6.1 billion withdrawal liability."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "Under a collective bargaining agreement with the International Brotherhood of Teamsters (\"IBT\"), UPS agreed to provide coordinating benefits in the UPS/IBT Full Time Employee Pension Plan (\"UPS/IBT Plan\") for UPS participants whose last employer was UPS and who had not retired as of January 1, 2008 (\"the UPS Transfer Group\") in the event that benefits are lawfully reduced by the CSPF in the future consistent with the terms of our withdrawal agreement with the CSPF."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "The CSPF plan proposed to reduce retirement benefits to the CSPF participants, including the UPS Transfer Group."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "We vigorously challenged the proposed benefit reduction plan because we believed that it did not comply with the law and the CSPF failed to comply with its contractual obligation to obtain our consent to reduce benefits to the UPS Transfer Group under the terms of the withdrawal agreement with the CSPF."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "Although there are numerous factors that could affect the CSPF's funding status, if the CSPF were to become insolvent as they have projected, UPS may be required to provide coordinating benefits, thereby increasing the current projected benefits obligation for the UPS/IBT plan by approximately $4 billion."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "The potential obligation to pay coordinating benefits from the UPS/IBT Plan is subject to a number of significant uncertainties, including actions that may be taken by the CSPF, the federal government or others."
+    }
+   ],
+   "sentences_with_term": 12,
+   "term": "ups"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001090727-17-000011",
+  "filed_date": "2017-02-21",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 328,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "For a discussion of legal proceedings affecting us and our subsidiaries, please see the information under note 4 to the audited consolidated financial statements for a discussion of pension related matters and note 9 for a discussion of judicial proceedings and other matters arising from the conduct of our business activities."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 4"
+   },
+   {
+    "characters": 25115,
+    "kind": "contingencies",
+    "method": "title_heading",
+    "paragraph_count": 39,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "As discussed in note 9 to our consolidated financial statements, we are involved in various legal proceedings and contingencies. The events that may impact our contingent liabilities are often unique and generally are not predictable. At the time a contingency is identified, we consider all relevant facts as part of our evaluation. We record a liability for a loss when the loss is probable of occurring and reasonably estimable. Events may arise that were not anticipated and the outcome of a contingency may result in a loss to us that differs from our previously estimated liability. These factors could result in a material difference between estimated and actual operating results. Contingent losses that are probable and estimable, excluding those related to income taxes and self-insurance which are discussed further below, were not material to our financial position or results of operations as of, and for the year ended, December 31, 2016. In addition, we have certain contingent liabilities that have not been recognized as of December 31, 2016, because a loss is not reasonably estimable."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Goodwill and Intangible Impairment"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Goodwill and Intangible Impairment",
+      "text": "We perform impairment testing of goodwill for each of our reporting units on an annual basis. Our reporting units are comprised of the U.S. Domestic Package, Europe, Asia, Americas and ISMEA (Indian Subcontinent, Middle East and Africa) reporting units in the International Package reporting segment, and the Forwarding, Logistics, UPS Mail Innovations, UPS Freight, The UPS Store, UPS Capital, Marken and Coyote Logistics reporting units in the Supply Chain & Freight reporting segment. Our annual goodwill impairment testing date is October 1st for each reporting unit owned at the testing date. In assessing goodwill for impairment, we initially evaluate qualitative factors to determine if it is more likely than not that the fair value of a reporting unit is less than its carrying amount. If the qualitative assessment is not conclusive and it is necessary to calculate the fair value of a reporting unit, then we utilize a two-step process to test goodwill for impairment. First, a comparison of the fair value of the applicable reporting unit with the aggregate carrying value, including goodwill, is performed. If the carrying amount of a reporting unit exceeds the reporting unit's fair value, we perform the second step of the goodwill impairment test to determine the amount of impairment loss. The second step includes comparing the implied fair value of the affected reporting unit's goodwill with the carrying value of that goodwill."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Goodwill and Intangible Impairment",
+      "text": "We primarily determine the fair value of our reporting units using a discounted cash flow model (\"DCF model\") and supplement this with observable valuation multiples for comparable companies, as appropriate. The completion of the DCF model requires that we make a number of significant assumptions to produce an estimate of future cash flows. These assumptions include projections of future revenue, costs, capital expenditures and working capital changes. In addition, we make assumptions about the estimated cost of capital and other relevant variables, as required, in estimating the fair value of our reporting units. The projections that we use in our DCF model are updated annually and will change over time based on the historical performance and changing business conditions for each of our reporting units. The determination of whether goodwill is impaired involves a significant level of judgment in these assumptions, and changes in our business strategy, government regulations, or economic or market conditions could significantly impact these judgments. We routinely monitor market conditions and other factors to determine if interim impairment tests are necessary. If impairment indicators are present in future periods, the resulting impairment charges could have a material impact on our results of operations."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Goodwill and Intangible Impairment",
+      "text": "None of the reporting units incurred any goodwill impairment charges in 2016, 2015 or 2014. Changes in our forecasts could cause carrying values of our reporting units to exceed their fair values in future periods, potentially resulting in a goodwill impairment charge. A 10% decrease in the estimated fair value for any of our reporting units as of our most recent goodwill testing date (October 1, 2016) would not result in a goodwill impairment charge."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Goodwill and Intangible Impairment",
+      "text": "A trade name with a carrying value of $200 million and licenses with a carrying value of $4 million as of December 31, 2016 are considered to be indefinite-lived intangibles, and therefore are not amortized. Impairment tests for indefinite-lived intangibles are performed on an annual basis. We determined that the income approach, specifically the relief from royalty method, is the most appropriate valuation method for the trade name. The estimated fair value of the trade name is compared to the carrying value of the asset. If the carrying value of the trade name exceeds its estimated fair value, an impairment charge is recognized for the amount by which the carrying amount of the asset exceeds its fair value. This valuation approach requires that we make a number of assumptions to estimate fair value. These assumptions include projections of future revenues, market royalty rates, tax rates, discount rates and other relevant variables. The projections we use in the model are updated annually and will change over time based on the historical performance and changing business conditions."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Goodwill and Intangible Impairment",
+      "text": "All of our remaining recorded intangible assets are deemed to be finite-lived intangibles, and are thus amortized over their estimated useful lives. Impairment tests for these intangible assets are only performed when a triggering event occurs that indicates that the carrying value of the intangible may not be recoverable based on the undiscounted future cash flows of the intangible. If the carrying amount of the intangible is determined not to be recoverable, a write-down to fair value is recorded. Fair values are determined based on a DCF model. There were no impairments of any indefinite-lived or finite-lived intangible assets in 2016, 2015 or 2014."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Self-Insurance Accruals"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Self-Insurance Accruals",
+      "text": "We self-insure costs associated with workers' compensation claims, automotive liability, health and welfare and general business liabilities, up to certain limits. Insurance reserves are established for estimates of the loss that we will ultimately incur on reported claims, as well as estimates of claims that have been incurred but not yet reported. Recorded balances are based on reserve levels, which incorporate historical loss experience and judgments about the present and expected levels of cost per claim. Trends in actual experience are a significant factor in the determination of such reserves. We believe our estimated reserves for such claims are adequate, but actual experience in claim frequency and/or severity could materially differ from our estimates and affect our results of operations."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Self-Insurance Accruals",
+      "text": "Workers' compensation, automobile liability and general liability insurance claims may take several years to completely settle. Consequently, actuarial estimates are required to project the ultimate cost that will be incurred to fully resolve the claims. A number of factors can affect the actual cost of a claim, including the length of time the claim remains open, trends in health care costs and the results of related litigation. Furthermore, claims may emerge in future years for events that occurred in a prior year at a rate that differs from previous actuarial projections. Changes in state legislation with respect to workers' compensation can affect the adequacy of our self-insurance accruals. All of these factors can result in revisions to prior actuarial projections and produce a material difference between estimated and actual operating results."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Self-Insurance Accruals",
+      "text": "We sponsor a number of health and welfare insurance plans for our employees. These liabilities and related expenses are based on estimates of the number of employees and eligible dependents covered under the plans, anticipated medical usage by participants and overall trends in medical costs and inflation. Actual results may differ from these estimates and, therefore, produce a material difference between estimated and actual operating results."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "Pension and Postretirement Medical Benefits"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Pension and Postretirement Medical Benefits",
+      "text": "Our pension and other postretirement benefit costs are calculated using various actuarial assumptions and methodologies. These assumptions include discount rates, health care cost trend rates, inflation, compensation increase rates, expected returns on plan assets, mortality rates and other factors. The assumptions utilized in recording the obligations under our plans represent our best estimates, and we believe that they are reasonable, based on information as to historical experience and performance as well as other factors that might cause future expectations to differ from past trends."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Pension and Postretirement Medical Benefits",
+      "text": "Differences in actual experience or changes in assumptions may affect our pension and other postretirement obligations and future expense. The primary factors contributing to actuarial gains and losses each year are (1) changes in the discount rate used to value pension and postretirement benefit obligations as of the measurement date, (2) differences between the expected and the actual return on plan assets, (3) changes in demographic assumptions including mortality, (4) participant experience different from demographic assumptions and (5) changes in coordinating benefits with plans not sponsored by UPS."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Pension and Postretirement Medical Benefits",
+      "text": "We recognize changes in the fair value of plan assets and net actuarial gains or losses in excess of a corridor (defined as 10% of the greater of the fair value of plan assets or the plans' projected benefit obligations) in pension expense annually at December 31st each year. The remaining components of pension expense (herein referred to as \"ongoing net periodic benefit cost\"), primarily service and interest costs and the expected return on plan assets, are reported on a quarterly basis."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Pension and Postretirement Medical Benefits",
+      "text": "The following sensitivity analysis shows the impact of a 25 basis point change in the assumed discount rate, return on assets, and healthcare cost trend rate for our pension and postretirement benefit plans, and the resulting increase (decrease) on our obligations and expense as of, and for the year ended, December 31, 2016 (in millions)."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Pension and Postretirement Medical Benefits",
+      "text": "Pension Plans | 25 Basis Point Increase | 25 Basis Point Decrease\nDiscount Rate:\nEffect on ongoing net periodic benefit cost | $ | (51 | ) | $ | 59\nEffect on net periodic benefit cost for amounts recognized outside the 10% corridor | (1,496 | ) | 1,603\nEffect on projected benefit obligation | (1,674 | ) | 1,782\nReturn on Assets:\nEffect on ongoing net periodic benefit cost(1) | (74 | ) | 74\nEffect on net periodic benefit cost for amounts recognized outside the 10% corridor(2) | (73 | ) | 73\nPostretirement Medical Plans\nDiscount Rate:\nEffect on ongoing net periodic benefit cost | 3 | (2 | )\nEffect on net periodic benefit cost for amounts recognized outside the 10% corridor | (11 | ) | 13\nEffect on accumulated postretirement benefit obligation | (59 | ) | 70\nHealth Care Cost Trend Rate:\nEffect on ongoing net periodic benefit cost | 1 | (1 | )\nEffect on net periodic benefit cost for amounts recognized outside the 10% corridor | 11 | (10 | )\nEffect on accumulated postretirement benefit obligation | 16 | (18 | )"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Pension and Postretirement Medical Benefits",
+      "text": "(1) | Amount calculated based on 25 basis point increase / decrease in the expected return on assets."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Pension and Postretirement Medical Benefits",
+      "text": "(2) | Amount calculated based on 25 basis point increase / decrease in the actual return on assets."
+     },
+     {
+      "heading": true,
+      "ord": 19,
+      "text": "Pension Backstop"
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Pension Backstop",
+      "text": "UPS was a contributing employer to the Central State Pensions Fund (\"CSPF\") until 2007 when we withdrew from the plan and fully funded our allocable shares of unfunded vested benefits by paying a $6.1 billion withdrawal liability. Under a collective bargaining agreement with the International Brotherhood of Teamsters (\"IBT\"), UPS agreed to provide coordinating benefits in the UPS/IBT Full Time Employee Pension Plan (\"UPS/IBT Plan\") for UPS participants whose last employer was UPS and who had not retired as of January 1, 2008 (\"the UPS Transfer Group\") in the event that benefits are lawfully reduced by the CSPF in the future consistent with the terms of our withdrawal agreement with the CSPF."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Pension Backstop",
+      "text": "In December 2014, Congress passed the Multiemployer Pension Reform Act (\"MPRA\") which for the first time ever allowed multiemployer pension plans to reduce benefit payments to retirees, subject to specific guidelines in the statute and government approval. In September 2015, the CSPF submitted a proposed pension benefit reduction plan to the U.S. Department of Treasury under the MPRA. The CSPF plan proposed to reduce retirement benefits to the CSPF participants, including the UPS Transfer Group. We vigorously challenged the proposed benefit reduction plan because we believed that it did not comply with the law and the CSPF failed to comply with its contractual obligation to obtain our consent to reduce benefits to the UPS Transfer Group under the terms of the withdrawal agreement with the CSPF. On May 6, 2016, the U.S. Department of Treasury rejected the proposed plan submitted by the CSPF, stating that it failed to satisfy a number of requirements set forth in the MPRA."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Pension Backstop",
+      "text": "The CSPF has asserted that it will become insolvent in 2025, which could lead to the reduction of retirement benefits. Although there are numerous factors that could affect the CSPF's funding status, if the CSPF were to become insolvent as they have projected, UPS may be required to provide coordinating benefits, thereby increasing the current projected benefits obligation for the UPS/IBT plan by approximately $4 billion. The CSPF has said that it believes a legislative solution to its funding status is necessary, and we expect that the CSPF will continue to explore options to avoid insolvency."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Pension Backstop",
+      "text": "The potential obligation to pay coordinating benefits from the UPS/IBT Plan is subject to a number of significant uncertainties, including actions that may be taken by the CSPF, the federal government or others. These actions include whether the CSPF will submit a revised pension benefit reduction plan or otherwise seek federal government assistance, the extent to which benefits are paid by the Pension Benefit Guaranty Corporation, our ability to successfully defend our legal positions as well as the effect of discount rates and various other actuarial assumptions."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Pension Backstop",
+      "text": "We account for this potential obligation under Accounting Standards Codification Topic 715 - Compensation - Retirement Benefits (\"ASC 715\"). Under ASC 715 we are required to provide a best estimate of various actuarial assumptions, including the eventual outcome this matter, in measuring our pension benefit obligation at the December 31st measurement date. While we currently believe the most likely solution to this matter and the broader systemic problems facing multi-employer pension plans is intervention by the federal government, ASC 715 does not permit anticipation of changes in law in making a best estimate of pension liabilities. Our best estimate as of the measurement date of December 31, 2016 does not incorporate this solution. Rather, our best estimate of the next most likely outcome to resolve the CSPF's solvency concerns is that the CSPF will make another MPRA filing to forestall insolvency without reducing benefits to the UPS Transfer Group. If the CSPF attempts to reduce benefits for the UPS Transfer Group under a MPRA filing we would be in a strong legal position to prevent that from occurring given that these benefits cannot be reduced without our consent and such a reduction, without first exhausting reductions to other groups in the CSPF, would be contrary to the statute. Accordingly, our best estimate as of the measurement date of December 31, 2016 is that there is no liability to be recognized for additional coordinating benefits of the UPS/IBT Plan. However, the projected benefit obligation could materially increase as these uncertainties are resolved. We will continue to assess the impact of these uncertainties on the projected benefit obligation of the UPS/IBT Plan in accordance with ASC 715."
+     },
+     {
+      "heading": true,
+      "ord": 25,
+      "text": "Depreciation, Residual Value and Impairment of Fixed Assets"
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Depreciation, Residual Value and Impairment of Fixed Assets",
+      "text": "As of December 31, 2016, we had $18.8 billion of net fixed assets, the most significant category of which is aircraft. In accounting for fixed assets, we make estimates about the expected useful lives and the expected residual values of the assets, and the potential for impairment based on the fair values of the assets and the cash flows generated by these assets."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Depreciation, Residual Value and Impairment of Fixed Assets",
+      "text": "In estimating the lives and expected residual values of aircraft, we have relied upon actual experience with the same or similar aircraft types. Subsequent revisions to these estimates could be caused by changes to our maintenance program, changes in the utilization of the aircraft, governmental regulations on aging aircraft and changing market prices of new and used aircraft of the same or similar types. We periodically evaluate these estimates and assumptions, and adjust the estimates and assumptions as necessary. Adjustments to the expected lives and residual values are accounted for on a prospective basis through depreciation expense."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Depreciation, Residual Value and Impairment of Fixed Assets",
+      "text": "We review long-lived assets for impairment when circumstances indicate the carrying amount of an asset may not be recoverable based on the undiscounted future cash flows of the asset. If the carrying amount of the asset is determined not to be recoverable, a write-down to fair value is recorded. Fair values are determined based on quoted market values, discounted cash flows or external appraisals, as appropriate. We review long-lived assets for impairment at the individual asset or the asset group level for which the lowest level of independent cash flows can be identified. The circumstances that would indicate potential impairment may include, but are not limited to, a significant change in the extent to which an asset is utilized and operating or cash flow losses associated with the use of the asset. In estimating cash flows, we project future volume levels for our different air express products in all geographic regions in which we do business. Adverse changes in these volume forecasts, or a shortfall of our actual volume compared with our projections, could result in our current aircraft capacity exceeding current or projected demand. This situation could lead to an excess of a particular aircraft type, resulting in an aircraft impairment charge or a reduction of the expected life of an aircraft type (thus resulting in increased depreciation expense)."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Depreciation, Residual Value and Impairment of Fixed Assets",
+      "text": "There were no impairment charges on our property, plant and equipment during 2016, 2015 and 2014."
+     },
+     {
+      "heading": true,
+      "ord": 30,
+      "text": "Fair Value Measurements"
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Fair Value Measurements",
+      "text": "In the normal course of business, we hold and issue financial instruments that contain elements of market risk, including derivatives, marketable securities, finance receivables, pension assets, other investments and debt. Certain of these financial instruments are required to be recorded at fair value, principally derivatives, marketable securities, pension assets and certain other investments. Fair values are based on listed market prices, when such prices are available. To the extent that listed market prices are not available, fair value is determined based on other relevant factors, including dealer price quotations. Certain financial instruments, including over-the-counter derivative instruments, are valued using pricing models that consider, among other factors, contractual and market prices, correlations, time value, credit spreads and yield curve volatility factors. Changes in the fixed income, foreign exchange and commodity markets will impact our estimates of fair value in the future, potentially affecting our results of operations. A quantitative sensitivity analysis of our exposure to changes in commodity prices, foreign currency exchange rates and interest rates is presented in the \"Quantitative and Qualitative Disclosures about Market Risk\" section of this report."
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Fair Value Measurements",
+      "text": "We allocate the fair value of purchase consideration to the tangible assets acquired, liabilities assumed and intangible assets acquired based on their estimated fair values. The excess of the fair value of purchase consideration over the fair values of these identifiable assets and liabilities is recorded as goodwill. Such valuations require management to make significant estimates and assumptions, especially with respect to intangible assets. Significant estimates in valuing certain intangible assets include, but are not limited to, future expected cash flows from acquired customers, technology and trade names from a market participant perspective, useful lives and discount rates. Management's estimates of fair value are based upon assumptions believed to be reasonable, but which are inherently uncertain and unpredictable and, as a result, actual results may differ from estimates. During the measurement period, which is one year from the acquisition date, we may record adjustments to the assets acquired and liabilities assumed, with the corresponding offset to goodwill. Upon the conclusion of the measurement period, any subsequent adjustments are recorded to earnings."
+     },
+     {
+      "heading": true,
+      "ord": 33,
+      "text": "Income Taxes"
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Income Taxes",
+      "text": "We make certain estimates and judgments in determining income tax expense for financial statement purposes. These estimates and judgments occur in the calculation of income by legal entity and jurisdiction, tax credits, benefits, and deductions, and in the calculation of deferred tax assets and liabilities, which arise from differences in the timing of recognition of revenue and expense for tax and financial statement purposes, as well as tax, interest and penalties related to uncertain tax positions. Significant changes to these estimates may result in an increase or decrease to our tax provision in a subsequent period."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Income Taxes",
+      "text": "We assess the likelihood that we will be able to recover our deferred tax assets. If recovery is not likely, we must increase our provision for taxes by recording a valuation allowance against the deferred tax assets that we estimate will not ultimately be recoverable. We believe that we will ultimately recover a substantial majority of the deferred tax assets recorded on our consolidated balance sheets. However, should there be a change in our ability to recover our deferred tax assets, our tax provision would increase in the period in which we determined that the recovery was not likely."
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "Income Taxes",
+      "text": "The calculation of our tax liabilities involves dealing with uncertainties in the application of complex tax regulations. We recognize liabilities for uncertain tax positions based on a two-step process. The first step is to evaluate the tax position for recognition by determining if the weight of available evidence indicates that it is more likely than not that the position will be sustained on audit, including resolution of related appeals or litigation processes, if any. Once it is determined that the position meets the recognition threshold, the second step requires us to estimate and measure the the largest amount of tax benefit that is more likely than not to be realized upon ultimate settlement. The difference between the amount of recognizable tax benefit and the total amount of tax benefit from positions filed or to be filed with the tax authorities is recorded as a liability for uncertain tax benefits. It is inherently difficult and subjective to estimate such amounts, as we have to determine the probability of various possible outcomes. We reevaluate uncertain tax positions on a quarterly basis. This evaluation is based on factors including, but not limited to, changes in facts or circumstances, changes in tax law, effectively settled issues under audit, and new audit activity. Such a change in recognition or measurement could result in the recognition of a tax benefit or an additional charge to the tax provision."
+     },
+     {
+      "heading": true,
+      "ord": 37,
+      "text": "Allowance for Doubtful Accounts"
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "Allowance for Doubtful Accounts",
+      "text": "Losses on accounts receivable are recognized when they are incurred, which requires us to make our best estimate of the probable losses inherent in our customer receivables at each balance sheet date. These estimates require consideration of historical loss experience adjusted for current conditions, trends in customer payment frequency, and judgments about the probable effects of relevant observable data, including present economic conditions and the financial health of specific customers and market sectors. Our risk management process includes standards and policies for reviewing major account exposures and concentrations of risk. Deterioration in macroeconomic variables could result in our ultimate loss exposures on our accounts receivable being significantly higher than what we have currently estimated and reserved for in our allowance for doubtful accounts. Our total allowance for doubtful accounts as of December 31, 2016 and 2015 was $102 and $118 million, respectively. Our total provision for doubtful accounts charged to expense during the years ended December 31, 2016, 2015 and 2014 was $116, $121 and $143 million, respectively."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Contingencies",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072717000011/ups-12312016x10k.htm"
+ },
+ "terms_not_found": [
+  "brasil",
+  "brazil",
+  "scs",
+  "transportes"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "Brazil competition authorities",
+  "filings_with_mention": 4,
+  "first_mention": {
+   "accession": "0001090727-16-000053",
+   "filed_date": "2016-02-25",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "In August 2010, competition authorities in Brazil opened an administrative proceeding to investigate alleged anticompetitive behavior in the freight forwarding industry. Approximately 45 freight forwarding companies and individuals are named in the proceeding, including UPS, UPS SCS Transportes (Brasil) S.A., and a former employee in Brazil. UPS submitted its written defenses to these allegations in April 2014.",
+   "paragraph_id": "par_3d6f6a86d9d7aa2a",
+   "paragraph_text": "In August 2010, competition authorities in Brazil opened an administrative proceeding to investigate alleged anticompetitive behavior in the freight forwarding industry. Approximately 45 freight forwarding companies and individuals are named in the proceeding, including UPS, UPS SCS Transportes (Brasil) S.A., and a former employee in Brazil. UPS submitted its written defenses to these allegations in April 2014.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072716000053/ups-12312015x10k.htm"
+  },
+  "id": "inq_e5d94701b18d96be",
+  "last_mention": [
+   {
+    "accession": "0001090727-16-000086",
+    "filed_date": "2016-11-03",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In August 2010, competition authorities in Brazil opened an administrative proceeding to investigate alleged anticompetitive behavior in the freight forwarding industry. Approximately 45 freight forwarding companies and individuals are named in the proceeding, including UPS, UPS SCS Transportes (Brasil) S.A., and a former employee in Brazil. UPS submitted its written defenses to these allegations in April 2014. We are cooperating with this investigation, and intend to continue to vigorously defend ourselves. There are multiple factors that prevent us from being able to estimate the amount of loss, if any, that may result from this matter including: (1) we are vigorously defending the matter and believe that we have a number of meritorious legal defenses; (2) there are unresolved questions of law that could be of importance to the ultimate resolutions of this matter, including the calculation of any potential fine; and (3) there is uncertainty about the time period that is the subject of the investigation. Accordingly, at this time, we are not able to estimate a possible loss or range of loss that may result from this matter or to determine whether such loss, if any, would have a material adverse effect on our financial condition, results of operations or liquidity.",
+    "paragraph_id": "par_233ab43f603d8185",
+    "paragraph_text": "In August 2010, competition authorities in Brazil opened an administrative proceeding to investigate alleged anticompetitive behavior in the freight forwarding industry. Approximately 45 freight forwarding companies and individuals are named in the proceeding, including UPS, UPS SCS Transportes (Brasil) S.A., and a former employee in Brazil. UPS submitted its written defenses to these allegations in April 2014. We are cooperating with this investigation, and intend to continue to vigorously defend ourselves. There are multiple factors that prevent us from being able to estimate the amount of loss, if any, that may result from this matter including: (1) we are vigorously defending the matter and believe that we have a number of meritorious legal defenses; (2) there are unresolved questions of law that could be of importance to the ultimate resolutions of this matter, including the calculation of any potential fine; and (3) there is uncertainty about the time period that is the subject of the investigation. Accordingly, at this time, we are not able to estimate a possible loss or range of loss that may result from this matter or to determine whether such loss, if any, would have a material adverse effect on our financial condition, results of operations or liquidity.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072716000086/ups-9302016x10q.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 4,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Brazil competition authorities: freight forwarding proceeding"
+ },
+ "ticker": "UPS",
+ "truncated": false,
+ "verify_version": "1"
+}

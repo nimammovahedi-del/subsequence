@@ -1,0 +1,920 @@
+{
+ "cik": "0001751788",
+ "company_name": "DOW INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "In April 2012 and May 2015, Dow Silicones Corporation (\"Dow Silicones\"), a wholly owned subsidiary of the Company, received the following notifications from the U.S. Environmental Protection Agency (\"EPA\"), Region 5 related to Dow Silicones' Midland, Michigan, manufacturing facility (the \"Facility\"): 1) a Notice of Violation and Finding of Violation which alleges a number of violations in connection with the detection, monitoring and control of certain organic hazardous air pollutants at the Facility and various recordkeeping and reporting violations under the Clean Air Act and 2) a Notice of Violation alleging a number of violations relating to the management of hazardous wastes at the [TRUNCATED: 695 of 760 characters shown]"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "On June 25, 2019, the U.S. Department of Justice (\"DOJ\") filed a proceeding on behalf of the EPA against Dow Silicones in the U.S. District Court for the Eastern District of Michigan (\"District Court\"), which proposes to resolve the previously reported allegations of noncompliance with requirements of federal air, water, waste and chemical release reporting laws at the Facility predating the ownership restructure of Dow Silicones."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "The alleged violations were first identified during multimedia environmental inspections that the EPA conducted at the Orange, TX Facility while under prior ownership in March 2009 and December 2015, and involve the management of materials in the Orange, TX Facility's wastewater treatment system, hazardous waste management, flare and air emissions, including leak detection and repair."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "air"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Asbestos-Related Matters of Union Carbide Corporation"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Union Carbide Corporation (\"Union Carbide\"), a wholly owned subsidiary of the Company, is and has been involved in a large number of asbestos-related suits filed primarily in state courts during the past four decades."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "The alleged claims primarily relate to products that Union Carbide sold in the past, alleged exposure to asbestos-containing products located on Union Carbide's premises, and Union Carbide's responsibility for asbestos suits filed against a former Union Carbide subsidiary, Amchem Products, Inc."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Other Matters, Asbestos-Related Matters of Union Carbide Corporation in Management's Discussion and Analysis of Financial Condition and Results of Operations, and Notes 1 and 17 to the Consolidated Financial Statements."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "On October 23, 2019, Union Carbide received a proposed Agreed Order from the Texas Commission on Environmental Quality (\"TCEQ\") relating to emissions of ethylene oxide from a process leak at Union Carbide's manufacturing facility in Seadrift, Texas."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "On December 30, 2019, TCEQ sent a revised Agreed Order reducing the penalty to $600,000 based on Union Carbide's corrective actions."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "Discussions between Union Carbide and TCEQ are ongoing."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Asbestos-Related Matters of Union Carbide Corporation"
+    }
+   ],
+   "sentences_with_term": 29,
+   "term": "carbide"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "In April 2012 and May 2015, Dow Silicones Corporation (\"Dow Silicones\"), a wholly owned subsidiary of the Company, received the following notifications from the U.S. Environmental Protection Agency (\"EPA\"), Region 5 related to Dow Silicones' Midland, Michigan, manufacturing facility (the \"Facility\"): 1) a Notice of Violation and Finding of Violation which alleges a number of violations in connection with the detection, monitoring and control of certain organic hazardous air pollutants at the Facility and various recordkeeping and reporting violations under the Clean Air Act and 2) a Notice of Violation alleging a number of violations relating to the management of hazardous wastes at the [TRUNCATED: 695 of 760 characters shown]"
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "clean"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Other Matters, Asbestos-Related Matters of Union Carbide Corporation in Management's Discussion and Analysis of Financial Condition and Results of Operations, and Notes 1 and 17 to the Consolidated Financial Statements."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "In April 2012 and May 2015, Dow Silicones Corporation (\"Dow Silicones\"), a wholly owned subsidiary of the Company, received the following notifications from the U.S. Environmental Protection Agency (\"EPA\"), Region 5 related to Dow Silicones' Midland, Michigan, manufacturing facility (the \"Facility\"): 1) a Notice of Violation and Finding of Violation which alleges a number of violations in connection with the detection, monitoring and control of certain organic hazardous air pollutants at the Facility and various recordkeeping and reporting violations under the Clean Air Act and 2) a Notice of Violation alleging a number of violations relating to the management of hazardous wastes at the [TRUNCATED: 695 of 760 characters shown]"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 6,
+     "sentence": "On October 30, 2018, DC Alabama, Inc. (\"DCA\"), a wholly owned subsidiary of the Company, finalized and executed a consent order (\"Order\") from the Alabama Department of Environmental Management (\"ADEM\") relating to alleged unpermitted discharges of industrial process water and certain water quality and equipment violations at DCA's silicon metal production facility located in Mt."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "The alleged violations were first identified during multimedia environmental inspections that the EPA conducted at the Orange, TX Facility while under prior ownership in March 2009 and December 2015, and involve the management of materials in the Orange, TX Facility's wastewater treatment system, hazardous waste management, flare and air emissions, including leak detection and repair."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "This is management's best estimate of the costs for remediation and restoration with respect to environmental matters for which the Company has accrued liabilities, although it is reasonably possible that the ultimate cost with respect to these particular matters could range up to approximately one and a half times that amount."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "It is the opinion of the Company's management, however, that the possibility is remote that costs in excess of the range disclosed will have a material impact on the Company's results of operations, financial condition or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "As new or additional information becomes available and/or certain spending trends become known, management will evaluate such information in determination of the current estimate of the environmental liability."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "It is the opinion of the Company's management that the possibility is remote that costs in excess of those disclosed will have a material impact on the Company's results of operations, financial condition or cash flows."
+    }
+   ],
+   "sentences_with_term": 14,
+   "term": "management"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "On November 14, 2019, a Notice of Lodging and Notice of Availability and Request for Comments on Draft Restoration Plan/Environmental Assessment was published in the Federal Register."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "Public comments on the proposed consent decree and the draft Restoration Plan/Environmental Assessment were required to be submitted within 45 days of that publication."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "In 2016, final regulatory approval was received from the MDEQ for the City of Midland and the Company is continuing the long term monitoring requirements of the Remedial Action Plan."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "On November 14, 2019, a Notice of Lodging and Notice of Availability and Request for Comments on Draft Restoration Plan/Environmental Assessment was published in the Federal Register."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Public comments on the proposed consent decree and the draft Restoration Plan/Environmental Assessment were required to be submitted within 45 days of that publication."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 33,
+     "sentence": "Dow Silicones emerged from the Chapter 11 Proceeding on June 1, 2004 (the \"Effective Date\") and is implementing the Joint Plan of Reorganization (the \"Plan\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 33,
+     "sentence": "The Plan provides funding for the resolution of breast implant and other product liability litigation covered by the Chapter 11 Proceeding and provides a process for the satisfaction of commercial creditor claims in the Chapter 11 Proceeding."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "Under the Plan, a product liability settlement program administered by an independent claims office (the \"Settlement Facility\") was created to resolve breast implant and other product liability claims."
+    }
+   ],
+   "sentences_with_term": 15,
+   "term": "plan"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 47,
+     "sentence": "The Company has an active risk management program consisting of numerous insurance policies secured from many carriers at various times."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "risk"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "On October 23, 2019, Union Carbide received a proposed Agreed Order from the Texas Commission on Environmental Quality (\"TCEQ\") relating to emissions of ethylene oxide from a process leak at Union Carbide's manufacturing facility in Seadrift, Texas."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "seadrift"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "tdcc"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "On July 5, 2018, the Company received a draft consent decree from the EPA, the DOJ and the Louisiana Department of Environmental Quality (\"DEQ\"), relating to the operation of steam-assisted flares at the Company's olefins manufacturing facilities in Freeport, Texas;"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "On August 27, 2019, the EPA, DOJ, Texas Environmental Quality Board, and Texas Office of the Attorney General (the \"Government Agencies\") added Performance Materials NA, Inc., a wholly owned subsidiary of the Company, as an additional signatory to an existing draft consent decree relating to alleged environmental violations at the Sabine manufacturing facility in Orange, Texas (the \"Orange, TX Facility\")."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "On October 23, 2019, Union Carbide received a proposed Agreed Order from the Texas Commission on Environmental Quality (\"TCEQ\") relating to emissions of ethylene oxide from a process leak at Union Carbide's manufacturing facility in Seadrift, Texas."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "texas"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Asbestos-Related Matters of Union Carbide Corporation"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Union Carbide Corporation (\"Union Carbide\"), a wholly owned subsidiary of the Company, is and has been involved in a large number of asbestos-related suits filed primarily in state courts during the past four decades."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "The alleged claims primarily relate to products that Union Carbide sold in the past, alleged exposure to asbestos-containing products located on Union Carbide's premises, and Union Carbide's responsibility for asbestos suits filed against a former Union Carbide subsidiary, Amchem Products, Inc."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Other Matters, Asbestos-Related Matters of Union Carbide Corporation in Management's Discussion and Analysis of Financial Condition and Results of Operations, and Notes 1 and 17 to the Consolidated Financial Statements."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "On October 23, 2019, Union Carbide received a proposed Agreed Order from the Texas Commission on Environmental Quality (\"TCEQ\") relating to emissions of ethylene oxide from a process leak at Union Carbide's manufacturing facility in Seadrift, Texas."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "On December 30, 2019, TCEQ sent a revised Agreed Order reducing the penalty to $600,000 based on Union Carbide's corrective actions."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "Discussions between Union Carbide and TCEQ are ongoing."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Asbestos-Related Matters of Union Carbide Corporation"
+    }
+   ],
+   "sentences_with_term": 29,
+   "term": "union"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "In April 2012 and May 2015, Dow Silicones Corporation (\"Dow Silicones\"), a wholly owned subsidiary of the Company, received the following notifications from the U.S. Environmental Protection Agency (\"EPA\"), Region 5 related to Dow Silicones' Midland, Michigan, manufacturing facility (the \"Facility\"): 1) a Notice of Violation and Finding of Violation which alleges a number of violations in connection with the detection, monitoring and control of certain organic hazardous air pollutants at the Facility and various recordkeeping and reporting violations under the Clean Air Act and 2) a Notice of Violation alleging a number of violations relating to the management of hazardous wastes at the [TRUNCATED: 695 of 760 characters shown]"
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "violation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$114313"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "114"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "313"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "The Company and the governmental parties started meeting in the fall of 2005 and entered into a Confidentiality Agreement in December 2005."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 43,
+     "sentence": "On August 19, 2019, Dow Silicones entered into a settlement agreement with the Commercial Creditors, obligating Dow Silicones to pay $172 million, inclusive of the Commercial Creditors' legal costs."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 43,
+     "sentence": "As a result of the settlement agreement, in the third quarter of 2019, the Company recorded a pretax charge of $50 million, net of indemnifications of $37 million, included in \"Sundry Income (expense) - net\" in the consolidated statements of income and related to the Corporate segment."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "agreement"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "The consent decree, which was entered by the District Court on January 24, 2020, provides for a penalty of $4.55 million, performance of supplemental environmental projects and enhancements at the site that will cost approximately $2 million, as well as additional environmental studies and other actions."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "On July 5, 2018, the Company received a draft consent decree from the EPA, the DOJ and the Louisiana Department of Environmental Quality (\"DEQ\"), relating to the operation of steam-assisted flares at the Company's olefins manufacturing facilities in Freeport, Texas;"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 6,
+     "sentence": "On October 30, 2018, DC Alabama, Inc. (\"DCA\"), a wholly owned subsidiary of the Company, finalized and executed a consent order (\"Order\") from the Alabama Department of Environmental Management (\"ADEM\") relating to alleged unpermitted discharges of industrial process water and certain water quality and equipment violations at DCA's silicon metal production facility located in Mt."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "On August 27, 2019, the EPA, DOJ, Texas Environmental Quality Board, and Texas Office of the Attorney General (the \"Government Agencies\") added Performance Materials NA, Inc., a wholly owned subsidiary of the Company, as an additional signatory to an existing draft consent decree relating to alleged environmental violations at the Sabine manufacturing facility in Orange, Texas (the \"Orange, TX Facility\")."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "On November 8, 2019, a proposed consent decree was filed in the U.S. District Court for the Eastern District of Michigan, Civil Action No. 1:19-cv-13292 between the Company and federal, state and tribal trustees to resolve allegations of natural resource damages arising from the historic operations of the Company's Midland manufacturing facility."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "Public comments on the proposed consent decree and the draft Restoration Plan/Environmental Assessment were required to be submitted within 45 days of that publication."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "The proposed consent decree would require the Company to pay a $15 million cash settlement to be used for Trustee-selected remediation projects and $6.75 million to specified local projects managed by third parties, and require the Company to complete 13 additional environmental restoration projects which are valued by the trustees at approximately $77 million."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "The Company, the U.S. Environmental Protection Agency (\"EPA\") and the State of Michigan (\"State\") entered into an administrative order on consent (\"AOC\"), effective January 21, 2010, that requires the Company to conduct a remedial investigation, a feasibility study and a remedial design for the Tittabawassee River, the Saginaw River and the Saginaw Bay, and pay the oversight costs of the EPA and the State under the authority of the Comprehensive Environmental Response, Compensation, and Liability Act."
+    }
+   ],
+   "sentences_with_term": 10,
+   "term": "consent"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001751788-20-000007",
+  "filed_date": "2020-02-07",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 6180,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 10,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Asbestos-Related Matters of Union Carbide Corporation"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Asbestos-Related Matters of Union Carbide Corporation",
+      "text": "Union Carbide Corporation (\"Union Carbide\"), a wholly owned subsidiary of the Company, is and has been involved in a large number of asbestos-related suits filed primarily in state courts during the past four decades. These suits principally allege personal injury resulting from exposure to asbestos-containing products and frequently seek both actual and punitive damages. The alleged claims primarily relate to products that Union Carbide sold in the past, alleged exposure to asbestos-containing products located on Union Carbide's premises, and Union Carbide's responsibility for asbestos suits filed against a former Union Carbide subsidiary, Amchem Products, Inc."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Asbestos-Related Matters of Union Carbide Corporation",
+      "text": "For additional information, see Part II, Item 7. Other Matters, Asbestos-Related Matters of Union Carbide Corporation in Management's Discussion and Analysis of Financial Condition and Results of Operations, and Notes 1 and 17 to the Consolidated Financial Statements."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Environmental Matters",
+      "text": "In April 2012 and May 2015, Dow Silicones Corporation (\"Dow Silicones\"), a wholly owned subsidiary of the Company, received the following notifications from the U.S. Environmental Protection Agency (\"EPA\"), Region 5 related to Dow Silicones' Midland, Michigan, manufacturing facility (the \"Facility\"): 1) a Notice of Violation and Finding of Violation which alleges a number of violations in connection with the detection, monitoring and control of certain organic hazardous air pollutants at the Facility and various recordkeeping and reporting violations under the Clean Air Act and 2) a Notice of Violation alleging a number of violations relating to the management of hazardous wastes at the Facility pursuant to the Resource Conservation and Recovery Act. On June 25, 2019, the U.S. Department of Justice (\"DOJ\") filed a proceeding on behalf of the EPA against Dow Silicones in the U.S. District Court for the Eastern District of Michigan (\"District Court\"), which proposes to resolve the previously reported allegations of noncompliance with requirements of federal air, water, waste and chemical release reporting laws at the Facility predating the ownership restructure of Dow Silicones. The consent decree, which was entered by the District Court on January 24, 2020, provides for a penalty of $4.55 million, performance of supplemental environmental projects and enhancements at the site that will cost approximately $2 million, as well as additional environmental studies and other actions."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Environmental Matters",
+      "text": "On July 5, 2018, the Company received a draft consent decree from the EPA, the DOJ and the Louisiana Department of Environmental Quality (\"DEQ\"), relating to the operation of steam-assisted flares at the Company's olefins manufacturing facilities in Freeport, Texas; Plaquemine, Louisiana; and St. Charles, Louisiana. Discussions between the EPA, the DOJ and the DEQ are ongoing."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Environmental Matters",
+      "text": "On October 30, 2018, DC Alabama, Inc. (\"DCA\"), a wholly owned subsidiary of the Company, finalized and executed a consent order (\"Order\") from the Alabama Department of Environmental Management (\"ADEM\") relating to alleged unpermitted discharges of industrial process water and certain water quality and equipment violations at DCA's silicon metal production facility located in Mt. Meigs, Alabama. The Order included, among other remedies, a civil penalty of $250,000 that DCA paid in December 2018. Implementation of the Order has been ongoing and DCA remains compliant with the Order. Discussions between DCA and ADEM are ongoing."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Environmental Matters",
+      "text": "On August 27, 2019, the EPA, DOJ, Texas Environmental Quality Board, and Texas Office of the Attorney General (the \"Government Agencies\") added Performance Materials NA, Inc., a wholly owned subsidiary of the Company, as an additional signatory to an existing draft consent decree relating to alleged environmental violations at the Sabine manufacturing facility in Orange, Texas (the \"Orange, TX Facility\"). Performance Materials NA, Inc. acquired the Orange, TX Facility in February 2019 and became a subsidiary of the Company in April 2019. The alleged violations were first identified during multimedia environmental inspections that the EPA conducted at the Orange, TX Facility while under prior ownership in March 2009 and December 2015, and involve the management of materials in the Orange, TX Facility's wastewater treatment system, hazardous waste management, flare and air emissions, including leak detection and repair. Discussions are ongoing between the Government Agencies, the Company, and the Orange, TX Facility's prior owner, who is the other named signatory."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Environmental Matters",
+      "text": "On October 23, 2019, Union Carbide received a proposed Agreed Order from the Texas Commission on Environmental Quality (\"TCEQ\") relating to emissions of ethylene oxide from a process leak at Union Carbide's manufacturing facility in Seadrift, Texas. The proposed Agreed Order included an administrative penalty of $800,000. On December 30, 2019, TCEQ sent a revised Agreed Order reducing the penalty to $600,000 based on Union Carbide's corrective actions. Discussions between Union Carbide and TCEQ are ongoing."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Environmental Matters",
+      "text": "On November 8, 2019, a proposed consent decree was filed in the U.S. District Court for the Eastern District of Michigan, Civil Action No. 1:19-cv-13292 between the Company and federal, state and tribal trustees to resolve allegations of natural resource damages arising from the historic operations of the Company's Midland manufacturing facility. On November 14, 2019, a Notice of Lodging and Notice of Availability and Request for Comments on Draft Restoration Plan/Environmental Assessment was published in the Federal Register. Public comments on the proposed consent decree and the draft Restoration Plan/Environmental Assessment were required to be submitted within 45 days of that publication. The proposed consent decree would require the Company to pay a $15 million cash settlement to be used for Trustee-selected remediation projects and $6.75 million to specified local projects managed by third parties, and require the Company to complete 13 additional environmental restoration projects which are valued by the trustees at approximately $77 million."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 38592,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 69,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Introduction"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Introduction",
+      "text": "Accruals for environmental matters are recorded when it is probable that a liability has been incurred and the amount of the liability can be reasonably estimated based on current law and existing technologies. At December 31, 2019, the Company had accrued obligations of $1,155 million for probable environmental remediation and restoration costs, including $207 million for the remediation of Superfund sites. These obligations are included in \"Accrued and other current liabilities\" and \"Other noncurrent obligations\" in the consolidated balance sheets. This is management's best estimate of the costs for remediation and restoration with respect to environmental matters for which the Company has accrued liabilities, although it is reasonably possible that the ultimate cost with respect to these particular matters could range up to approximately one and a half times that amount. Consequently, it is reasonably possible that environmental remediation and restoration costs in excess of amounts accrued could have a material impact on the Company's results of operations, financial condition and cash flows. It is the opinion of the Company's management, however, that the possibility is remote that costs in excess of the range disclosed will have a material impact on the Company's results of operations, financial condition or cash flows. Inherent uncertainties exist in these estimates primarily due to unknown conditions, changing governmental regulations and legal standards regarding liability, and emerging remediation technologies for handling site remediation and restoration. As new or additional information becomes available and/or certain spending trends become known, management will evaluate such information in determination of the current estimate of the environmental liability. At December 31, 2018, the Company had accrued obligations of $810 million for probable environmental remediation and restoration costs, including $156 million for the remediation of Superfund sites."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Introduction",
+      "text": "In the third quarter of 2019, the Company recorded a pretax charge related to environmental remediation matters at a number of current and historical locations. The charge primarily resulted from: the culmination of long-standing negotiations and discussions with regulators and agencies, including technical studies supporting higher cost estimates for final or staged remediation plans; the Company's evaluation of the cost required to manage remediation activities at sites affected by Dow's separation from DowDuPont and related agreements with Corteva and DuPont; and, the Company's review of its closure strategies and obligations to monitor ongoing operations and maintenance activities. In addition, the Company recorded indemnification assets of $48 million related to Dow Silicones' environmental matters. The Company recognized a pretax charge, net of indemnifications, of $399 million related to these environmental matters, included in \"Cost of sales\" in the consolidated statements of income and related to Packaging & Specialty Plastics ($5 million), Industrial Intermediates & Infrastructure ($8 million), Performance Materials & Coatings ($50 million) and Corporate ($336 million)."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Introduction",
+      "text": "The following table summarizes the activity in the Company's accrued obligations for environmental matters for the years ended December 31, 2019 and 2018:"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Introduction",
+      "text": "Accrued Obligations for Environmental Matters | 2019 | 2018\nIn millions\nBalance at Jan 1 | $ | 810 | $ | 865\nAccrual adjustment | 590 | 176\nPayments against reserve | (241 | ) | (208 | )\nForeign currency impact | (4 | ) | (23 | )\nBalance at Dec 31 | $ | 1,155 | $ | 810"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Introduction",
+      "text": "The amounts charged to income on a pretax basis related to environmental remediation totaled $588 million in 2019, $176 million in 2018 and $163 million in 2017. Capital expenditures for environmental protection were $83 million in 2019, $55 million in 2018 and $57 million in 2017."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Midland Off-Site Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Midland Off-Site Environmental Matters",
+      "text": "On June 12, 2003, the Michigan Department of Environmental Quality (\"MDEQ\") issued a Hazardous Waste Operating License (the \"License\") to the Company's Midland, Michigan, manufacturing site (the \"Midland Site\"), which was renewed and replaced by the MDEQ on September 25, 2015, and included provisions requiring the Company to conduct an investigation to determine the nature and extent of off-site contamination in the City of Midland soils, the Tittabawassee River and Saginaw River sediment and floodplain soils, and the Saginaw Bay, and, if necessary, undertake remedial action. In 2016, final regulatory approval was received from the MDEQ for the City of Midland and the Company is continuing the long term monitoring requirements of the Remedial Action Plan."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Tittabawassee and Saginaw Rivers, Saginaw Bay"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Tittabawassee and Saginaw Rivers, Saginaw Bay",
+      "text": "The Company, the U.S. Environmental Protection Agency (\"EPA\") and the State of Michigan (\"State\") entered into an administrative order on consent (\"AOC\"), effective January 21, 2010, that requires the Company to conduct a remedial investigation, a feasibility study and a remedial design for the Tittabawassee River, the Saginaw River and the Saginaw Bay, and pay the oversight costs of the EPA and the State under the authority of the Comprehensive Environmental Response, Compensation, and Liability Act. These actions, to be conducted under the lead oversight of the EPA, will build upon the investigative work completed under the State Resource Conservation Recovery Act program from 2005 through 2009."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Tittabawassee and Saginaw Rivers, Saginaw Bay",
+      "text": "The Tittabawassee River, beginning at the Midland Site and extending down to the first six miles of the Saginaw River, are designated as the first Operable Unit for purposes of conducting the remedial investigation, feasibility study and remedial design work. This work will be performed in a largely upriver to downriver sequence for eight geographic segments of the Tittabawassee and upper Saginaw Rivers. In the first quarter of 2012, the EPA requested the Company address the Tittabawassee River floodplain (\"Floodplain\") as an additional segment. In January 2015, the Company and the EPA entered into an order to address remediation of the Floodplain. The remedial work is expected to continue over the next three years. The remainder of the Saginaw River and the Saginaw Bay are designated as a second Operable Unit and the work associated with that unit may also be geographically segmented. The AOC does not obligate the Company to perform removal or remedial action; that action can only be required by a separate order. The Company and the EPA have been negotiating orders separate from the AOC that obligate the Company to perform remedial actions under the scope of work of the AOC. The Company and the EPA have entered into six separate orders to perform limited remedial actions in seven of the eight geographic segments in the first Operable Unit, including the Floodplain. Dow has received from the EPA a Notice of Completion of Work for three of these six orders and the Company continues the long-term monitoring requirements."
+     },
+     {
+      "heading": true,
+      "ord": 12,
+      "text": "Alternative Dispute Resolution Process"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Alternative Dispute Resolution Process",
+      "text": "The Company, the EPA, the U.S. Department of Justice (\"DOJ\"), and the natural resource damage trustees (which include the Michigan Office of the Attorney General, the Michigan Department of Environment, Great Lakes and Energy, the Michigan Department of Natural Resources, the U.S. Fish and Wildlife Service, the U.S. Bureau of Indian Affairs and the Saginaw-Chippewa Indian Tribe of Michigan) have been engaged in negotiations to seek to resolve potential governmental claims against the Company for natural resource damages related to historical off-site contamination associated with the City of Midland, the Tittabawassee and Saginaw Rivers and the Saginaw Bay. The Company and the governmental parties started meeting in the fall of 2005 and entered into a Confidentiality Agreement in December 2005."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Alternative Dispute Resolution Process",
+      "text": "On November 8, 2019, a proposed consent decree on this matter was filed in the U.S. District Court for the Eastern District of Michigan (\"District Court\"), Civil Action No. 1:19-cv-13292 between the Company and federal, state and tribal trustees to resolve allegations of natural resource damages arising from the historic operations of the Company's Midland Site. On November 14, 2019, a Notice of Lodging and Notice of Availability and Request for Comments on Draft Restoration Plan/Environmental Assessment was published in the Federal Register. Public comments on the proposed consent decree and the draft Restoration Plan/Environmental Assessment were required to be submitted within 45 days of that publication."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Alternative Dispute Resolution Process",
+      "text": "At December 31, 2019, the accrual for these off-site matters was $135 million (included in the total accrued obligation of $1,155 million). At December 31, 2018, the Company had an accrual for these off-site matters of $95 million (included in the total accrued obligation of $810 million)."
+     },
+     {
+      "heading": true,
+      "ord": 16,
+      "text": "Environmental Matters Summary"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Environmental Matters Summary",
+      "text": "It is the opinion of the Company's management that the possibility is remote that costs in excess of those disclosed will have a material impact on the Company's results of operations, financial condition or cash flows."
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "Litigation"
+     },
+     {
+      "heading": true,
+      "ord": 19,
+      "text": "Asbestos-Related Matters of Union Carbide Corporation"
+     },
+     {
+      "heading": true,
+      "ord": 20,
+      "text": "Introduction"
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Introduction",
+      "text": "Union Carbide is and has been involved in a large number of asbestos-related suits filed primarily in state courts during the past four decades. These suits principally allege personal injury resulting from exposure to asbestos-containing products and frequently seek both actual and punitive damages. The alleged claims primarily relate to products that Union Carbide sold in the past, alleged exposure to asbestos-containing products located on Union Carbide's premises and Union Carbide's responsibility for asbestos suits filed against a former Union Carbide subsidiary, Amchem Products, Inc. (\"Amchem\"). In many cases, plaintiffs are unable to demonstrate that they have suffered any compensable loss as a result of such exposure, or that injuries incurred in fact resulted from exposure to Union Carbide's products. Union Carbide expects more asbestos-related suits to be filed against Union Carbide and Amchem in the future, and will aggressively defend or reasonably resolve, as appropriate, both pending and future claims."
+     },
+     {
+      "heading": true,
+      "ord": 22,
+      "text": "Estimating the Asbestos-Related Liability"
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Estimating the Asbestos-Related Liability",
+      "text": "Based on a study completed by Ankura Consulting Group, LLC (\"Ankura\") in January 2003, Union Carbide increased its December 31, 2002, asbestos-related liability for pending and future claims for a 15-year period ending in 2017 to $2.2 billion, excluding future defense and processing costs. In subsequent years, Union Carbide compared current asbestos claim and resolution activity to the results of the most recent Ankura study at each balance sheet date to determine whether the accrual continued to be appropriate."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Estimating the Asbestos-Related Liability",
+      "text": "In 2016, Ankura completed a study to provide estimates for the undiscounted cost of disposing of pending and future claims against Union Carbide and Amchem through the terminal year of 2049, including a reasonable forecast of future defense and processing costs. Based on the study and Union Carbide's internal review of asbestos claim and resolution activity, Union Carbide determined estimating the liability through the terminal year of 2049 was more appropriate due to increased knowledge and data about the costs to resolve claims and diminished volatility in filing rates. Union Carbide and the Company also determined that estimating and accruing a liability for future asbestos-related defense and processing costs was more appropriate as such costs represent expenditures related to legacy activities that do not contribute to current or future revenue generating activities of Union Carbide and the Company and is also reflective of the manner in which Union Carbide manages its asbestos-related exposure, including careful monitoring of the correlation between defense spending and resolution costs. As a result, in the fourth quarter of 2016, Union Carbide recorded a $1,113 million increase in its asbestos-related liability for pending and future claims, including future defense and processing costs. Each October, Union Carbide requests Ankura to review its historical asbestos claim and resolution activity through the third quarter of the current year, including asbestos-related defense and processing costs, to determine the appropriateness of updating the most recent study."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Estimating the Asbestos-Related Liability",
+      "text": "In December 2017, Ankura stated that an update of its December 2016 study would not provide a more likely estimate of future events than the estimate reflected in the study and, therefore, the estimate in the study remained applicable. Based on Union Carbide's internal review process and Ankura's response, Union Carbide determined that no change to the accrual was required."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Estimating the Asbestos-Related Liability",
+      "text": "In December 2018, Ankura completed a study of Union Carbide's historical asbestos claim and resolution activity through September 30, 2018, including asbestos-related defense and processing costs, and provided estimates for the undiscounted cost of disposing of pending and future claims against Union Carbide and Amchem through the terminal year of 2049. Based on the study and Union Carbide's internal review process, it was determined that no adjustment to the accrual was required. At December 31, 2018, Union Carbide's asbestos-related liability for pending and future claims and defense and processing costs was $1,260 million, and approximately 16 percent of the recorded liability related to pending claims and approximately 84 percent related to future claims."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Estimating the Asbestos-Related Liability",
+      "text": "In December 2019, Ankura stated that an update of its December 2018 study would not provide a more likely estimate of future events than the estimate reflected in the study and, therefore, the estimate in the study remained applicable. Based on Union Carbide's internal review process and Ankura's response, Union Carbide determined that no change to the accrual was required. At December 31, 2019, the asbestos-related liability for pending and future claims against Union Carbide and Amchem, including future asbestos-related defense and processing costs, was $1,165 million, and approximately 18 percent of the recorded liability related to pending claims and approximately 82 percent related to future claims."
+     },
+     {
+      "heading": true,
+      "ord": 28,
+      "text": "Summary"
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Summary",
+      "text": "The Company's management believes the amounts recorded by Union Carbide for the asbestos-related liability, including defense and processing costs, reflect reasonable and probable estimates of the liability based upon current, known facts. However, future events, such as the number of new claims to be filed and/or received each year, the average cost of defending and disposing of each such claim, as well as the numerous uncertainties surrounding asbestos litigation in the United States over a significant period of time, could cause the actual costs for Union Carbide to be higher or lower than those projected or those recorded. Any such events could result in an increase or decrease in the recorded liability."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Summary",
+      "text": "Because of the uncertainties described above, Union Carbide cannot estimate the full range of the cost of resolving pending and future asbestos-related claims facing Union Carbide and Amchem. As a result, it is reasonably possible that an additional cost of disposing of Union Carbide's asbestos-related claims, including future defense and processing costs, could have a material impact on the Company's results of operations and cash flows for a particular period and on the consolidated financial position."
+     },
+     {
+      "heading": true,
+      "ord": 31,
+      "text": "Dow Silicones Chapter 11 Related Matters"
+     },
+     {
+      "heading": true,
+      "ord": 32,
+      "text": "Introduction"
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Introduction",
+      "text": "In 1995, Dow Silicones, then a 50:50 joint venture between the Company and Corning Incorporated (\"Corning\"), voluntarily filed for protection under Chapter 11 of the U.S. Bankruptcy Code in order to resolve Dow Silicones' breast implant liabilities and related matters (the \"Chapter 11 Proceeding\"). Dow Silicones emerged from the Chapter 11 Proceeding on June 1, 2004 (the \"Effective Date\") and is implementing the Joint Plan of Reorganization (the \"Plan\"). The Plan provides funding for the resolution of breast implant and other product liability litigation covered by the Chapter 11 Proceeding and provides a process for the satisfaction of commercial creditor claims in the Chapter 11 Proceeding. As of June 1, 2016, Dow Silicones is a wholly owned subsidiary of the Company."
+     },
+     {
+      "heading": true,
+      "ord": 34,
+      "text": "Breast Implant and Other Product Liability Claims"
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Breast Implant and Other Product Liability Claims",
+      "text": "Under the Plan, a product liability settlement program administered by an independent claims office (the \"Settlement Facility\") was created to resolve breast implant and other product liability claims. Product liability claimants rejecting the settlement program in favor of pursuing litigation must bring suit against a litigation facility (the \"Litigation Facility\"). Under the Plan, total payments committed by Dow Silicones to resolving product liability claims are capped at a maximum $2,350 million net present value (\"NPV\") determined as of the Effective Date using a discount rate of seven percent (approximately $4,019 million undiscounted at December 31, 2019). Of this amount, no more than $400 million NPV determined as of the Effective Date can be used to fund the Litigation Facility."
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "Breast Implant and Other Product Liability Claims",
+      "text": "Dow Silicones has an obligation to fund the Settlement Facility and the Litigation Facility over a 16-year period, commencing at the Effective Date. At December 31, 2019, Dow Silicones and its insurers have made life-to-date payments of $1,762 million to the Settlement Facility and the Settlement Facility reported an unexpended balance of $74 million."
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "Breast Implant and Other Product Liability Claims",
+      "text": "In accordance with ASC 450 \"Accounting for Contingencies,\" the Company records a liability for breast implant and other product liability claims (\"Implant Liability\"), which reflects the estimated impact of the settlement of future claims primarily based on reported claim filing levels in the Revised Settlement Program (the \"RSP\") and on the resolution of almost all cases pending against the Litigation Facility. The RSP was a program sponsored by certain other breast implant manufacturers in the context of multi-district, coordinated federal breast implant cases and was open from 1995 through 2010. The RSP was also a revised successor to an earlier settlement plan involving Dow Silicones (prior to its bankruptcy filing). While Dow Silicones withdrew from the RSP, many of the benefit categories and payment levels in Dow Silicones settlement program were drawn from the RSP. Based on the comparability in design and actual claim experience of both plans, management concluded that claim information from the RSP provides a reasonable basis to estimate future claim filing levels for the Settlement Facility."
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "Breast Implant and Other Product Liability Claims",
+      "text": "In the third quarter of 2019, with the assistance of a third party consultant (\"Consultant\"), Dow Silicones updated its Implant Liability estimate to $165 million, primarily reflecting a decrease in Class 16 claims, a decrease resulting from the passage of time, decreased claim filing activity and administrative costs compared with the previous estimate, and an increase in investment income resulting from insurance proceeds. Based on the Consultant's updated estimate and Dow Silicones own review of claim filing activity, Dow Silicones determined that an adjustment to the Implant Liability was required. Accordingly, Dow Silicones decreased its Implant Liability in the third quarter of 2019 by $98 million, included in \"Sundry income (expense) - net\" in the consolidated statements of income, and also decreased its corresponding Class 16 receivable in the third quarter of 2019, resulting in a charge of $13 million, included in \"Sundry income (expense) - net\" in the consolidated statements of income (both related to the Corporate segment). Dow Silicones' Implant Liability was $165 million at December 31, 2019 ($263 million at December 31, 2018), of which $20 million at December 31, 2019 ($111 million at December 31, 2018) was included in \"Accrued and other current liabilities\" and $145 million at December 31, 2019 ($152 million at December 31, 2018) was included in \"Other noncurrent obligations\" in the consolidated balance sheets."
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Breast Implant and Other Product Liability Claims",
+      "text": "Dow Silicones is not aware of circumstances that would change the factors used in estimating the Implant Liability and believes the recorded liability reflects the best estimate of the remaining funding obligations under the Plan; however, the estimate relies upon a number of significant assumptions, including: future acceptance rates, disease mix, and payment values will be materially consistent with historical experience; no material negative outcomes in future controversies or disputes over Plan interpretation will occur; and the Plan will not be modified. If actual outcomes related to any of these assumptions prove to be materially different, the future liability to fund the Plan may be materially different than the amount estimated. If Dow Silicones was ultimately required to fund the full liability up to the maximum capped value, the liability would be $2,257 million at December 31, 2019."
+     },
+     {
+      "heading": true,
+      "ord": 40,
+      "text": "Commercial Creditor Issues"
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "Commercial Creditor Issues",
+      "text": "The Plan provides that each of Dow Silicones commercial creditors (the \"Commercial Creditors\") would receive in cash the sum of (a) an amount equal to the principal amount of their claims and (b) interest on such claims. Upon the Plan becoming effective, Dow Silicones paid approximately $1,500 million to the Commercial Creditors, representing principal and an amount of interest that Dow Silicones considers undisputed."
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "Commercial Creditor Issues",
+      "text": "In 2006, the U.S. Court of Appeals for the Sixth Circuit concluded that there is a general presumption that contractually specified default interest should be paid by a solvent debtor to unsecured creditors (the \"Interest Rate Presumption\") and permitting the Commercial Creditors to recover fees, costs, and expenses where allowed by relevant loan agreements. The matter was remanded to the U.S. District Court for the Eastern District of Michigan (\"District Court\") for further proceedings, including rulings on the facts surrounding specific claims and consideration of any equitable factors that would preclude the application of the Interest Rate Presumption. On May 10, 2017, the District Court entered a stipulated order resolving pending discovery motions and established a discovery schedule for the Commercial Creditors matter. As a result, Dow Silicones and its third party consultants conducted further analysis of the Commercial Creditors claims and defenses. This analysis indicated the estimated remaining liability to the Commercial Creditors to be within a range of $77 million to $260 million. No single amount within the range appeared to be a better estimate than any other amount within the range. Therefore, Dow Silicones recorded the minimum liability within the range, which resulted in a decrease to the Commercial Creditor liability of $33 million in the second quarter of 2017, which was included in \"Sundry income (expense) - net\" in the consolidated statements of income and related to Corporate. At December 31, 2018, the liability related to Dow Silicones' potential obligation to its Commercial Creditors was $82 million, included in \"Accrued and other current liabilities\" in the consolidated balance sheets."
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "Commercial Creditor Issues",
+      "text": "On August 19, 2019, Dow Silicones entered into a settlement agreement with the Commercial Creditors, obligating Dow Silicones to pay $172 million, inclusive of the Commercial Creditors' legal costs. The settlement was approved by the District Court. As a result of the settlement agreement, in the third quarter of 2019, the Company recorded a pretax charge of $50 million, net of indemnifications of $37 million, included in \"Sundry Income (expense) - net\" in the consolidated statements of income and related to the Corporate segment. The settlement was paid to the Commercial Creditors in the fourth quarter of 2019. The litigation is now concluded."
+     },
+     {
+      "heading": true,
+      "ord": 44,
+      "text": "Summary"
+     },
+     {
+      "heading": false,
+      "ord": 45,
+      "subheading": "Summary",
+      "text": "The amounts recorded by Dow Silicones for the Chapter 11 related matters described above were based upon current, known facts, which management believes reflect reasonable and probable estimates of the liability. However, future events could cause the actual costs for Dow Silicones to be higher or lower than those projected or those recorded. Any such events could result in an increase or decrease in the recorded liability."
+     },
+     {
+      "heading": true,
+      "ord": 46,
+      "text": "Other Litigation Matters"
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "Other Litigation Matters",
+      "text": "In addition to the specific matters described above, the Company is party to a number of other claims and lawsuits arising out of the normal course of business with respect to product liability, patent infringement, employment matters, governmental tax and regulation disputes, contract and commercial litigation, and other actions. Certain of these actions purport to be class actions and seek damages in very large amounts. All such claims are being contested. The Company has an active risk management program consisting of numerous insurance policies secured from many carriers at various times. These policies may provide coverage that could be utilized to minimize the financial impact, if any, of certain contingencies described above. It is the opinion of the Company's management that the possibility is remote that the aggregate of all such other claims and lawsuits will have a material adverse impact on the results of operations, financial condition and cash flows of the Company."
+     },
+     {
+      "heading": true,
+      "ord": 48,
+      "text": "Indemnifications with Corning"
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "Indemnifications with Corning",
+      "text": "In connection with the June 1, 2016 ownership restructure of Dow Silicones, the Company is indemnified by Corning for at least 50 percent of future losses associated with certain pre-closing liabilities, including the Implant Liability, Commercial Creditors issues and certain environmental matters described in the preceding sections, subject to certain conditions and limits. The maximum amount of indemnified losses which may be recovered are subject to a cap that declines over time. Indemnified losses are capped at (1) $1 billion between May 31, 2018 and May 31, 2023, and (2) no recoveries are permitted after May 31, 2023. The Company had indemnification assets of $100 million at December 31, 2019 (zero at December 31, 2018), of which $37 million was included in \"Other current assets\" and $63 million was included in \"Noncurrent receivables\" in the consolidated balance sheets."
+     },
+     {
+      "heading": true,
+      "ord": 50,
+      "text": "Gain Contingency - Dow v. Nova Chemicals Corporation Patent Infringement Matter"
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "Gain Contingency - Dow v. Nova Chemicals Corporation Patent Infringement Matter",
+      "text": "On December 9, 2010, Dow filed suit in the Federal Court in Ontario, Canada (\"Federal Court\") alleging that Nova Chemicals Corporation (\"Nova\") was infringing the Company's Canadian polyethylene patent 2,106,705 (the \"'705 Patent\"). Nova counterclaimed on the grounds of invalidity and non-infringement. In accordance with Canadian practice, the suit was bifurcated into a merits phase, followed by a damages phase. Following trial in the merits phase, in May 2014 the Federal Court ruled that the Company's '705 Patent was valid and infringed by Nova. Nova appealed to the Canadian Federal Court of Appeal, which affirmed the Federal Court decision in August 2016. Nova then sought leave to appeal its loss to the Supreme Court of Canada, which dismissed Nova's petition in April 2017. As a result, Nova has exhausted all appeal rights on the merits, and it is undisputed that Nova owes the Company the profits it earned from its infringing sales as determined in the trial for the damages phase."
+     },
+     {
+      "heading": false,
+      "ord": 52,
+      "subheading": "Gain Contingency - Dow v. Nova Chemicals Corporation Patent Infringement Matter",
+      "text": "On April 19, 2017, the Federal Court issued a Public Judgment in the damages phase, which detailed its conclusions on how to calculate the profits to be awarded to the Company. The Company and Nova submitted their respective calculations of the damages to the Federal Court in May 2017. On June 29, 2017, the Federal Court issued a Confidential Supplemental Judgment, concluding that Nova must pay $645 million Canadian dollars (equivalent to $495 million U.S. dollars) to the Company, plus pre- and post-judgment interest, for which the Company received payment of $501 million from Nova on July 6, 2017. Although Nova is appealing portions of the damages judgment, certain portions of it are indisputable and will be owed to the Company regardless of the outcome of any further appeals by Nova. As a result of these actions and in accordance with ASC 450-30 \"Gain Contingencies,\" the Company recorded a $160 million pretax gain in the second quarter of 2017, related to the Packaging & Specialty Plastics segment, of which $137 million was included in \"Sundry income (expense) - net\" and $23 million was included in \"Selling, general and administrative expenses\" in the consolidated statements of income. At December 31, 2019, the Company had $341 million ($341 million at December 31, 2018) included in \"Other noncurrent obligations\" related to the disputed portion of the damages judgment. The Company is confident of its chances of defending the entire judgment on appeal, particularly the trial court's determinations on important factual issues, which will be accorded deferential review on appeal."
+     },
+     {
+      "heading": true,
+      "ord": 53,
+      "text": "Gain Contingency - Dow v. Nova Chemicals Corporation Ethylene Asset Matter"
+     },
+     {
+      "heading": false,
+      "ord": 54,
+      "subheading": "Gain Contingency - Dow v. Nova Chemicals Corporation Ethylene Asset Matter",
+      "text": "On September 18, 2019, the Court of the Queen's Bench in Alberta, Canada, signed a judgment ordering Nova to pay the Company $1.43 billion Canadian dollars (equivalent to approximately $1.08 billion U.S. dollars) by October 11, 2019, for damages the Company incurred through 2012 related to the companies' jointly-owned ethylene asset in Joffre, Alberta, Canada. The Court, which initially ruled in June 2018, found that Nova failed to operate the ethylene asset at full capacity for more than ten years, and furthermore, that Nova violated several contractual agreements related to the Company receiving its share of the asset's ethylene production. These actions resulted in reduced productivity and sales for the Company. Nova has appealed the judgment, however, certain portions of it are not in dispute and are owed to the Company regardless of the outcome of Nova's appeal. As a result of these actions and in accordance with ASC 450-30 \"Gain Contingencies,\" the Company recorded a $186 million pretax gain in the third quarter of 2019, of which $170 million was included in \"Sundry income (expense) - net\" and $16 million was included in \"Selling, general and administrative expenses\" in the consolidated statements of income and related to Packaging & Specialty Plastics. In October 2019, Nova paid $1.08 billion Canadian dollars (equivalent to approximately $0.8 billion U.S. dollars) directly to the Company, and remitted $347 million Canadian dollars to the Canada Revenue Agency (\"CRA\") for the tax account of one of the Company's subsidiaries. The Company has sought a refund of the entire amount remitted to the CRA. At December 31, 2019, $265 million was included in \"Noncurrent receivables\" in the Company's consolidated balance sheets related to the withholding tax and $893 million was included in \"Other noncurrent obligations\" in the Company's consolidated balance sheets related to the disputed portion of the damages judgment. Dow is confident of its chances of defending the entire judgment on appeal, particularly the trial court's determinations on important factual and discretionary issues, which will be accorded deferential review on appeal."
+     },
+     {
+      "heading": true,
+      "ord": 55,
+      "text": "Purchase Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 56,
+      "subheading": "Purchase Commitments",
+      "text": "The Company has outstanding purchase commitments and various commitments for take-or-pay or throughput agreements. The Company was not aware of any purchase commitments that were negotiated as part of a financing arrangement for the facilities that will provide the contracted goods or services or for the costs related to those goods or services at December 31, 2019 and 2018."
+     },
+     {
+      "heading": true,
+      "ord": 57,
+      "text": "Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 58,
+      "subheading": "Guarantees",
+      "text": "The following table provides a summary of the final expiration, maximum future payments and recorded liability reflected in the consolidated balance sheets for guarantees:"
+     },
+     {
+      "heading": false,
+      "ord": 59,
+      "subheading": "Guarantees",
+      "text": "Guarantees | Dec 31, 2019 | Dec 31, 2018\nIn millions | Final Expiration | Maximum Future Payments | Recorded Liability | Final Expiration | Maximum Future Payments | Recorded Liability\nGuarantees | 2023 | $ | 3,952 | $ | 10 | 2023 | $ | 4,273 | $ | 22"
+     },
+     {
+      "heading": false,
+      "ord": 60,
+      "subheading": "Guarantees",
+      "text": "Guarantees arise during the ordinary course of business from relationships with customers, committed accounts receivable facilities and nonconsolidated affiliates when the Company undertakes an obligation to guarantee the performance of others (via delivery of cash or other assets) if specified triggering events occur. With guarantees, such as commercial or financial contracts, non-performance by the guaranteed party triggers the obligation of the Company to make payments to the beneficiary of the guarantee. The majority of the Company's guarantees relate to debt of nonconsolidated affiliates, which have expiration dates ranging from less than one year to less than four years. The Company's current expectation is that future payment or performance related to the non-performance of others is considered remote."
+     },
+     {
+      "heading": false,
+      "ord": 61,
+      "subheading": "Guarantees",
+      "text": "The Company has entered into guarantee agreements (\"Guarantees\") related to project financing for Sadara. The total of an Islamic bond and additional project financing (collectively \"Total Project Financing\") obtained by Sadara is approximately $12.5 billion. Sadara had $10.8 billion of Total Project Financing outstanding at December 31, 2019 ($11.7 billion at December 31, 2018). The Company's guarantee of the Total Project Financing is in proportion to the Company's 35 percent ownership interest in Sadara, or up to approximately $3.9 billion when the project financing is fully drawn. Sadara successfully completed an extensive operational testing program in December 2018, however, the Guarantees will be released upon the satisfactory fulfillment of certain project completion conditions, which is expected by the end of the first quarter of 2020, and must occur no later than December 2020."
+     },
+     {
+      "heading": true,
+      "ord": 62,
+      "text": "Asset Retirement Obligations"
+     },
+     {
+      "heading": false,
+      "ord": 63,
+      "subheading": "Asset Retirement Obligations",
+      "text": "The Company has 109 manufacturing sites in 31 countries. Most of these sites contain numerous individual manufacturing operations, particularly at the Company's larger sites. Asset retirement obligations are recorded as incurred and reasonably estimable, including obligations for which the timing and/or method of settlement are conditional on a future event that may or may not be within the control of the Company. The retirement of assets may involve such efforts as remediation and treatment of asbestos, contractually required demolition, and other related activities, depending on the nature and location of the assets; and retirement obligations are typically realized only upon demolition of those facilities. In identifying asset retirement obligations, the Company considers identification of legally enforceable obligations, changes in existing law, estimates of potential settlement dates and the calculation of an appropriate discount rate to be used in calculating the fair value of the obligations. The Company has a well-established global process to identify, approve and track the demolition of retired or to-be-retired facilities; and no assets are retired from service until this process has been followed. The Company typically forecasts demolition projects based on the usefulness of the assets; environmental, health and safety concerns; and other similar considerations. Under this process, as demolition projects are identified and approved, reasonable estimates are determined for the time frames during which any related asset retirement obligations are expected to be settled. For those assets where a range of potential settlement dates may be reasonably estimated, obligations are recorded. The Company routinely reviews all changes to items under consideration for demolition to determine if an adjustment to the value of the asset retirement obligation is required."
+     },
+     {
+      "heading": false,
+      "ord": 64,
+      "subheading": "Asset Retirement Obligations",
+      "text": "The Company has recognized asset retirement obligations for the following activities: demolition and remediation activities at manufacturing sites primarily in the United States, Canada, Brazil, Argentina, Japan, United Arab Emirates, Australia and Europe; and capping activities at landfill sites in the United States, Canada and Brazil. The Company has also recognized conditional asset retirement obligations related to asbestos encapsulation as a result of planned demolition and remediation activities at manufacturing and administrative sites primarily in the United States, Canada, Argentina, Australia and Europe. The aggregate carrying amount of conditional asset retirement obligations recognized by the Company (included in the asset retirement obligations balance shown below) was $19 million at December 31, 2019 ($22 million at December 31, 2018)."
+     },
+     {
+      "heading": false,
+      "ord": 65,
+      "subheading": "Asset Retirement Obligations",
+      "text": "The following table shows changes in the aggregate carrying amount of the Company's asset retirement obligations for the years ended December 31, 2019 and 2018:"
+     },
+     {
+      "heading": false,
+      "ord": 66,
+      "subheading": "Asset Retirement Obligations",
+      "text": "Asset Retirement Obligations | 2019 | 2018\nIn millions\nBalance at Jan 1 | $ | 109 | $ | 100\nAdditional accruals | 10 | 9\nLiabilities settled | (7 | ) | (3 | )\nAccretion expense | 2 | 3\nRevisions in estimated cash flows | 3 | -\nOther | (13 | ) | -\nBalance at Dec 31 | $ | 104 | $ | 109"
+     },
+     {
+      "heading": false,
+      "ord": 67,
+      "subheading": "Asset Retirement Obligations",
+      "text": "The discount rate used to calculate the Company's asset retirement obligations at December 31, 2019, was 2.12 percent (3.54 percent at December 31, 2018). These obligations are included in the consolidated balance sheets as \"Accrued and other current liabilities\" and \"Other noncurrent obligations.\""
+     },
+     {
+      "heading": false,
+      "ord": 68,
+      "subheading": "Asset Retirement Obligations",
+      "text": "The Company has not recognized conditional asset retirement obligations for which a fair value cannot be reasonably estimated in its consolidated financial statements. Assets that have not been submitted/reviewed for potential demolition activities are considered to have continued usefulness and are generally still operating normally. Therefore, without a plan to demolish the assets or the expectation of a plan, such as shortening the useful life of assets for depreciation purposes in accordance with the accounting guidance related to property, plant and equipment, the Company is unable to reasonably forecast a time frame to use for present value calculations. As such, the Company has not recognized obligations for individual plants/buildings at its manufacturing sites where estimates of potential settlement dates cannot be reasonably made. In addition, the Company has not recognized conditional asset retirement obligations for the capping of its approximately 36 underground storage wells and 131 underground brine mining and other wells at Company-owned sites when there are no plans or expectations of plans to exit the sites. It is the opinion of the Company's management that the possibility is remote that such conditional asset retirement obligations, when estimable, will have a material impact on the Company's consolidated financial statements based on current costs."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1751788/000175178820000007/dowinc201910k.htm"
+ },
+ "terms_not_found": [
+  "tdcc",
+  "$114313",
+  "114",
+  "313"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0001751788-19-000009",
+   "filed_date": "2019-05-03",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "On March 5, 2019, Union Carbide Corporation (\"Union Carbide\"), a wholly owned subsidiary of TDCC, received an informal notice that the EPA, Region 6 was contemplating filing a Notice of Violation with a proposed penalty for alleged violations uncovered during a prior inspection related to the management of hazardous materials at Union Carbide's Seadrift, Texas, manufacturing facility, pursuant to the Risk Management Plan requirements of the Clean Air Act. Discussions between the EPA and Union Carbide are ongoing.",
+   "paragraph_id": "par_9281bd3533d7a2d5",
+   "paragraph_text": "On March 5, 2019, Union Carbide Corporation (\"Union Carbide\"), a wholly owned subsidiary of TDCC, received an informal notice that the EPA, Region 6 was contemplating filing a Notice of Violation with a proposed penalty for alleged violations uncovered during a prior inspection related to the management of hazardous materials at Union Carbide's Seadrift, Texas, manufacturing facility, pursuant to the Risk Management Plan requirements of the Clean Air Act. Discussions between the EPA and Union Carbide are ongoing.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751788/000175178819000009/dowinc-q1x3312019.htm"
+  },
+  "id": "inq_169c3f557ad7343b",
+  "last_mention": [
+   {
+    "accession": "0001751788-19-000023",
+    "filed_date": "2019-07-25",
+    "form": "10-Q",
+    "kind": "legal_proceedings",
+    "matter_text": "On March 5, 2019, Union Carbide received an informal notice that the EPA, Region 6 was contemplating filing a Notice of Violation with a proposed penalty for alleged violations uncovered during a prior inspection related to the management of hazardous materials at Union Carbide's Seadrift, Texas, manufacturing facility, pursuant to the Risk Management Plan requirements of the Clean Air Act. On June 25, 2019, Union Carbide entered into a Consent Agreement and Final Order with the EPA, Region 6 including a payment of $114,313 relating to the alleged violations.",
+    "paragraph_id": "par_1cecfc7bda428ba1",
+    "paragraph_text": "On March 5, 2019, Union Carbide received an informal notice that the EPA, Region 6 was contemplating filing a Notice of Violation with a proposed penalty for alleged violations uncovered during a prior inspection related to the management of hazardous materials at Union Carbide's Seadrift, Texas, manufacturing facility, pursuant to the Risk Management Plan requirements of the Clean Air Act. On June 25, 2019, Union Carbide entered into a Consent Agreement and Final Order with the EPA, Region 6 including a payment of $114,313 relating to the alleged violations.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1751788/000175178819000023/dowinc-q2x6302019.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA: Seadrift, Texas Risk Management Plan violations"
+ },
+ "ticker": "DOW",
+ "truncated": false,
+ "verify_version": "1"
+}

@@ -1,0 +1,436 @@
+{
+ "cik": "0000920760",
+ "company_name": "LENNAR CORP /NEW/",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "housing"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "adequacy"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "administration"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "asserted"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "communications"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Option contracts generally enable the Company to control portions of properties owned by third parties (including land funds) and unconsolidated entities until the Company determines whether to exercise the option."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "control"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "damages"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Substantially all of the loans the Financial Services segment originates are sold within a short period in the secondary mortgage market on a servicing released, non-recourse basis."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "After the loans are sold, the Company retains potential liability for possible claims by purchasers that it breached certain limited industry-standard representations and warranties in the loan sale agreements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Mortgage investors or others could seek to have the Company buy back mortgage loans or compensate them for losses incurred on mortgage loans that the Company has sold based on claims that the Company breached its limited representations or warranties."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "The Company's mortgage operations have established accruals for possible losses associated with mortgage loans previously originated and sold to investors."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "The Company establishes accruals for such possible losses based upon, among other things, an analysis of repurchase requests received, an estimate of potential repurchase claims not yet received and actual past repurchases and losses through the disposition of affected loans as well as previous settlements."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "loans"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "We typically settle these matters before they reach litigation for amounts that are not material to us."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "We expect to pay a monetary settlement to resolve this matter, which we do not currently expect will be material."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "We do not believe that the ultimate resolution of these claims or lawsuits will have a material adverse effect on our business or financial position."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "In the opinion of management, the disposition of these matters will not have a material adverse effect on the Company's consolidated financial statements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "The Company does not believe that the ultimate resolution of these claims or lawsuits will have a material adverse effect on its business or financial position."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "The Company does not presently anticipate any draws upon these bonds that would have a material effect on its consolidated financial statements."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "material"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "We expect to pay a monetary settlement to resolve this matter, which we do not currently expect will be material."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "monetary"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Substantially all of the loans the Financial Services segment originates are sold within a short period in the secondary mortgage market on a servicing released, non-recourse basis."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Mortgage investors or others could seek to have the Company buy back mortgage loans or compensate them for losses incurred on mortgage loans that the Company has sold based on claims that the Company breached its limited representations or warranties."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "The Company's mortgage operations have established accruals for possible losses associated with mortgage loans previously originated and sold to investors."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "While the Company believes that it has adequately reserved for known losses and projected repurchase requests, given the volatility in the mortgage industry and the uncertainty regarding the ultimate resolution of these claims, if either actual repurchases or the losses incurred resolving those repurchases exceed the Company's expectations, additional recourse expense may be incurred."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "mortgage"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "ongoing"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "In addition, we are a defendant in several lawsuits by entities to which we sold pools of mortgages we originated, alleging breaches of warranties in the sale documents."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "The Company's mortgage operations have established accruals for possible losses associated with mortgage loans previously originated and sold to investors."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "originated"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "penalties"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "prior"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "processes"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "quality"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "We expect to pay a monetary settlement to resolve this matter, which we do not currently expect will be material."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "resolve"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "restitution"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "sanctions"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "subpoenaed"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "In August 2019, a subsidiary of ours was notified by the Massachusetts Department of Environmental Protection of the subsidiary's non-compliance with the Massachusetts Contingency Plan regulations related to the clean-up of certain materials at a development formerly owned by that subsidiary in Hingham, MA."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "subsidiary"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "underwriting"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001628280-20-000559",
+  "filed_date": "2020-01-27",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 2563,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 3,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We are party to various claims and lawsuits which arise in the ordinary course of business, but we do not consider the volume of our claims and lawsuits unusual given the number of homes we deliver and the fact that the lawsuits often relate to homes delivered several years before the lawsuits are commenced. Although the specific allegations in the lawsuits differ, they most commonly involve claims that we failed to construct homes in particular communities in accordance with plans and specifications or applicable construction codes and seek reimbursement for sums allegedly needed to remedy the alleged deficiencies, assert contract issues or relate to personal injuries. Lawsuits of these types are common within the homebuilding industry. We are a plaintiff in a number of cases in which we seek contribution from our subcontractors for home repair costs. The costs incurred by us in construction defect lawsuits may be offset by warranty reserves, our third-party insurers, subcontractor insurers or indemnity contributions from subcontractors. We are also a party to various lawsuits involving purchases and sales of real property. These lawsuits include claims regarding representations and warranties made in connection with the transfer of the property and disputes regarding the obligation to purchase or sell the property. From time-to-time, we also receive notices from environmental agencies or other regulators regarding alleged violations of environmental or other laws. We typically settle these matters before they reach litigation for amounts that are not material to us. In addition, we are a defendant in several lawsuits by entities to which we sold pools of mortgages we originated, alleging breaches of warranties in the sale documents."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "In August 2019, a subsidiary of ours was notified by the Massachusetts Department of Environmental Protection of the subsidiary's non-compliance with the Massachusetts Contingency Plan regulations related to the clean-up of certain materials at a development formerly owned by that subsidiary in Hingham, MA. We expect to pay a monetary settlement to resolve this matter, which we do not currently expect will be material."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "We do not believe that the ultimate resolution of these claims or lawsuits will have a material adverse effect on our business or financial position. However, the financial effect of litigation concerning purchases and sales of property may depend upon the value of the subject property, which may have changed from the time the agreement for purchase or sale was entered into."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": null
+   },
+   {
+    "characters": 5114,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 8,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The Company is party to various claims, legal actions and complaints arising in the ordinary course of business. In the opinion of management, the disposition of these matters will not have a material adverse effect on the Company's consolidated financial statements. The Company is also a party to various lawsuits involving purchases and sales of real property. These lawsuits include claims regarding representations and warranties made in connection with the transfer of properties and disputes regarding the obligation to purchase or sell properties."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "The Company does not believe that the ultimate resolution of these claims or lawsuits will have a material adverse effect on its business or financial position. However, the financial effect of litigation concerning purchases and sales of property may depend upon the value of the subject property, which may have changed from the time the agreement for purchase or sale was entered into."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "The Company is subject to the usual obligations associated with entering into contracts (including option contracts) for the purchase, development and sale of real estate, which it does in the routine conduct of its business. Option contracts generally enable the Company to control portions of properties owned by third parties (including land funds) and unconsolidated entities until the Company determines whether to exercise the option. The use of option contracts allows the Company to reduce the financial risks associated with long-term land holdings. At November 30, 2019, the Company had $320.5 million of non-refundable option deposits and pre-acquisition costs related to certain of these homesites, which were included in inventories in the consolidated balance sheet."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "The Company has entered into agreements to lease certain office facilities and equipment under operating leases. Future minimum payments under the noncancellable leases in effect at November 30, 2019 were as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "(In thousands) | Lease Payments\n2020 | $ | 41,952\n2021 | 41,076\n2022 | 31,140\n2023 | 22,507\n2024 | 16,443\nThereafter | 31,909"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "Rental expense for the years ended November 30, 2019, 2018 and 2017 was $92.2 million, $98.4 million and $74.6 million, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "The Company is committed, under various letters of credit, to perform certain development and construction activities and provide certain guarantees in the normal course of business. Outstanding letters of credit under these arrangements totaled $899.9 million at November 30, 2019. Additionally, at November 30, 2019, the Company had outstanding surety bonds of $2.9 billion including performance surety bonds related to site improvements at various projects (including certain projects in the Company's joint ventures) and financial surety bonds. Although significant development and construction activities have been completed related to these site improvements, these bonds are generally not released until all development and construction activities are completed. As of November 30, 2019, there were approximately $1.4 billion, or 48%, of anticipated future costs to complete related to these site improvements. The Company does not presently anticipate any draws upon these bonds that would have a material effect on its consolidated financial statements."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "Substantially all of the loans the Financial Services segment originates are sold within a short period in the secondary mortgage market on a servicing released, non-recourse basis. After the loans are sold, the Company retains potential liability for possible claims by purchasers that it breached certain limited industry-standard representations and warranties in the loan sale agreements. Over the last decade there has been an industry-wide effort by purchasers to defray their losses by purporting to have found inaccuracies related to sellers' representations and warranties in particular loan sale agreements. Mortgage investors or others could seek to have the Company buy back mortgage loans or compensate them for losses incurred on mortgage loans that the Company has sold based on claims that the Company breached its limited representations or warranties. The Company's mortgage operations have established accruals for possible losses associated with mortgage loans previously originated and sold to investors. The Company establishes accruals for such possible losses based upon, among other things, an analysis of repurchase requests received, an estimate of potential repurchase claims not yet received and actual past repurchases and losses through the disposition of affected loans as well as previous settlements. While the Company believes that it has adequately reserved for known losses and projected repurchase requests, given the volatility in the mortgage industry and the uncertainty regarding the ultimate resolution of these claims, if either actual repurchases or the losses incurred resolving those repurchases exceed the Company's expectations, additional recourse expense may be incurred. Loan origination liabilities are included in Financial Services' liabilities in the Company's condensed consolidated balance sheets."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828020000559/len-20191130x10k.htm"
+ },
+ "terms_not_found": [
+  "housing",
+  "adequacy",
+  "administration",
+  "asserted",
+  "communications",
+  "damages",
+  "ongoing",
+  "penalties",
+  "prior",
+  "processes",
+  "quality",
+  "restitution",
+  "sanctions",
+  "subpoenaed",
+  "underwriting"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "DOJ",
+  "filings_with_mention": 5,
+  "first_mention": {
+   "accession": "0001628280-18-000562",
+   "filed_date": "2018-01-25",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "Our mortgage subsidiary has been subpoenaed by the United States Department of Justice (\"DOJ\") regarding the adequacy of certain underwriting and quality control processes related to Federal Housing Administration loans originated and sold in prior years. We have provided information related to these loans and our processes to the DOJ, and communications are ongoing. The DOJ has to date not asserted any claim for damages or penalties.",
+   "paragraph_id": "par_9491c55448ab4d6e",
+   "paragraph_text": "Our mortgage subsidiary has been subpoenaed by the United States Department of Justice (\"DOJ\") regarding the adequacy of certain underwriting and quality control processes related to Federal Housing Administration loans originated and sold in prior years. We have provided information related to these loans and our processes to the DOJ, and communications are ongoing. The DOJ has to date not asserted any claim for damages or penalties.",
+   "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828018000562/len-20171130x10k.htm"
+  },
+  "id": "inq_ba827c6ff1ecb6e7",
+  "last_mention": [
+   {
+    "accession": "0001628280-19-000598",
+    "filed_date": "2019-01-28",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "The Company's mortgage subsidiary was subpoenaed by the United States Department of Justice (\"DOJ\") regarding the adequacy of certain underwriting and quality control processes related to Federal Housing Administration loans originated and sold in prior years. The Company provided information related to these loans and our processes to the DOJ. In October 2018, the Company paid monetary sanctions and restitution to resolve this matter that were not material.",
+    "paragraph_id": "par_bfeb5e190a03cd6a",
+    "paragraph_text": "The Company's mortgage subsidiary was subpoenaed by the United States Department of Justice (\"DOJ\") regarding the adequacy of certain underwriting and quality control processes related to Federal Housing Administration loans originated and sold in prior years. The Company provided information related to these loans and our processes to the DOJ. In October 2018, the Company paid monetary sanctions and restitution to resolve this matter that were not material.",
+    "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828019000598/len-20181130x10k.htm"
+   },
+   {
+    "accession": "0001628280-19-000598",
+    "filed_date": "2019-01-28",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "Our mortgage subsidiary was subpoenaed by the United States Department of Justice (\"DOJ\") regarding the adequacy of certain underwriting and quality control processes related to Federal Housing Administration loans originated and sold in prior years. We provided information related to these loans and our processes to the DOJ. In October 2018, we paid monetary sanctions and restitution to resolve this matter that were not material.",
+    "paragraph_id": "par_c605191503c9caae",
+    "paragraph_text": "Our mortgage subsidiary was subpoenaed by the United States Department of Justice (\"DOJ\") regarding the adequacy of certain underwriting and quality control processes related to Federal Housing Administration loans originated and sold in prior years. We provided information related to these loans and our processes to the DOJ. In October 2018, we paid monetary sanctions and restitution to resolve this matter that were not material.",
+    "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828019000598/len-20181130x10k.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 9,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "DOJ: FHA loan underwriting subpoena"
+ },
+ "ticker": "LEN",
+ "truncated": false,
+ "verify_version": "1"
+}

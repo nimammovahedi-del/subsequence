@@ -1,0 +1,124 @@
+{
+ "cik": "0000072971",
+ "company_name": "WELLS FARGO & COMPANY/MN",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "california"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "d:northern california"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "fargo"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "ppp"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "wells"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000072971-22-000096",
+  "filed_date": "2022-02-22",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 243,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Information in response to this Item 3 can be found in the 2021 Annual Report to Shareholders under \"Financial Statements - Notes to Financial Statements - Note 15 (Legal Actions).\" That information is incorporated into this item by reference."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 15"
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297122000096/wfc-20211231.htm"
+ },
+ "terms_not_found": [
+  "california",
+  "d:northern california",
+  "fargo",
+  "ppp",
+  "wells"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "Federal and state government agencies",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0000072971-20-000338",
+   "filed_date": "2020-11-02",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "The Company has also received formal and informal inquiries from federal and state governmental agencies regarding its offering of PPP loans. In addition, Wells Fargo shareholders have brought a securities fraud class action in the United States District Court for the Northern District of California alleging that the Company and certain of its executive officers made false or misleading statements regarding the Company's participation in the PPP and the Company's compliance with related regulations.",
+   "paragraph_id": "par_67aaaea7ec9ac0da",
+   "paragraph_text": "CORONAVIRUS AID, RELIEF, AND ECONOMIC SECURITY ACT/PAYCHECK PROTECTION PROGRAM Plaintiffs have filed putative class actions in various federal courts against the Company. The actions seek damages and injunctive relief related to the Company's offering of Paycheck Protection Program (PPP) loans under the Coronavirus Aid, Relief, and Economic Security Act, as well as claims for fees by purported agents who allegedly assisted customers with preparing PPP loan applications submitted to the Company. The Company has also received formal and informal inquiries from federal and state governmental agencies regarding its offering of PPP loans. In addition, Wells Fargo shareholders have brought a securities fraud class action in the United States District Court for the Northern District of California alleging that the Company and certain of its executive officers made false or misleading statements regarding the Company's participation in the PPP and the Company's compliance with related regulations.",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297120000338/wfc-20200930.htm"
+  },
+  "id": "inq_63f05d54cd6e0853",
+  "last_mention": [
+   {
+    "accession": "0000072971-21-000221",
+    "filed_date": "2021-05-05",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "The Company has also received formal and informal inquiries from federal and state government agencies regarding its offering of PPP loans.",
+    "paragraph_id": "par_561c788aea12e2d3",
+    "paragraph_text": "CORONAVIRUS AID, RELIEF, AND ECONOMIC SECURITY ACT/PAYCHECK PROTECTION PROGRAM Plaintiffs filed putative class actions in various federal courts against the Company. The actions sought damages and injunctive relief related to the Company's offering of Paycheck Protection Program (PPP) loans under the Coronavirus Aid, Relief, and Economic Security Act, as well as claims for fees by purported agents who allegedly assisted customers with preparing PPP loan applications submitted to the Company. These actions have been dismissed or, in a limited number of cases, are proceeding on an individual basis. The Company has also received formal and informal inquiries from federal and state government agencies regarding its offering of PPP loans.",
+    "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297121000221/wfc-20210331.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Federal and state agencies: Paycheck Protection Program loan inquiries"
+ },
+ "ticker": "WFC",
+ "truncated": false,
+ "verify_version": "1"
+}

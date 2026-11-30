@@ -1,0 +1,440 @@
+{
+ "cik": "0001281761",
+ "company_name": "REGIONS FINANCIAL CORP",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$39m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "d:western missouri"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "In addition, as previously discussed, Regions has agreed to indemnify Raymond James for all legal matters resulting from pre-closing activities in conjunction with the sale of Morgan Keegan and recorded an indemnification obligation at fair value in the second quarter of 2012."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Regions currently estimates that any such losses in excess of amounts accrued, including legal contingencies that are subject to the indemnification agreement with Raymond James, would be immaterial to Regions' financial statements as a whole."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "These lawsuits and proceedings are subject to the indemnification agreement with Raymond James discussed above."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "This matter is subject to the indemnification agreement with Raymond James."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "As discussed in Note 3, on April 2, 2012 (\"Closing Date\"), Regions closed the sale of Morgan Keegan and related affiliates to Raymond James."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "In connection with the sale, Regions agreed to indemnify Raymond James for all legal matters related to pre-closing activities, including matters filed subsequent to the Closing Date that relate to actions that occurred prior to closing."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "james"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "In addition, as previously discussed, Regions has agreed to indemnify Raymond James for all legal matters resulting from pre-closing activities in conjunction with the sale of Morgan Keegan and recorded an indemnification obligation at fair value in the second quarter of 2012."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "Beginning in December 2007, Regions and certain of its affiliates were named in class-action lawsuits filed in federal and state courts on behalf of investors who purchased shares of certain Regions Morgan Keegan Select Funds (the \"Funds\") and stockholders of Regions."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "In July 2006, Morgan Keegan and a former Morgan Keegan analyst were named as defendants in a lawsuit filed by a Canadian insurance and financial services company and its American subsidiary in the Circuit Court of Morris County, New Jersey."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "As discussed in Note 3, on April 2, 2012 (\"Closing Date\"), Regions closed the sale of Morgan Keegan and related affiliates to Raymond James."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "As of the Closing Date, the fair value of the indemnification obligation, which includes defense costs and unasserted claims, was approximately $385 million, of which approximately $256 million was recognized as a reduction to the gain on sale of Morgan Keegan."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "keegan"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "missouri"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "In addition, as previously discussed, Regions has agreed to indemnify Raymond James for all legal matters resulting from pre-closing activities in conjunction with the sale of Morgan Keegan and recorded an indemnification obligation at fair value in the second quarter of 2012."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "Beginning in December 2007, Regions and certain of its affiliates were named in class-action lawsuits filed in federal and state courts on behalf of investors who purchased shares of certain Regions Morgan Keegan Select Funds (the \"Funds\") and stockholders of Regions."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "In July 2006, Morgan Keegan and a former Morgan Keegan analyst were named as defendants in a lawsuit filed by a Canadian insurance and financial services company and its American subsidiary in the Circuit Court of Morris County, New Jersey."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "As discussed in Note 3, on April 2, 2012 (\"Closing Date\"), Regions closed the sale of Morgan Keegan and related affiliates to Raymond James."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "As of the Closing Date, the fair value of the indemnification obligation, which includes defense costs and unasserted claims, was approximately $385 million, of which approximately $256 million was recognized as a reduction to the gain on sale of Morgan Keegan."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "morgan"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "In addition, as previously discussed, Regions has agreed to indemnify Raymond James for all legal matters resulting from pre-closing activities in conjunction with the sale of Morgan Keegan and recorded an indemnification obligation at fair value in the second quarter of 2012."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Regions currently estimates that any such losses in excess of amounts accrued, including legal contingencies that are subject to the indemnification agreement with Raymond James, would be immaterial to Regions' financial statements as a whole."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "These lawsuits and proceedings are subject to the indemnification agreement with Raymond James discussed above."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "This matter is subject to the indemnification agreement with Raymond James."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "As discussed in Note 3, on April 2, 2012 (\"Closing Date\"), Regions closed the sale of Morgan Keegan and related affiliates to Raymond James."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "In connection with the sale, Regions agreed to indemnify Raymond James for all legal matters related to pre-closing activities, including matters filed subsequent to the Closing Date that relate to actions that occurred prior to closing."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "raymond"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "secretary"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "texas"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001281761-17-000026",
+  "filed_date": "2017-02-24",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 222,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Information required by this item is set forth in Note 24 \"Commitments, Contingencies and Guarantees\" in the Notes to the Consolidated Financial Statements, which are included in Item 8. of this Annual Report on Form 10-K."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 24"
+   },
+   {
+    "characters": 14630,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 29,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "COMMERCIAL COMMITMENTS"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "COMMERCIAL COMMITMENTS",
+      "text": "Regions issues off-balance sheet financial instruments in connection with lending activities. The credit risk associated with these instruments is essentially the same as that involved in extending loans to customers and is subject to Regions' normal credit approval policies and procedures. Regions measures inherent risk associated with these instruments by recording a reserve for unfunded commitments based on an assessment of the likelihood that the guarantee will be funded and the creditworthiness of the customer or counterparty. Collateral is obtained based on management's assessment of the creditworthiness of the customer."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "COMMERCIAL COMMITMENTS",
+      "text": "Credit risk associated with these instruments as of December 31 is represented by the contractual amounts indicated in the following table:"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "COMMERCIAL COMMITMENTS",
+      "text": "2016 | 2015\n(In millions)\nUnused commitments to extend credit | $ | 44,408 | $ | 45,516\nStandby letters of credit | 1,425 | 1,477\nCommercial letters of credit | 46 | 63\nLiabilities associated with standby letters of credit | 34 | 32\nAssets associated with standby letters of credit | 34 | 33\nReserve for unfunded credit commitments | 69 | 52"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "COMMERCIAL COMMITMENTS",
+      "text": "Unused commitments to extend credit-To accommodate the financial needs of its customers, Regions makes commitments under various terms to lend funds to consumers, businesses and other entities. These commitments include (among others) credit card and other revolving credit agreements, term loan commitments and short-term borrowing agreements. Many of these loan commitments have fixed expiration dates or other termination clauses and may require payment of a fee. Since many of these commitments are expected to expire without being funded, the total commitment amounts do not necessarily represent future liquidity requirements."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "COMMERCIAL COMMITMENTS",
+      "text": "Standby letters of credit-Standby letters of credit are also issued to customers which commit Regions to make payments on behalf of customers if certain specified future events occur. Regions has recourse against the customer for any amount required to be paid to a third party under a standby letter of credit. Historically, a large percentage of standby letters of credit expired without being funded. The contractual amount of standby letters of credit represents the maximum potential amount of future payments Regions could be required to make and represents Regions' maximum credit risk."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "COMMERCIAL COMMITMENTS",
+      "text": "Commercial letters of credit-Commercial letters of credit are issued to facilitate foreign or domestic trade transactions for customers. As a general rule, drafts will be drawn when the goods underlying the transaction are in transit."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "LEASE COMMITMENTS"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "LEASE COMMITMENTS",
+      "text": "Regions and its subsidiaries lease land, premises and equipment under cancelable and non-cancelable leases, some of which contain renewal options under various terms. The leased properties are used primarily for banking purposes. Total rental expense on operating leases for the years ended December 31, 2016, 2015 and 2014 was $172 million, $174 million and $171 million, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "LEASE COMMITMENTS",
+      "text": "The approximate future minimum rental commitments as of December 31, 2016, for all non-cancelable leases with initial or remaining terms of one year or more are shown in the following table. Included in these amounts are all renewal options reasonably assured of being exercised."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "LEASE COMMITMENTS",
+      "text": "Premises | Equipment | Total\n(In millions)\n2017 | $ | 103 | $ | 33 | $ | 136\n2018 | 95 | 26 | 121\n2019 | 90 | 7 | 97\n2020 | 79 | - | 79\n2021 | 65 | - | 65\nThereafter | 263 | - | 263\n$ | 695 | $ | 66 | $ | 761"
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "LEGAL CONTINGENCIES"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "LEGAL CONTINGENCIES",
+      "text": "Regions and its subsidiaries are subject to loss contingencies related to litigation, claims, investigations and legal and administrative cases and proceedings arising in the ordinary course of business. Regions evaluates these contingencies based on information currently available, including advice of counsel. Regions establishes accruals for those matters when a loss contingency is considered probable and the related amount is reasonably estimable. Any accruals are periodically reviewed and may be adjusted as circumstances change. Some of Regions' exposure with respect to loss contingencies may be offset by applicable insurance coverage. In determining the amounts of any accruals or estimates of possible loss contingencies however, Regions does not take into account the availability of insurance coverage. To the extent that Regions has an insurance recovery, the proceeds are recorded in the period the recovery is received."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "LEGAL CONTINGENCIES",
+      "text": "In addition, as previously discussed, Regions has agreed to indemnify Raymond James for all legal matters resulting from pre-closing activities in conjunction with the sale of Morgan Keegan and recorded an indemnification obligation at fair value in the second quarter of 2012. The indemnification obligation had a carrying amount of approximately $28 million and an estimated fair value of approximately $26 million as of December 31, 2016 (see Note 22)."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "LEGAL CONTINGENCIES",
+      "text": "When it is practicable, Regions estimates possible loss contingencies, whether or not there is an accrued probable loss. When Regions is able to estimate such possible losses, and when it is reasonably possible Regions could incur losses in excess of amounts accrued, Regions discloses the aggregate estimation of such possible losses. Regions currently estimates that any such losses in excess of amounts accrued, including legal contingencies that are subject to the indemnification agreement with Raymond James, would be immaterial to Regions' financial statements as a whole. However, as available information changes, the matters for which Regions is able to estimate, as well as the estimates themselves will be adjusted accordingly."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "LEGAL CONTINGENCIES",
+      "text": "Assessments of litigation and claims exposure are difficult because they involve inherently unpredictable factors including, but not limited to, the following: whether the proceeding is in the early stages; whether damages are unspecified, unsupported, or uncertain; whether there is a potential for punitive or other pecuniary damages; whether the matter involves legal uncertainties, including novel issues of law; whether the matter involves multiple parties and/or jurisdictions; whether discovery has begun or is not complete; whether meaningful settlement discussions have commenced; and whether the lawsuit involves class allegations. Assessments of class action litigation, which is generally more complex than other types of litigation, are particularly difficult, especially in the early stages of the proceeding when it is not known if a class will be certified or how a potential class, if certified, will be defined. As a result, Regions may be unable to estimate reasonably possible losses with respect to some of the matters disclosed below, and the losses in excess of amounts accrued discussed above may not include an estimate for every matter disclosed below."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "LEGAL CONTINGENCIES",
+      "text": "Beginning in December 2007, Regions and certain of its affiliates were named in class-action lawsuits filed in federal and state courts on behalf of investors who purchased shares of certain Regions Morgan Keegan Select Funds (the \"Funds\") and stockholders of Regions. These class-action lawsuits have all been resolved, and final court approvals have been granted. Certain of the shareholders in these Funds and other interested parties have entered into arbitration proceedings and individual civil claims, in lieu of participating in the class actions. These lawsuits and proceedings are subject to the indemnification agreement with Raymond James discussed above."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "LEGAL CONTINGENCIES",
+      "text": "In July 2006, Morgan Keegan and a former Morgan Keegan analyst were named as defendants in a lawsuit filed by a Canadian insurance and financial services company and its American subsidiary in the Circuit Court of Morris County, New Jersey. Plaintiffs alleged civil claims under the RICO Act and claims for commercial disparagement, tortious interference with contractual relationships, tortious interference with prospective economic advantage and common law conspiracy. Plaintiffs allege that defendants engaged in a multi-year conspiracy to publish and disseminate false and defamatory information about plaintiffs to improperly drive down plaintiffs' stock price, so that others could profit from short positions. Plaintiffs allege that defendants' actions damaged their reputations and harmed their business relationships. Plaintiffs seek monetary damages for a number of categories of alleged damages, including lost insurance business, lost financings and increased financing costs, increased audit fees and directors and officers insurance premiums and lost acquisitions. In September 2012, the trial court dismissed the case with prejudice. Plaintiffs have filed an appeal. Oral argument was held in October 2016. This matter is subject to the indemnification agreement with Raymond James."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "LEGAL CONTINGENCIES",
+      "text": "Regions is involved in formal and informal information-gathering requests, investigations, reviews, examinations and proceedings by various governmental regulatory agencies, law enforcement authorities and self-regulatory bodies regarding Regions' business, Regions' business practices and policies and the conduct of persons with whom Regions does business. Additional inquiries will arise from time to time. In connection with those inquiries, Regions receives document requests, subpoenas and other requests for information. The inquiries could develop into administrative, civil or criminal proceedings or enforcement actions that could result in consequences that have a material effect on Regions' consolidated financial position, results of operations or cash flows as a whole. Such consequences could include adverse judgments, findings, settlements, penalties, fines, orders, injunctions, restitution, or alterations in our business practices, and could result in additional expenses and collateral costs, including reputational damage."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "LEGAL CONTINGENCIES",
+      "text": "While the final outcome of litigation and claims exposures or of any inquiries is inherently unpredictable, management is currently of the opinion that the outcome of pending and threatened litigation and inquiries will not have a material effect on Regions' business, consolidated financial position, results of operations or cash flows as a whole. However, in the event of unexpected future developments, it is reasonably possible that an adverse outcome in any of the matters discussed above could be material to Regions' business, consolidated financial position, results of operations or cash flows for any particular reporting period of occurrence."
+     },
+     {
+      "heading": true,
+      "ord": 20,
+      "text": "GUARANTEES"
+     },
+     {
+      "heading": true,
+      "ord": 21,
+      "text": "INDEMNIFICATION OBLIGATION"
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "INDEMNIFICATION OBLIGATION",
+      "text": "As discussed in Note 3, on April 2, 2012 (\"Closing Date\"), Regions closed the sale of Morgan Keegan and related affiliates to Raymond James. In connection with the sale, Regions agreed to indemnify Raymond James for all legal matters related to pre-closing activities, including matters filed subsequent to the Closing Date that relate to actions that occurred prior to closing. Losses under the indemnification include legal and other expenses, such as costs for judgments, settlements and awards associated with the defense and resolution of the indemnified matters. The maximum potential amount of future payments that Regions could be required to make under the indemnification is indeterminable due to the indefinite term of some of the obligations. However, Regions expects the majority of ongoing legal matters to be resolved within approximately one to two years."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "INDEMNIFICATION OBLIGATION",
+      "text": "As of the Closing Date, the fair value of the indemnification obligation, which includes defense costs and unasserted claims, was approximately $385 million, of which approximately $256 million was recognized as a reduction to the gain on sale of Morgan Keegan. The fair value was determined through the use of a present value calculation that takes into account the future cash flows that a market participant would expect to receive from holding the indemnification liability as an asset. Regions performed a probability-weighted cash flow analysis and discounted the result at a credit-adjusted risk free rate. The fair value of the indemnification liability includes amounts that Regions had previously determined meet the definition of probable and reasonably estimable. Adjustments to the indemnification obligation are recorded within professional and legal expenses within discontinued operations (see Note 3). As of December 31, 2016, the carrying value of the indemnification obligation was approximately $28 million."
+     },
+     {
+      "heading": true,
+      "ord": 24,
+      "text": "FANNIE MAE DUS LOSS SHARE GUARANTEE"
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "FANNIE MAE DUS LOSS SHARE GUARANTEE",
+      "text": "Regions is a Fannie Mae DUS lender. The Fannie Mae DUS program provides liquidity to the multi-family housing market. Regions services loans sold to Fannie Mae and is required to provide a loss share guarantee equal to one-third of the majority of its DUS servicing portfolio. At December 31, 2016 and 2015, the Company's DUS servicing portfolio totaled approximately $1.8 billion and $1.2 billion, respectively. Regions' maximum quantifiable contingent liability related to its loss share guarantee was approximately $559 million and $356 million at December 31, 2016 and 2015, respectively. The Company would be liable for this amount only if all of the loans it services for Fannie Mae, for which the Company retains some risk of loss, were to default and all of the collateral underlying these loans was determined to be without value at the time of settlement. Therefore, the maximum quantifiable contingent liability is not representative of the actual loss the Company would be expected to incur. The estimated fair value of the associated loss share guarantee recorded as a liability on the Company's consolidated balance sheets was approximately $4 million and $3 million at December 31, 2016 and 2015, respectively. Refer to Note 1 for additional information."
+     },
+     {
+      "heading": true,
+      "ord": 26,
+      "text": "VISA INDEMNIFICATION"
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "VISA INDEMNIFICATION",
+      "text": "As a member of the Visa USA network, Regions, along with other members, indemnified Visa USA against litigation. On October 3, 2007, Visa USA was restructured and acquired several Visa affiliates. In conjunction with this restructuring, Regions' indemnification of Visa USA was modified to cover specific litigation (\"covered litigation\")."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "VISA INDEMNIFICATION",
+      "text": "A portion of Visa's proceeds from its IPO was put into escrow to fund the covered litigation. To the extent that the amount available under the escrow arrangement, or subsequent fundings of the escrow account resulting from reductions in the class B share conversion ratio, is insufficient to fully resolve the covered litigation, Visa will enforce the indemnification obligations of Visa USA's members for any excess amount. At this time, Regions has concluded that it is not probable that covered litigation exposure will exceed the class B share value."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "NOTE 24. COMMITMENTS, CONTINGENCIES AND GUARANTEES",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1281761/000128176117000026/rf-20161231x10k.htm"
+ },
+ "terms_not_found": [
+  "$39m",
+  "d:western missouri",
+  "missouri",
+  "secretary",
+  "texas"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "SEC; Missouri Secretary of State; Texas",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0001281761-16-000108",
+   "filed_date": "2016-02-16",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "The SEC and states of Missouri and Texas are investigating alleged securities law violations by Morgan Keegan in the underwriting and sale of $39 million in municipal bonds. An enforcement action brought by the Missouri Secretary of State in April 2013, seeking monetary penalties and other relief, was dismissed and refiled in November 2013. Additionally a class action was brought on behalf of retail purchasers of the bonds in September 2012, seeking unspecified compensatory and punitive damages. The parties agreed to settlement terms in January 2015, and the U.S. District Court for the Western District of Missouri approved the settlement on October 2, 2015. In November 2015, a settlement agreement was reached with all remaining investors who had previously opted out of the class action. An agreement in principle was reached with the Missouri Secretary of State in December 2015. These matters are all subject to the indemnification agreement with Raymond James.",
+   "paragraph_id": "par_65005bdd66fd0a4e",
+   "paragraph_text": "The SEC and states of Missouri and Texas are investigating alleged securities law violations by Morgan Keegan in the underwriting and sale of $39 million in municipal bonds. An enforcement action brought by the Missouri Secretary of State in April 2013, seeking monetary penalties and other relief, was dismissed and refiled in November 2013. Additionally a class action was brought on behalf of retail purchasers of the bonds in September 2012, seeking unspecified compensatory and punitive damages. The parties agreed to settlement terms in January 2015, and the U.S. District Court for the Western District of Missouri approved the settlement on October 2, 2015. In November 2015, a settlement agreement was reached with all remaining investors who had previously opted out of the class action. An agreement in principle was reached with the Missouri Secretary of State in December 2015. These matters are all subject to the indemnification agreement with Raymond James.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1281761/000128176116000108/rf-20151231x10k.htm"
+  },
+  "id": "inq_11e7900e3226749e",
+  "last_mention": [
+   {
+    "accession": "0001281761-16-000128",
+    "filed_date": "2016-05-06",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "The Securities and Exchange Commission and states of Missouri and Texas conducted investigations regarding alleged securities law violations by Morgan Keegan in the underwriting and sale of $39 million in municipal bonds. An enforcement action brought by the Missouri Secretary of State in April 2013, seeking monetary penalties and other relief, was dismissed and refiled in November 2013. Additionally a class action was brought on behalf of retail purchasers of the bonds in September 2012, seeking unspecified compensatory and punitive damages. The parties agreed to settlement terms in January 2015, and the U.S. District Court for the Western District of Missouri approved the settlement on October 2, 2015. An agreement in principle was reached with the Missouri Secretary of State in December 2015, and settlement terms were finalized in February 2016. These matters are all subject to the indemnification agreement with Raymond James.",
+    "paragraph_id": "par_0dbf0d678cce5415",
+    "paragraph_text": "The Securities and Exchange Commission and states of Missouri and Texas conducted investigations regarding alleged securities law violations by Morgan Keegan in the underwriting and sale of $39 million in municipal bonds. An enforcement action brought by the Missouri Secretary of State in April 2013, seeking monetary penalties and other relief, was dismissed and refiled in November 2013. Additionally a class action was brought on behalf of retail purchasers of the bonds in September 2012, seeking unspecified compensatory and punitive damages. The parties agreed to settlement terms in January 2015, and the U.S. District Court for the Western District of Missouri approved the settlement on October 2, 2015. An agreement in principle was reached with the Missouri Secretary of State in December 2015, and settlement terms were finalized in February 2016. These matters are all subject to the indemnification agreement with Raymond James.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1281761/000128176116000128/rf-2016033110xq.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "SEC and States: Morgan Keegan municipal bond underwriting"
+ },
+ "ticker": "RF",
+ "truncated": false,
+ "verify_version": "1"
+}

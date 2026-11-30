@@ -1,0 +1,402 @@
+{
+ "cik": "0001133421",
+ "company_name": "NORTHROP GRUMMAN CORP /DE/",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cid"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "However, based on information available to the company to date, the company does not believe that the outcome of any of these other matters pending against the company is likely to have a material adverse effect on the company's consolidated financial position as of December 31, 2023, or its annual results of operations and/or cash flows."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "adverse"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "However, based on information available to the company to date, the company does not believe that the outcome of any of these other matters pending against the company is likely to have a material adverse effect on the company's consolidated financial position as of December 31, 2023, or its annual results of operations and/or cash flows."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "annual"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "These types of matters could result in administrative, civil or criminal fines, penalties or other sanctions (which terms include judgments or convictions and consent or other voluntary decrees or agreements); compensatory, treble or other damages; non-monetary relief or actions; or other liabilities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "The company received from the U.S. Department of Justice (DOJ) a criminal subpoena on December 9, 2022, and a civil investigative demand on February 2, 2023, both seeking information regarding financial and cost accounting and controls that appears focused on the interest rate assumptions the company used to determine our CAS pension expense, which we discuss in Note 12 below."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "civil"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "competition"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "compliance"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "We have provided information about certain legal proceedings in which we are involved in Notes 11 and 12 to the consolidated financial statements."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "For additional information on pending matters, please see Notes 11 and 12 to the consolidated financial statements, and for further information on the risks we face from existing and future investigations, lawsuits, arbitration, claims, enforcement actions and other legal proceedings, please see \"Risk Factors.\""
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "However, based on information available to the company to date, the company does not believe that the outcome of any of these other matters pending against the company is likely to have a material adverse effect on the company's consolidated financial position as of December 31, 2023, or its annual results of operations and/or cash flows."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "consolidated"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "The company received from the U.S. Department of Justice (DOJ) a criminal subpoena on December 9, 2022, and a civil investigative demand on February 2, 2023, both seeking information regarding financial and cost accounting and controls that appears focused on the interest rate assumptions the company used to determine our CAS pension expense, which we discuss in Note 12 below."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "demand"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "discussions"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "However, based on information available to the company to date, the company does not believe that the outcome of any of these other matters pending against the company is likely to have a material adverse effect on the company's consolidated financial position as of December 31, 2023, or its annual results of operations and/or cash flows."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "effect"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "We have provided information about certain legal proceedings in which we are involved in Notes 11 and 12 to the consolidated financial statements."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "For additional information on pending matters, please see Notes 11 and 12 to the consolidated financial statements, and for further information on the risks we face from existing and future investigations, lawsuits, arbitration, claims, enforcement actions and other legal proceedings, please see \"Risk Factors.\""
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "The company received from the U.S. Department of Justice (DOJ) a criminal subpoena on December 9, 2022, and a civil investigative demand on February 2, 2023, both seeking information regarding financial and cost accounting and controls that appears focused on the interest rate assumptions the company used to determine our CAS pension expense, which we discuss in Note 12 below."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "However, based on information available to the company to date, the company does not believe that the outcome of any of these other matters pending against the company is likely to have a material adverse effect on the company's consolidated financial position as of December 31, 2023, or its annual results of operations and/or cash flows."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "financial"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "However, based on information available to the company to date, the company does not believe that the outcome of any of these other matters pending against the company is likely to have a material adverse effect on the company's consolidated financial position as of December 31, 2023, or its annual results of operations and/or cash flows."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "flows"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "The company received from the U.S. Department of Justice (DOJ) a criminal subpoena on December 9, 2022, and a civil investigative demand on February 2, 2023, both seeking information regarding financial and cost accounting and controls that appears focused on the interest rate assumptions the company used to determine our CAS pension expense, which we discuss in Note 12 below."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "investigative"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "issue"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "issues"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "However, based on information available to the company to date, the company does not believe that the outcome of any of these other matters pending against the company is likely to have a material adverse effect on the company's consolidated financial position as of December 31, 2023, or its annual results of operations and/or cash flows."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "likely"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "The company continues to be involved in related disputes, none of which are material individually or in the aggregate."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "However, based on information available to the company to date, the company does not believe that the outcome of any of these other matters pending against the company is likely to have a material adverse effect on the company's consolidated financial position as of December 31, 2023, or its annual results of operations and/or cash flows."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "material"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "missile"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "order"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "However, based on information available to the company to date, the company does not believe that the outcome of any of these other matters pending against the company is likely to have a material adverse effect on the company's consolidated financial position as of December 31, 2023, or its annual results of operations and/or cash flows."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "position"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "promptly"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "recently"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "resumed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "staff"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "views"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001133421-24-000006",
+  "filed_date": "2024-01-25",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 1603,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 3,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We have provided information about certain legal proceedings in which we are involved in Notes 11 and 12 to the consolidated financial statements."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "We are a party to various investigations, lawsuits, arbitration, claims, enforcement actions and other legal proceedings, including government investigations and claims, that arise in the ordinary course of our business. These types of matters could result in administrative, civil or criminal fines, penalties or other sanctions (which terms include judgments or convictions and consent or other voluntary decrees or agreements); compensatory, treble or other damages; non-monetary relief or actions; or other liabilities. Government regulations provide that certain allegations against a contractor may lead to suspension or debarment from future government contracts or suspension of export privileges for the company or one or more of its components. The nature of legal proceedings is such that we cannot assure the outcome of any particular matter. For additional information on pending matters, please see Notes 11 and 12 to the consolidated financial statements, and for further information on the risks we face from existing and future investigations, lawsuits, arbitration, claims, enforcement actions and other legal proceedings, please see \"Risk Factors.\""
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Consistent with SEC Regulation S-K Item 103, we have elected to disclose those environmental proceedings with a governmental entity as a party where the company reasonably believes such proceeding would result in monetary sanctions, exclusive of interest and costs, of $1.0 million or more."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   },
+   {
+    "characters": 2910,
+    "kind": "contingencies",
+    "method": "ixbrl:LegalMattersAndContingenciesTextBlock",
+    "paragraph_count": 3,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "For over 25 years, the company has worked closely with the United States Navy, the United States Environmental Protection Agency, the New York State Department of Environmental Conservation, the New York State Department of Health and other federal, state and local governmental authorities, to address environmental conditions allegedly resulting from historic operations at the former United States Navy and Grumman facilities in Bethpage, New York. We have incurred, and expect to continue to incur, as included in Note 12, substantial remediation costs related to these Bethpage environmental conditions. It is also possible that applicable remediation standards and other requirements to which we are subject may continue to change, and that our costs may increase materially. In 2022, we resolved several disputes and regulatory proceedings concerning the scope and allocation of remediation responsibilities and costs related to this site. The company continues to be involved in related disputes, none of which are material individually or in the aggregate. We are also a party to various individual lawsuits and a putative class action in the Eastern District of New York alleging personal injury and property damage related to the legacy Bethpage environmental conditions. The court has stayed the filed individual lawsuits, pending its decision on class certification. We are also a party, and may become a party, to other lawsuits brought by or against insurance carriers, and by other individual plaintiffs and/or putative classes, as well as other parties. We cannot at this time predict or reasonably estimate the potential cumulative outcomes or ranges of possible liability of these Bethpage lawsuits."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "The company received from the U.S. Department of Justice (DOJ) a criminal subpoena on December 9, 2022, and a civil investigative demand on February 2, 2023, both seeking information regarding financial and cost accounting and controls that appears focused on the interest rate assumptions the company used to determine our CAS pension expense, which we discuss in Note 12 below. The company is engaging with the government and responding to the requests. We cannot at this point predict the outcome of these matters."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "The company is a party to various other investigations, lawsuits, arbitration, claims, enforcement actions and other legal proceedings, including government investigations and claims, that arise in the ordinary course of our business. The nature of legal proceedings is such that we cannot assure the outcome of any particular matter. However, based on information available to the company to date, the company does not believe that the outcome of any of these other matters pending against the company is likely to have a material adverse effect on the company's consolidated financial position as of December 31, 2023, or its annual results of operations and/or cash flows."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342124000006/noc-20231231.htm"
+ },
+ "terms_not_found": [
+  "cid",
+  "competition",
+  "compliance",
+  "discussions",
+  "issue",
+  "issues",
+  "missile",
+  "order",
+  "promptly",
+  "recently",
+  "resumed",
+  "staff",
+  "views"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "FTC",
+  "filings_with_mention": 8,
+  "first_mention": {
+   "accession": "0001133421-22-000004",
+   "filed_date": "2022-01-27",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "In October 2019, the company received a civil investigative demand from the FTC requesting certain information relating to a potential issue regarding the company's compliance with the Order in connection with a then pending missile competition. The company promptly provided information in response to the request. We have recently resumed discussions with staff at the FTC regarding our response and their views. We cannot predict the outcome of those discussions, but we do not believe they are likely to have a material adverse effect on the company's consolidated financial position as of December 31, 2021, or its annual results of operations and/or cash flows. We believe the company has been and continues to be in compliance with the Order.",
+   "paragraph_id": "par_8edbb4043e7d3ae6",
+   "paragraph_text": "In June 2018, the FTC issued a Decision and Order enabling the company's acquisition of OATK to proceed and providing generally for the company to continue to make solid rocket motors available to competing missile primes on a non-discriminatory basis. The company has taken and continues to take robust actions to help ensure compliance with the terms of the Order. Similarly, the Compliance Officer, appointed under the Order, and the FTC have taken and continue to take various actions to oversee compliance. In October 2019, the company received a civil investigative demand from the FTC requesting certain information relating to a potential issue regarding the company's compliance with the Order in connection with a then pending missile competition. The company promptly provided information in response to the request. We have recently resumed discussions with staff at the FTC regarding our response and their views. We cannot predict the outcome of those discussions, but we do not believe they are likely to have a material adverse effect on the company's consolidated financial position as of December 31, 2021, or its annual results of operations and/or cash flows. We believe the company has been and continues to be in compliance with the Order.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342122000004/noc-20211231.htm"
+  },
+  "id": "inq_20338ef3d2484c85",
+  "last_mention": [
+   {
+    "accession": "0001133421-23-000053",
+    "filed_date": "2023-10-26",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In October 2019, the company received a civil investigative demand (CID) from the FTC requesting certain information relating to a potential issue regarding the company's compliance with the Order in connection with a then pending missile competition. The company promptly provided information in response to the request. In late 2021, the company resumed discussions with staff at the FTC regarding our response and their views on compliance issues.",
+    "paragraph_id": "par_e8522393827fb74b",
+    "paragraph_text": "In June 2018, the FTC issued a Decision and Order enabling the company's acquisition of OATK to proceed and providing generally for the company to continue to make solid rocket motors available to competing missile primes on a non-discriminatory basis. The company has taken and continues to take robust actions to help ensure compliance with the terms of the Order. Similarly, the Compliance Officer, appointed under the Order, and the FTC have taken and continue to take various actions to oversee compliance. In October 2019, the company received a civil investigative demand (CID) from the FTC requesting certain information relating to a potential issue regarding the company's compliance with the Order in connection with a then pending missile competition. The company promptly provided information in response to the request. In late 2021, the company resumed discussions with staff at the FTC regarding our response and their views on compliance issues. In late 2022, the company received a follow-on CID; the company responded to it earlier this year. On October 20, 2023, the FTC informed the company that the FTC has now closed the investigation with no further action.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342123000053/noc-20230930.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 8,
+  "merged_from": [
+   "inq_c49711e1f44a953f"
+  ],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "FTC: civil investigative demand on order compliance"
+ },
+ "ticker": "NOC",
+ "truncated": false,
+ "verify_version": "1"
+}

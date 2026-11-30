@@ -1,0 +1,293 @@
+{
+ "cik": "0000062709",
+ "company_name": "MARSH & MCLENNAN COMPANIES, INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "In April 2017, the Financial Conduct Authority in the United Kingdom (the \"FCA\") commenced a civil competition investigation into the aviation insurance and reinsurance sector."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "In October 2017, the Company received a notice that the Directorate-General for Competition of the European Commission had commenced a civil investigation of a number of insurance brokers, including Marsh, regarding \"the exchange of commercially sensitive information between competitors in relation to aviation and aerospace insurance and reinsurance broking products and services in the European Economic Area (\"EEA\"), as well as possible coordination between competitors."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "In light of the action taken by the European Commission, the FCA informed Marsh Limited at the same time that it has discontinued its investigation under U.K. competition law."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "In July 2017, the Directorate-General for Competition of the European Commission together with the Irish Competition and Consumer Protection Commission conducted on-site inspections at the offices of Marsh and other industry participants in Dublin in connection with an investigation regarding the \"possible participation in anticompetitive agreements and/or concerted practices contrary to [E.U. competition law] in the market for commercial motor insurance in the Republic of Ireland.\""
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "In April 2017, the Financial Conduct Authority in the United Kingdom (the \"FCA\") commenced a civil competition investigation into the aviation insurance and reinsurance sector."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "In October 2017, the Company received a notice that the Directorate-General for Competition of the European Commission had commenced a civil investigation of a number of insurance brokers, including Marsh, regarding \"the exchange of commercially sensitive information between competitors in relation to aviation and aerospace insurance and reinsurance broking products and services in the European Economic Area (\"EEA\"), as well as possible coordination between competitors."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "In light of the action taken by the European Commission, the FCA informed Marsh Limited at the same time that it has discontinued its investigation under U.K. competition law."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "In July 2017, the Directorate-General for Competition of the European Commission together with the Irish Competition and Consumer Protection Commission conducted on-site inspections at the offices of Marsh and other industry participants in Dublin in connection with an investigation regarding the \"possible participation in anticompetitive agreements and/or concerted practices contrary to [E.U. competition law] in the market for commercial motor insurance in the Republic of Ireland.\""
+    }
+   ],
+   "sentences_with_term": 9,
+   "term": "competition"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "markets"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "mercer"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "decision"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "provisional"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000062709-19-000010",
+  "filed_date": "2019-02-21",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 3057,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 6,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "In April 2017, the Financial Conduct Authority in the United Kingdom (the \"FCA\") commenced a civil competition investigation into the aviation insurance and reinsurance sector. In connection with that investigation, the FCA carried out an on-site inspection at the London office of Marsh Limited, our Marsh and Guy Carpenter operating subsidiary in the United Kingdom. The FCA indicated that it had reasonable grounds for suspecting that Marsh Limited and other participants in the market have been sharing competitively sensitive information within the aviation insurance and reinsurance broking sector."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "In October 2017, the Company received a notice that the Directorate-General for Competition of the European Commission had commenced a civil investigation of a number of insurance brokers, including Marsh, regarding \"the exchange of commercially sensitive information between competitors in relation to aviation and aerospace insurance and reinsurance broking products and services in the European Economic Area (\"EEA\"), as well as possible coordination between competitors.\" In light of the action taken by the European Commission, the FCA informed Marsh Limited at the same time that it has discontinued its investigation under U.K. competition law. In May 2018, the FCA advised that it would not be taking any further action with Marsh Limited in connection with this matter."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "In July 2017, the Directorate-General for Competition of the European Commission together with the Irish Competition and Consumer Protection Commission conducted on-site inspections at the offices of Marsh and other industry participants in Dublin in connection with an investigation regarding the \"possible participation in anticompetitive agreements and/or concerted practices contrary to [E.U. competition law] in the market for commercial motor insurance in the Republic of Ireland.\""
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "In January 2019, the Company received a notice that the Administrative Council for Economic Defense anti-trust agency in Brazil had commenced an administrative proceeding against a number of insurance brokers, including Marsh, and insurers \"to investigate an alleged sharing of sensitive commercial and competitive confidential information\" in the aviation insurance and reinsurance sector."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "We are cooperating with these investigations and are conducting our own reviews. At this time, we are unable to predict their likely timing, outcome or ultimate impact. There can be no assurance that the ultimate resolution of these or any related matters will not have a material adverse effect on our consolidated results of operations, financial condition or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "We and our subsidiaries are also party to a variety of other legal, administrative, regulatory and government proceedings, claims and inquiries arising in the normal course of business. Additional information regarding certain legal proceedings and related matters is set forth in Note 14 to the consolidated financial statements appearing under Part II, Item 8 (\"Financial Statements and Supplementary Data\") of this report."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": null
+   },
+   {
+    "characters": 8022,
+    "kind": "contingencies",
+    "method": "title_heading",
+    "paragraph_count": 15,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The Company and its subsidiaries are subject to a significant number of claims, lawsuits and proceedings in the ordinary course of business. Such claims and lawsuits consist principally of alleged errors and omissions in connection with the performance of professional services, including the placement of insurance, the provision of actuarial services for corporate and public sector clients, the provision of investment advice and investment management services to pension plans, the provision of advice relating to pension buy-out transactions and the provision of consulting services relating to the drafting and interpretation of trust deeds and other documentation governing pension plans. These claims may seek damages, including punitive and treble damages, in amounts that could be significant. In establishing liabilities for errors and omissions claims in accordance with FASB guidance on Contingencies - Loss Contingencies, the Company uses case level reviews by inside and outside counsel, and internal actuarial analysis by Oliver Wyman Group, a subsidiary of the Company, and other methods to estimate potential losses. A liability is established when a loss is both probable and reasonably estimable. The liability is reviewed quarterly and adjusted as developments warrant. In many cases, the Company has not recorded a liability, other than for legal fees to defend the claim, because we are unable, at the present time, to make a determination that a loss is both probable and reasonably estimable. To the extent that expected losses exceed our deductible in any policy year, the Company also records an asset for the amount that we expect to recover under any available third-party insurance programs. The Company has varying levels of third-party insurance coverage, with policy limits and coverage terms varying significantly by policy year."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Governmental Inquiries and Enforcement Matters"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Governmental Inquiries and Enforcement Matters",
+      "text": "Our activities are regulated under the laws of the United States and its various states, the European Union and its member states, and the other jurisdictions in which the Company operates."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Risk and Insurance Services Segment"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Risk and Insurance Services Segment",
+      "text": "In April 2017, the Financial Conduct Authority in the United Kingdom (the \"FCA\") commenced a civil competition investigation into the aviation insurance and reinsurance sector. In connection with that investigation, the FCA carried out an on-site inspection at the London office of Marsh Limited, our Marsh and Guy Carpenter operating subsidiary in the United Kingdom. The FCA indicated that it had reasonable grounds for suspecting that Marsh Limited and other participants in the market have been sharing competitively sensitive information within the aviation insurance and reinsurance broking sector."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Risk and Insurance Services Segment",
+      "text": "In October 2017, the Company received a notice that the Directorate-General for Competition of the European Commission had commenced a civil investigation of a number of insurance brokers, including Marsh, regarding \"the exchange of commercially sensitive information between competitors in relation to aviation and aerospace insurance and reinsurance broking products and services in the European Economic Area (\"EEA\"), as well as possible coordination between competitors.\" In light of the action taken by the European Commission, the FCA informed Marsh Limited at the same time that it has discontinued its investigation under U.K. competition law. In May 2018, the FCA advised that it would not be taking any further action with Marsh Limited in connection with this matter."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Risk and Insurance Services Segment",
+      "text": "In July 2017, the Directorate-General for Competition of the European Commission together with the Irish Competition and Consumer Protection Commission conducted on-site inspections at the offices of Marsh and other industry participants in Dublin in connection with an investigation regarding the \"possible participation in anticompetitive agreements and/or concerted practices contrary to [E.U. competition law] in the market for commercial motor insurance in the Republic of Ireland.\""
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Risk and Insurance Services Segment",
+      "text": "In January 2019, the Company received a notice that the Administrative Council for Economic Defense anti-trust agency in Brazil had commenced an administrative proceeding against a number of insurance brokers, including Marsh, and insurers \"to investigate an alleged sharing of sensitive commercial and competitive confidential information\" in the aviation insurance and reinsurance sector."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Risk and Insurance Services Segment",
+      "text": "We are cooperating with these investigations and are conducting our own reviews. At this time, we are unable to predict their likely timing, outcome or ultimate impact. There can be no assurance that the ultimate resolution of these or any related matters will not have a material adverse effect on our consolidated results of operations, financial condition or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Risk and Insurance Services Segment",
+      "text": "In November 2017, the FCA announced the terms of reference for a market study concerning the wholesale insurance broker sector in the United Kingdom, which affects Marsh and Guy Carpenter. The FCA conducted the study to assess \"how effectively competition is working in the wholesale insurance broker sector\" and \"how brokers influence competition in the underwriting sector.\" In February 2019, the FCA published its final report and closed the market study, concluding that it had \"not found evidence of significant levels of harm that merit the introduction of regulatory intervention.\""
+     },
+     {
+      "heading": true,
+      "ord": 10,
+      "text": "Other Contingencies-Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Other Contingencies-Guarantees",
+      "text": "In connection with its acquisition of U.K.-based Sedgwick Group in 1998, the Company acquired several insurance underwriting businesses that were already in run-off, including River Thames Insurance Company Limited (\"River Thames\"), which the Company sold in 2001. Sedgwick guaranteed payment of claims on certain policies underwritten through the Institute of London Underwriters (the \"ILU\") by River Thames. The policies covered by this guarantee were reinsured up to £40 million by a related party of River Thames. Payment of claims under the reinsurance agreement is collateralized by segregated assets held in a trust. As of December 31, 2018, the reinsurance coverage exceeded the best estimate of the projected liability of the policies covered by the guarantee. To the extent River Thames or the reinsurer is unable to meet its obligations under those policies, a claimant may seek to recover from the Company under the guarantee."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Other Contingencies-Guarantees",
+      "text": "From 1980 to 1983, the Company owned indirectly the English & American Insurance Company (\"E&A\"), which was a member of the ILU. The ILU required the Company to guarantee a portion of E&A's obligations. After E&A became insolvent in 1993, the ILU agreed to discharge the guarantee in exchange for the Company's agreement to post an evergreen letter of credit that is available to pay claims by policyholders on certain E&A policies issued through the ILU and incepting between July 3, 1980 and October 6, 1983. Certain claims have been paid under the letter of credit and the Company anticipates that additional claimants may seek to recover against the letter of credit."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "* * * *"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "* * *",
+      "text": "The pending proceedings described above and other matters not explicitly described in this Note 16 on Claims, Lawsuits and Other Contingencies may expose the Company or its subsidiaries to liability for significant monetary damages, fines, penalties or other forms of relief. Where a loss is both probable and reasonably estimable, the Company establishes liabilities in accordance with FASB guidance on Contingencies - Loss Contingencies. Except as described above, the Company is not able at this time to provide a reasonable estimate of the range of possible loss attributable to these matters or the impact they may have on the Company's consolidated results of operations, financial position or cash flows. This is primarily because these matters are still developing and involve complex issues subject to inherent uncertainty. Adverse determinations in one or more of these matters could have a material impact on the Company's consolidated results of operations, financial condition or cash flows in a future period."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Litigation Matters",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270919000010/mmc1231201810k.htm"
+ },
+ "terms_not_found": [
+  "markets",
+  "mercer",
+  "decision",
+  "provisional"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "UK FCA; UK CMA",
+  "filings_with_mention": 5,
+  "first_mention": {
+   "accession": "0000062709-17-000029",
+   "filed_date": "2017-07-28",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "In June 2017, the FCA issued a final report in connection with a market study of the U.K. asset management industry, which includes asset managers and investment consultants, including Mercer. In its report, the FCA indicated it would likely make a market investigation referral with respect to the investment consulting industry to the U.K. Competition & Markets Authority (the \"CMA\"). The FCA expects to announce a final decision regarding its referral to the CMA in September 2017.",
+   "paragraph_id": "par_4b7018312aee2379",
+   "paragraph_text": "In June 2017, the FCA issued a final report in connection with a market study of the U.K. asset management industry, which includes asset managers and investment consultants, including Mercer. In its report, the FCA indicated it would likely make a market investigation referral with respect to the investment consulting industry to the U.K. Competition & Markets Authority (the \"CMA\"). The FCA expects to announce a final decision regarding its referral to the CMA in September 2017.",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270917000029/mmc0630201710q.htm"
+  },
+  "id": "inq_8a32848886cdfd51",
+  "last_mention": [
+   {
+    "accession": "0000062709-18-000032",
+    "filed_date": "2018-07-27",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "Following the report, in September 2017, the FCA announced its decision to refer the investment consultancy and fiduciary management markets to the U.K. Competition & Markets Authority (the \"CMA\") for a market investigation. In July 2018, the CMA published its Provisional Decision recommending industry-wide changes involving (i) implementation of mandatory tendering, (ii) enhanced fee disclosures and (iii) common standards for reporting performance. The CMA expects to conclude its investigation of the investment consultancy and fiduciary management markets not later than March 2019.",
+    "paragraph_id": "par_f3c352b4e5eacd39",
+    "paragraph_text": "In June 2017, the FCA issued a final report in connection with a market study of the U.K. asset management industry, which includes asset managers and investment consultants, including Mercer. Following the report, in September 2017, the FCA announced its decision to refer the investment consultancy and fiduciary management markets to the U.K. Competition & Markets Authority (the \"CMA\") for a market investigation. In July 2018, the CMA published its Provisional Decision recommending industry-wide changes involving (i) implementation of mandatory tendering, (ii) enhanced fee disclosures and (iii) common standards for reporting performance. The CMA expects to conclude its investigation of the investment consultancy and fiduciary management markets not later than March 2019.",
+    "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270918000032/mmc0630201810q.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 5,
+  "merged_from": [
+   "inq_475e3e97d4caa7db"
+  ],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "UK FCA and CMA: investment consulting market study and referral"
+ },
+ "ticker": "MRSH",
+ "truncated": false,
+ "verify_version": "1"
+}

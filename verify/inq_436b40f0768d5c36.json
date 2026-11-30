@@ -1,0 +1,280 @@
+{
+ "cik": "0001524472",
+ "company_name": "Xylem Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "d:massachusetts"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "d:rhode island"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "(in millions) | 2025 | 2024 | 2023\nWarranty accrual - January 1 | $ | 57 | $ | 63 | $ | 54\nNet charges for product warranties in the period | 39 | 36 | 29\nNet Evoqua additions from acquisition | - | - | 10\nSettlement of warranty claims | (34) | (37) | (32)\nTransfers related to assets held for sale | (8) | (2) | -\nForeign currency and other | (1) | (3) | 2\nWarranty accrual - December 31 | $ | 53 | $ | 57 | $ | 63"
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "evoqua"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "island"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "massachusetts"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "rhode"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$8.5m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "agreement"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "annual"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "report"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "usao"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "xylem"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001524472-26-000012",
+  "filed_date": "2026-02-25",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 717,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 2,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "From time to time, we are involved in legal and regulatory proceedings that are incidental to the operation of our businesses (or the business operations of previously owned entities). These proceedings may seek remedies relating to matters including environmental, tax, intellectual property, acquisitions or divestitures, product liability, property damage, personal injury, privacy, employment, labor and pension, government investigations or contract issues and commercial or contractual disputes."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "See Note 20, \"Commitments and Contingencies,\" of the consolidated financial statements included in Item 8 of Part II of this 10-K for information regarding certain legal and regulatory proceedings we are involved in."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 20"
+   },
+   {
+    "characters": 3700,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 15,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Legal Proceedings",
+      "text": "From time to time, we are involved in legal and regulatory proceedings that are incidental to the operation of our businesses (or the business operations of previously owned entities). These proceedings may seek remedies relating to matters including environmental, tax, intellectual property, acquisitions or divestitures, product liability, property damage, personal injury, privacy, employment, labor and pension, government investigations or contract issues and commercial or contractual disputes."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Legal Proceedings",
+      "text": "See Note 7, \"Income Taxes,\" for a description of a pending tax litigation matter."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Legal Proceedings",
+      "text": "Although the ultimate outcome of any legal matter cannot be predicted with certainty, based on present information, including our assessment of the merits of the particular claims, we do not believe it is reasonably possible that any asserted or unasserted legal claims or proceedings, individually or in aggregate, will have a material adverse effect on our results of operations, or financial condition."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Legal Proceedings",
+      "text": "We have estimated and accrued $4 million as of both December 31, 2025 and 2024 for these general legal matters."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Unconditional Purchase Obligations"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Unconditional Purchase Obligations",
+      "text": "We have future unconditional purchase commitments which are legally binding and that specify all significant terms including price and/or quantity. Total future commitments for these obligations is $802 million, of which $775 million is committed within the next twelve months, excluding contracts that can be canceled without penalty."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Guarantees",
+      "text": "We obtain certain stand-by letters of credit, bank guarantees, surety bonds and insurance letters of credit from third-party financial institutions in the ordinary course of business when required under contracts or to satisfy insurance related requirements. As of December 31, 2025 and 2024, the amount of surety bonds, bank guarantees, insurance letters of credit and stand-by letters of credit was $822 million and $758 million, respectively."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Environmental"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Environmental",
+      "text": "In the ordinary course of business, we are subject to federal, state, local, and foreign environmental laws and regulations. We are responsible, or are alleged to be responsible, for ongoing environmental investigation and remediation of sites in various countries. Our accrued liabilities represent our best estimates related to the investigation and remediation of environmental media such as water, soil, soil vapor, air and structures, as well as related legal fees. Liabilities for these environmental expenditures are recorded on an undiscounted basis. We have estimated and accrued $4 million as of both December 31, 2025 and 2024, respectively, for environmental matters."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Environmental",
+      "text": "Given the complexities and uncertainties involved in on-going and future investigation and remediation projects, the process to estimate environmental remediation liabilities requires judgment. We believe the total amount accrued is reasonable based on existing facts and circumstances."
+     },
+     {
+      "heading": true,
+      "ord": 12,
+      "text": "Warranties"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Warranties",
+      "text": "We warrant numerous products, the terms of which vary widely. In general, we warrant products against defects and specific non-performance. Warranty expense was $39 million, $36 million, and $29 million for 2025, 2024 and 2023, respectively. The table below provides changes in the combined current and non-current product warranty accruals over each period."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Warranties",
+      "text": "(in millions) | 2025 | 2024 | 2023\nWarranty accrual - January 1 | $ | 57 | $ | 63 | $ | 54\nNet charges for product warranties in the period | 39 | 36 | 29\nNet Evoqua additions from acquisition | - | - | 10\nSettlement of warranty claims | (34) | (37) | (32)\nTransfers related to assets held for sale | (8) | (2) | -\nForeign currency and other | (1) | (3) | 2\nWarranty accrual - December 31 | $ | 53 | $ | 57 | $ | 63"
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1524472/000152447226000012/xyl-20251231.htm"
+ },
+ "terms_not_found": [
+  "d:massachusetts",
+  "d:rhode island",
+  "island",
+  "massachusetts",
+  "rhode",
+  "$8.5m",
+  "agreement",
+  "annual",
+  "report",
+  "usao",
+  "xylem"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "US Attorney District of Rhode Island",
+  "filings_with_mention": 5,
+  "first_mention": {
+   "accession": "0001524472-23-000041",
+   "filed_date": "2023-10-31",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "Evoqua previously disclosed in its public filings that the United States Attorney's Office for the District of Massachusetts was investigating whether financial misstatements were made in Evoqua's public filings and earnings announcements. That investigation has been moved to the United States Attorney's Office for the District of Rhode Island. The Company is cooperating with the investigation and cannot predict its outcome. We currently believe that it will not have a material adverse effect on our business, financial condition, results of operations, or prospects.",
+   "paragraph_id": "par_919ef52f1f7389cf",
+   "paragraph_text": "Evoqua previously disclosed in its public filings that the United States Attorney's Office for the District of Massachusetts was investigating whether financial misstatements were made in Evoqua's public filings and earnings announcements. That investigation has been moved to the United States Attorney's Office for the District of Rhode Island. The Company is cooperating with the investigation and cannot predict its outcome. We currently believe that it will not have a material adverse effect on our business, financial condition, results of operations, or prospects.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1524472/000152447223000041/xyl-20230930.htm"
+  },
+  "id": "inq_436b40f0768d5c36",
+  "last_mention": [
+   {
+    "accession": "0001524472-25-000013",
+    "filed_date": "2025-03-03",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "Evoqua previously disclosed in its public filings that the United States Attorney's Office for the District of Massachusetts was investigating whether financial misstatements were made in Evoqua's public filings and earnings announcements from 2016 to 2018 and prior to Xylem's purchase of Evoqua. Xylem previously disclosed in our 2023 Annual Report that the investigation was moved to the United States Attorney's Office for the District of Rhode Island (the \"USAO\"). On May 13, 2024, Evoqua and the USAO entered into a non-prosecution agreement (the \"Agreement\") to resolve the matter. Under the Agreement, Evoqua paid a criminal monetary penalty of $8.5 million. The Agreement does not include a compliance monitorship, and Evoqua agreed to certain ongoing monitoring, reporting and compliance obligations for a period of two years.",
+    "paragraph_id": "par_d31fce484e82eb5b",
+    "paragraph_text": "Evoqua previously disclosed in its public filings that the United States Attorney's Office for the District of Massachusetts was investigating whether financial misstatements were made in Evoqua's public filings and earnings announcements from 2016 to 2018 and prior to Xylem's purchase of Evoqua. Xylem previously disclosed in our 2023 Annual Report that the investigation was moved to the United States Attorney's Office for the District of Rhode Island (the \"USAO\"). On May 13, 2024, Evoqua and the USAO entered into a non-prosecution agreement (the \"Agreement\") to resolve the matter. Under the Agreement, Evoqua paid a criminal monetary penalty of $8.5 million. The Agreement does not include a compliance monitorship, and Evoqua agreed to certain ongoing monitoring, reporting and compliance obligations for a period of two years.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1524472/000152447225000013/xyl-20241231.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 5,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "USAO Rhode Island: Evoqua financial statement investigation"
+ },
+ "ticker": "XYL",
+ "truncated": false,
+ "verify_version": "1"
+}

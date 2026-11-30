@@ -1,0 +1,559 @@
+{
+ "cik": "0000019617",
+ "company_name": "JPMORGAN CHASE & CO",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "In 2017, after the approval of that settlement was reversed on appeal, the case was remanded to the United States District Court for the Eastern District of New York for further proceedings consistent with the appellate decision."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "The Firm has filed an appeal of that decision with the European General Court, and that appeal is pending."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "appeal"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "JPMorgan Chase Bank, N.A. operated an escrow and depository account for the Federal Government of Nigeria (\"FGN\") and two major international oil companies."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "Following the settlement of the dispute, JPMorgan Chase Bank, N.A. paid out the monies in the account in 2011 and 2013 in accordance with directions received from its clients."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "The FRN, claiming to be the same entity as the FGN, alleges that the payments were instructed as part of a complex fraud not involving JPMorgan Chase Bank, N.A., but that JPMorgan Chase Bank, N.A. was or should have been on notice that the payments may be fraudulent."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "JPMorgan Chase Bank, N.A. applied for summary judgment and was unsuccessful."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "The CFTC resolution also included JPMorgan Chase Bank, N.A. and J.P. Morgan Securities plc as swap dealers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Under these resolutions, J.P. Morgan Securities LLC paid a $125 million civil monetary penalty to the SEC, and J.P. Morgan Securities LLC, JPMorgan Chase Bank, N.A. and J.P. Morgan Securities plc paid a total $75 million civil monetary penalty to the CFTC."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "The Firm's settlements of putative class actions related to Swiss franc LIBOR, the Singapore Interbank Offered Rate and the Singapore Swap Offer Rate, and the Australian Bank Bill Swap Reference Rate remain subject to court approval."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "The Firm entered into a Deferred Prosecution Agreement (\"DPA\") with the DOJ in which it agreed to the filing of a criminal information charging JPMorgan Chase & Co. with two counts of wire fraud and agreed, along with JPMorgan Chase Bank, N.A. and J.P. Morgan Securities LLC, to certain terms and obligations as set forth therein."
+    }
+   ],
+   "sentences_with_term": 11,
+   "term": "bank"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cassation"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "India's Enforcement Directorate (\"ED\") is investigating J.P.Morgan India Private Limited in connection with investments made in 2010 and 2012 by two offshore funds formerly managed by JPMorgan Chase entities into residential housing projects developed by the Amrapali Group (\"Amrapali\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Relatedly, in July 2019, the Supreme Court of India issued an order making preliminary findings that Amrapali and other parties, including unspecified JPMorgan Chase entities and the offshore funds that had invested in the projects, violated certain currency control and money laundering provisions, and ordering the ED to conduct a further inquiry under India's Prevention of Money Laundering Act (\"PMLA\") and Foreign Exchange Management Act (\"FEMA\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "JPMorgan Chase Bank, N.A. operated an escrow and depository account for the Federal Government of Nigeria (\"FGN\") and two major international oil companies."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "Following the settlement of the dispute, JPMorgan Chase Bank, N.A. paid out the monies in the account in 2011 and 2013 in accordance with directions received from its clients."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "The FRN, claiming to be the same entity as the FGN, alleges that the payments were instructed as part of a complex fraud not involving JPMorgan Chase Bank, N.A., but that JPMorgan Chase Bank, N.A. was or should have been on notice that the payments may be fraudulent."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "JPMorgan Chase Bank, N.A. applied for summary judgment and was unsuccessful."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "The CFTC resolution also included JPMorgan Chase Bank, N.A. and J.P. Morgan Securities plc as swap dealers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Under these resolutions, J.P. Morgan Securities LLC paid a $125 million civil monetary penalty to the SEC, and J.P. Morgan Securities LLC, JPMorgan Chase Bank, N.A. and J.P. Morgan Securities plc paid a total $75 million civil monetary penalty to the CFTC."
+    }
+   ],
+   "sentences_with_term": 16,
+   "term": "chase"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Refer to Note 30 for a description of the Firm's material legal proceedings."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "As of December 31, 2021, the Firm and its subsidiaries and affiliates are defendants or respondents in numerous legal proceedings, including private, civil litigations, government investigations or regulatory enforcement matters."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "These legal proceedings are at varying stages of adjudication, arbitration or investigation, and involve each of the Firm's lines of business and several geographies and a wide variety of claims (including common law tort and contract claims and statutory antitrust, securities and consumer protection claims), some of which present novel legal theories."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "The Firm believes the estimate of the aggregate range of reasonably possible losses, in excess of reserves established, for its legal proceedings is from $0 to approximately $1.5 billion at December 31, 2021."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "This estimated aggregate range of reasonably possible losses was based upon information available as of that date for those proceedings in which the Firm believes that an estimate of reasonably possible loss can be made."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "For certain matters, the Firm does not believe that such an estimate can be made, as of that date."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "The Firm's estimate of the aggregate range of reasonably possible losses involves significant judgment, given:"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "*the existence in many such proceedings of multiple defendants, including the Firm, whose share of liability (if any) has yet to be determined,"
+    }
+   ],
+   "sentences_with_term": 51,
+   "term": "firm"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "france"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "french"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "investissement"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "India's Enforcement Directorate (\"ED\") is investigating J.P.Morgan India Private Limited in connection with investments made in 2010 and 2012 by two offshore funds formerly managed by JPMorgan Chase entities into residential housing projects developed by the Amrapali Group (\"Amrapali\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Relatedly, in July 2019, the Supreme Court of India issued an order making preliminary findings that Amrapali and other parties, including unspecified JPMorgan Chase entities and the offshore funds that had invested in the projects, violated certain currency control and money laundering provisions, and ordering the ED to conduct a further inquiry under India's Prevention of Money Laundering Act (\"PMLA\") and Foreign Exchange Management Act (\"FEMA\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "JPMorgan Chase Bank, N.A. operated an escrow and depository account for the Federal Government of Nigeria (\"FGN\") and two major international oil companies."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "Following the settlement of the dispute, JPMorgan Chase Bank, N.A. paid out the monies in the account in 2011 and 2013 in accordance with directions received from its clients."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "The FRN, claiming to be the same entity as the FGN, alleges that the payments were instructed as part of a complex fraud not involving JPMorgan Chase Bank, N.A., but that JPMorgan Chase Bank, N.A. was or should have been on notice that the payments may be fraudulent."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "JPMorgan Chase Bank, N.A. applied for summary judgment and was unsuccessful."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "The CFTC resolution also included JPMorgan Chase Bank, N.A. and J.P. Morgan Securities plc as swap dealers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Under these resolutions, J.P. Morgan Securities LLC paid a $125 million civil monetary penalty to the SEC, and J.P. Morgan Securities LLC, JPMorgan Chase Bank, N.A. and J.P. Morgan Securities plc paid a total $75 million civil monetary penalty to the CFTC."
+    }
+   ],
+   "sentences_with_term": 16,
+   "term": "jpmorgan"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "paris"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "wendel"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "convention"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "judge"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "judicaire"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "presiding"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000019617-22-000272",
+  "filed_date": "2022-02-22",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 76,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Refer to Note 30 for a description of the Firm's material legal proceedings."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": "Note 30"
+   },
+   {
+    "characters": 20296,
+    "kind": "contingencies",
+    "method": "ixbrl:LegalMattersAndContingenciesTextBlock",
+    "paragraph_count": 31,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Contingencies",
+      "text": "As of December 31, 2021, the Firm and its subsidiaries and affiliates are defendants or respondents in numerous legal proceedings, including private, civil litigations, government investigations or regulatory enforcement matters. The litigations range from individual actions involving a single plaintiff to class action lawsuits with potentially millions of class members. Investigations and regulatory enforcement matters involve both formal and informal proceedings, by both governmental agencies and self-regulatory organizations. These legal proceedings are at varying stages of adjudication, arbitration or investigation, and involve each of the Firm's lines of business and several geographies and a wide variety of claims (including common law tort and contract claims and statutory antitrust, securities and consumer protection claims), some of which present novel legal theories."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Contingencies",
+      "text": "The Firm believes the estimate of the aggregate range of reasonably possible losses, in excess of reserves established, for its legal proceedings is from $0 to approximately $1.5 billion at December 31, 2021. This estimated aggregate range of reasonably possible losses was based upon information available as of that date for those proceedings in which the Firm believes that an estimate of reasonably possible loss can be made. For certain matters, the Firm does not believe that such an estimate can be made, as of that date. The Firm's estimate of the aggregate range of reasonably possible losses involves significant judgment, given:"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Contingencies",
+      "text": "*the number, variety and varying stages of the proceedings, including the fact that many are in preliminary stages,"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Contingencies",
+      "text": "*the existence in many such proceedings of multiple defendants, including the Firm, whose share of liability (if any) has yet to be determined,"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Contingencies",
+      "text": "*the numerous yet-unresolved issues in many of the proceedings, including issues regarding class certification and the scope of many of the claims, and"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Contingencies",
+      "text": "*the attendant uncertainty of the various potential outcomes of such proceedings, including where the Firm has made assumptions concerning future rulings by the court or other adjudicator, or about the behavior or incentives of adverse parties or regulatory authorities, and those assumptions prove to be incorrect."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Contingencies",
+      "text": "In addition, the outcome of a particular proceeding may be a result which the Firm did not take into account in its estimate because the Firm had deemed the likelihood of that outcome to be remote. Accordingly, the Firm's estimate of the aggregate range of reasonably possible losses will change from time to time, and actual losses may vary significantly."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Contingencies",
+      "text": "Set forth below are descriptions of the Firm's material legal proceedings."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Contingencies",
+      "text": "Amrapali. India's Enforcement Directorate (\"ED\") is investigating J.P.Morgan India Private Limited in connection with investments made in 2010 and 2012 by two offshore funds formerly managed by JPMorgan Chase entities into residential housing projects developed by the Amrapali Group (\"Amrapali\"). In 2017, numerous creditors filed civil claims against Amrapali, including petitions brought by home buyers relating to delays in delivering or failure to deliver residential units. The home buyers' petitions have been overseen by the Supreme Court of India and are ongoing. In August 2021, the ED issued an order fining J.P. Morgan India Private Limited approximately $31.5 million. The Firm is appealing the order and the fine. Relatedly, in July 2019, the Supreme Court of India issued an order making preliminary findings that Amrapali and other parties, including unspecified JPMorgan Chase entities and the offshore funds that had invested in the projects, violated certain currency control and money laundering provisions, and ordering the ED to conduct a further inquiry under India's Prevention of Money Laundering Act (\"PMLA\") and Foreign Exchange Management Act (\"FEMA\"). In May 2020, the ED attached approximately $25 million from J.P. Morgan India Private Limited in connection with the criminal PMLA investigation. The Firm is responding to and cooperating with the PMLA investigation."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Contingencies",
+      "text": "Federal Republic of Nigeria Litigation. JPMorgan Chase Bank, N.A. operated an escrow and depository account for the Federal Government of Nigeria (\"FGN\") and two major international oil companies. The account held approximately $1.1 billion in connection with a dispute among the clients over rights to an oil field. Following the settlement of the dispute, JPMorgan Chase Bank, N.A. paid out the monies in the account in 2011 and 2013 in accordance with directions received from its clients. In November 2017, the Federal Republic of Nigeria (\"FRN\") commenced a claim in the English High Court for approximately $875 million in payments made out of the accounts. The FRN, claiming to be the same entity as the FGN, alleges that the payments were instructed as part of a complex fraud not involving JPMorgan Chase Bank, N.A., but that JPMorgan Chase Bank, N.A. was or should have been on notice that the payments may be fraudulent. JPMorgan Chase Bank, N.A. applied for summary judgment and was unsuccessful. The claim is ongoing and a trial commenced in February 2022."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Contingencies",
+      "text": "Foreign Exchange Investigations and Litigation. The Firm previously reported settlements with certain government authorities relating to its foreign exchange (\"FX\") sales and trading activities and controls related to those activities. Among those resolutions, in May 2015, the Firm pleaded guilty to a single violation of federal antitrust law. The Department of Labor granted the Firm a five-year exemption of disqualification that allows the Firm and its affiliates to continue to rely on the Qualified Professional Asset Manager exemption under the Employee Retirement Income Security Act (\"ERISA\") until January 2023. The Firm will need the Department of Labor to approve a further exemption to cover the remainder of the ten-year disqualification period following the antitrust plea. The only remaining FX-related governmental inquiry is a South Africa Competition Commission matter which is currently pending before the South Africa Competition Tribunal."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Contingencies",
+      "text": "With respect to civil litigation matters, in August 2018, the United States District Court for the Southern District of New York granted final approval to the Firm's settlement of a consolidated class action brought by U.S.-based plaintiffs, which principally alleged violations of federal antitrust laws based on an alleged conspiracy to manipulate foreign exchange rates and also sought damages on behalf of persons who transacted in FX futures and options on futures. Certain members of the settlement class filed requests to the Court to be excluded from the class, and certain of them filed a complaint against the Firm and other foreign exchange dealers in November 2018. A number of these actions remain pending. Further, a putative class action has been filed against the Firm and other foreign exchange dealers on behalf of certain consumers who purchased foreign currencies at allegedly inflated rates. Another putative class action was brought against the Firm and other foreign exchange dealers on behalf of purported indirect purchasers of FX instruments. In 2020, the Court approved a settlement by the Firm and 11 other defendants of that class action for a total of $10 million. In addition, some FX-related individual and putative class actions based on similar alleged underlying conduct have been filed outside the U.S., including in the U.K., Israel, the Netherlands, Brazil and Australia."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Contingencies",
+      "text": "Inquiries Concerning Preservation Requirements. In December 2021 certain of the Firm's subsidiaries entered into resolutions with the U.S. Securities and Exchange Commission (\"SEC\") and the U.S. Commodity Futures Trading Commission (\"CFTC\") to resolve their respective civil investigations of compliance with records preservation requirements applicable to broker-dealer firms, swap dealers and futures commission merchants. The SEC and CFTC found that J.P. Morgan Securities LLC did not maintain copies of certain communications required to be maintained under their respective record keeping rules, where such communications were sent or received by employees over electronic messaging channels that had not been approved for employee use by the Firm. The CFTC resolution also included JPMorgan Chase Bank, N.A. and J.P. Morgan Securities plc as swap dealers. The SEC and CFTC also found related supervision failures. Under these resolutions, J.P. Morgan Securities LLC paid a $125 million civil monetary penalty to the SEC, and J.P. Morgan Securities LLC, JPMorgan Chase Bank, N.A. and J.P. Morgan Securities plc paid a total $75 million civil monetary penalty to the CFTC. The Firm continues to respond to requests for information"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Contingencies",
+      "text": "and other material from certain authorities concerning its compliance with records preservation requirements in connection with business communications sent over electronic messaging channels that have not been approved by the Firm. The Firm is cooperating with these inquiries."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Contingencies",
+      "text": "Interchange Litigation. Groups of merchants and retail associations filed a series of class action complaints alleging that Visa and Mastercard, as well as certain banks, conspired to set the price of credit and debit card interchange fees and enacted related rules in violation of antitrust laws. In 2012, the parties initially settled the cases for a cash payment, a temporary reduction of credit card interchange, and modifications to certain credit card network rules. In 2017, after the approval of that settlement was reversed on appeal, the case was remanded to the United States District Court for the Eastern District of New York for further proceedings consistent with the appellate decision."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Contingencies",
+      "text": "The original class action was divided into two separate actions, one seeking primarily monetary relief and the other seeking primarily injunctive relief. In September 2018, the parties to the monetary class action finalized an agreement which amends and supersedes the prior settlement agreement. Pursuant to this settlement, the defendants collectively contributed an additional $900 million to the approximately $5.3 billion previously held in escrow from the original settlement. In December 2019, the amended settlement agreement was approved by the District Court. Certain merchants appealed the District Court's approval order, and those appeals are pending. Based on the percentage of merchants that opted out of the amended class settlement, $700 million has been returned to the defendants from the settlement escrow in accordance with the settlement agreement. The injunctive class action continues separately, and in September 2021, the District Court granted plaintiffs' motion for class certification in part, and denied the motion in part."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Contingencies",
+      "text": "In addition, certain merchants have filed individual actions raising similar allegations against Visa and Mastercard, as well as against the Firm and other banks, and some of those actions remain pending."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Contingencies",
+      "text": "LIBOR and Other Benchmark Rate Investigations and Litigation. JPMorgan Chase has responded to inquiries from various governmental agencies and entities around the world relating primarily to the British Bankers Association's (\"BBA\") London Interbank Offered Rate (\"LIBOR\") for various currencies and the European Banking Federation's Euro Interbank Offered Rate (\"EURIBOR\"). The Swiss Competition Commission's investigation relating to EURIBOR, to which the Firm and other banks are subject, continues. In December 2016, the European Commission issued a decision against the Firm and other banks finding an infringement of European antitrust rules relating to EURIBOR. The Firm has filed an appeal of that decision with the European General Court, and that appeal is pending."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Contingencies",
+      "text": "In addition, the Firm has been named as a defendant along with other banks in various individual and putative class actions related to benchmark rates, including U.S. dollar LIBOR. In actions related to U.S. dollar LIBOR during the period that it was administered by the BBA, the Firm has obtained dismissal of certain actions and resolved certain other actions, and others are in various stages of litigation. The United States District Court for the Southern District of New York has granted class certification of antitrust claims related to bonds and interest rate swaps sold directly by the defendants, including the Firm. A consolidated putative class action related to the period that U.S. dollar LIBOR was administered by ICE Benchmark Administration has been dismissed. In addition, a group of individual plaintiffs filed a lawsuit asserting antitrust claims, alleging that the Firm and other defendants were engaged in an unlawful agreement to set U.S. dollar LIBOR and conspired to monopolize the market for LIBOR-based consumer loans and credit cards. Defendants moved to dismiss plaintiffs' complaint. In December 2021, the court denied plaintiffs' motions for a preliminary injunction seeking to enjoin defendants from setting U.S. dollar LIBOR and enforcing any financial instruments that rely on U.S. dollar LIBOR. The Firm's settlements of putative class actions related to Swiss franc LIBOR, the Singapore Interbank Offered Rate and the Singapore Swap Offer Rate, and the Australian Bank Bill Swap Reference Rate remain subject to court approval."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Contingencies",
+      "text": "Metals and U.S. Treasuries Investigations and Litigation and Related Inquiries. The Firm previously reported that it and/or certain of its subsidiaries had entered into resolutions with the U.S. Department of Justice (\"DOJ\"), the U.S. Commodity Futures Trading Commission (\"CFTC\") and the U.S. Securities and Exchange Commission (\"SEC\"), which, collectively, resolved those agencies' respective investigations relating to historical trading practices by former employees in the precious metals and U.S. treasuries markets and related conduct from 2008 to 2016."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Contingencies",
+      "text": "The Firm entered into a Deferred Prosecution Agreement (\"DPA\") with the DOJ in which it agreed to the filing of a criminal information charging JPMorgan Chase & Co. with two counts of wire fraud and agreed, along with JPMorgan Chase Bank, N.A. and J.P. Morgan Securities LLC, to certain terms and obligations as set forth therein. Under the terms of the DPA, the criminal information will be dismissed after three years, provided that JPMorgan Chase & Co., JPMorgan Chase Bank, N.A. and J.P. Morgan Securities LLC fully comply with all of their obligations."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Contingencies",
+      "text": "Across the three resolutions with the DOJ, CFTC and SEC, JPMorgan Chase & Co., JPMorgan Chase Bank, N.A. and J.P. Morgan Securities LLC agreed to pay a total monetary amount of approximately $920 million. A portion of the total monetary amount includes victim compensation payments."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Contingencies",
+      "text": "Several putative class action complaints have been filed in the United States District Court for the Southern District of"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Contingencies",
+      "text": "New York against the Firm and certain former employees, alleging a precious metals futures and options price manipulation scheme in violation of the Commodity Exchange Act. Some of the complaints also allege unjust enrichment and deceptive acts or practices under the General Business Law of the State of New York. The Court consolidated these putative class actions, and, in December 2021, the Court preliminarily approved a settlement among the parties. In addition, several putative class actions were filed in the United States District Courts for the Northern District of Illinois and Southern District of New York against the Firm, alleging manipulation of U.S. Treasury futures and options, and bringing claims under the Commodity Exchange Act. The actions in the Northern District of Illinois were transferred to the Southern District of New York. The Court consolidated these putative class actions, and, in December 2021, the Court preliminarily approved a settlement among the parties. In Canada, plaintiffs have moved to commence putative class action proceedings based on similar alleged underlying conduct related to precious metals."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Contingencies",
+      "text": "In October 2020, two putative class action complaints were filed under the Securities Exchange Act of 1934 in the United States District Court for the Eastern District of New York against the Firm and certain individual defendants on behalf of shareholders who acquired shares during the putative class period alleging that certain SEC filings of the Firm were materially false or misleading in that they did not disclose certain information relating to the above-referenced investigations. The Court consolidated these putative class actions in January 2021. Plaintiffs filed their second amended complaint in May 2021, which additionally alleged that certain orders in precious metals futures contracts placed by precious metals futures traders during the putative class period were materially false and misleading. Defendants have moved to dismiss."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Contingencies",
+      "text": "Securities Lending Antitrust Litigation. JPMorgan Chase Bank, N.A., J.P. Morgan Securities LLC, J.P. Morgan Prime, Inc., and J.P. Morgan Strategic Securities Lending Corp. are named as defendants in a putative class action filed in the United States District Court for the Southern District of New York. The complaint asserts violations of federal antitrust law and New York State common law in connection with an alleged conspiracy to prevent the emergence of anonymous exchange trading for securities lending transactions. Defendants' motion to dismiss the complaint was denied. Plaintiffs have moved to certify a class in this action, which defendants are opposing."
+     },
+     {
+      "heading": true,
+      "ord": 27,
+      "text": "* * *"
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "* *",
+      "text": "In addition to the various legal proceedings discussed above, JPMorgan Chase and its subsidiaries are named as defendants or are otherwise involved in a substantial number of other legal proceedings. The Firm believes it has meritorious defenses to the claims asserted against it in its currently outstanding legal proceedings and it intends to defend itself vigorously. Additional legal proceedings may be initiated from time to time in the future."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "* *",
+      "text": "The Firm has established reserves for several hundred of its currently outstanding legal proceedings. In accordance with the provisions of U.S. GAAP for contingencies, the Firm accrues for a litigation-related liability when it is probable that such a liability has been incurred and the amount of the loss can be reasonably estimated. The Firm evaluates its outstanding legal proceedings each quarter to assess its litigation reserves, and makes adjustments in such reserves, upward or downward, as appropriate, based on management's best judgment after consultation with counsel. The Firm's legal expense was $426 million, $1.1 billion and $239 million for the years ended December 31, 2021, 2020 and 2019, respectively. There is no assurance that the Firm's litigation reserves will not need to be adjusted in the future."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "* *",
+      "text": "In view of the inherent difficulty of predicting the outcome of legal proceedings, particularly where the claimants seek very large or indeterminate damages, or where the matters present novel legal theories, involve a large number of parties or are in early stages of discovery, the Firm cannot state with confidence what will be the eventual outcomes of the currently pending matters, the timing of their ultimate resolution or the eventual losses, fines, penalties or consequences related to those matters. JPMorgan Chase believes, based upon its current knowledge and after consultation with counsel, consideration of the material legal proceedings described above and after taking into account its current litigation reserves and its estimated aggregate range of possible losses, that the other legal proceedings currently pending against it should not have a material adverse effect on the Firm's consolidated financial condition. The Firm notes, however, that in light of the uncertainties involved in such proceedings, there is no assurance that the ultimate resolution of these matters will not significantly exceed the reserves it has currently accrued or that a matter will not have material reputational consequences. As a result, the outcome of a particular matter may be material to JPMorgan Chase's operating results for a particular period, depending on, among other factors, the size of the loss or liability imposed and the level of JPMorgan Chase's income for that period."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961722000272/jpm-20211231.htm"
+ },
+ "terms_not_found": [
+  "cassation",
+  "france",
+  "french",
+  "investissement",
+  "paris",
+  "wendel",
+  "convention",
+  "judge",
+  "judicaire",
+  "presiding"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "French criminal authorities",
+  "filings_with_mention": 19,
+  "first_mention": {
+   "accession": "0000019617-17-000314",
+   "filed_date": "2017-02-28",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "Since 2012, the French criminal authorities have been investigating a series of transactions entered into by senior managers of Wendel Investissement (\"Wendel\") during the period from 2004 through 2007 to restructure their shareholdings in Wendel. JPMorgan Chase Bank, N.A., Paris branch provided financing for the transactions to a number of managers of Wendel in 2007. JPMorgan Chase has cooperated with the investigation. The investigating judges issued an ordonnance de renvoi on November 30, 2016, referring JPMorgan Chase Bank, N.A. to the French tribunal correctionnel for alleged complicity in tax fraud. No date for trial has been set by the court. The Firm has been successful in legal challenges made to the Court of Cassation, France's highest court, which have been referred back to and remain pending before the Paris Court of Appeal. In addition, civil proceedings have been commenced against JPMorgan Chase Bank, N.A. by a number of the managers. The claims are separate, involve different allegations and are at various stages of proceedings.",
+   "paragraph_id": "par_9a0ee27c559661d7",
+   "paragraph_text": "Wendel. Since 2012, the French criminal authorities have been investigating a series of transactions entered into by senior managers of Wendel Investissement (\"Wendel\") during the period from 2004 through 2007 to restructure their shareholdings in Wendel. JPMorgan Chase Bank, N.A., Paris branch provided financing for the transactions to a number of managers of Wendel in 2007. JPMorgan Chase has cooperated with the investigation. The investigating judges issued an ordonnance de renvoi on November 30, 2016, referring JPMorgan Chase Bank, N.A. to the French tribunal correctionnel for alleged complicity in tax fraud. No date for trial has been set by the court. The Firm has been successful in legal challenges made to the Court of Cassation, France's highest court, which have been referred back to and remain pending before the Paris Court of Appeal. In addition, civil proceedings have been commenced against JPMorgan Chase Bank, N.A. by a number of the managers. The claims are separate, involve different allegations and are at various stages of proceedings.",
+   "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961717000314/corp10k2016.htm"
+  },
+  "id": "inq_95498fdc9ab98ee6",
+  "last_mention": [
+   {
+    "accession": "0000019617-21-000458",
+    "filed_date": "2021-11-02",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "Since 2012, the French criminal authorities have been investigating a series of transactions entered into by senior managers of Wendel Investissement (\"Wendel\") during the period from 2004 through 2007 to restructure their shareholdings in Wendel. JPMorgan Chase Bank, N.A., Paris branch provided financing for the transactions to a number of managers of Wendel in 2007. JPMorgan Chase Bank, N.A. cooperated with the investigation. The investigating judges issued an ordonnance de renvoi in November 2016, referring JPMorgan Chase Bank, N.A. to the French tribunal correctionnel for alleged complicity in tax fraud. In January 2018, the Paris Court of Appeal issued a decision cancelling the mise en examen of JPMorgan Chase Bank, N.A. The Court of Cassation, France's highest court, ruled in September 2018 that a mise en examen is a prerequisite for an ordonnance de renvoi and in January 2020 ordered the annulment of the ordonnance de renvoi referring JPMorgan Chase Bank, N.A. to the French tribunal correctionnel. The Court of Appeal found in January 2021 that it had no power to take further action against JPMorgan Chase Bank, N.A. following the Court of Cassation's ruling. At the opening of a trial of the managers of Wendel in January 2021, the tribunal correctionnel directed the criminal authorities to clarify whether a further investigation should be opened against JPMorgan Chase Bank, N.A., pending which the trial was postponed. In April 2021, the Court of Cassation declined to hear JPMorgan Chase Bank, N.A.'s appeal of the January 2021 decision of the tribunal correctionnel at this stage of the proceedings. In August 2021, JPMorgan Chase Bank, N.A. entered into a Convention Judicaire d'Intérêt Public with the French criminal authorities, under which it agreed to pay a fine of €25 million to resolve the potential legal proceedings. The resolution, which did not contain any admissions, was approved by the Presiding Judge of the tribunal judiciaire, and JPMorgan Chase Bank, N.A. paid the fine in September 2021. In addition, a number of the managers have commenced civil proceedings against JPMorgan Chase Bank, N.A. The claims are separate, involve different allegations and are at various stages of proceedings.",
+    "paragraph_id": "par_fd21908e6e615463",
+    "paragraph_text": "Wendel. Since 2012, the French criminal authorities have been investigating a series of transactions entered into by senior managers of Wendel Investissement (\"Wendel\") during the period from 2004 through 2007 to restructure their shareholdings in Wendel. JPMorgan Chase Bank, N.A., Paris branch provided financing for the transactions to a number of managers of Wendel in 2007. JPMorgan Chase Bank, N.A. cooperated with the investigation. The investigating judges issued an ordonnance de renvoi in November 2016, referring JPMorgan Chase Bank, N.A. to the French tribunal correctionnel for alleged complicity in tax fraud. In January 2018, the Paris Court of Appeal issued a decision cancelling the mise en examen of JPMorgan Chase Bank, N.A. The Court of Cassation, France's highest court, ruled in September 2018 that a mise en examen is a prerequisite for an ordonnance de renvoi and in January 2020 ordered the annulment of the ordonnance de renvoi referring JPMorgan Chase Bank, N.A. to the French tribunal correctionnel. The Court of Appeal found in January 2021 that it had no power to take further action against JPMorgan Chase Bank, N.A. following the Court of Cassation's ruling. At the opening of a trial of the managers of Wendel in January 2021, the tribunal correctionnel directed the criminal authorities to clarify whether a further investigation should be opened against JPMorgan Chase Bank, N.A., pending which the trial was postponed. In April 2021, the Court of Cassation declined to hear JPMorgan Chase Bank, N.A.'s appeal of the January 2021 decision of the tribunal correctionnel at this stage of the proceedings. In August 2021, JPMorgan Chase Bank, N.A. entered into a Convention Judicaire d'Intérêt Public with the French criminal authorities, under which it agreed to pay a fine of €25 million to resolve the potential legal proceedings. The resolution, which did not contain any admissions, was approved by the Presiding Judge of the tribunal judiciaire, and JPMorgan Chase Bank, N.A. paid the fine in September 2021. In addition, a number of the managers have commenced civil proceedings against JPMorgan Chase Bank, N.A. The claims are separate, involve different allegations and are at various stages of proceedings.",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961721000458/jpm-20210930.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 19,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "French criminal authorities: Wendel share financing investigation"
+ },
+ "ticker": "JPM",
+ "truncated": false,
+ "verify_version": "1"
+}

@@ -1,0 +1,373 @@
+{
+ "cik": "0000860730",
+ "company_name": "HCA Healthcare, Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Pursuant to the terms of the stipulation, the parties preserved their respective rights to contest the judge's underlying ruling, whether through motions in the trial court or on appeal."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "On January 15, 2016, HCA filed a Notice of Appeal in the Missouri Court of Appeals for the Western District, and oral arguments were presented during December 2016."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Pursuant to the terms of the stipulation, the parties preserved their respective rights to contest the judge's underlying ruling, whether through motions in the trial court or on appeal."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "On January 15, 2016, HCA filed a Notice of Appeal in the Missouri Court of Appeals for the Western District, and oral arguments were presented during December 2016."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "appeal"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "bridge"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "centre"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "competition"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "competitive"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "decision"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "grace"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "In October 2009, the Health Care Foundation of Greater Kansas City, a nonprofit health foundation, filed suit against HCA Inc. in the Circuit Court of Jackson County, Missouri and alleged that HCA did not fund the level of capital expenditures and uncompensated care agreed to in connection with HCA's purchase of hospitals from Health Midwest in 2003."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "The central issue in the case was whether HCA's construction of new hospitals counted towards its $450 million five-year capital commitment."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "In addition, the plaintiff alleged that HCA did not make its required capital expenditures in a timely fashion."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "The court also ordered a court-supervised accounting of HCA's capital expenditures, as well as of expenditures on charity and uncompensated care during the ten years following the purchase."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "HCA recorded $175 million of legal claim costs in the fourth quarter of 2012 related to this ruling, and consistent with the judge's order, accrued interest on that sum at 9% per annum."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "HCA recorded $78 million of legal claims costs in the first quarter of 2014 as a result of the stipulation, and accrued interest on that amount at 9% per annum."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "On January 15, 2016, HCA filed a Notice of Appeal in the Missouri Court of Appeals for the Western District, and oral arguments were presented during December 2016."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "The Court of Appeals ruled that the construction of new hospitals did qualify as capital expenditures, and that HCA had met its overall $450 million five-year capital commitment."
+    }
+   ],
+   "sentences_with_term": 22,
+   "term": "hca"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Health care companies are subject to numerous investigations by various governmental agencies."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Health Midwest Litigation"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "In October 2009, the Health Care Foundation of Greater Kansas City, a nonprofit health foundation, filed suit against HCA Inc. in the Circuit Court of Jackson County, Missouri and alleged that HCA did not fund the level of capital expenditures and uncompensated care agreed to in connection with HCA's purchase of hospitals from Health Midwest in 2003."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Health care companies are subject to numerous investigations by various governmental agencies."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "Health Midwest Litigation"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "In October 2009, the Health Care Foundation of Greater Kansas City, a nonprofit health foundation, filed suit against HCA Inc. in the Circuit Court of Jackson County, Missouri and alleged that HCA did not fund the level of capital expenditures and uncompensated care agreed to in connection with HCA's purchase of hospitals from Health Midwest in 2003."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "health"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "hospital"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "london"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "medical"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "platinum"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "princess"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "provisional"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "remedies"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "report"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "tribunal"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "wellington"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001193125-17-052253",
+  "filed_date": "2017-02-22",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 5955,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 5,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We operate in a highly regulated and litigious industry. As a result, various lawsuits, claims and legal and regulatory proceedings have been and can be expected to be instituted or asserted against us. We are also subject to claims and suits arising in the ordinary course of business, including claims for personal injuries or wrongful restriction of, or interference with, physicians' staff privileges. In certain of these actions the claimants may seek punitive damages against us which may not be covered by insurance. We are also subject to claims by various taxing authorities for additional taxes and related interest and penalties. The resolution of any such lawsuits, claims or legal and regulatory proceedings could have a material, adverse effect on our results of operations, financial position or liquidity."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Government Investigations, Claims and Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Government Investigations, Claims and Litigation",
+      "text": "Health care companies are subject to numerous investigations by various governmental agencies. Under the federal False Claims Act (\"FCA\"), private parties have the right to bring qui tam, or \"whistleblower,\" suits against companies that submit false claims for payments to, or improperly retain overpayments from, the government. Some states have adopted similar state whistleblower and false claims provisions. Certain of our individual facilities have received, and from time to time, other facilities may receive, government inquiries from, and may be subject to investigation by, federal and state agencies. Depending on whether the underlying conduct in these or future inquiries or investigations could be considered systemic, their resolution could have a material, adverse effect on our results of operations, financial position or liquidity."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Health Midwest Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Health Midwest Litigation",
+      "text": "In October 2009, the Health Care Foundation of Greater Kansas City, a nonprofit health foundation, filed suit against HCA Inc. in the Circuit Court of Jackson County, Missouri and alleged that HCA did not fund the level of capital expenditures and uncompensated care agreed to in connection with HCA's purchase of hospitals from Health Midwest in 2003. The central issue in the case was whether HCA's construction of new hospitals counted towards its $450 million five-year capital commitment. In addition, the plaintiff alleged that HCA did not make its required capital expenditures in a timely fashion. On January 24, 2013, the court ruled in favor of the plaintiff and awarded at least $162 million. The court also ordered a court-supervised accounting of HCA's capital expenditures, as well as of expenditures on charity and uncompensated care during the ten years following the purchase. The court also indicated it would award plaintiff attorneys fees, which the parties stipulated were approximately $12 million for the trial phase. HCA recorded $175 million of legal claim costs in the fourth quarter of 2012 related to this ruling, and consistent with the judge's order, accrued interest on that sum at 9% per annum. On April 25, 2014, the parties stipulated to an additional $78 million shortfall relating to the capital expenditures issue. HCA recorded $78 million of legal claims costs in the first quarter of 2014 as a result of the stipulation, and accrued interest on that amount at 9% per annum. Pursuant to the terms of the stipulation, the parties preserved their respective rights to contest the judge's underlying ruling, whether through motions in the trial court or on appeal. On February 9, 2015, the parties reached an agreement to settle the part of their dispute relating to charity and uncompensated care for $15 million. The foundation is required to use that amount, net of attorneys' fees, for charitable activities in the Kansas City area. The parties also agreed on an additional amount for attorneys' fees for the plaintiff for the accounting phase of the case. The parties filed post- trial motions, on which the court ruled on October 21, 2015. The court denied defendants' motion to have the court change its rulings on liability and damages related to the capital expenditures issue. The court granted the plaintiff's motion for an award of additional pre-judgment interest, but did not specify whether the interest awarded was simple interest or would be compounded. The court subsequently concluded that interest was to be compounded, and on December 9, 2015, the court entered judgment in the case in the total sum of $434 million, with interest continuing to accrue at 9% per annum, compounded annually, from and after November 19, 2015, until the matter is resolved. On January 15, 2016, HCA filed a Notice of Appeal in the Missouri Court of Appeals for the Western District, and oral arguments were presented during December 2016. On January 17, 2017, the Court of Appeals issued an opinion that partly affirmed and partly overruled the trial court. The Court of Appeals ruled that the construction of new hospitals did qualify as capital expenditures, and that HCA had met its overall $450 million five-year capital commitment. The Court of Appeals ruled, however, that certain interim milestones were not properly met, and consequently found HCA liable to the foundation for a shortfall amount plus attorneys' fees. The Court of Appeals reversed the trial court on the issues of pre-judgement interest and compounding of interest. It entered a modified judgment in the amount of $188 million, plus post-judgement interest accruing at 9% per annum, simple interest, beginning in December 2015. The parties subsequently reached a settlement whereby each side gave up their rights to seek further review in the Missouri Supreme Court in return for payment by HCA of $188 million (no interest was paid in the settlement), which payment was made on February 1, 2017. The settlement agreement enabled HCA to reduce the accrual for this claim by $290 million and resulted in the recognition of net legal claim benefits of $246 million for the year ended December 31, 2016."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   },
+   {
+    "characters": 5955,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 5,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We operate in a highly regulated and litigious industry. As a result, various lawsuits, claims and legal and regulatory proceedings have been and can be expected to be instituted or asserted against us. We are also subject to claims and suits arising in the ordinary course of business, including claims for personal injuries or wrongful restriction of, or interference with, physicians' staff privileges. In certain of these actions the claimants may seek punitive damages against us which may not be covered by insurance. We are also subject to claims by various taxing authorities for additional taxes and related interest and penalties. The resolution of any such lawsuits, claims or legal and regulatory proceedings could have a material, adverse effect on our results of operations, financial position or liquidity."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Government Investigations, Claims and Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Government Investigations, Claims and Litigation",
+      "text": "Health care companies are subject to numerous investigations by various governmental agencies. Under the federal False Claims Act (\"FCA\"), private parties have the right to bring qui tam, or \"whistleblower,\" suits against companies that submit false claims for payments to, or improperly retain overpayments from, the government. Some states have adopted similar state whistleblower and false claims provisions. Certain of our individual facilities have received, and from time to time, other facilities may receive, government inquiries from, and may be subject to investigation by, federal and state agencies. Depending on whether the underlying conduct in these or future inquiries or investigations could be considered systemic, their resolution could have a material, adverse effect on our results of operations, financial position or liquidity."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Health Midwest Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Health Midwest Litigation",
+      "text": "In October 2009, the Health Care Foundation of Greater Kansas City, a nonprofit health foundation, filed suit against HCA Inc. in the Circuit Court of Jackson County, Missouri and alleged that HCA did not fund the level of capital expenditures and uncompensated care agreed to in connection with HCA's purchase of hospitals from Health Midwest in 2003. The central issue in the case was whether HCA's construction of new hospitals counted towards its $450 million five-year capital commitment. In addition, the plaintiff alleged that HCA did not make its required capital expenditures in a timely fashion. On January 24, 2013, the court ruled in favor of the plaintiff and awarded at least $162 million. The court also ordered a court-supervised accounting of HCA's capital expenditures, as well as of expenditures on charity and uncompensated care during the ten years following the purchase. The court also indicated it would award plaintiff attorneys fees, which the parties stipulated were approximately $12 million for the trial phase. HCA recorded $175 million of legal claim costs in the fourth quarter of 2012 related to this ruling, and consistent with the judge's order, accrued interest on that sum at 9% per annum. On April 25, 2014, the parties stipulated to an additional $78 million shortfall relating to the capital expenditures issue. HCA recorded $78 million of legal claims costs in the first quarter of 2014 as a result of the stipulation, and accrued interest on that amount at 9% per annum. Pursuant to the terms of the stipulation, the parties preserved their respective rights to contest the judge's underlying ruling, whether through motions in the trial court or on appeal. On February 9, 2015, the parties reached an agreement to settle the part of their dispute relating to charity and uncompensated care for $15 million. The foundation is required to use that amount, net of attorneys' fees, for charitable activities in the Kansas City area. The parties also agreed on an additional amount for attorneys' fees for the plaintiff for the accounting phase of the case. The parties filed post-trial motions, on which the court ruled on October 21, 2015. The court denied defendants' motion to have the court change its rulings on liability and damages related to the capital expenditures issue. The court granted the plaintiff's motion for an award of additional pre-judgment interest, but did not specify whether the interest awarded was simple interest or would be compounded. The court subsequently concluded that interest was to be compounded, and on December 9, 2015, the court entered judgment in the case in the total sum of $434 million, with interest continuing to accrue at 9% per annum, compounded annually, from and after November 19, 2015, until the matter is resolved. On January 15, 2016, HCA filed a Notice of Appeal in the Missouri Court of Appeals for the Western District, and oral arguments were presented during December 2016. On January 17, 2017, the Court of Appeals issued an opinion that partly affirmed and partly overruled the trial court. The Court of Appeals ruled that the construction of new hospitals did qualify as capital expenditures, and that HCA had met its overall $450 million five-year capital commitment. The Court of Appeals ruled, however, that certain interim milestones were not properly met, and consequently found HCA liable to the foundation for a shortfall amount plus attorneys' fees. The Court of Appeals reversed the trial court on the issues of pre-judgement interest and compounding of interest. It entered a modified judgement in the amount of $188 million, plus post-judgement interest accruing at 9% per annum, simple interest, beginning in December 2015. The parties subsequently reached a settlement whereby each side gave up their rights to seek further review in the Missouri Supreme Court in return for payment by HCA of $188 million (no interest was paid in the settlement), which payment was made on February 1, 2017. The settlement agreement enabled HCA to reduce the accrual for this claim by $290 million and resulted in the recognition of net legal claim benefits of $246 million for the year ended December 31, 2016."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "NOTE 10 - CONTINGENCIES AND LEGAL CLAIM COSTS",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312517052253/d299981d10k.htm"
+ },
+ "terms_not_found": [
+  "bridge",
+  "centre",
+  "competition",
+  "competitive",
+  "decision",
+  "grace",
+  "hospital",
+  "london",
+  "medical",
+  "platinum",
+  "princess",
+  "provisional",
+  "remedies",
+  "report",
+  "tribunal",
+  "wellington"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "UK CMA",
+  "filings_with_mention": 4,
+  "first_mention": {
+   "accession": "0001193125-16-482165",
+   "filed_date": "2016-02-26",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "On April 2, 2014, the UK Competition and Markets Authority (\"Authority\") issued a final report on its investigation of the private health care market in London. It concluded, among other things, that many private hospitals face little competition in central London, and that there are high barriers to entry. As part of its remedies package, the Authority ordered HCA to sell either: (a) its London Bridge and Princess Grace hospitals; or (b) its Wellington Hospital, including the Platinum Medical Centre. It also imposed other remedial conditions on HCA and other private health care providers, including: regulation of incentives to referring physicians; increased access to information about fees and performance; and restrictions on future arrangements between private providers and National Health Service private patient units. HCA disagrees with the Authority's assessment of the competitive conditions for hospitals in London, as well as its proposed divestiture remedy, and appealed the decision to the Competition Appeal Tribunal. The Competition Appeal Tribunal overturned certain of the Authority's findings and sent the matter back to the Authority for further proceedings. In November 2015, following consideration of additional evidence, the Authority issued a Provisional Decision that again found there were adverse effects on competition in the private hospital market in central London. The Provisional Decision modified some of the Authority's earlier factual conclusions and acknowledged certain mitigating factors for some of the effects noted in the prior decision. The Provisional Decision also offers some additional potential remedies, and the Authority is now consulting on remedies for the adverse competitive effects. A Provisional Decision on Remedies is expected during the first quarter of 2016, with a Final Report anticipated in May 2016. If dissatisfied with the Final Report, HCA will have an opportunity to appeal to the Competitive Appeal Tribunal.",
+   "paragraph_id": "par_a198c66603630e90",
+   "paragraph_text": "On April 2, 2014, the UK Competition and Markets Authority (\"Authority\") issued a final report on its investigation of the private health care market in London. It concluded, among other things, that many private hospitals face little competition in central London, and that there are high barriers to entry. As part of its remedies package, the Authority ordered HCA to sell either: (a) its London Bridge and Princess Grace hospitals; or (b) its Wellington Hospital, including the Platinum Medical Centre. It also imposed other remedial conditions on HCA and other private health care providers, including: regulation of incentives to referring physicians; increased access to information about fees and performance; and restrictions on future arrangements between private providers and National Health Service private patient units. HCA disagrees with the Authority's assessment of the competitive conditions for hospitals in London, as well as its proposed divestiture remedy, and appealed the decision to the Competition Appeal Tribunal. The Competition Appeal Tribunal overturned certain of the Authority's findings and sent the matter back to the Authority for further proceedings. In November 2015, following consideration of additional evidence, the Authority issued a Provisional Decision that again found there were adverse effects on competition in the private hospital market in central London. The Provisional Decision modified some of the Authority's earlier factual conclusions and acknowledged certain mitigating factors for some of the effects noted in the prior decision. The Provisional Decision also offers some additional potential remedies, and the Authority is now consulting on remedies for the adverse competitive effects. A Provisional Decision on Remedies is expected during the first quarter of 2016, with a Final Report anticipated in May 2016. If dissatisfied with the Final Report, HCA will have an opportunity to appeal to the Competitive Appeal Tribunal.",
+   "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312516482165/d93001d10k.htm"
+  },
+  "id": "inq_8d9f6388032d1208",
+  "last_mention": [
+   {
+    "accession": "0001193125-16-758862",
+    "filed_date": "2016-11-03",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "On April 2, 2014, the UK Competition and Markets Authority (\"Authority\") issued a final report on its investigation of the private health care market in London. It concluded, among other things, that many private hospitals face little competition in central London, and that there are high barriers to entry. As part of its remedies package, the Authority ordered HCA to sell either: (a) its London Bridge and Princess Grace hospitals; or (b) its Wellington Hospital, including the Platinum Medical Centre. It also imposed other remedial conditions on HCA and other private health care providers, including: regulation of incentives to referring physicians; increased access to information about fees and performance; and restrictions on future arrangements between private providers and National Health Service private patient units. HCA disagrees with the Authority's assessment of the competitive conditions for hospitals in London, as well as its proposed divestiture remedy, and appealed the decision to the Competition Appeal Tribunal. The Competition Appeal Tribunal overturned certain of the Authority's findings and sent the matter back to the Authority for further proceedings. In November 2015, following consideration of additional evidence, the Authority issued a provisional decision that again found there were adverse effects on competition in the private hospital market in central London. The November 2015 provisional decision modified some of the Authority's earlier factual conclusions and acknowledged certain mitigating factors for some of the effects noted in the prior decision. The November 2015 provisional decision also offered additional potential remedies, which continued to include divestment of one or more of HCA's London hospitals. Following a period of consultation on the potential additional remedies, the Authority concluded, in a provisional decision issued March 22, 2016, that none of the additional remedies, including divestiture, would be both effective and proportionate. A final decision was issued on September 5, 2016 confirming the terms of the provisional decision. No appeal has been notified by the Competition Appeal Tribunal as of yet. Third parties have until November 4, 2016 to challenge the decision (subject to any extensions).",
+    "paragraph_id": "par_495bdaaf8df25b58",
+    "paragraph_text": "On April 2, 2014, the UK Competition and Markets Authority (\"Authority\") issued a final report on its investigation of the private health care market in London. It concluded, among other things, that many private hospitals face little competition in central London, and that there are high barriers to entry. As part of its remedies package, the Authority ordered HCA to sell either: (a) its London Bridge and Princess Grace hospitals; or (b) its Wellington Hospital, including the Platinum Medical Centre. It also imposed other remedial conditions on HCA and other private health care providers, including: regulation of incentives to referring physicians; increased access to information about fees and performance; and restrictions on future arrangements between private providers and National Health Service private patient units. HCA disagrees with the Authority's assessment of the competitive conditions for hospitals in London, as well as its proposed divestiture remedy, and appealed the decision to the Competition Appeal Tribunal. The Competition Appeal Tribunal overturned certain of the Authority's findings and sent the matter back to the Authority for further proceedings. In November 2015, following consideration of additional evidence, the Authority issued a provisional decision that again found there were adverse effects on competition in the private hospital market in central London. The November 2015 provisional decision modified some of the Authority's earlier factual conclusions and acknowledged certain mitigating factors for some of the effects noted in the prior decision. The November 2015 provisional decision also offered additional potential remedies, which continued to include divestment of one or more of HCA's London hospitals. Following a period of consultation on the potential additional remedies, the Authority concluded, in a provisional decision issued March 22, 2016, that none of the additional remedies, including divestiture, would be both effective and proportionate. A final decision was issued on September 5, 2016 confirming the terms of the provisional decision. No appeal has been notified by the Competition Appeal Tribunal as of yet. Third parties have until November 4, 2016 to challenge the decision (subject to any extensions).",
+    "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312516758862/d254682d10q.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 4,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "UK CMA: private health care market in London"
+ },
+ "ticker": "HCA",
+ "truncated": false,
+ "verify_version": "1"
+}

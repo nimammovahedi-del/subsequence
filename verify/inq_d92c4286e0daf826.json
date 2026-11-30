@@ -1,0 +1,306 @@
+{
+ "cik": "0000100885",
+ "company_name": "UNION PACIFIC CORP",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$140000"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Consistent with SEC rules and requirements, we describe below material pending legal proceedings (other than ordinary routine litigation incidental to our business), material proceedings known to be contemplated by governmental authorities, other proceedings arising under federal, state, or local environmental laws and regulations (including governmental proceedings involving potential fines, penalties, or other monetary sanctions in excess of $1,000,000), and such other pending matters that we may determine to be appropriate."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "140"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "nov"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "npdes"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "Antitrust Litigation - As we reported in our Quarterly Report on Form 10-Q for the quarter ended June 30, 2007, 20 rail shippers (many of whom are represented by the same law firms) filed virtually identical antitrust lawsuits in various federal district courts against us and four other Class I railroads in the U.S. Currently, UPRR and three other Class I railroads are the named defendants in the lawsuit."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "uprr"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000100885-21-000068",
+  "filed_date": "2021-02-05",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 6608,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 12,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "From time to time, we are involved in legal proceedings, claims, and litigation that occur in connection with our business. We routinely assess our liabilities and contingencies in connection with these matters based upon the latest available information, and, when necessary, we seek input from our third-party advisors when making these assessments. Consistent with SEC rules and requirements, we describe below material pending legal proceedings (other than ordinary routine litigation incidental to our business), material proceedings known to be contemplated by governmental authorities, other proceedings arising under federal, state, or local environmental laws and regulations (including governmental proceedings involving potential fines, penalties, or other monetary sanctions in excess of $1,000,000), and such other pending matters that we may determine to be appropriate."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "ENVIRONMENTAL MATTERS"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "ENVIRONMENTAL MATTERS",
+      "text": "We receive notices from the EPA and state environmental agencies alleging that we are or may be liable under federal or state environmental laws for remediation costs at various sites throughout the U.S., including sites on the Superfund National Priorities List or state superfund lists. We cannot predict the ultimate impact of these proceedings and suits because of the number of potentially responsible parties involved, the degree of contamination by various wastes, the scarcity and quality of volumetric data related to many of the sites, and the speculative nature of remediation costs."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "ENVIRONMENTAL MATTERS",
+      "text": "Information concerning environmental claims and contingencies and estimated remediation costs is set forth in this report in Management's Discussion and Analysis of Financial Condition and Results of Operations - Critical Accounting Policies - Environmental, Item 7, and Note 17 of the Consolidated Financial Statements."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "OTHER MATTERS"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "OTHER MATTERS",
+      "text": "Antitrust Litigation - As we reported in our Quarterly Report on Form 10-Q for the quarter ended June 30, 2007, 20 rail shippers (many of whom are represented by the same law firms) filed virtually identical antitrust lawsuits in various federal district courts against us and four other Class I railroads in the U.S. Currently, UPRR and three other Class I railroads are the named defendants in the lawsuit. The original plaintiff filed the first of these claims in the U.S. District Court in New Jersey on May 14, 2007. These suits alleged that the named railroads engaged in price-fixing by establishing common fuel surcharges for certain rail traffic."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "OTHER MATTERS",
+      "text": "As previously reported in our Quarterly Report on Form 10-Q for the quarter ended September 30, 2019, an appellate hearing related to the U.S. District Court for the District of Columbia's denial of class certification for the rail shippers was held on September 28, 2018. On August 16, 2019, the U.S. Court of Appeals for the District of Columbia Circuit affirmed the decision of U.S. District Court denying class certification (the Certification Denial). Only five plaintiffs remain in this multidistrict litigation (MDL) originally filed in 2007, which remains pending. They are proceeding on a consolidated basis in the U.S. District of Columbia Court before the Honorable Paul L. Friedman (MDL I). Since the Certification Denial, approximately 96 lawsuits have been filed in federal court based on claims identical to those alleged in the class certification case. The Judicial Panel on Multidistrict Litigation consolidated these suits for pretrial proceedings in the U.S. District of Columbia District Court before the Honorable Beryl A. Howell (MDL II)."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "OTHER MATTERS",
+      "text": "As we reported in our Current Report on Form 8-K, filed on June 10, 2011, the Railroad received a complaint filed in the U.S. District Court for the District of Columbia on June 7, 2011, by Oxbow Carbon & Minerals LLC and related entities (Oxbow). The fuel surcharge antitrust claim remains and was stayed pending the decision on class certification discussed above. As a result of the Certification Denial, the parties continued to discovery and discovery is complete in this matter. The parties do not anticipate dates for summary judgment or trial will be set in the Oxbow matter until Judge Friedman rules on certain matters in the MDL I mentioned above."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "OTHER MATTERS",
+      "text": "We continue to deny the allegations that our fuel surcharge programs violate the antitrust laws or any other laws. We believe that these lawsuits are without merit, and we will vigorously defend our actions. Therefore, we currently believe that these matters will not have a material adverse effect on any of our results of operations, financial condition, and liquidity."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "OTHER MATTERS",
+      "text": "Americans with Disabilities Act (ADA) Litigation- As reported in our Annual Report on Form 10-K for the fiscal year ended December 31, 2019, a lawsuit was filed in U.S. District Court for the Western District of Washington (the District Court-Washington), in 2016, alleging violations of the ADA and Genetic Information Nondiscrimination Act relating to Fitness for Duty requirements for safety sensitive positions. On August 8, 2016, the District Court-Washington granted plaintiffs' motion to transfer their claim to the U.S. District Court of Nebraska (the District Court-Nebraska). On February 5, 2019, the District Court-Nebraska granted plaintiffs' motion to certify the ADA allegations as a class action. We were granted the right to appeal this class certification to the U.S. Court of Appeals for the Eighth Circuit (the Eighth Circuit) on March 13, 2019, and the matter was argued before the Eighth Circuit in November 2019. As reported in our Quarterly Report on Form 10-Q for the quarter ended March 31, 2020, a panel of Eighth Circuit judges issued a decision overturning the District Court-Nebraska and decertified the class action on March 24, 2020."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "OTHER MATTERS",
+      "text": "Plaintiff's counsel did not pursue an appeal of the Eighth Circuit's decision and is instead pursuing over 160 former class members' individual ADA lawsuits against the Company in the District Court-Nebraska. The Company has filed a motion to sever the class representatives' individual claims and that motion is currently pending. Additionally, purported members of the class have filed approximately 220 individual charges of discrimination with various offices of the Equal Employment Opportunity Commission (EEOC)."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "OTHER MATTERS",
+      "text": "We intend to vigorously defend the lawsuits currently pending in the United States District Courts and charges of discrimination currently being investigated by the EEOC. We believe that these lawsuits are without merit, and that these matters will not have a material adverse effect on our results of operations, financial condition, and liquidity."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   },
+   {
+    "characters": 7875,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsContingenciesAndGuaranteesTextBlock",
+    "paragraph_count": 15,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Asserted and Unasserted Claims - Various claims and lawsuits are pending against us and certain of our subsidiaries. We cannot fully determine the effect of all asserted and unasserted claims on our consolidated results of operations, financial condition, or liquidity. To the extent possible, we have recorded a liability where asserted and unasserted claims are considered probable and where such claims can be reasonably estimated. We do not expect that any known lawsuits, claims, environmental costs, commitments, contingent liabilities, or guarantees will have a material adverse effect on our consolidated results of operations, financial condition, or liquidity after taking into account liabilities and insurance recoveries previously recorded for these matters."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Personal Injury - The cost of personal injuries to employees and others related to our activities is charged to expense based on estimates of the ultimate cost and number of incidents each year. We use an actuarial analysis to measure the expense and liability, including unasserted claims. The Federal Employers' Liability Act (FELA) governs compensation for work-related accidents. Under FELA, damages are assessed based on a finding of fault through litigation or out-of-court settlements. We offer a comprehensive variety of services and rehabilitation programs for employees who are injured at work."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Our personal injury liability is not discounted to present value due to the uncertainty surrounding the timing of future payments. Approximately 94% of the recorded liability is related to asserted claims and approximately 6% is related to unasserted claims at December 31, 2020. Because of the uncertainty surrounding the ultimate outcome of personal injury claims, it is reasonably possible that future costs to settle these claims may range from approximately $270 million to $295 million. We record an accrual at the low end of the range as no amount of loss within the range is more probable than any other. Estimates can vary over time due to evolving trends in litigation."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "Our personal injury liability activity was as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "Millions | 2020 | 2019 | 2018\nBeginning balance | $ | 265 | $ | 271 | $ | 285\nCurrent year accruals | 72 | 78 | 74\nChanges in estimates for prior years | (3) | (11) | (16)\nPayments | (64) | (73) | (72)\nEnding balance at December 31 | $ | 270 | $ | 265 | $ | 271\nCurrent portion, ending balance at December 31 | $ | 60 | $ | 63 | $ | 72"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "We reassess our estimated insurance recoveries annually and have recognized an asset for estimated insurance recoveries at December 31, 2020 and 2019. Any changes to recorded insurance recoveries are included in the above table in the Changes in estimates for prior years category."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "Environmental Costs - We are subject to federal, state, and local environmental laws and regulations. We have identified 373 sites at which we are or may be liable for remediation costs associated with alleged contamination or for violations of environmental requirements. This includes 29 sites that are the subject of actions taken by the U.S. government, 18 of which are currently on the Superfund National Priorities List. Certain federal legislation imposes joint and several liability for the remediation of identified sites; consequently, our ultimate environmental liability may include costs relating to activities of other parties, in addition to costs relating to our own activities at each site."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "When we identify an environmental issue with respect to property owned, leased, or otherwise used in our business, we perform, with assistance of our consultants, environmental assessments on the property. We expense the cost of the assessments as incurred. We accrue the cost of remediation where our obligation is probable and such costs can be reasonably estimated. Our environmental liability is not discounted to present value due to the uncertainty surrounding the timing of future payments."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "",
+      "text": "Our environmental liability activity was as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "",
+      "text": "Millions | 2020 | 2019 | 2018\nBeginning balance | $ | 227 | $ | 223 | $ | 196\nAccruals | 76 | 67 | 84\nPayments | (70) | (63) | (57)\nEnding balance at December 31 | $ | 233 | $ | 227 | $ | 223\nCurrent portion, ending balance at December 31 | $ | 65 | $ | 62 | $ | 59"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "",
+      "text": "The environmental liability includes future costs for remediation and restoration of sites, as well as ongoing monitoring costs, but excludes any anticipated recoveries from third parties. Cost estimates are based on information available for each site, financial viability of other potentially responsible parties, and existing technology, laws, and regulations. The ultimate liability for remediation is difficult to determine because of the number of potentially responsible parties, site-specific cost sharing arrangements with other potentially responsible parties, the degree of contamination by various wastes, the scarcity and quality of volumetric data related to many of the sites, and the speculative nature of remediation costs. Estimates of liability may vary over time due to changes in federal, state, and local laws governing environmental remediation. Current obligations are not expected to have a material adverse effect on our consolidated results of operations, financial condition, or liquidity."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "",
+      "text": "Insurance - The Company has a consolidated, wholly-owned captive insurance subsidiary (the captive), that provides insurance coverage for certain risks including FELA claims and property coverage that are subject to reinsurance. The captive entered into annual reinsurance treaty agreements that insure workers compensation, general liability, auto liability, and FELA risk. The captive cedes a portion of its FELA exposure through the treaty and assumes a proportionate share of the entire risk. The captive receives direct premiums, which are netted against the Company's premium costs in other expenses in the Consolidated Statements of Income. The treaty agreements provide for certain protections against the risk of treaty participants' non-performance, and we do not believe our exposure to treaty participants' non-performance is material at this time. We record both liabilities and reinsurance receivables using an actuarial analysis based on historical experience in our Consolidated Statements of Financial Position."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "",
+      "text": "Effective January 2019, the captive insurance subsidiary no longer participates in the reinsurance treaty agreement. The Company established a trust in the fourth quarter of 2018 for the purpose of providing collateral as required under the reinsurance treaty agreement for prior years' participation."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "",
+      "text": "Guarantees - At December 31, 2020 and 2019, we were contingently liable for $10 million and $15 million, respectively, in guarantees. The fair value of these obligations as of both December 31, 2020 and 2019 was $0. We entered into these contingent guarantees in the normal course of business, and they include guaranteed obligations related to our affiliated operations. The final guarantee expires in 2022. We are not aware of any existing event of default that would require us to satisfy these guarantees. We do not expect that these guarantees will have a material adverse effect on our consolidated financial condition, results of operations, or liquidity."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "",
+      "text": "Indemnities - We are contingently obligated under a variety of indemnification arrangements, although in some cases the extent of our potential liability is limited, depending on the nature of the transactions and the agreements. Due to uncertainty as to whether claims will be made or how they will be resolved, we cannot reasonably determine the probability of an adverse claim or reasonably estimate any adverse liability or the total maximum exposure under these indemnification arrangements. We do not have any reason to believe that we will be required to make any material payments under these indemnity provisions."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088521000068/unp-20201231x10k.htm"
+ },
+ "terms_not_found": [
+  "$140000",
+  "140",
+  "nov",
+  "npdes"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "Colorado Department of Public Health and Environment",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0000100885-19-000256",
+   "filed_date": "2019-10-17",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "In February 2018, the agency issued a notice of violation (NOV) which alleged violations of State water laws and the NPDES permit. The NOV mandated a number of corrective actions to be implemented immediately and reserved for a later date the issue of penalties. In June 2019, the agency contacted UPRR to engage in discussions regarding an appropriate monetary penalty. In September 2019, the parties reached a preliminary agreement on the amount of the penalty, i.e., $140,000. UPRR is now engaged in drafting final terms and conditions for settlement. We expect to finalize the agreement and execute payment in the first quarter of 2020.",
+   "paragraph_id": "par_fbe7798a2683c7ea",
+   "paragraph_text": "In October 2016, the Colorado Department of Public Health & Environment (the agency) expressed concerns over construction activities performed by UPRR inside the Moffat Tunnel. Those activities, which were deemed safety critical, had caused contaminants from inside the tunnel to be discharged into the adjacent Frasier River in violation of the tunnel's National Pollutant Discharge Elimination System (NPDES) permit. Following extensive discussions with the agency, and UPRR's commitment to install and operate best management practices (BMPs), the agency agreed to allow UPRR to resume safety-related construction activities. In February 2018, the agency issued a notice of violation (NOV) which alleged violations of State water laws and the NPDES permit. The NOV mandated a number of corrective actions to be implemented immediately and reserved for a later date the issue of penalties. In June 2019, the agency contacted UPRR to engage in discussions regarding an appropriate monetary penalty. In September 2019, the parties reached a preliminary agreement on the amount of the penalty, i.e., $140,000. UPRR is now engaged in drafting final terms and conditions for settlement. We expect to finalize the agreement and execute payment in the first quarter of 2020.",
+   "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088519000256/unp-20190930x10q.htm"
+  },
+  "id": "inq_d92c4286e0daf826",
+  "last_mention": [
+   {
+    "accession": "0000100885-20-000065",
+    "filed_date": "2020-02-07",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "In February 2018, the agency issued a notice of violation (NOV) which alleged violations of State water laws and the NPDES permit. The NOV mandated a number of corrective actions to be implemented immediately and reserved for a later date the issue of penalties. In June 2019, the agency contacted UPRR to engage in discussions regarding an appropriate monetary penalty. In September 2019, the parties reached a preliminary agreement on the amount of the penalty of $140,000. The agreement was finalized and the penalty payment was made on January 21, 2020 in the amount of $140,000.",
+    "paragraph_id": "par_8860ac3ae88966e4",
+    "paragraph_text": "In October 2016, the Colorado Department of Public Health & Environment (the agency) expressed concerns over construction activities performed by UPRR inside the Moffat Tunnel. Those activities, which were deemed safety critical, had caused contaminants from inside the tunnel to be discharged into the adjacent Frasier River in violation of the tunnel's National Pollutant Discharge Elimination System (NPDES) permit. Following extensive discussions with the agency, and UPRR's commitment to install and operate best management practices (BMPs), the agency agreed to allow UPRR to resume safety-related construction activities. In February 2018, the agency issued a notice of violation (NOV) which alleged violations of State water laws and the NPDES permit. The NOV mandated a number of corrective actions to be implemented immediately and reserved for a later date the issue of penalties. In June 2019, the agency contacted UPRR to engage in discussions regarding an appropriate monetary penalty. In September 2019, the parties reached a preliminary agreement on the amount of the penalty of $140,000. The agreement was finalized and the penalty payment was made on January 21, 2020 in the amount of $140,000.",
+    "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088520000065/unp-20191231x10k.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Colorado CDPHE: Moffat Tunnel NPDES violation"
+ },
+ "ticker": "UNP",
+ "truncated": false,
+ "verify_version": "1"
+}

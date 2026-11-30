@@ -1,0 +1,958 @@
+{
+ "cik": "0001633917",
+ "company_name": "PayPal Holdings, Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "If we believe that a loss arising from such matters is probable and can be reasonably estimated, we accrue the estimated liability in our financial statements at that time."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "For those proceedings in which an unfavorable outcome is reasonably possible but not probable, we have disclosed an estimate of the reasonably possible loss or range of losses or we have concluded that an estimate of the reasonably possible loss or range of losses arising directly from the proceeding (i.e., monetary damages or amounts paid in judgment or settlement) are not material."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "If we cannot estimate the probable or reasonably possible loss or range of losses arising from a legal proceeding, we have disclosed that fact."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Except as otherwise noted for the proceedings described in this Note 13, we have concluded, based on currently available information, that reasonably possible losses arising directly from the proceedings (i.e., monetary damages or amounts paid in judgment or settlement) in excess of our recorded accruals are also not material."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "We have also provided an indemnity to our payments processors in the event of card association fines against the processor arising out of conduct by us or our customers."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "arising"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "The Derivative Actions allege claims for breach of fiduciary duty, unjust enrichment, abuse of control, gross mismanagement, waste of corporate assets, and violations of the Securities Exchange Act of 1934 (\"Exchange Act\"), and seek to recover damages on behalf of the Company."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "The Shah and Nelson Actions allege claims for breach of fiduciary duty, aiding and abetting breach of fiduciary duty, unjust enrichment, waste of corporate assets, gross mismanagement and violations of the Exchange Act, and seek to recover damages on behalf of the Company."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "assets"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Any claims or regulatory actions against us, whether meritorious or not, could be time consuming, result in costly litigation, settlement payments, damage awards (including statutory damages for certain causes of action in certain jurisdictions), fines, penalties, injunctive relief, or increased costs of doing business through adverse judgment or settlement, require us to change our business practices in expensive ways, require significant amounts of management time, result in the diversion of significant operational resources, or otherwise harm our business."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "awards"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "blocked"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cautionary"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Certain of these proceedings are in early stages and may seek an indeterminate amount of damages or penalties or may require us to change or adopt certain business practices."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "In assessing the materiality of a legal proceeding, we evaluate, among other factors, the amount of monetary damages claimed, as well as the potential impact of non-monetary remedies sought by plaintiffs (e.g., injunctive relief) that may require us to change our business practices in a manner that could have a material adverse impact on our business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "If any of our estimates and assumptions change or prove to have been incorrect, it could have a material adverse effect on our business, financial position, results of operations, or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "The entry into and compliance with the enforceable undertaking will not require a change to our business practices in a manner that could result in a material loss, require significant management time, result in the diversion of significant operational resources, or otherwise adversely affect our business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "Any failure to comply with the enforceable undertaking could result in penalties or require us to change our business practices."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Any claims or regulatory actions against us, whether meritorious or not, could be time consuming, result in costly litigation, settlement payments, damage awards (including statutory damages for certain causes of action in certain jurisdictions), fines, penalties, injunctive relief, or increased costs of doing business through adverse judgment or settlement, require us to change our business practices in expensive ways, require significant amounts of management time, result in the diversion of significant operational resources, or otherwise harm our business."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "change"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "closed"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "PPAU is required to deliver an Assurance Action Plan (\"AAP\") under the enforceable undertaking to demonstrate that the governance and oversight arrangements following the remedial work completed by PPAU are sustainable and appropriate."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 34,
+     "sentence": "We provide merchants and consumers with protection programs for certain transactions completed on our payments platform."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 34,
+     "sentence": "These protection programs are considered assurance-type warranties under applicable accounting standards for which we estimate and record associated costs in transaction and credit losses during the period the payment transaction is completed."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "completed"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "The Derivative Actions allege claims for breach of fiduciary duty, unjust enrichment, abuse of control, gross mismanagement, waste of corporate assets, and violations of the Securities Exchange Act of 1934 (\"Exchange Act\"), and seek to recover damages on behalf of the Company."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "control"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cooperated"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Any claims or regulatory actions against us, whether meritorious or not, could be time consuming, result in costly litigation, settlement payments, damage awards (including statutory damages for certain causes of action in certain jurisdictions), fines, penalties, injunctive relief, or increased costs of doing business through adverse judgment or settlement, require us to change our business practices in expensive ways, require significant amounts of management time, result in the diversion of significant operational resources, or otherwise harm our business."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "damage"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "For those proceedings in which an unfavorable outcome is reasonably possible but not probable, we have disclosed an estimate of the reasonably possible loss or range of losses or we have concluded that an estimate of the reasonably possible loss or range of losses arising directly from the proceeding (i.e., monetary damages or amounts paid in judgment or settlement) are not material."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "If we cannot estimate the probable or reasonably possible loss or range of losses arising from a legal proceeding, we have disclosed that fact."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "With respect to the matters disclosed in this Note 13, we are unable to estimate the possible loss or range of losses that could potentially result from the application of such non-monetary remedies."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "disclosed"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "The entry into and compliance with the enforceable undertaking will not require a change to our business practices in a manner that could result in a material loss, require significant management time, result in the diversion of significant operational resources, or otherwise adversely affect our business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Any claims or regulatory actions against us, whether meritorious or not, could be time consuming, result in costly litigation, settlement payments, damage awards (including statutory damages for certain causes of action in certain jurisdictions), fines, penalties, injunctive relief, or increased costs of doing business through adverse judgment or settlement, require us to change our business practices in expensive ways, require significant amounts of management time, result in the diversion of significant operational resources, or otherwise harm our business."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "diversion"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Any claims or regulatory actions against us, whether meritorious or not, could be time consuming, result in costly litigation, settlement payments, damage awards (including statutory damages for certain causes of action in certain jurisdictions), fines, penalties, injunctive relief, or increased costs of doing business through adverse judgment or settlement, require us to change our business practices in expensive ways, require significant amounts of management time, result in the diversion of significant operational resources, or otherwise harm our business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "We have also provided an indemnity to our payments processors in the event of card association fines against the processor arising out of conduct by us or our customers."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "fines"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "foreign"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "identified"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "inadvertently"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "injunctions"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "issuance"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "large"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "letter"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "The information set forth under \"Note 13-Commitments and Contingencies-Litigation and Regulatory Matters\" to the consolidated financial statements included in Part IV, Item 15 of this Form 10-K is incorporated herein by reference."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "LITIGATION AND REGULATORY MATTERS"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "On January 11, 2023, the Court appointed Caisse de dépôt et placement du Québec as lead plaintiff and renamed the action In re PayPal Holdings, Inc. Securities Litigation (\"PPH Securities Action\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Any claims or regulatory actions against us, whether meritorious or not, could be time consuming, result in costly litigation, settlement payments, damage awards (including statutory damages for certain causes of action in certain jurisdictions), fines, penalties, injunctive relief, or increased costs of doing business through adverse judgment or settlement, require us to change our business practices in expensive ways, require significant amounts of management time, result in the diversion of significant operational resources, or otherwise harm our business."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "litigation"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "The entry into and compliance with the enforceable undertaking will not require a change to our business practices in a manner that could result in a material loss, require significant management time, result in the diversion of significant operational resources, or otherwise adversely affect our business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Any claims or regulatory actions against us, whether meritorious or not, could be time consuming, result in costly litigation, settlement payments, damage awards (including statutory damages for certain causes of action in certain jurisdictions), fines, penalties, injunctive relief, or increased costs of doing business through adverse judgment or settlement, require us to change our business practices in expensive ways, require significant amounts of management time, result in the diversion of significant operational resources, or otherwise harm our business."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "management"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "For those proceedings in which an unfavorable outcome is reasonably possible but not probable, we have disclosed an estimate of the reasonably possible loss or range of losses or we have concluded that an estimate of the reasonably possible loss or range of losses arising directly from the proceeding (i.e., monetary damages or amounts paid in judgment or settlement) are not material."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "In assessing the materiality of a legal proceeding, we evaluate, among other factors, the amount of monetary damages claimed, as well as the potential impact of non-monetary remedies sought by plaintiffs (e.g., injunctive relief) that may require us to change our business practices in a manner that could have a material adverse impact on our business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Amounts accrued for legal and regulatory proceedings for which we believe a loss is probable and reasonably estimable were not material for the year ended December 31, 2023."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Except as otherwise noted for the proceedings described in this Note 13, we have concluded, based on currently available information, that reasonably possible losses arising directly from the proceedings (i.e., monetary damages or amounts paid in judgment or settlement) in excess of our recorded accruals are also not material."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "We may be exposed to losses in excess of the amount recorded, and such amounts could be material."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "If any of our estimates and assumptions change or prove to have been incorrect, it could have a material adverse effect on our business, financial position, results of operations, or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "The entry into and compliance with the enforceable undertaking will not require a change to our business practices in a manner that could result in a material loss, require significant management time, result in the diversion of significant operational resources, or otherwise adversely affect our business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "As of December 31, 2023 and 2022, we had no off-balance sheet arrangements that have, or are reasonably likely to have, a current or future material effect on our consolidated financial condition, results of operations, liquidity, capital expenditures, or capital resources."
+    }
+   ],
+   "sentences_with_term": 8,
+   "term": "material"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "For those proceedings in which an unfavorable outcome is reasonably possible but not probable, we have disclosed an estimate of the reasonably possible loss or range of losses or we have concluded that an estimate of the reasonably possible loss or range of losses arising directly from the proceeding (i.e., monetary damages or amounts paid in judgment or settlement) are not material."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "In assessing the materiality of a legal proceeding, we evaluate, among other factors, the amount of monetary damages claimed, as well as the potential impact of non-monetary remedies sought by plaintiffs (e.g., injunctive relief) that may require us to change our business practices in a manner that could have a material adverse impact on our business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "With respect to the matters disclosed in this Note 13, we are unable to estimate the possible loss or range of losses that could potentially result from the application of such non-monetary remedies."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Except as otherwise noted for the proceedings described in this Note 13, we have concluded, based on currently available information, that reasonably possible losses arising directly from the proceedings (i.e., monetary damages or amounts paid in judgment or settlement) in excess of our recorded accruals are also not material."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "The enforceable undertaking does not include a monetary penalty."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "Plaintiff seeks injunctive relief as well as unspecified penalties and other monetary relief."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "monetary"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "monitoring"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "AUSTRAC had notified PPAU that its enforcement team was investigating the matters reported upon by the external auditor in its August 31, 2020 final report."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "notified"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "The entry into and compliance with the enforceable undertaking will not require a change to our business practices in a manner that could result in a material loss, require significant management time, result in the diversion of significant operational resources, or otherwise adversely affect our business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Any claims or regulatory actions against us, whether meritorious or not, could be time consuming, result in costly litigation, settlement payments, damage awards (including statutory damages for certain causes of action in certain jurisdictions), fines, penalties, injunctive relief, or increased costs of doing business through adverse judgment or settlement, require us to change our business practices in expensive ways, require significant amounts of management time, result in the diversion of significant operational resources, or otherwise harm our business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "We receive a fee for providing services in connection with these loans and retain operational and audit risk related to those activities."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "operational"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Except as otherwise noted for the proceedings described in this Note 13, we have concluded, based on currently available information, that reasonably possible losses arising directly from the proceedings (i.e., monetary damages or amounts paid in judgment or settlement) in excess of our recorded accruals are also not material."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "The entry into and compliance with the enforceable undertaking will not require a change to our business practices in a manner that could result in a material loss, require significant management time, result in the diversion of significant operational resources, or otherwise adversely affect our business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Any claims or regulatory actions against us, whether meritorious or not, could be time consuming, result in costly litigation, settlement payments, damage awards (including statutory damages for certain causes of action in certain jurisdictions), fines, penalties, injunctive relief, or increased costs of doing business through adverse judgment or settlement, require us to change our business practices in expensive ways, require significant amounts of management time, result in the diversion of significant operational resources, or otherwise harm our business."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "otherwise"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "We have received Civil Investigative Demands (\"CIDs\") from the Consumer Financial Protection Bureau (\"CFPB\") related to Venmo's unauthorized funds transfers and collections processes, and related matters, including treatment of consumers who request payments but accidentally designate an unintended recipient."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "Intellectual property claims, whether meritorious or not, are time-consuming and costly to defend and resolve, could require expensive changes in our methods of doing business, or could require us to enter into costly royalty or licensing agreements on unfavorable terms or make substantial payments to settle claims or to satisfy damages awarded by courts."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "In addition to these types of disputes and regulatory inquiries, our operations are also subject to regulatory and legal review and challenges that may reflect the increasing global regulatory focus to which the payments industry is subject and, when taken as a whole with other regulatory and legislative action, such actions could result in the imposition of costly new compliance burdens on our business and customers and may lead to increased costs and decreased transaction volume and revenue."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Further, the number and significance of these disputes and inquiries are increasing as our business has grown and expanded in scale and scope, including the number of active accounts and payments transactions on our platform, the range and increasing complexity of the products and services that we offer, and our geographical operations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Any claims or regulatory actions against us, whether meritorious or not, could be time consuming, result in costly litigation, settlement payments, damage awards (including statutory damages for certain causes of action in certain jurisdictions), fines, penalties, injunctive relief, or increased costs of doing business through adverse judgment or settlement, require us to change our business practices in expensive ways, require significant amounts of management time, result in the diversion of significant operational resources, or otherwise harm our business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "We have also provided an indemnity to our payments processors in the event of card association fines against the processor arising out of conduct by us or our customers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 29,
+     "sentence": "The estimate of the maximum potential amount of future payments we may be required to make is equal to the current outstanding balances of the loans sold; however, the maximum potential amount of the indemnification is not, in our view, representative of the expected future exposure."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 34,
+     "sentence": "We provide merchants and consumers with protection programs for certain transactions completed on our payments platform."
+    }
+   ],
+   "sentences_with_term": 8,
+   "term": "payments"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Certain of these proceedings are in early stages and may seek an indeterminate amount of damages or penalties or may require us to change or adopt certain business practices."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "Any failure to comply with the enforceable undertaking could result in penalties or require us to change our business practices."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "Plaintiff seeks injunctive relief as well as unspecified penalties and other monetary relief."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Any claims or regulatory actions against us, whether meritorious or not, could be time consuming, result in costly litigation, settlement payments, damage awards (including statutory damages for certain causes of action in certain jurisdictions), fines, penalties, injunctive relief, or increased costs of doing business through adverse judgment or settlement, require us to change our business practices in expensive ways, require significant amounts of management time, result in the diversion of significant operational resources, or otherwise harm our business."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "penalties"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "possibly"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Certain of these proceedings are in early stages and may seek an indeterminate amount of damages or penalties or may require us to change or adopt certain business practices."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "In assessing the materiality of a legal proceeding, we evaluate, among other factors, the amount of monetary damages claimed, as well as the potential impact of non-monetary remedies sought by plaintiffs (e.g., injunctive relief) that may require us to change our business practices in a manner that could have a material adverse impact on our business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "The entry into and compliance with the enforceable undertaking will not require a change to our business practices in a manner that could result in a material loss, require significant management time, result in the diversion of significant operational resources, or otherwise adversely affect our business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "Any failure to comply with the enforceable undertaking could result in penalties or require us to change our business practices."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "In February 2022, we received a CID from the Federal Trade Commission (\"FTC\") related to PayPal's practices relating to commercial customers that submit charges on behalf of other merchants or sellers, and related activities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "The Hawai'i Action asserts claims for unfair and deceptive acts and practices under Hawai'i Revised Statutes Sections 480-2(a) and 481A-3(a)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "From time to time, we are involved in other disputes or regulatory inquiries that arise in the ordinary course of business, including suits by our customers (individually or as class actions) or regulators alleging, among other things, improper disclosure of our prices, rules, or policies, that our practices, prices, rules, policies, or customer/user agreements violate applicable law, or that we have acted unfairly or not acted in conformity with such prices, rules, policies, or agreements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Any claims or regulatory actions against us, whether meritorious or not, could be time consuming, result in costly litigation, settlement payments, damage awards (including statutory damages for certain causes of action in certain jurisdictions), fines, penalties, injunctive relief, or increased costs of doing business through adverse judgment or settlement, require us to change our business practices in expensive ways, require significant amounts of management time, result in the diversion of significant operational resources, or otherwise harm our business."
+    }
+   ],
+   "sentences_with_term": 8,
+   "term": "practices"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "process"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "processed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "pursuant"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "reached"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "recent"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "regulations"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "rejected"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001633917-24-000024",
+  "filed_date": "2024-02-08",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 230,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The information set forth under \"Note 13-Commitments and Contingencies-Litigation and Regulatory Matters\" to the consolidated financial statements included in Part IV, Item 15 of this Form 10-K is incorporated herein by reference."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 13"
+   },
+   {
+    "characters": 21722,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 37,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "COMMITMENTS"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "COMMITMENTS",
+      "text": "As of December 31, 2023 and 2022, approximately $6.2 billion and $4.9 billion, respectively, of unused credit was available to PayPal Credit account holders in the U.K. While this amount represents the total unused credit available, we have not experienced, and do not anticipate, that all our PayPal Credit account holders will access their entire available credit at any given point in time. In addition, the individual lines of credit that make up this unused credit are subject to periodic review and termination based on, among other things, account usage and customer creditworthiness."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "LITIGATION AND REGULATORY MATTERS"
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Overview"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Overview",
+      "text": "We are involved in legal and regulatory proceedings on an ongoing basis. Certain of these proceedings are in early stages and may seek an indeterminate amount of damages or penalties or may require us to change or adopt certain business practices. If we believe that a loss arising from such matters is probable and can be reasonably estimated, we accrue the estimated liability in our financial statements at that time. If only a range of estimated losses can be determined, we accrue an amount within the range that, in our judgment, reflects the most likely outcome; if none of the estimates within that range is a better estimate than any other amount, we accrue the low end of the range. For those proceedings in which an unfavorable outcome is reasonably possible but not probable, we have disclosed an estimate of the reasonably possible loss or range of losses or we have concluded that an estimate of the reasonably possible loss or range of losses arising directly from the proceeding (i.e., monetary damages or amounts paid in judgment or settlement) are not material. If we cannot estimate the probable or reasonably possible loss or range of losses arising from a legal proceeding, we have disclosed that fact. In assessing the materiality of a legal proceeding, we evaluate, among other factors, the amount of monetary damages claimed, as well as the potential impact of non-monetary remedies sought by plaintiffs (e.g., injunctive relief) that may require us to change our business practices in a manner that could have a material adverse impact on our business. With respect to the matters disclosed in this Note 13, we are unable to estimate the possible loss or range of losses that could potentially result from the application of such non-monetary remedies."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Overview",
+      "text": "Amounts accrued for legal and regulatory proceedings for which we believe a loss is probable and reasonably estimable were not material for the year ended December 31, 2023. Except as otherwise noted for the proceedings described in this Note 13, we have concluded, based on currently available information, that reasonably possible losses arising directly from the proceedings (i.e., monetary damages or amounts paid in judgment or settlement) in excess of our recorded accruals are also not material. Determining legal reserves or possible losses from such matters involves judgment and may not reflect the full range of uncertainties and unpredictable outcomes. We may be exposed to losses in excess of the amount recorded, and such amounts could be material. If any of our estimates and assumptions change or prove to have been incorrect, it could have a material adverse effect on our business, financial position, results of operations, or cash flows."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Regulatory proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Regulatory proceedings",
+      "text": "PayPal Australia Pty Limited (\"PPAU\") self-reported a potential violation to the Australian Transaction Reports and Analysis Centre (\"AUSTRAC\") on May 22, 2019. This self-reported matter relates to PPAU incorrectly filing required international funds transfer instructions over a period of time under the Anti-Money Laundering and Counter-Terrorism Financing Act 2006 (\"AML/CTF Act\"). On September 23, 2019, PPAU received a notice from AUSTRAC requiring that PPAU appoint an external auditor (a partner of a firm which is not our independent auditor) to review certain aspects of PPAU's compliance with its obligations under the AML/CTF Act. The external auditor was appointed on November 1, 2019."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Regulatory proceedings",
+      "text": "AUSTRAC had notified PPAU that its enforcement team was investigating the matters reported upon by the external auditor in its August 31, 2020 final report. As a resolution of this investigation, on March 17, 2023, AUSTRAC's Chief Executive Officer accepted an enforceable undertaking from PPAU in relation to the self-reported issues."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Regulatory proceedings",
+      "text": "The enforceable undertaking does not include a monetary penalty. The entry into and compliance with the enforceable undertaking will not require a change to our business practices in a manner that could result in a material loss, require significant management time, result in the diversion of significant operational resources, or otherwise adversely affect our business."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Regulatory proceedings",
+      "text": "PPAU is required to deliver an Assurance Action Plan (\"AAP\") under the enforceable undertaking to demonstrate that the governance and oversight arrangements following the remedial work completed by PPAU are sustainable and appropriate. The enforceable undertaking requires PPAU to appoint an external auditor. The external auditor was appointed on June 22, 2023 and will assess and report on the appropriateness, sustainability and efficacy of the actions to be taken under the AAP. The external auditor's final report to PPAU and AUSTRAC is due on or before April 16, 2024. The successful completion of the enforceable undertaking is subject to AUSTRAC's ultimate review and decision based on the external auditor's final report. We cannot predict the outcome of the external auditor's final report or AUSTRAC's decision."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Regulatory proceedings",
+      "text": "Any failure to comply with the enforceable undertaking could result in penalties or require us to change our business practices."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Regulatory proceedings",
+      "text": "We have received Civil Investigative Demands (\"CIDs\") from the Consumer Financial Protection Bureau (\"CFPB\") related to Venmo's unauthorized funds transfers and collections processes, and related matters, including treatment of consumers who request payments but accidentally designate an unintended recipient. The CIDs request the production of documents and answers to written questions. We are cooperating with the CFPB in connection with these CIDs."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Regulatory proceedings",
+      "text": "In February 2022, we received a CID from the Federal Trade Commission (\"FTC\") related to PayPal's practices relating to commercial customers that submit charges on behalf of other merchants or sellers, and related activities. The CID requests the production of documents and answers to written questions. We are cooperating with the FTC in connection with this CID."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Regulatory proceedings",
+      "text": "In January 2023, we received notice of an administrative proceeding and a related request for information from the German Federal Cartel Office (\"FCO\") related to terms in PayPal (Europe) S.à.r.l. et Cie, S.C.A.'s contractual terms with merchants in Germany prohibiting surcharging and requiring parity presentation of PayPal relative to other payment methods. We are cooperating with the FCO in connection with this proceeding."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Regulatory proceedings",
+      "text": "In October 2023, we received a CID from the CFPB related to investigation and error-resolution obligations under Regulation E, the presentment of transactions to linked bank accounts, and related matters. The CID requests the production of documents and answers to written questions. We are cooperating with the CFPB in connection with this CID."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Regulatory proceedings",
+      "text": "On November 1, 2023, we received a subpoena from the U.S. SEC Division of Enforcement relating to PayPal USD stablecoin. The subpoena requests the production of documents. We are cooperating with the SEC in connection with this request."
+     },
+     {
+      "heading": true,
+      "ord": 17,
+      "text": "Legal proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Legal proceedings",
+      "text": "On December 16, 2021 and January 19, 2022, two related putative shareholder derivative actions captioned Pang v. Daniel Schulman, et al., Case No. 21-cv-09720, and Lalor v. Daniel Schulman, et al., Case No. 22-cv-00370, respectively, were filed in the U.S. District Court for the Northern District of California (the \"California Derivative Actions\"), purportedly on behalf of the Company. On August 2, 2022, a related putative shareholder derivative action captioned Jefferson v. Daniel Schulman, et al., No. 2022-0684, was filed in the Court of Chancery for the State of Delaware (the \"Delaware Derivative Action,\" and collectively with the California Derivative Actions, the \"Derivative Actions\"), purportedly on behalf of the Company. The Derivative Actions are based on the same alleged facts and circumstances as the putative securities class action captioned Kang v. PayPal Holdings, Inc., et al., Case No. 21-cv-06468, that was filed in the U.S. District Court for the Northern District of California (the \"Kang Securities Action\"), and name certain of our officers, including our former Chief Executive Officer and former Chief Financial Officer, and members of our Board of Directors, as defendants. The Derivative Actions allege claims for breach of fiduciary duty, unjust enrichment, abuse of control, gross mismanagement, waste of corporate assets, and violations of the Securities Exchange Act of 1934 (\"Exchange Act\"), and seek to recover damages on behalf of the Company. On February 1, 2022, the court entered an order consolidating the two California Derivative Actions and staying them until all motions to dismiss in the Kang Securities Action are resolved. On June 29, 2023, following the final dismissal of the Kang Securities Action, the Court ordered a stipulation dismissing the California Derivative Actions, without prejudice, and on July 7, 2023, the Court ordered a stipulation dismissing the Delaware Derivative Action, without prejudice."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Legal proceedings",
+      "text": "On October 4, 2022, a putative securities class action captioned Defined Benefit Plan of the Mid-Jersey Trucking Industry and Teamsters Local 701 Pension and Annuity Fund v. PayPal Holdings, Inc., et al., Case No. 22-cv-5864, was filed in the U.S. District Court for the District of New Jersey. On January 11, 2023, the Court appointed Caisse de dépôt et placement du Québec as lead plaintiff and renamed the action In re PayPal Holdings, Inc. Securities Litigation (\"PPH Securities Action\"). On March 13, 2023, the lead plaintiff filed an amended and consolidated complaint. The PPH Securities Action asserts claims relating to our public statements with respect to net new active accounts (\"NNA\") results and guidance, and the detection of illegitimately created accounts. The PPH Securities Action purports to be brought on behalf of purchasers of the Company's stock between February 3, 2021 and February 1, 2022 (the \"Class Period\"), and asserts claims for alleged violations of Sections 10(b) of the Exchange Act against the Company, as well as its former Chief Executive Officer, former Chief Strategy, Growth and Data Officer, and former Chief Financial Officer (collectively, the \"Individual Defendants,\" and together with the Company, \"Defendants\"), and for alleged violations of Sections 20(a) and 20A of the Exchange Act against the Individual Defendants. The complaint alleges that certain public statements made by the Defendants during the Class Period were rendered materially false and misleading (which, allegedly, caused the Company's stock to trade at artificially inflated prices) by the Defendants' failure to disclose that, among other things, the Company's incentive campaigns were susceptible to fraud and led to the creation of illegitimate accounts, which allegedly affected the Company's NNA results and guidance. The PPH Securities Action seeks unspecified compensatory damages on behalf of the putative class members. Defendants have filed a motion to dismiss the PPH Securities Action, which is fully briefed and pending before the court."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Legal proceedings",
+      "text": "On November 2, 2022, a putative shareholder derivative action captioned Shah v. Daniel Schulman, et al., Case No. 22-cv-1445, was filed in the U.S. District Court for the District of Delaware (the \"Shah Action\"), purportedly on behalf of the Company. On April 4, 2023, a putative shareholder derivative action captioned Nelson v. Daniel Schulman, et. al., Case No. 23-cv-01913, was filed in the U.S. District Court for the District of New Jersey (the \"Nelson Action\") purportedly on behalf of the Company. The Shah and Nelson Actions are based on the same alleged facts and circumstances as the PPH Securities Action, and name certain of our officers, including our former Chief Executive Officer and former Chief Financial Officer, and members of our Board of Directors, as defendants. The Shah and Nelson Actions allege claims for breach of fiduciary duty, aiding and abetting breach of fiduciary duty, unjust enrichment, waste of corporate assets, gross mismanagement and violations of the Exchange Act, and seek to recover damages on behalf of the Company. The Shah and Nelson Actions have been stayed pending further developments in the PPH Securities Action."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Legal proceedings",
+      "text": "On December 20, 2022, a civil lawsuit captioned State of Hawai'i, by its Office of Consumer Protection, v. PayPal, Inc., and PayPal Holdings, Inc., Case No. 1CCV-22-0001610, was filed in the Circuit Court of the First Circuit of the State of Hawai'i (the \"Hawai'i Action\"). The Hawai'i Action asserts claims for unfair and deceptive acts and practices under Hawai'i Revised Statutes Sections 480-2(a) and 481A-3(a). Plaintiff seeks injunctive relief as well as unspecified penalties and other monetary relief. On July 14, 2023, the court denied Defendants' motion to dismiss the complaint. Trial is scheduled to begin in April 2025."
+     },
+     {
+      "heading": true,
+      "ord": 22,
+      "text": "General matters"
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "General matters",
+      "text": "Other third parties have from time to time claimed, and others may claim in the future, that we have infringed their intellectual property rights. We are subject to patent disputes and expect that we will increasingly be subject to additional patent infringement claims involving various aspects of our business as our products and services continue to expand in scope and complexity. Such claims may be brought directly or indirectly against our companies and/or against our customers (who may be entitled to contractual indemnification under their contracts with us), and we are subject to increased exposure to such claims as a result of our acquisitions, particularly in cases where we are introducing new products or services in connection with such acquisitions. We have in the past been forced to litigate such claims, and we believe that additional lawsuits alleging such claims will be filed against us. Intellectual property claims, whether meritorious or not, are time-consuming and costly to defend and resolve, could require expensive changes in our methods of doing business, or could require us to enter into costly royalty or licensing agreements on unfavorable terms or make substantial payments to settle claims or to satisfy damages awarded by courts."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "General matters",
+      "text": "From time to time, we are involved in other disputes or regulatory inquiries that arise in the ordinary course of business, including suits by our customers (individually or as class actions) or regulators alleging, among other things, improper disclosure of our prices, rules, or policies, that our practices, prices, rules, policies, or customer/user agreements violate applicable law, or that we have acted unfairly or not acted in conformity with such prices, rules, policies, or agreements. In addition to these types of disputes and regulatory inquiries, our operations are also subject to regulatory and legal review and challenges that may reflect the increasing global regulatory focus to which the payments industry is subject and, when taken as a whole with other regulatory and legislative action, such actions could result in the imposition of costly new compliance burdens on our business and customers and may lead to increased costs and decreased transaction volume and revenue. Further, the number and significance of these disputes and inquiries are increasing as our business has grown and expanded in scale and scope, including the number of active accounts and payments transactions on our platform, the range and increasing complexity of the products and services that we offer, and our geographical operations. Any claims or regulatory actions against us, whether meritorious or not, could be time consuming, result in costly litigation, settlement payments, damage awards (including statutory damages for certain causes of action in certain jurisdictions), fines, penalties, injunctive relief, or increased costs of doing business through adverse judgment or settlement, require us to change our business practices in expensive ways, require significant amounts of management time, result in the diversion of significant operational resources, or otherwise harm our business."
+     },
+     {
+      "heading": true,
+      "ord": 25,
+      "text": "INDEMNIFICATION PROVISIONS"
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "INDEMNIFICATION PROVISIONS",
+      "text": "Our agreements with eBay governing our separation from eBay provide for specific indemnity and liability obligations for both eBay and us. Disputes between eBay and us have arisen and others may arise in the future, and an adverse outcome in such matters could materially and adversely impact our business, results of operations, and financial condition. In addition, the indemnity rights we have against eBay under the agreements may not be sufficient to protect us, and our indemnity obligations to eBay may be significant."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "INDEMNIFICATION PROVISIONS",
+      "text": "In the ordinary course of business, we include indemnification provisions in certain of our agreements with parties with whom we have commercial relationships. Under these contracts, we generally indemnify, hold harmless, and agree to reimburse the indemnified party for losses suffered or incurred by the indemnified party in connection with claims by any third party with respect to our domain names, trademarks, logos, and other branding elements to the extent that such marks are related to the subject agreement. We have provided an indemnity for other types of third-party claims, which may include indemnities related to intellectual property rights, confidentiality, willful misconduct, data privacy obligations, and certain breach of contract claims, among others. We have also provided an indemnity to our payments processors in the event of card association fines against the processor arising out of conduct by us or our customers. It is not possible to determine the maximum potential loss under these indemnification provisions due to our limited history of prior indemnification claims and the unique facts and circumstances involved in each particular situation."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "INDEMNIFICATION PROVISIONS",
+      "text": "PayPal has participated in the U.S. Government's Paycheck Protection Program administered by the U.S. Small Business Administration. Loans made under this program are funded by an independent chartered financial institution that we partner with. We receive a fee for providing services in connection with these loans and retain operational and audit risk related to those activities. We have agreed, under certain circumstances, to indemnify the chartered financial institution and its assignee of a portion of these loans in connection with the services provided for loans made under this program."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "INDEMNIFICATION PROVISIONS",
+      "text": "As part of the agreement to sell a portion of our consumer installment receivables portfolio, in certain circumstances such as breaches in loan warranties, we may be required to indemnify the global investment firm that purchased the loans or repurchase the loans. The estimate of the maximum potential amount of future payments we may be required to make is equal to the current outstanding balances of the loans sold; however, the maximum potential amount of the indemnification is not, in our view, representative of the expected future exposure. As of December 31, 2023, the current outstanding balances of the loans sold was $2.2 billion. The terms of the indemnification align to the maturities of the loans sold."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "INDEMNIFICATION PROVISIONS",
+      "text": "To date, no significant costs have been incurred, either individually or collectively, in connection with our indemnification provisions."
+     },
+     {
+      "heading": true,
+      "ord": 31,
+      "text": "OFF-BALANCE SHEET ARRANGEMENTS"
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "OFF-BALANCE SHEET ARRANGEMENTS",
+      "text": "As of December 31, 2023 and 2022, we had no off-balance sheet arrangements that have, or are reasonably likely to have, a current or future material effect on our consolidated financial condition, results of operations, liquidity, capital expenditures, or capital resources."
+     },
+     {
+      "heading": true,
+      "ord": 33,
+      "text": "PROTECTION PROGRAMS"
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "PROTECTION PROGRAMS",
+      "text": "We provide merchants and consumers with protection programs for certain transactions completed on our payments platform. These programs are intended to protect both merchants and consumers from loss primarily due to fraud and counterparty performance. Our Purchase Protection Program provides protection to consumers for qualifying purchases by reimbursing the consumer for the full amount of the purchase if a purchased item does not arrive or does not match the seller's description. Our Seller Protection Programs provide protection to merchants against claims that a transaction was not authorized by the buyer or claims that an item was not received by covering the seller for the full amount of the payment on eligible sales. These protection programs are considered assurance-type warranties under applicable accounting standards for which we estimate and record associated costs in transaction and credit losses during the period the payment transaction is completed."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "PROTECTION PROGRAMS",
+      "text": "At December 31, 2023 and 2022, the allowance for transaction losses was $64 million and $66 million, respectively. The allowance for negative customer balances was $218 million and $212 million at December 31, 2023 and 2022, respectively. The following table shows changes in the allowance for transaction losses and negative customer balances related to our protection programs for the years ended December 31, 2023 and 2022:"
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "PROTECTION PROGRAMS",
+      "text": "As of December 31,\n2023 | 2022\n(In millions)\nBeginning balance | $ | 278 | $ | 355\nProvision | 1,192 | 1,170\nRealized losses | (1,313) | (1,417)\nRecoveries | 125 | 170\nEnding balance | $ | 282 | $ | 278"
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391724000024/pypl-20231231.htm"
+ },
+ "terms_not_found": [
+  "blocked",
+  "cautionary",
+  "closed",
+  "cooperated",
+  "foreign",
+  "identified",
+  "inadvertently",
+  "injunctions",
+  "issuance",
+  "large",
+  "letter",
+  "monitoring",
+  "possibly",
+  "process",
+  "processed",
+  "pursuant",
+  "reached",
+  "recent",
+  "regulations",
+  "rejected"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "OFAC",
+  "filings_with_mention": 29,
+  "first_mention": {
+   "accession": "0001633917-16-000113",
+   "filed_date": "2016-02-11",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "We routinely report to the U.S. Department of the Treasury's Office of Foreign Assets Control (\"OFAC\") on payments we have rejected or blocked pursuant to OFAC sanctions regulations and on any possible violations of those regulations. We have cooperated with OFAC in recent years regarding our review process over transaction monitoring and have self-reported a large number of transactions that could possibly be in violation of OFAC sanctions regulations. In March 2015, we reached a settlement with OFAC regarding possible violations arising from our practices between 2009 and 2013. In addition, we continue to cooperate with OFAC regarding other transactions that we have self-reported could also possibly be in violation of OFAC sanctions regulations. Subsequent to our March 2015 settlement, we have received new subpoenas from OFAC seeking additional information about certain of these transactions. Such self-reported transactions could result in claims or actions against us, including litigation, injunctions, damage awards, fines or penalties, or require us to change our business practices that could result in a material loss, require significant management time, result in the diversion of significant operational resources or otherwise harm our business.",
+   "paragraph_id": "par_cdfbc442d104b770",
+   "paragraph_text": "We routinely report to the U.S. Department of the Treasury's Office of Foreign Assets Control (\"OFAC\") on payments we have rejected or blocked pursuant to OFAC sanctions regulations and on any possible violations of those regulations. We have cooperated with OFAC in recent years regarding our review process over transaction monitoring and have self-reported a large number of transactions that could possibly be in violation of OFAC sanctions regulations. In March 2015, we reached a settlement with OFAC regarding possible violations arising from our practices between 2009 and 2013. In addition, we continue to cooperate with OFAC regarding other transactions that we have self-reported could also possibly be in violation of OFAC sanctions regulations. Subsequent to our March 2015 settlement, we have received new subpoenas from OFAC seeking additional information about certain of these transactions. Such self-reported transactions could result in claims or actions against us, including litigation, injunctions, damage awards, fines or penalties, or require us to change our business practices that could result in a material loss, require significant management time, result in the diversion of significant operational resources or otherwise harm our business.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391716000113/pypl201510-k.htm"
+  },
+  "id": "inq_f40eeb22c7306042",
+  "last_mention": [
+   {
+    "accession": "0001633917-23-000033",
+    "filed_date": "2023-02-10",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "Between January 2013 and January 2022, we voluntarily disclosed to OFAC transactions that were inadvertently processed and identified as possible violations of OFAC sanctions regulations and responded to subpoenas and information requests related to certain of these transactions. In January 2023, OFAC notified us that it had completed its review of these matters and closed them with the issuance of a cautionary letter with no monetary penalties or sanctions.",
+    "paragraph_id": "par_cdfc0681cc32cf68",
+    "paragraph_text": "We routinely report to the U.S. Department of the Treasury's Office of Foreign Assets Control (\"OFAC\") on payments we have rejected or blocked pursuant to legal requirements under OFAC sanctions regulations. Between January 2013 and January 2022, we voluntarily disclosed to OFAC transactions that were inadvertently processed and identified as possible violations of OFAC sanctions regulations and responded to subpoenas and information requests related to certain of these transactions. In January 2023, OFAC notified us that it had completed its review of these matters and closed them with the issuance of a cautionary letter with no monetary penalties or sanctions.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391723000033/pypl-20221231.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 29,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "OFAC: sanctions self-reports and subpoenas"
+ },
+ "ticker": "PYPL",
+ "truncated": false,
+ "verify_version": "1"
+}

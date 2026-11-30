@@ -1,0 +1,245 @@
+{
+ "cik": "0001069183",
+ "company_name": "AXON ENTERPRISE, INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "commonwealth"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "pennsylvania"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "Despite the FTC's dismissal of its administrative enforcement complaint against Axon without consent decree or other condition in October 2023, other parties continue to allege that Axon's May 2018 acquisition of an insolvent body camera competitor, Vievu LLC, was anticompetitive."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "vievu"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "concerns"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "consummated"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "recently"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "resolve"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "transaction"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001069183-25-000019",
+  "filed_date": "2025-02-28",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 157,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "See discussion of litigation in Note 13 included in Part II, Item 8 of this Annual Report on Form 10-K, which discussion is incorporated by reference herein."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 13"
+   },
+   {
+    "characters": 6096,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 15,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Cloud Service Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Cloud Service Commitments",
+      "text": "In June 2022, we entered into a purchase agreement for cloud hosting with a six year term beginning July 1, 2022. The purchase agreement includes a total commitment of $425.0 million. Storage fees under this agreement were $81.9 million for the year ended December 31, 2024. The remaining purchase commitment at December 31, 2024 was $265.5 million."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Purchase Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Purchase Commitments",
+      "text": "We routinely enter into cancelable and non-cancelable purchase orders with many of our key vendors. Based on the strategic relationships with many of these vendors, our ability to cancel these purchase orders and maintain a favorable relationship would be limited. As of December 31, 2024, we had approximately $637.5 million of open purchase orders and $272.1 million of other purchase obligations, inclusive of the data storage commitment noted above."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "Product Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Product Litigation",
+      "text": "As a manufacturer of weapons and other law enforcement tools used in high-risk field environments, we are often the subject of products liability litigation concerning the use of our products. We are currently named as a defendant in two such lawsuits in which the plaintiffs allege either wrongful death or personal injury in situations in which a TASER CED was used by law enforcement officers in connection with arrests or training. While the facts vary from case to case, these product liability claims typically allege defective product design, manufacturing, and/or failure to warn. They seek compensatory and sometimes punitive damages, often in unspecified amounts."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Product Litigation",
+      "text": "We continue to aggressively defend all product litigation. As a general rule, it is our policy not to settle suspect injury or death cases. Exceptions are sometimes made where the settlement is strategically beneficial to us. Due to the confidential nature of our litigation strategy and the confidentiality agreements that are executed in the event of a settlement, we do not identify or comment on specific settlements by case or amount. Based on current information, we do not believe that the outcome of any such legal proceeding will have a material effect on our financial position, results of operations or cash flows. We are self-insured for the first $5.0 million of any product claim made after 2014. No judgment or settlement has ever exceeded this amount in any products liability case. We continue to maintain product liability insurance coverage, including an insurance policy fronting arrangement, above our self-insured retention with various limits depending on the policy period."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Other Matters",
+      "text": "Despite the FTC's dismissal of its administrative enforcement complaint against Axon without consent decree or other condition in October 2023, other parties continue to allege that Axon's May 2018 acquisition of an insolvent body camera competitor, Vievu LLC, was anticompetitive. Two purported antitrust lawsuits based largely on the FTC's unproven allegations are pending in the District of New Jersey (Case No. 3:23-cv-7182) and District of Arizona (Case No. 2:24-cv-01869-SMB). Axon denies all allegations of anticompetitive or other misconduct and is vigorously defending the cases."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Other Matters",
+      "text": "Pending in the Eastern District of Virginia (Case No. 1:24-CV-01625) is a patent infringement suit filed by Airspace Systems, Inc. against Dedrone Holdings, Inc. involving certain drone technology. After Axon acquired Dedrone on October 1, 2024, Airspace amended its complaint and added Axon as a defendant. Axon and Dedrone deny infringement and further contend that the three asserted patents are invalid and/or contain patent ineligible subject matter."
+     },
+     {
+      "heading": true,
+      "ord": 10,
+      "text": "General"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "General",
+      "text": "From time to time, we are notified that we may be a party to a lawsuit or that a claim is being made against us. After carefully assessing the claim, and assuming we determine that we are not at fault or we disagree with the damages or relief demanded, we vigorously defend any lawsuit filed against us. We record a liability when losses are deemed probable and reasonably estimable. When losses are deemed reasonably possible but not probable, we determine whether it is possible to provide an estimate of the amount of the loss or range of possible losses for the claim, if material for disclosure. In evaluating matters for accrual and disclosure purposes, we take into consideration factors such as our historical experience with matters of a similar nature, the specific facts and circumstances asserted, the likelihood of our prevailing, the availability of insurance, and the severity of any potential loss. We reevaluate and update accruals as matters progress over time."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "General",
+      "text": "Based on our assessment of outstanding litigation and claims as of December 31, 2024, we have determined that it is not reasonably possible that these losses, if any, from lawsuits will individually, or in the aggregate, materially affect our results of operations, financial condition or cash flows. However, the outcome of any litigation is inherently uncertain and there can be no assurance that any expense, liability or damages that may ultimately result from the resolution of these matters will be covered by our insurance or will not be in excess of amounts recognized or provided by insurance coverage and will not have a material adverse effect on our operating results, financial condition or cash flows."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Off-Balance Sheet Arrangements"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Off-Balance Sheet Arrangements",
+      "text": "Under certain circumstances, we use letters of credit and surety bonds to guarantee our performance under various contracts, principally in connection with the installation and integration of Axon cameras and related technologies. Certain of our letters of credit and surety bonds have stated expiration dates with others being released as the contractual performance terms are completed. At December 31, 2024, we had outstanding letters of credit issued under our credit facility of $7.8 million that are expected to expire through 2026. We also had outstanding letters of credit of $0.1 million that do not draw against our credit facility. Additionally, we had $20.9 million of outstanding surety bonds as of December 31, 2024, with expiration dates ranging through 2029."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1069183/000106918325000019/axon-20241231.htm"
+ },
+ "terms_not_found": [
+  "commonwealth",
+  "pennsylvania",
+  "concerns",
+  "consummated",
+  "recently",
+  "resolve",
+  "transaction"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "Pennsylvania Attorney General",
+  "filings_with_mention": 3,
+  "first_mention": {
+   "accession": "0001069183-24-000032",
+   "filed_date": "2024-05-07",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "Axon also recently received a request for information from the Pennsylvania Office of Attorney General regarding this same consummated Vievu transaction. Axon intends to cooperate with any such investigation and work to resolve any concerns of the Commonwealth of Pennsylvania.",
+   "paragraph_id": "par_d02b3ae9a1d1fb94",
+   "paragraph_text": "Axon also recently received a request for information from the Pennsylvania Office of Attorney General regarding this same consummated Vievu transaction. Axon intends to cooperate with any such investigation and work to resolve any concerns of the Commonwealth of Pennsylvania.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1069183/000106918324000032/axon-20240331x10q.htm"
+  },
+  "id": "inq_3628e9df7e75f90f",
+  "last_mention": [
+   {
+    "accession": "0001069183-24-000061",
+    "filed_date": "2024-11-08",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "Axon has also received a request for information from the Pennsylvania Office of Attorney General regarding this same consummated Vievu transaction. Axon is cooperating with the investigation to resolve any concerns of the Commonwealth.",
+    "paragraph_id": "par_de57cc2b9ffab7d3",
+    "paragraph_text": "Despite the FTC's dismissal of its administrative enforcement complaint against Axon without consent decree or other condition in October 2023, other parties continue to allege that Axon's May 2018 acquisition of an insolvent body-worn camera competitor, Vievu LLC (\"Vievu\"), was anticompetitive. Two purported antitrust lawsuits based largely on the FTC's unproven allegations are pending in the District of New Jersey (Case No. 3:23-cv-7182) and District of Arizona (Case No. 2:24-cv-01869-SMB). Axon denies all allegations of anticompetitive or other misconduct and is vigorously defending the cases. Axon has also received a request for information from the Pennsylvania Office of Attorney General regarding this same consummated Vievu transaction. Axon is cooperating with the investigation to resolve any concerns of the Commonwealth.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1069183/000106918324000061/axon-20240930.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 3,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Pennsylvania AG: VIEVU acquisition information request"
+ },
+ "ticker": "AXON",
+ "truncated": false,
+ "verify_version": "1"
+}

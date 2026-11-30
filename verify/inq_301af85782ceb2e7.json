@@ -1,0 +1,239 @@
+{
+ "cik": "0000009389",
+ "company_name": "BALL Corp",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "101"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "420"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "articles"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "autorit"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "The company carries various forms of commercial, property and casualty, and other forms of insurance; however, such insurance may not be applicable or adequate to cover the costs associated with a judgment against Ball with respect to these lawsuits, claims and proceedings."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "commercial"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "competition"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "european"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "france"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "french"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "functioning"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "treaty"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "union"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "Ball is subject to numerous lawsuits, claims or proceedings arising out of the ordinary course of business, including actions related to product liability; personal injury; the use and performance of company products; warranty matters; patent, trademark or other intellectual property infringement; contractual liability; the conduct of the company's business; tax reporting in domestic and non-U.S. jurisdictions; workplace safety and environmental and other matters."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "Ball has denied liability with respect to many of these lawsuits, claims and proceedings and is vigorously defending such lawsuits, claims and proceedings."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "The company carries various forms of commercial, property and casualty, and other forms of insurance; however, such insurance may not be applicable or adequate to cover the costs associated with a judgment against Ball with respect to these lawsuits, claims and proceedings."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "On February 1, 2012, Ball Metal Beverage Container Corp. (\"BMBCC\") filed suit against Crown Technology Holding, Inc. (\"Crown\") in the United States District Court for the Southern District of Ohio seeking a declaratory judgment that the CDL beverage can end made and sold by BMBCC did not infringe certain U.S. patents held by Crown."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "On August 2, 2023, the District Court again granted summary judgment to Ball finding that patent claims at issue are invalid due to invalidity under the revised analytical framework specified by the CAFC."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "ball"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001558370-25-001190",
+  "filed_date": "2025-02-20",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 144,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Details of the company's legal proceedings are included in Note 22 to the consolidated financial statements within Item 8 of this annual report."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 22"
+   },
+   {
+    "characters": 4387,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 3,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Ball is subject to numerous lawsuits, claims or proceedings arising out of the ordinary course of business, including actions related to product liability; personal injury; the use and performance of company products; warranty matters; patent, trademark or other intellectual property infringement; contractual liability; the conduct of the company's business; tax reporting in domestic and non-U.S. jurisdictions; workplace safety and environmental and other matters. The company has also been identified as a potentially responsible party (PRP) at several waste disposal sites under U.S. federal and related state environmental statutes and regulations and may have joint and several liability for any investigation and remediation costs incurred with respect to such sites. In addition, the company has received claims alleging that employees in certain plants have suffered damages due to exposure to alleged workplace hazards. Some of these lawsuits, claims and proceedings involve substantial amounts, including as described below, and some of the environmental proceedings involve potential monetary costs or sanctions that may be material. Ball has denied liability with respect to many of these lawsuits, claims and proceedings and is vigorously defending such lawsuits, claims and proceedings. The company carries various forms of commercial, property and casualty, and other forms of insurance; however, such insurance may not be applicable or adequate to cover the costs associated with a judgment against Ball with respect to these lawsuits, claims and proceedings. The company estimates that potential liabilities for all currently known and estimable environmental matters are approximately $25 million in the aggregate, and such amounts have been included in other current liabilities and other noncurrent liabilities at December 31, 2024. Based on the information available at the present time, any reasonably possible loss that may be incurred in excess of the recorded accruals cannot be estimated."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "On February 1, 2012, Ball Metal Beverage Container Corp. (\"BMBCC\") filed suit against Crown Technology Holding, Inc. (\"Crown\") in the United States District Court for the Southern District of Ohio seeking a declaratory judgment that the CDL beverage can end made and sold by BMBCC did not infringe certain U.S. patents held by Crown. In response, Crown filed a counterclaim alleging that the CDL ends made and sold by BMBCC infringed the subject patents and seeking damages. On September 25, 2019, the District Court granted BMBCC's motion for summary judgment holding that the patents at issue were invalid due to indefiniteness. On October 20, 2019, Crown appealed this decision to the Court of Appeals for the Federal Circuit (\"CAFC\"). On December 31, 2020, the CAFC in a non-precedential decision, vacated the decision of the District Court finding that the District Court had not considered an additional factor under a novel position advanced by the CAFC, and remanded the case to the District Court for further proceedings. On August 2, 2023, the District Court again granted summary judgment to Ball finding that patent claims at issue are invalid due to invalidity under the revised analytical framework specified by the CAFC. On August 4, 2023, Crown appealed this decision to the CAFC. Briefing for this appeal concluded on February 20, 2024. Oral argument is expected to be scheduled during 2025 with a decision to follow. Based on the information available at the present time, the Company is unable to predict the ultimate outcome of this claim including the amount of any reasonably possible loss and we intend to vigorously defend this matter."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "The company's operations in Brazil are involved in various governmental assessments, which have historically mainly related to claims for taxes on the internal transfer of inventory, gross revenue taxes, and indirect tax incentives and deductibility of goodwill. In addition, one of the company's Brazilian subsidiaries received an income tax assessment focused on the disallowance of deductions associated with the acquisition price paid to a third party for a portion of its operations. Based on the information available at the present time, the Company is unable to predict the ultimate outcome of these claims including the amount of reasonably possible loss and intends to vigorously defend these matters."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/9389/000155837025001190/ball-20241231x10k.htm"
+ },
+ "terms_not_found": [
+  "101",
+  "420",
+  "articles",
+  "autorit",
+  "competition",
+  "european",
+  "france",
+  "french",
+  "functioning",
+  "treaty",
+  "union"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "French Competition Authority",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0001558370-23-017394",
+   "filed_date": "2023-11-02",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "On October 7, 2021, the French Autorité de la concurrence (the French Competition Authority or \"FCA\") issued a statement of objections to 14 trade associations, one public entity and 101 legal entities from 28 corporate groups, including the company, other leading metal can manufacturers, certain can fillers and certain retailers in France. The FCA alleged violations of Articles 101 of the Treaty on the Functioning of the European Union and L.420-1 of the French Commercial Code. The statement of objections alleges, among other things, anti-competitive behavior in connection with the removal of bisphenol-A from metal packaging in France. The removal of bisphenol-A was mandated by French legislation that went into effect in 2015. If the FCA finds that the company violated competition law, the FCA may levy fines. The oral hearing in the matter took place in January this year and the first instance decision is likely to be made late this year or Q1 of 2024. The Company is unable to predict the ultimate outcome, and the company is vigorously defending against the allegations in the statement of objections.",
+   "paragraph_id": "par_a3f6d008ab85825a",
+   "paragraph_text": "On October 7, 2021, the French Autorité de la concurrence (the French Competition Authority or \"FCA\") issued a statement of objections to 14 trade associations, one public entity and 101 legal entities from 28 corporate groups, including the company, other leading metal can manufacturers, certain can fillers and certain retailers in France. The FCA alleged violations of Articles 101 of the Treaty on the Functioning of the European Union and L.420-1 of the French Commercial Code. The statement of objections alleges, among other things, anti-competitive behavior in connection with the removal of bisphenol-A from metal packaging in France. The removal of bisphenol-A was mandated by French legislation that went into effect in 2015. If the FCA finds that the company violated competition law, the FCA may levy fines. The oral hearing in the matter took place in January this year and the first instance decision is likely to be made late this year or Q1 of 2024. The Company is unable to predict the ultimate outcome, and the company is vigorously defending against the allegations in the statement of objections.",
+   "url": "https://www.sec.gov/Archives/edgar/data/9389/000155837023017394/ball-20230930x10q.htm"
+  },
+  "id": "inq_301af85782ceb2e7",
+  "last_mention": [
+   {
+    "accession": "0001558370-24-001349",
+    "filed_date": "2024-02-20",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "On October 7, 2021, the French Autorité de la concurrence (the French Competition Authority or \"FCA\") issued a statement of objections to 14 trade associations, one public entity and 101 legal entities from 28 corporate groups, including the company, other leading metal can manufacturers, certain can fillers and certain retailers in France. The FCA alleged violations of Articles 101 of the Treaty on the Functioning of the European Union and L.420-1 of the French Commercial Code. The statement of objections alleged, among other things, anti-competitive behavior in connection with the removal of bisphenol-A from metal packaging in France. The removal of bisphenol-A was mandated by French legislation that went into effect in 2015. The oral hearing in the matter took place in January 2023. In December 2023, the FCA determined that the case against Ball was time barred and therefore the Company has no liability.",
+    "paragraph_id": "par_e634b0e0d770e0d7",
+    "paragraph_text": "On October 7, 2021, the French Autorité de la concurrence (the French Competition Authority or \"FCA\") issued a statement of objections to 14 trade associations, one public entity and 101 legal entities from 28 corporate groups, including the company, other leading metal can manufacturers, certain can fillers and certain retailers in France. The FCA alleged violations of Articles 101 of the Treaty on the Functioning of the European Union and L.420-1 of the French Commercial Code. The statement of objections alleged, among other things, anti-competitive behavior in connection with the removal of bisphenol-A from metal packaging in France. The removal of bisphenol-A was mandated by French legislation that went into effect in 2015. The oral hearing in the matter took place in January 2023. In December 2023, the FCA determined that the case against Ball was time barred and therefore the Company has no liability.",
+    "url": "https://www.sec.gov/Archives/edgar/data/9389/000155837024001349/ball-20231231x10k.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "French Competition Authority: metal packaging BPA objections"
+ },
+ "ticker": "BALL",
+ "truncated": false,
+ "verify_version": "1"
+}

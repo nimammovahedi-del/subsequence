@@ -1,0 +1,737 @@
+{
+ "cik": "0000070858",
+ "company_name": "BANK OF AMERICA CORP /DE/",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "zelle"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "arizona"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 53,
+     "sentence": "BANA agreed to a Consent Order announced by the Office of the Comptroller of the Currency (OCC) on December 23, 2024, and the Corporation continues to respond to requests for information from other regulators, relating to certain aspects of its BSA/AML and Economic Sanctions Compliance Programs (Programs)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 55,
+     "sentence": "In 2017, the FDIC filed suit against BANA in the U.S. District Court for the District of Columbia (DC District Court) alleging that BANA underpaid assessments to the DIF in the 2012-2014 time frame and asserting claims under the Federal Deposit Insurance Act and for unjust enrichment."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 55,
+     "sentence": "At the same time, the DC District Court granted BANA's motion for summary judgment, finding that the FDIC is not entitled to recover with respect to assessments to the DIF totaling $583 million."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 55,
+     "sentence": "On July 3, 2025, BANA paid the FDIC a total of $657 million which reflects the judgment and BANA's calculation of interest, which had been previously accrued by the Corporation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 55,
+     "sentence": "The FDIC seeks an additional payment of approximately $255 million and additional interest that continues to accrue based on the FDIC's methodology for calculating interest, which BANA disputes."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 55,
+     "sentence": "Pending the DC District Court's resolution, BANA has pledged security satisfactory to the FDIC with respect to the disputed amount of interest."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 59,
+     "sentence": "Beginning in 2011, multiple class actions were filed against the Corporation, BANA and certain Merrill Lynch entities, as well as other banks on the U.S. Dollar LIBOR panel."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 60,
+     "sentence": "The relevant cases were consolidated in the U.S. District Court for the Southern District of New York (NY District Court) and on September 25, 2025, the NY District Court granted Defendants' motion for summary judgment and dismissed all remaining claims against the Corporation, BANA, the Merrill Lynch entities and all other defendant banks."
+    }
+   ],
+   "sentences_with_term": 12,
+   "term": "bana"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "As a Federal Reserve member bank, the Corporation is required to subscribe to a certain amount of shares issued by its Federal Reserve district bank, which pays cumulative dividends at a prescribed rate."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "At both December 31, 2025 and 2024, the Corporation had paid $5.4 billion for half of its subscribed shares, with the remaining half subject to call by the Federal Reserve district bank board, which the Corporation believes is remote."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "Bank-owned Life Insurance Book Value Protection"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 44,
+     "sentence": "In 2023, the Federal Deposit Insurance Corporation (FDIC) issued a final rule to impose a special assessment to recover certain estimated losses to the Deposit Insurance Fund (DIF) arising from the closures of Silicon Valley Bank and Signature Bank."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 52,
+     "sentence": "Bank Secrecy Act/Anti-Money Laundering and Economic Sanctions Compliance"
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "bank"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "chase"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "Amounts in the table include consumer SBLCs of $987 million and $1.0 billion at December 31, 2025 and 2024."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "consumer"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "d:arizona"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "These agreements typically contain an early termination clause that permits the Corporation to exit the agreement upon these events."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "The maximum potential future payment under indemnification agreements is difficult to assess for several reasons, including the occurrence of an external event, the inability to predict future changes in tax and other laws, the difficulty in determining how such laws would apply to parties in contracts, the absence of exposure limits contained in standard contract language and the timing of any early termination clauses."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "early"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 62,
+     "sentence": "The California lawsuits have been consolidated into a multidistrict litigation in the U.S. District Court for the Southern District of California where plaintiffs assert claims for violations of the Electronic Fund Transfer Act, state statutory and common law claims and due process, and seek monetary damages and injunctive relief based on allegations that BANA failed to properly investigate and remediate cardholder claims of fraudulent transactions and to prevent fraud, among other allegations."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "electronic"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "fargo"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "See Litigation and Regulatory Matters in Note 12 - Commitments and Contingencies to the Consolidated Financial Statements, which is incorporated herein by reference."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "The following table includes the notional amount of unfunded legally binding lending commitments net of amounts distributed (i.e., syndicated or participated) to other financial institutions."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Credit Extension Commitments\nExpire in One Year or Less | Expire After One Year Through Three Years | Expire After Three Years Through Five Years | Expire After Five Years | Total\n(Dollars in millions) | December 31, 2025\nNotional amount of credit extension commitments\nLoan commitments (1) | $ | 139,725 | $ | 224,524 | $ | 244,340 | $ | 24,587 | $ | 633,176\nHome equity lines of credit | 4,247 | 9,808 | 7,240 | 21,787 | 43,082\nStandby letters of credit and financial guarantees (2) | 24,086 | 9,626 | 4,018 | 386 | 38,116\nLetters of credit | 639 | 46 | 19 | 44 | 748\nOther commitments (3) | 15 | 57 | 54 | 1,002 | 1,128\nLegally binding commitments | 168,712 | 244,061 | 255,671 | 47,806 | [TRUNCATED: 691 of 1515 characters shown]"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "(2) The notional amounts of SBLCs and financial guarantees classified as investment grade and non-investment grade based on the credit quality of the underlying reference name within the instrument were $26.8 billion and $10.4 billion at December 31, 2025, and $25.0 billion and $10.1 billion at December 31, 2024."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 42,
+     "sentence": "Future representations and warranties losses may occur in excess of the amounts recorded for these exposures; however, the Corporation does not expect such amounts to be material to the Corporation's financial condition and liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 51,
+     "sentence": "Based on current knowledge, and taking into account accrued liabilities, management does not believe that loss contingencies arising from pending matters, including the matters described below, will have a material adverse effect on the consolidated financial condition or liquidity of the Corporation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 53,
+     "sentence": "The Corporation does not believe that these issues relating to the Programs will have a material adverse financial impact on the Corporation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 57,
+     "sentence": "The Corporation is responding to demands and requests regarding \"fair access to banking,\" including those resulting from Executive Order 14331 \"Guaranteeing Fair Banking for All Americans\" which directed government agencies to review financial institutions' policies and practices for providing, maintaining, or discontinuing financial products or services to certain clients or potential clients."
+    }
+   ],
+   "sentences_with_term": 9,
+   "term": "financial"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 25,
+     "sentence": "The Corporation's potential obligations may be limited to its membership interests in such exchanges and clearinghouses, to the amount (or multiple) of the Corporation's contribution to the guarantee fund or, in limited instances, to the full pro-rata share of the residual losses after applying the guarantee fund."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 44,
+     "sentence": "In 2023, the Federal Deposit Insurance Corporation (FDIC) issued a final rule to impose a special assessment to recover certain estimated losses to the Deposit Insurance Fund (DIF) arising from the closures of Silicon Valley Bank and Signature Bank."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 62,
+     "sentence": "The California lawsuits have been consolidated into a multidistrict litigation in the U.S. District Court for the Southern District of California where plaintiffs assert claims for violations of the Electronic Fund Transfer Act, state statutory and common law claims and due process, and seek monetary damages and injunctive relief based on allegations that BANA failed to properly investigate and remediate cardholder claims of fraudulent transactions and to prevent fraud, among other allegations."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "fund"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "jpmorgan"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "Bank-owned Life Insurance Book Value Protection"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "The Corporation sells products that offer book value protection to insurance carriers who offer group life insurance policies to corporations, primarily banks."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "protection"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 62,
+     "sentence": "The California lawsuits have been consolidated into a multidistrict litigation in the U.S. District Court for the Southern District of California where plaintiffs assert claims for violations of the Electronic Fund Transfer Act, state statutory and common law claims and due process, and seek monetary damages and injunctive relief based on allegations that BANA failed to properly investigate and remediate cardholder claims of fraudulent transactions and to prevent fraud, among other allegations."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "transfer"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "warning"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "wells"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000070858-26-000157",
+  "filed_date": "2026-02-25",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 165,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "See Litigation and Regulatory Matters in Note 12 - Commitments and Contingencies to the Consolidated Financial Statements, which is incorporated herein by reference."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 12"
+   },
+   {
+    "characters": 24716,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 64,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "In the normal course of business, the Corporation enters into a number of off-balance sheet commitments. These commitments expose the Corporation to varying degrees of credit and market risk and are subject to the same credit and market risk limitation reviews as those instruments recorded on the Consolidated Balance Sheet."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Credit Extension Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Credit Extension Commitments",
+      "text": "The Corporation enters into commitments to extend credit such as loan commitments, SBLCs and commercial letters of credit to meet the financing needs of its customers. The following table includes the notional amount of unfunded legally binding lending commitments net of amounts distributed (i.e., syndicated or participated) to other financial institutions. The distributed amounts were $10.6 billion and $10.4 billion at December 31, 2025 and 2024. The carrying value of the Corporation's credit extension commitments at December 31, 2025 and 2024, excluding commitments accounted for under"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Credit Extension Commitments",
+      "text": "the fair value option, was $1.2 billion and $1.1 billion, which predominantly related to the reserve for unfunded lending commitments. The carrying value of these commitments is classified in accrued expenses and other liabilities on the Consolidated Balance Sheet."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Credit Extension Commitments",
+      "text": "Legally binding commitments to extend credit generally have specified rates and maturities. Certain of these commitments have adverse change clauses that help to protect the Corporation against deterioration in the borrower's ability to pay."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Credit Extension Commitments",
+      "text": "The following table includes the notional amount of commitments of $2.4 billion and $2.2 billion at December 31, 2025 and 2024 that are accounted for under the fair value option. However, the table excludes the cumulative net fair value for these commitments of $67 million and $144 million at December 31, 2025 and 2024, which is classified in accrued expenses and other liabilities. For more information regarding the Corporation's loan commitments accounted for under the fair value option, see Note 21 - Fair Value Option."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Credit Extension Commitments",
+      "text": "Credit Extension Commitments\nExpire in One Year or Less | Expire After One Year Through Three Years | Expire After Three Years Through Five Years | Expire After Five Years | Total\n(Dollars in millions) | December 31, 2025\nNotional amount of credit extension commitments\nLoan commitments (1) | $ | 139,725 | $ | 224,524 | $ | 244,340 | $ | 24,587 | $ | 633,176\nHome equity lines of credit | 4,247 | 9,808 | 7,240 | 21,787 | 43,082\nStandby letters of credit and financial guarantees (2) | 24,086 | 9,626 | 4,018 | 386 | 38,116\nLetters of credit | 639 | 46 | 19 | 44 | 748\nOther commitments (3) | 15 | 57 | 54 | 1,002 | 1,128\nLegally binding commitments | 168,712 | 244,061 | 255,671 | 47,806 | 716,250\nCredit card lines (4) | 476,926 | - | - | - | 476,926\nTotal credit extension commitments | $ | 645,638 | $ | 244,061 | $ | 255,671 | $ | 47,806 | $ | 1,193,176\nDecember 31, 2024\nNotional amount of credit extension commitments\nLoan commitments (1) | $ | 123,520 | $ | 227,539 | $ | 191,469 | $ | 19,011 | $ | 561,539\nHome equity lines of credit | 3,518 | 10,570 | 8,920 | 21,272 | 44,280\nStandby letters of credit and financial guarantees (2) | 25,080 | 8,006 | 2,589 | 370 | 36,045\nLetters of credit | 781 | 142 | 8 | 19 | 950\nOther commitments (3) | 5 | 52 | 88 | 1,028 | 1,173\nLegally binding commitments | 152,904 | 246,309 | 203,074 | 41,700 | 643,987\nCredit card lines (4) | 456,185 | - | - | - | 456,185\nTotal credit extension commitments | $ | 609,089 | $ | 246,309 | $ | 203,074 | $ | 41,700 | $ | 1,100,172"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Credit Extension Commitments",
+      "text": "(1) At December 31, 2025 and 2024, $3.4 billion and $4.4 billion of these loan commitments were held in the form of a security."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Credit Extension Commitments",
+      "text": "(2) The notional amounts of SBLCs and financial guarantees classified as investment grade and non-investment grade based on the credit quality of the underlying reference name within the instrument were $26.8 billion and $10.4 billion at December 31, 2025, and $25.0 billion and $10.1 billion at December 31, 2024. Amounts in the table include consumer SBLCs of $987 million and $1.0 billion at December 31, 2025 and 2024."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Credit Extension Commitments",
+      "text": "(3) Primarily includes second-loss positions on lease-end residual value guarantees."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Credit Extension Commitments",
+      "text": "(4) Includes business card unused lines of credit."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "Other Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Other Commitments",
+      "text": "At December 31, 2025 and 2024, the Corporation had commitments to purchase loans (e.g., residential mortgage and commercial real estate) of $700 million and $242 million, which upon settlement will be included in trading account assets, loans or LHFS, and commitments to purchase commercial loans, net of amounts sold, of $558 million and $768 million, which upon settlement will be included in trading account assets."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Other Commitments",
+      "text": "At December 31, 2025 and 2024, the Corporation had commitments to enter into resale and forward-dated resale and securities borrowing agreements of $149.0 billion and $109.8 billion, and commitments to enter into forward-dated repurchase and securities lending agreements of $108.9 billion and $87.1 billion. A significant portion of these commitments will expire within the next 12 months."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Other Commitments",
+      "text": "At both December 31, 2025 and 2024, the Corporation had a commitment to originate or purchase up to $4.0 billion, on a rolling 12-month basis, of auto loans and leases from a strategic partner. This commitment extends through November 2030 and can be terminated with 12 months prior notice."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Other Commitments",
+      "text": "At December 31, 2025 and 2024, the Corporation had debt and equity security commitments totaling $884 million and $787 million."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Other Commitments",
+      "text": "As a Federal Reserve member bank, the Corporation is required to subscribe to a certain amount of shares issued by its Federal Reserve district bank, which pays cumulative dividends at a prescribed rate. At both December 31, 2025 and 2024, the Corporation had paid $5.4 billion for half of its subscribed shares, with the remaining half subject to call by the Federal Reserve district bank board, which the Corporation believes is remote."
+     },
+     {
+      "heading": true,
+      "ord": 17,
+      "text": "Other Guarantees"
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "Bank-owned Life Insurance Book Value Protection"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Bank-owned Life Insurance Book Value Protection",
+      "text": "The Corporation sells products that offer book value protection to insurance carriers who offer group life insurance policies to corporations, primarily banks. At December 31, 2025 and 2024, these guarantees, which are accounted for as derivatives, had a notional amount of $2.4 billion and $3.3 billion and an insignificant fair value. At December 31, 2025 and 2024, the Corporation's maximum exposure related to these guarantees totaled $377 million and $506 million, with an estimated maturity in 2034."
+     },
+     {
+      "heading": true,
+      "ord": 20,
+      "text": "Indemnifications"
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Indemnifications",
+      "text": "In the ordinary course of business, the Corporation enters into various agreements that contain indemnifications, such as tax indemnifications, whereupon payment may become due if certain external events occur, such as a change in tax law. The indemnification clauses are often standard contractual terms and were entered into in the normal course of business based on an assessment that the risk of loss would be remote. These agreements typically contain an early termination clause that permits the Corporation to exit the agreement upon these events. The maximum potential future payment under indemnification agreements is difficult to assess for several reasons, including the occurrence of an external event, the inability to predict future changes in tax and other laws, the difficulty in determining how such laws would apply to parties in contracts, the absence of exposure limits contained in standard contract language and the timing of any early termination clauses. Historically, any payments made under these guarantees have been de minimis. The Corporation has assessed the probability of making such payments in the future as remote."
+     },
+     {
+      "heading": true,
+      "ord": 22,
+      "text": "Merchant Services"
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Merchant Services",
+      "text": "The Corporation in its role as merchant acquirer or as a sponsor of other merchant acquirers may be held liable for any reversed charges that cannot be collected from the merchants due to, among other things, merchant fraud or insolvency. If charges are properly reversed after a purchase and cannot be collected from either the merchants or merchant acquirers, the Corporation may be held liable for these reversed charges. The ability to reverse a charge is primarily governed by the applicable payment network rules and regulations, which include, but are not limited to, the type of charge, type of payment used and time limits. The total amount of transactions subject to reversal under payment network rules and regulations processed for the preceding six-month period, which was approximately $194 billion, is an estimate of the Corporation's maximum potential exposure as of December 31, 2025. The Corporation's risk in this area primarily relates to circumstances where a cardholder has purchased goods or services for future delivery. The Corporation mitigates this risk by requiring cash deposits, guarantees, letters of credit or other types of collateral from certain merchants. The Corporation's reserves for contingent losses, and the losses incurred related to the merchant processing activity were not significant."
+     },
+     {
+      "heading": true,
+      "ord": 24,
+      "text": "Exchange and Clearing House Member Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Exchange and Clearing House Member Guarantees",
+      "text": "The Corporation is a member of various securities and derivative exchanges and clearinghouses, both in the U.S. and other countries. As a member, the Corporation may be required to pay a pro-rata share of the losses incurred by some of these organizations as a result of another member default and under other loss scenarios. The Corporation's potential obligations may be limited to its membership interests in such exchanges and clearinghouses, to the amount (or multiple) of the Corporation's contribution to the guarantee fund or, in limited instances, to the full pro-rata share of the residual losses after applying the guarantee fund. The Corporation's maximum potential exposure under these membership agreements is difficult to estimate; however, the Corporation has assessed the probability of making any such payments as remote."
+     },
+     {
+      "heading": true,
+      "ord": 26,
+      "text": "Prime Brokerage and Securities Clearing Services"
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Prime Brokerage and Securities Clearing Services",
+      "text": "In connection with its prime brokerage and clearing businesses, the Corporation performs securities clearance and settlement services with other brokerage firms and clearinghouses on behalf of its clients. Under these arrangements, the Corporation stands ready to meet the obligations of its clients with respect to securities transactions. The Corporation's obligations in this respect are secured by the assets in the clients' accounts and the accounts of their customers as well as by any proceeds received from the transactions cleared and settled by the Corporation on behalf of clients or their customers. The Corporation's maximum potential exposure under these arrangements is difficult to estimate; however, the potential for the Corporation to incur material losses pursuant to these arrangements is remote."
+     },
+     {
+      "heading": true,
+      "ord": 28,
+      "text": "Fixed Income Clearing Corporation Sponsored Member Repo Program"
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Fixed Income Clearing Corporation Sponsored Member Repo Program",
+      "text": "The Corporation acts as a sponsoring member in a repo program whereby the Corporation clears certain eligible resale and repurchase agreements through the Government Securities Division of the Fixed Income Clearing Corporation on behalf of clients that are sponsored members in accordance with the Fixed Income Clearing Corporation's rules. As part of this program, the Corporation guarantees the payment and"
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Fixed Income Clearing Corporation Sponsored Member Repo Program",
+      "text": "performance of its sponsored members to the Fixed Income Clearing Corporation. The Corporation's guarantee obligation is secured by a security interest in cash or high-quality securities collateral placed by clients with the clearinghouse and therefore, the potential for the Corporation to incur significant losses under this arrangement is remote. The Corporation's maximum potential exposure, without taking into consideration the related collateral, was $339.1 billion and $191.9 billion at December 31, 2025 and 2024."
+     },
+     {
+      "heading": true,
+      "ord": 31,
+      "text": "Other Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Other Guarantees",
+      "text": "In the normal course of business, the Corporation periodically guarantees the obligations of its affiliates in a variety of transactions including ISDA-related transactions and non-ISDA related transactions such as commodities trading, repurchase agreements, prime brokerage agreements and other transactions."
+     },
+     {
+      "heading": true,
+      "ord": 33,
+      "text": "Guarantees of Certain Long-term Debt"
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Guarantees of Certain Long-term Debt",
+      "text": "The Corporation, as the parent company, fully and unconditionally guarantees the securities issued by BofA Finance LLC, a consolidated finance subsidiary of the Corporation, and effectively provides for the full and unconditional guarantee of trust securities and capital securities issued by certain statutory trust companies that are 100 percent owned finance subsidiaries of the Corporation."
+     },
+     {
+      "heading": true,
+      "ord": 35,
+      "text": "Representations and Warranties Obligations and Corporate Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "Representations and Warranties Obligations and Corporate Guarantees",
+      "text": "The Corporation securitizes first-lien residential mortgage loans generally in the form of RMBS guaranteed by the GSEs or by GNMA in the case of FHA-insured, VA-guaranteed and Rural Housing Service-guaranteed mortgage loans, and sells pools of first-lien residential mortgage loans in the form of whole loans. In addition, in prior years, legacy companies and certain subsidiaries sold pools of first-lien residential mortgage loans and home equity loans as private-label securitizations or in the form of whole loans. In connection with these transactions, the Corporation or certain of its subsidiaries or legacy companies make and have made various representations and warranties. Breaches of these representations and warranties have resulted in and may continue to result in the requirement to repurchase mortgage loans or to otherwise make whole or provide indemnification or other remedies to sponsors, investors, securitization trusts, guarantors, insurers or other parties (collectively, repurchases)."
+     },
+     {
+      "heading": true,
+      "ord": 37,
+      "text": "Unresolved Repurchase Claims"
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "Unresolved Repurchase Claims",
+      "text": "Unresolved representations and warranties repurchase claims represent the notional amount of repurchase claims made by counterparties, typically the outstanding principal balance or the unpaid principal balance at the time of default. In the case of first-lien mortgages, the claim amount is often significantly greater than the expected loss amount due to the benefit of collateral and, in some cases, mortgage insurance or mortgage guarantee payments."
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Unresolved Repurchase Claims",
+      "text": "The notional amount of unresolved repurchase claims at both December 31, 2025 and 2024 was $2.1 billion. These balances included $837 million at both December 31, 2025 and 2024 of claims related to loans in specific private-label securitization groups or tranches where the Corporation owns substantially all of the outstanding securities or will otherwise realize the benefit of any repurchase claims paid."
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "Unresolved Repurchase Claims",
+      "text": "During 2025, the Corporation received $39 million in new repurchase claims that were not time-barred. During 2025, $37 million in claims were resolved."
+     },
+     {
+      "heading": true,
+      "ord": 41,
+      "text": "Reserve and Related Provision"
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "Reserve and Related Provision",
+      "text": "The reserve for representations and warranties obligations and corporate guarantees was $184 million at both December 31, 2025 and 2024 and is included in accrued expenses and other liabilities on the Consolidated Balance Sheet, and the related provision is included in other income in the Consolidated Statement of Income. The representations and warranties reserve represents the Corporation's best estimate of probable incurred losses, is based on its experience in previous negotiations, and is subject to judgment, a variety of assumptions and known or unknown uncertainties. At December 31, 2025, the estimated range of possible loss in excess of the accrued representations and warranties reserve was not significant. Future representations and warranties losses may occur in excess of the amounts recorded for these exposures; however, the Corporation does not expect such amounts to be material to the Corporation's financial condition and liquidity."
+     },
+     {
+      "heading": true,
+      "ord": 43,
+      "text": "Other Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "Other Contingencies",
+      "text": "In 2023, the Federal Deposit Insurance Corporation (FDIC) issued a final rule to impose a special assessment to recover certain estimated losses to the Deposit Insurance Fund (DIF) arising from the closures of Silicon Valley Bank and Signature Bank. The estimated losses will be recovered through quarterly special assessments collected from certain insured depository institutions, including the Corporation, and collection began during the three months ended June 30, 2024. At December 31, 2025 and 2024, the Corporation's accrual for its estimated share of the FDIC special assessment was $244 million and $1.7 billion. The decrease in the Corporation's accrual as of December 31, 2025 reflects quarterly assessments paid during 2025, as well as a $323 million reduction in the Corporation's estimated share of the FDIC special assessment during the second half of 2025. The final quarterly special assessment payment is scheduled for the first quarter of 2026. The FDIC retains the authority to impose a one-time supplemental assessment should actual losses to the DIF exceed the total amount collected, or provide an offset against regular deposit insurance assessments if collections exceed actual losses to the DIF. The Corporation would recognize any such adjustment in the period in which the underlying determination is made."
+     },
+     {
+      "heading": true,
+      "ord": 45,
+      "text": "Litigation and Regulatory Matters"
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "Litigation and Regulatory Matters",
+      "text": "In the ordinary course of business, the Corporation and its subsidiaries are routinely defendants in or parties to many pending and threatened legal, regulatory and governmental actions and proceedings. In view of the inherent difficulty of predicting the outcome of such matters, particularly where the claimants seek very large or indeterminate damages or where the matters present novel legal theories or involve a large number of parties, the Corporation generally cannot predict the eventual outcome of the pending matters, timing of the ultimate resolution of these matters, or eventual loss, fines or penalties related to each pending matter."
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "Litigation and Regulatory Matters",
+      "text": "As a matter develops, the Corporation, in conjunction with any outside counsel handling the matter, evaluates whether such matter presents a loss contingency that is probable and estimable, and, for the matters disclosed below, whether a loss in excess of any accrued liability is reasonably possible in future periods. Once the loss contingency is deemed to be both probable and estimable, the Corporation will establish an"
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "Litigation and Regulatory Matters",
+      "text": "accrued liability and record a corresponding amount of litigation-related expense. The Corporation continues to monitor the matter for further developments that could affect the amount of the accrued liability that has been previously established. Excluding expenses of internal and external legal service providers, litigation and regulatory investigation-related expense of $422 million, $266 million and $519 million was recognized in 2025, 2024 and 2023."
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "Litigation and Regulatory Matters",
+      "text": "For any matter disclosed in this Note for which a loss in future periods is reasonably possible and estimable (whether in excess of an accrued liability or where there is no accrued liability), the Corporation's estimated range of possible loss is $0 to $0.5 billion in excess of the accrued liability, if any, as of December 31, 2025."
+     },
+     {
+      "heading": false,
+      "ord": 50,
+      "subheading": "Litigation and Regulatory Matters",
+      "text": "The accrued liability and estimated range of possible loss are based upon currently available information and subject to significant judgment, a variety of assumptions and known and unknown uncertainties. The matters underlying the accrued liability and estimated range of possible loss are unpredictable and may change from time to time, and actual losses may vary significantly from the current estimate and accrual. The estimated range of possible loss does not represent the Corporation's maximum loss exposure."
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "Litigation and Regulatory Matters",
+      "text": "Information is provided below regarding the nature of the litigation or other contingency and, where specified, associated claimed damages. Based on current knowledge, and taking into account accrued liabilities, management does not believe that loss contingencies arising from pending matters, including the matters described below, will have a material adverse effect on the consolidated financial condition or liquidity of the Corporation. However, in light of the significant judgment, variety of assumptions and uncertainties involved in those matters, some of which are beyond the Corporation's control, and the very large or indeterminate damages sought in some of those matters, an adverse outcome in one or more of those matters could be material to the Corporation's business or results of operations for any particular reporting period, or cause significant reputational harm."
+     },
+     {
+      "heading": true,
+      "ord": 52,
+      "text": "Bank Secrecy Act/Anti-Money Laundering and Economic Sanctions Compliance"
+     },
+     {
+      "heading": false,
+      "ord": 53,
+      "subheading": "Bank Secrecy Act/Anti-Money Laundering and Economic Sanctions Compliance",
+      "text": "BANA agreed to a Consent Order announced by the Office of the Comptroller of the Currency (OCC) on December 23, 2024, and the Corporation continues to respond to requests for information from other regulators, relating to certain aspects of its BSA/AML and Economic Sanctions Compliance Programs (Programs). Since late 2023, the Corporation has been working with regulators to make changes to its Programs and has already completed significant steps to satisfy requirements of the Consent Order. The Corporation does not believe that these issues relating to the Programs will have a material adverse financial impact on the Corporation."
+     },
+     {
+      "heading": true,
+      "ord": 54,
+      "text": "Deposit Insurance Assessment"
+     },
+     {
+      "heading": false,
+      "ord": 55,
+      "subheading": "Deposit Insurance Assessment",
+      "text": "In 2017, the FDIC filed suit against BANA in the U.S. District Court for the District of Columbia (DC District Court) alleging that BANA underpaid assessments to the DIF in the 2012-2014 time frame and asserting claims under the Federal Deposit Insurance Act and for unjust enrichment. The FDIC Enforcement Section has also conducted a parallel investigation related to the same alleged underpayments. On March 31, 2025, the DC District Court granted the FDIC's motion for summary judgment in the amount of $540 million plus interest, related to assessments to the DIF. At the same time, the DC District Court granted BANA's motion for summary judgment, finding that the FDIC is not entitled to recover with respect to assessments to the DIF totaling $583 million. The DC District Court denied the other claims and counterclaims in the case. On July 3, 2025, BANA paid the FDIC a total of $657 million which reflects the judgment and BANA's calculation of interest, which had been previously accrued by the Corporation. The FDIC seeks an additional payment of approximately $255 million and additional interest that continues to accrue based on the FDIC's methodology for calculating interest, which BANA disputes. Pending the DC District Court's resolution, BANA has pledged security satisfactory to the FDIC with respect to the disputed amount of interest."
+     },
+     {
+      "heading": true,
+      "ord": 56,
+      "text": "Fair Access to Banking"
+     },
+     {
+      "heading": false,
+      "ord": 57,
+      "subheading": "Fair Access to Banking",
+      "text": "The Corporation is responding to demands and requests regarding \"fair access to banking,\" including those resulting from Executive Order 14331 \"Guaranteeing Fair Banking for All Americans\" which directed government agencies to review financial institutions' policies and practices for providing, maintaining, or discontinuing financial products or services to certain clients or potential clients."
+     },
+     {
+      "heading": true,
+      "ord": 58,
+      "text": "LIBOR"
+     },
+     {
+      "heading": false,
+      "ord": 59,
+      "subheading": "LIBOR",
+      "text": "Beginning in 2011, multiple class actions were filed against the Corporation, BANA and certain Merrill Lynch entities, as well as other banks on the U.S. Dollar LIBOR panel. These actions alleged that defendants manipulated LIBOR during the financial crisis and asserted a variety of antitrust and other claims and"
+     },
+     {
+      "heading": false,
+      "ord": 60,
+      "subheading": "LIBOR",
+      "text": "sought monetary and injunctive relief. The relevant cases were consolidated in the U.S. District Court for the Southern District of New York (NY District Court) and on September 25, 2025, the NY District Court granted Defendants' motion for summary judgment and dismissed all remaining claims against the Corporation, BANA, the Merrill Lynch entities and all other defendant banks. Plaintiffs have appealed to the U.S. Court of Appeals for the Second Circuit."
+     },
+     {
+      "heading": true,
+      "ord": 61,
+      "text": "Unemployment Insurance Prepaid Cards"
+     },
+     {
+      "heading": false,
+      "ord": 62,
+      "subheading": "Unemployment Insurance Prepaid Cards",
+      "text": "Beginning in January 2021, BANA was named as a defendant in putative class action and mass action lawsuits related to its administration of prepaid debit cards to distribute unemployment and other state benefits, including for the State of California, which was the largest program administered by BANA as measured by total benefits and number of participants. The California lawsuits have been consolidated into a multidistrict litigation in the U.S. District Court for the Southern District of California where plaintiffs assert claims for violations of the Electronic Fund Transfer Act, state statutory and common law claims and due process, and seek monetary damages and injunctive relief based on allegations that BANA failed to properly investigate and remediate cardholder claims of fraudulent transactions and to prevent fraud, among other allegations."
+     },
+     {
+      "heading": false,
+      "ord": 63,
+      "subheading": "Unemployment Insurance Prepaid Cards",
+      "text": "On June 16, 2025, the U.S. District Court for the Southern District of California (CA District Court) issued an order certifying classes of certain individuals who received California unemployment benefits via BANA prepaid debit cards. On October 17, 2025, BANA filed a motion for partial summary judgment. The motion remains pending."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm"
+ },
+ "terms_not_found": [
+  "zelle",
+  "arizona",
+  "chase",
+  "d:arizona",
+  "fargo",
+  "jpmorgan",
+  "warning",
+  "wells"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "CFPB",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0000070858-24-000280",
+   "filed_date": "2024-10-29",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "The Corporation has been responding to an inquiry from the Consumer Financial Protection Bureau (CFPB) regarding the Corporation's processing of electronic payments of funds through the Zelle network. The CFPB staff has initiated discussions with the Corporation to pursue a resolution of the inquiry or file an enforcement action. The Corporation is evaluating next steps, including litigation.",
+   "paragraph_id": "par_a4c404bd6187ac59",
+   "paragraph_text": "The Corporation has been responding to an inquiry from the Consumer Financial Protection Bureau (CFPB) regarding the Corporation's processing of electronic payments of funds through the Zelle network. The CFPB staff has initiated discussions with the Corporation to pursue a resolution of the inquiry or file an enforcement action. The Corporation is evaluating next steps, including litigation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085824000280/bac-20240930.htm"
+  },
+  "id": "inq_5ab25be68ef4e6ee",
+  "last_mention": [
+   {
+    "accession": "0000070858-25-000139",
+    "filed_date": "2025-02-25",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "On December 20, 2024, the Consumer Financial Protection Bureau (CFPB) filed suit against BANA, JPMorgan Chase Bank, N.A., Wells Fargo Bank, N.A., and Early Warning Services, LLC in the U.S. District Court for the District of Arizona with respect to BANA's and co-defendants' processing of electronic payments of funds through the Zelle network. The CFPB alleges that BANA and its co-defendants violated the Consumer Financial Protection Act by not adequately protecting consumers from fraud on the Zelle network and the Electronic Fund Transfer Act by not reasonably investigating and reimbursing disputed Zelle transfers, and seeks both monetary and injunctive relief.",
+    "paragraph_id": "par_e9e624d78fa065e2",
+    "paragraph_text": "On December 20, 2024, the Consumer Financial Protection Bureau (CFPB) filed suit against BANA, JPMorgan Chase Bank, N.A., Wells Fargo Bank, N.A., and Early Warning Services, LLC in the U.S. District Court for the District of Arizona with respect to BANA's and co-defendants' processing of electronic payments of funds through the Zelle network. The CFPB alleges that BANA and its co-defendants violated the Consumer Financial Protection Act by not adequately protecting consumers from fraud on the Zelle network and the Electronic Fund Transfer Act by not reasonably investigating and reimbursing disputed Zelle transfers, and seeks both monetary and injunctive relief.",
+    "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000139/bac-20241231.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "CFPB: Zelle electronic payments processing"
+ },
+ "ticker": "BAC",
+ "truncated": false,
+ "verify_version": "1"
+}

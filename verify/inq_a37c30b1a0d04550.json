@@ -1,0 +1,749 @@
+{
+ "cik": "0001111711",
+ "company_name": "NISOURCE INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "On September 13, 2018, a series of fires and explosions occurred in Lawrence, Andover and North Andover, Massachusetts related to the delivery of natural gas by Columbia of Massachusetts (the \"Greater Lawrence Incident\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "Columbia of Massachusetts has replaced the cast iron and bare steel gas pipeline system in the affected area and restored service to nearly all of the gas meters."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "In addition, on February 26, 2020, the Company and Columbia of Massachusetts entered into agreements with the U.S. Attorney's Office to resolve the U.S. Attorney's Office's investigation relating to the Greater Lawrence Incident, as described below."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "The Massachusetts DPU also is authorized to investigate potential violations of the Columbia of Massachusetts emergency response plan and to assess penalties of up to $250,000 per violation per day, or up to $20 million per related series of violations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Pursuant to these authorities, the DPU is investigating Columbia of Massachusetts as described below."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Columbia of Massachusetts will likely be subject to potential compliance actions related to the Greater Lawrence Incident and the restoration work following the incident, the timing and outcomes of which are uncertain at this time."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "The Phase I report's conclusions were statewide and contained no specific conclusions about Columbia of Massachusetts."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "The Phase II report made several observations about and recommendations to Massachusetts gas companies, including Columbia of Massachusetts, with regard to safety culture and assets."
+    }
+   ],
+   "sentences_with_term": 40,
+   "term": "columbia"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "The Massachusetts Governor's Office declared a state of emergency, authorizing the Massachusetts DPU to order another utility company to coordinate the restoration of utility services in Lawrence, Andover and North Andover."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "We are subject to inquiries and investigations by government authorities and regulatory agencies regarding the Greater Lawrence Incident, including the Massachusetts DPU and the Massachusetts Attorney General's Office, as described below."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Under Massachusetts law, the DPU is authorized to investigate potential violations of pipeline safety regulations and to assess a civil penalty of up to $218,647 for a violation of federal pipeline safety regulations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "The Massachusetts DPU also is authorized to investigate potential violations of the Columbia of Massachusetts emergency response plan and to assess penalties of up to $250,000 per violation per day, or up to $20 million per related series of violations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Further, as a result of the declaration of emergency by the Governor, the DPU is authorized to investigate potential violations of the DPU's operational directives during the restoration efforts and assess penalties of up to $1 million per violation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Pursuant to these authorities, the DPU is investigating Columbia of Massachusetts as described below."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "After the Greater Lawrence Incident, the Massachusetts DPU retained an independent evaluator to conduct a statewide examination of the safety of the natural gas distribution system and the operational and maintenance functions of natural gas companies in the Commonwealth of Massachusetts."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "Through authority granted by the Massachusetts Governor under the state of emergency, the Chair of the Massachusetts DPU has directed all natural gas distribution companies operating in the Commonwealth to fund the statewide examination."
+    }
+   ],
+   "sentences_with_term": 27,
+   "term": "dpu"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "The Massachusetts Governor's Office declared a state of emergency, authorizing the Massachusetts DPU to order another utility company to coordinate the restoration of utility services in Lawrence, Andover and North Andover."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Further, as a result of the declaration of emergency by the Governor, the DPU is authorized to investigate potential violations of the DPU's operational directives during the restoration efforts and assess penalties of up to $1 million per violation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "Through authority granted by the Massachusetts Governor under the state of emergency, the Chair of the Massachusetts DPU has directed all natural gas distribution companies operating in the Commonwealth to fund the statewide examination."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 75,
+     "sentence": "In connection with the Greater Lawrence Incident, Columbia of Massachusetts, in cooperation with the Massachusetts Governor's office, replaced the entire affected 45-mile cast iron and bare steel pipeline system that delivers gas to approximately 7,500 gas meters, the majority of which serve residences and approximately 700 of which serve businesses impacted in the Greater Lawrence Incident."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "governor"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "On September 13, 2018, a series of fires and explosions occurred in Lawrence, Andover and North Andover, Massachusetts related to the delivery of natural gas by Columbia of Massachusetts (the \"Greater Lawrence Incident\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "The Massachusetts Governor's Office declared a state of emergency, authorizing the Massachusetts DPU to order another utility company to coordinate the restoration of utility services in Lawrence, Andover and North Andover."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "Columbia of Massachusetts has replaced the cast iron and bare steel gas pipeline system in the affected area and restored service to nearly all of the gas meters."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "We are subject to inquiries and investigations by government authorities and regulatory agencies regarding the Greater Lawrence Incident, including the Massachusetts DPU and the Massachusetts Attorney General's Office, as described below."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "In addition, on February 26, 2020, the Company and Columbia of Massachusetts entered into agreements with the U.S. Attorney's Office to resolve the U.S. Attorney's Office's investigation relating to the Greater Lawrence Incident, as described below."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Massachusetts Investigations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Under Massachusetts law, the DPU is authorized to investigate potential violations of pipeline safety regulations and to assess a civil penalty of up to $218,647 for a violation of federal pipeline safety regulations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "The Massachusetts DPU also is authorized to investigate potential violations of the Columbia of Massachusetts emergency response plan and to assess penalties of up to $250,000 per violation per day, or up to $20 million per related series of violations."
+    }
+   ],
+   "sentences_with_term": 56,
+   "term": "massachusetts"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 25,
+     "sentence": "On October 25, 2019, the Massachusetts DPU issued two orders opening public investigations into Columbia of Massachusetts with respect to the Greater Lawrence Incident."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 66,
+     "sentence": "On October 1, 2019, NIPSCO announced the opening of its next round of RFP to consider potential resources to meet the future electric needs of its customers."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "opening"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001111711-20-000013",
+  "filed_date": "2020-02-28",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 128,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "For a description of our legal proceedings, see Note 19-C \"Legal Proceedings\" in the Notes to Consolidated Financial Statements."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 19"
+   },
+   {
+    "characters": 45702,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 78,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "A. Contractual Obligations. We have certain contractual obligations requiring payments at specified periods. The obligations include long-term debt, lease obligations, energy commodity contracts and obligations for various services including pipeline capacity and outsourcing of IT services. The total contractual obligations in existence at December 31, 2019 and their maturities were:"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "(in millions) | Total | 2020 | 2021 | 2022 | 2023 | 2024 | After\nLong-term debt (1) | $ | 7,738.6 | $ | - | $ | 63.6 | $ | 530.0 | $ | 600.0 | $ | - | $ | 6,545.0\nInterest payments on long-term debt | 6,214.2 | 342.0 | 340.7 | 337.1 | 311.1 | 299.9 | 4,583.4\nFinance leases(2) | 325.9 | 27.2 | 27.3 | 26.8 | 23.1 | 19.9 | 201.6\nOperating leases(3) | 79.1 | 15.6 | 9.4 | 8.2 | 7.6 | 6.6 | 31.7\nEnergy commodity contracts(4) | 95.9 | 65.5 | 30.4 | - | - | - | -\nService obligations:\nPipeline service obligations | 3,450.7 | 605.0 | 590.1 | 546.8 | 357.2 | 237.5 | 1,114.1\nIT service obligations | 153.2 | 63.6 | 49.4 | 38.0 | 1.1 | 1.1 | -\nOther service obligations(5) | 59.8 | 45.8 | 14.0 | - | - | - | -\nOther liabilities | 27.3 | 27.3 | - | - | - | - | -\nTotal contractual obligations | $ | 18,144.7 | $ | 1,192.0 | $ | 1,124.9 | $ | 1,486.9 | $ | 1,300.1 | $ | 565.0 | $ | 12,475.8"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "(1) Long-term debt balance excludes unamortized issuance costs and discounts of $70.5 million."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "(2) Finance lease payments shown above are inclusive of interest totaling $108.3 million."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "(3) Operating lease payments shown above are inclusive of interest totaling $14.3 million. Operating lease balances do not include obligations for possible fleet vehicle lease renewals beyond the initial lease term. While we have the ability to renew these leases beyond the initial term, we are not reasonably certain (as that term is defined in ASC 842) to do so. If we were to continue the fleet vehicle leases outstanding at December 31, 2019, payments would be $34.5 million in 2020, $28.3 million in 2021, $23.4 million in 2022, $19.9 million in 2023, $15.2 million in 2024 and $15.2 million thereafter."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "(4)In January 2020, NIPSCO signed new coal contract commitments of $14.4 million for 2020. These contracts are not included above."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "(5)In February 2020, NIPSCO signed a new railcar coal transportation contract commitment of $12.0 million for 2020. This contract is not included above."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "Operating and Finance Lease Commitments. We lease assets in several areas of our operations including corporate and field offices, railcars, fleet vehicles and certain IT assets. Payments made in connection with operating and month-to-month leases were $52.5 million in 2019, $49.1 million in 2018 and $49.5 million in 2017, and are primarily charged to operation and maintenance expense as incurred. See Note 16, \"Leases\" for additional details."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "",
+      "text": "Purchase and Service Obligations. We have entered into various purchase and service agreements whereby we are contractually obligated to make certain minimum payments in future periods. Our purchase obligations are for the purchase of physical quantities of natural gas, electricity and coal. Our service agreements encompass a broad range of business support and maintenance functions which are generally described below."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "",
+      "text": "Our subsidiaries have entered into various energy commodity contracts to purchase physical quantities of natural gas, electricity and coal. These amounts represent minimum quantities of these commodities we are obligated to purchase at both fixed and variable prices. To the extent contractual purchase prices are variable, obligations disclosed in the table above are valued at market prices as of December 31, 2019."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "",
+      "text": "In July 2008, the IURC issued an order approving NIPSCO's purchase power agreements with subsidiaries of Iberdrola Renewables, Buffalo Ridge I LLC and Barton Windpower LLC. These agreements provide NIPSCO the opportunity and obligation to purchase up to 100 MW of wind power generated commencing in early 2009. The contracts extend 15 and 20 years, representing 50 MW of wind power each. No minimum quantities are specified within these agreements due to the variability of electricity generation from wind, so no amounts related to these contracts are included in the table above. Upon any termination of the agreements by NIPSCO for any reason (other than material breach by Buffalo Ridge I LLC or Barton Windpower LLC), NIPSCO may be required to pay a termination charge that could be material depending on the events giving rise to termination and the timing of the termination. NIPSCO began purchasing wind power in April 2009."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "",
+      "text": "We have pipeline service agreements that provide for pipeline capacity, transportation and storage services. These agreements, which have expiration dates ranging from 2020 to 2045, require us to pay fixed monthly charges."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "",
+      "text": "NIPSCO has contracts with three major rail operators providing for coal transportation services for which there are certain minimum payments. These service contracts extend for various periods through 2021."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "",
+      "text": "We have executed agreements with multiple IT service providers. The agreements extend for various periods through 2024."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "",
+      "text": "B. Guarantees and Indemnities. We and certain subsidiaries enter into various agreements providing financial or performance assurance to third parties on behalf of certain subsidiaries as part of normal business. Such agreements include guarantees and stand-by letters of credit. These agreements are entered into primarily to support or enhance the creditworthiness otherwise attributed to a subsidiary on a stand-alone basis, thereby facilitating the extension of sufficient credit to accomplish the subsidiaries' intended commercial purposes. At December 31, 2019 and 2018, we had issued stand-by letters of credit of $10.2 million for the benefit of third parties."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "",
+      "text": "C. Legal Proceedings."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "",
+      "text": "On September 13, 2018, a series of fires and explosions occurred in Lawrence, Andover and North Andover, Massachusetts related to the delivery of natural gas by Columbia of Massachusetts (the \"Greater Lawrence Incident\"). The Greater Lawrence Incident resulted in one fatality and a number of injuries, damaged multiple homes and businesses, and caused the temporary evacuation of significant portions of each municipality. The Massachusetts Governor's Office declared a state of emergency, authorizing the Massachusetts DPU to order another utility company to coordinate the restoration of utility services in Lawrence, Andover and North Andover. The incident resulted in the interruption of gas for approximately 7,500 gas meters, the majority of which served residences and approximately 700 of which served businesses, and the interruption of other utility service more broadly in the area. Columbia of Massachusetts has replaced the cast iron and bare steel gas pipeline system in the affected area and restored service to nearly all of the gas meters. See \" - E. Other Matters - Greater Lawrence Pipeline Replacement\" below for more information."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "",
+      "text": "We are subject to inquiries and investigations by government authorities and regulatory agencies regarding the Greater Lawrence Incident, including the Massachusetts DPU and the Massachusetts Attorney General's Office, as described below. We are cooperating with all inquiries and investigations. In addition, on February 26, 2020, the Company and Columbia of Massachusetts entered into agreements with the U.S. Attorney's Office to resolve the U.S. Attorney's Office's investigation relating to the Greater Lawrence Incident, as described below."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "",
+      "text": "NTSB Investigation. As previously disclosed, the NTSB concluded its investigation into the Greater Lawrence Incident, and we are implementing the one remaining safety recommendation resulting from the investigation."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "",
+      "text": "Massachusetts Investigations. Under Massachusetts law, the DPU is authorized to investigate potential violations of pipeline safety regulations and to assess a civil penalty of up to $218,647 for a violation of federal pipeline safety regulations. A separate violation occurs for each day of violation up to $2.2 million for a related series of violations. The Massachusetts DPU also is authorized to investigate potential violations of the Columbia of Massachusetts emergency response plan and to assess penalties of up to $250,000 per violation per day, or up to $20 million per related series of violations. Further, as a result of the declaration of emergency by the Governor, the DPU is authorized to investigate potential violations of the DPU's operational directives during the restoration efforts and assess penalties of up to $1 million per violation. Pursuant to these authorities, the DPU is investigating Columbia of Massachusetts as described below. Columbia of Massachusetts will likely be subject to potential compliance actions related to the Greater Lawrence Incident and the restoration work following the incident, the timing and outcomes of which are uncertain at this time."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "",
+      "text": "After the Greater Lawrence Incident, the Massachusetts DPU retained an independent evaluator to conduct a statewide examination of the safety of the natural gas distribution system and the operational and maintenance functions of natural gas companies in the Commonwealth of Massachusetts. Through authority granted by the Massachusetts Governor under the state of emergency, the Chair of the Massachusetts DPU has directed all natural gas distribution companies operating in the Commonwealth to fund the statewide examination. The statewide examination is complete. The Phase I report, which was issued in May 2019, included a program level assessment and evaluation of natural gas distribution companies. The Phase I report's conclusions were statewide and contained no specific conclusions about Columbia of Massachusetts. Phase II, which was focused on field assessments of each Massachusetts gas company, concluded in December 2019. The Phase II report made several observations about and recommendations to Massachusetts gas companies, including Columbia of Massachusetts, with regard to safety culture and assets. The final report was issued in late January 2020, and the DPU directed each natural gas distribution company operating in Massachusetts to submit a plan in response to the report no later than February 28, 2020."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "",
+      "text": "On September 11, 2019, the Massachusetts DPU issued an order directing Columbia of Massachusetts to take several specific actions to address concerns related to service lines abandoned during the restoration work following the Greater Lawrence Incident and to furnish certain information and periodic reports to the DPU."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "",
+      "text": "On October 1, 2019, the Massachusetts DPU issued four orders to Columbia of Massachusetts in connection with the service lines abandoned during the Greater Lawrence Incident restoration, which require: (1) the submission of a detailed work plan to the DPU, (2) the completion of quality control work on certain abandoned services, (3) the payment for a third-party independent audit, to be contracted through the DPU, of all gas pipeline work completed as part of the incident restoration effort, and (4) prompt and full response to any requests for information by the third-party auditor. The Massachusetts DPU retained an independent evaluator to conduct this audit, and that third party is currently evaluating compliance with Massachusetts and federal law, as well as any other operational or safety risks that may be posed by the pipeline work. The audit scope also includes Columbia of Massachusetts' operations in the Lawrence Division and other service territories as appropriate."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "",
+      "text": "Also in October 2019, the Massachusetts DPU issued three additional orders requiring: (1) daily leak surveillance and reporting in areas where abandoned services are located, (2) completion by November 15, 2019 of the work plan previously submitted describing how Columbia of Massachusetts would address the estimated 2,200 locations at which an inside meter set was moved outside the property as part of the abandoned service work completed during the Greater Lawrence Incident restoration, and (3) submission of a report by December 2, 2019 showing any patterns, trends or correlations among the non-compliant work related to the abandonment of service lines, gate boxes and curb boxes during the incident restoration."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "",
+      "text": "On October 3, 2019, the Massachusetts DPU notified Columbia of Massachusetts that, absent DPU approval, it is currently allowed to perform only emergency work on its gas distribution system throughout its service territories in Massachusetts. The restrictions do not apply to Columbia of Massachusetts' work to address the previously identified issues with abandoned service lines and valve boxes in the Greater Lawrence, Massachusetts area. Columbia of Massachusetts is subject to daily monitoring by the DPU on any work that Columbia of Massachusetts conducts in Massachusetts. Such restrictions on work remain in place until modified by the DPU."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "",
+      "text": "On October 25, 2019, the Massachusetts DPU issued two orders opening public investigations into Columbia of Massachusetts with respect to the Greater Lawrence Incident. The Massachusetts DPU opened the first investigation under its authority to determine compliance with federal and state pipeline safety laws and regulations, and to investigate Columbia of Massachusetts' responsibility for and response to the Greater Lawrence Incident and its restoration efforts following the incident. The Massachusetts DPU opened the second investigation under its authority to determine whether a gas distribution company has violated established standards regarding acceptable performance for emergency preparedness and restoration of service to investigate efforts by Columbia of Massachusetts to prepare for and restore service following the Greater Lawrence Incident. Separate penalties are applicable under each exercise of authority."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "",
+      "text": "On December 23, 2019, the Massachusetts DPU issued an order defining the scope of its investigation into the response of Columbia of Massachusetts related to the Greater Lawrence Incident. The DPU identified three distinct time frames in which Columbia of Massachusetts handled emergency response and restoration directly: (1) September 13-14, 2018, (2) September 21 through December 16, 2018 (the Phase I restoration), and (3) September 27, 2019 through completion of restoration of outages resulting from the gas release event in Lawrence, Massachusetts that occurred on September 27, 2019. The DPU determined that it is appropriate to investigate separately, for each time period described above, the areas of response, recovery and restoration for which Columbia of Massachusetts was responsible. The DPU noted that it also may investigate the continued restoration and related repair work that took place after December 16, 2018 and, depending on the outcome of that investigation, may deem it appropriate to consider that period of restoration as an additional separate time period."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "",
+      "text": "The DPU also noted that its investigation into all of the above described time periods is ongoing and that if the DPU determines, based on its investigation, that it is appropriate to treat the separate time frames as separate emergency events, it may impose up to the maximum statutory penalty for each event, pursuant to Mass. G.L. c. 164 Section 1J. This provision authorizes the DPU to investigate potential violations of the Columbia of Massachusetts emergency response plan and to assess penalties of up to $250,000 per violation per day, or up to $20 million per related series of violations. The DPU noted that at this preliminary stage of the investigation, it does not have the factual basis to make those determinations."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "",
+      "text": "In connection with its investigation related to the Greater Lawrence Incident, on February 4, 2020, the Massachusetts Attorney General's Office issued a request for documents primarily focused on the restoration work following the incident."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "",
+      "text": "Columbia of Massachusetts is cooperating with the investigations set forth above as well as other inquiries resulting from an increased amount of enforcement activity, for all of which the outcomes are uncertain at this time."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "",
+      "text": "Massachusetts Legislative Matters. On November 12, 2019, the Joint Committee on Telecommunications, Utilities and Energy held a hearing that focused on gas safety, but the Committee has not taken action on any bills. Increased scrutiny related to gas system safety and regulatory oversight in Massachusetts, including additional legislative oversight hearings and new legislative proposals, is expected to continue during the current two-year legislative session that ends in December 2020."
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "",
+      "text": "U.S. Department of Justice Investigation. As previously disclosed, the Company and Columbia of Massachusetts are subject to a criminal investigation related to the Greater Lawrence Incident that is being conducted under the supervision of the U.S. Attorney's Office. The initial grand jury subpoenas were served on the Company and Columbia of Massachusetts on September 24, 2018."
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "",
+      "text": "On February 26, 2020, the Company and Columbia of Massachusetts entered into agreements with the U.S. Attorney's Office to resolve the U.S. Attorney's Office's investigation relating to the Greater Lawrence Incident. Columbia of Massachusetts agreed to plead guilty in the United States District Court for the District of Massachusetts (the \"Court\") to violating the Natural Gas Pipeline Safety Act (the \"Plea Agreement\"), and the Company entered into a DPA."
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "",
+      "text": "Under the Plea Agreement, which must be approved by the Court, Columbia of Massachusetts will be subject to the following terms, among others: (i) a criminal fine in the amount of $53,030,116 paid within 30 days of sentencing; (ii) a three year probationary period that will early terminate upon a sale of Columbia of Massachusetts or a sale of its gas distribution business to a qualified third-party buyer consistent with certain requirements; (iii) compliance with each of the NTSB recommendations stemming from the Greater Lawrence Incident; and (iv) employment of an in-house monitor during the term of the probationary period."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "",
+      "text": "Under the DPA, the U.S. Attorney's Office agreed to defer prosecution of the Company in connection with the Greater Lawrence Incident for a three-year period (which three-year period may be extended for twelve (12) months upon the U.S. Attorney's Office's determination of a breach of the DPA) subject to certain obligations of the Company, including, but not limited to, the following: (i) the Company will use reasonable best efforts to sell Columbia of Massachusetts or Columbia of Massachusetts' gas distribution business to a qualified third-party buyer consistent with certain requirements, and, upon the completion of any such sale, the Company will cease and desist any and all gas pipeline and distribution activities in the District of Massachusetts; (ii) the Company will forfeit and pay, within 30 days of the later of the sale becoming final or the date on which post-closing adjustments to the purchase price are finally determined in accordance with the agreement to sell Columbia Gas of Massachusetts or its gas distribution business, a fine equal to the total amount of any profit or gain from any sale of Columbia of Massachusetts or its gas distribution business, with the amount of profit or gain determined as provided in the DPA; and (iii) the Company agrees as to each of the Company's subsidiaries involved in the distribution of gas through pipeline facilities in Massachusetts, Indiana, Ohio, Pennsylvania, Maryland, Kentucky and Virginia to implement and adhere to each of the recommendations from the NTSB stemming from the Greater Lawrence Incident. Pursuant to the DPA, if the Company complies with all of its obligations under the DPA, including, but not limited to those identified above, the U.S. Attorney's Office will not file any criminal charges against the Company related to the Greater Lawrence Incident. If Columbia of Massachusetts' guilty plea is not accepted by the Court or is withdrawn for any reason, or if Columbia of Massachusetts should fail to perform an obligation under the Plea Agreement prior to the sale of Columbia of Massachusetts or its gas distribution business, the U.S. Attorney's Office may, at its sole option, render the DPA null and void."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "",
+      "text": "U.S. Congressional Activity. On September 30, 2019, the U.S. Pipeline Safety Act expired. There is no effect on PHMSA's authority. Action on past re-authorization bills has extended past the expiration date and action on this re-authorization is expected to continue well into 2020. Pipeline safety jurisdiction resides with the U.S. Senate Commerce Committee, and is divided between two committees in the U.S. House of Representatives (Energy and Commerce, and Transportation and Infrastructure). Legislative proposals are currently in various stages of committee development and the timing of further action is uncertain. Certain legislative proposals, if enacted into law, may increase costs for natural gas industry companies, including the Company and Columbia of Massachusetts."
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "",
+      "text": "SEC Investigation. On November 27, 2019, the SEC staff notified the Company that it concluded its investigation related to disclosures made by the Company prior to the Greater Lawrence Incident and, based on the information provided as of such date, it does not intend to recommend an enforcement action against the Company."
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "",
+      "text": "Private Actions. Various lawsuits, including several purported class action lawsuits, have been filed by various affected residents or businesses in Massachusetts state courts against the Company and/or Columbia of Massachusetts in connection with the Greater Lawrence Incident. A special judge has been appointed to hear all pending and future cases and the class actions have been consolidated into one class action. On January 14, 2019, the special judge granted the parties' joint motion to stay all cases until April 30, 2019 to allow mediation, and the parties subsequently agreed to extend the stay until July 25, 2019. The class action lawsuits allege varying causes of action, including those for strict liability for ultra-hazardous activity, negligence, private nuisance, public nuisance, premises liability, trespass, breach of warranty, breach of contract, failure to warn, unjust enrichment, consumer protection act claims, negligent, reckless and intentional infliction of emotional distress and gross negligence, and seek actual compensatory damages, plus treble damages, and punitive damages."
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "",
+      "text": "On July 26, 2019, the Company, Columbia of Massachusetts and NiSource Corporate Services Company, a subsidiary of the Company, entered into a term sheet with the class action plaintiffs under which they agreed to settle the class action claims in connection with the Greater Lawrence Incident. Columbia of Massachusetts agreed to pay $143 million into a settlement fund to compensate the settlement class and the settlement class agreed to release Columbia of Massachusetts and affiliates from all claims arising out of or related to the Greater Lawrence Incident. The following claims are not covered under the proposed settlement because they are not part of the consolidated class action: (1) physical bodily injury and wrongful death; (2) insurance subrogation, whether equitable, contractual or otherwise; and (3) claims arising out of appliances that are subject to the Massachusetts DPU orders. Emotional distress and similar claims are covered under the proposed settlement unless they are secondary to a physical bodily injury. The settlement class is defined under the term sheet as all persons and businesses in the three municipalities of Lawrence, Andover and North Andover, Massachusetts, subject to certain limited exceptions. The motion for preliminary approval and the settlement documents were filed on September 25, 2019. The preliminary approval court hearing was held on October 7, 2019 and the court issued an order granting preliminary approval of the settlement on October 11, 2019. The proposed settlement is subject to final court approval, and a hearing occurred on February 27, 2020. The court took the matter under advisement."
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "",
+      "text": "Many residents and business owners have submitted individual damage claims to Columbia of Massachusetts. Most of the wrongful death and bodily injury claims that have been asserted have been settled, and we continue to discuss potential settlements with plaintiffs asserting such claims. In addition, the Commonwealth of Massachusetts is seeking reimbursement from Columbia of Massachusetts for its expenses incurred in connection with the Greater Lawrence Incident. The outcomes and impacts of such private actions are uncertain at this time."
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "",
+      "text": "Financial Impact. Since the Greater Lawrence Incident, we have recorded expenses of approximately $1,041 million for third-party claims and fines, penalties and settlements associated with government investigations. We estimate that total costs related to third-party claims and fines, penalties and settlements associated with government investigations resulting from the incident will range from $1,041 million to $1,065 million, depending on the number, nature, final outcome and value of third-party claims and the final outcome of government investigations. With regard to third-party claims, these costs include, but are not limited to, personal injury and property damage claims, damage to infrastructure, business interruption claims, and mutual aid payments to other utilities assisting with the restoration effort. These costs do not include costs of certain third-party claims and fines, penalties or settlements associated with government investigations that we are not able to estimate, nor do they include non-claims related and government investigation-related legal expenses resulting from the incident and the capital cost of the pipeline replacement, which are set forth in \" - E. Other Matters - Greater Lawrence Incident Restoration\" and \"- Greater Lawrence Incident Pipeline Replacement,\" respectively, below."
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "",
+      "text": "The process for estimating costs associated with third-party claims and fines, penalties, and settlements associated with government investigations relating to the Greater Lawrence Incident requires management to exercise significant judgment based on a number of assumptions and subjective factors. As more information becomes known, including additional information regarding ongoing investigations, management's estimates and assumptions regarding the financial impact of the Greater Lawrence Incident may change."
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "",
+      "text": "The aggregate amount of third-party liability insurance coverage available for losses arising from the Greater Lawrence Incident is $800 million. We have collected the entire $800 million as of December 31, 2019. Total expenses related to the incident have exceeded the total amount of insurance coverage available under our policies. Refer to \"- E. Other Matters - Greater Lawrence Incident Restoration,\" below for a summary of third-party claims-related expense activity and associated insurance recoveries recorded since the Greater Lawrence Incident."
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "",
+      "text": "We are also party to certain other claims, regulatory and legal proceedings arising in the ordinary course of business in each state in which we have operations, none of which is deemed to be individually material at this time."
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "",
+      "text": "Due to the inherent uncertainty of litigation, there can be no assurance that the resolution of any particular claim, proceeding or investigation related to the Greater Lawrence Incident or otherwise would not have a material adverse effect on our results of operations, financial position or liquidity. Certain matters in connection with the Greater Lawrence Incident have had or may have a material impact as described above. If one or more of such additional or other matters were decided against us, the effects could be material to our results of operations in the period in which we would be required to record or adjust the related liability and could also be material to our cash flows in the periods that we would be required to pay such liability."
+     },
+     {
+      "heading": false,
+      "ord": 45,
+      "subheading": "",
+      "text": "D. Environmental Matters. Our operations are subject to environmental statutes and regulations related to air quality, water quality, hazardous waste and solid waste. We believe that we are in substantial compliance with the environmental regulations currently applicable to our operations."
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "",
+      "text": "It is management's continued intent to address environmental issues in cooperation with regulatory authorities in such a manner as to achieve mutually acceptable compliance plans. However, there can be no assurance that fines and penalties will not be incurred. Management expects a significant portion of environmental assessment, improvement and remediation costs to be recoverable through rates for certain of our companies."
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "",
+      "text": "As of December 31, 2019 and 2018, we had recorded a liability of $104.4 million and $101.2 million, respectively, to cover environmental remediation at various sites. The current portion of this liability is included in \"Legal and environmental\" in the Consolidated Balance Sheets. The noncurrent portion is included in \"Other noncurrent liabilities.\" We recognize costs associated with environmental remediation obligations when the incurrence of such costs is probable and the amounts can be reasonably estimated. The original estimates for remediation activities may differ materially from the amount ultimately expended. The actual future expenditures depend on many factors, including currently enacted laws and regulations, the nature and extent of impact and the method of remediation. These expenditures are not currently estimable at some sites. We periodically adjust our liability as information is collected and estimates become more refined."
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "",
+      "text": "Electric Operations' compliance estimates disclosed below are reflective of NIPSCO's Integrated Resource Plan submitted to the IURC on October 31, 2018. See section \" - E. Other Matters - NIPSCO 2018 Integrated Resource Plan,\" below for additional information."
+     },
+     {
+      "heading": true,
+      "ord": 49,
+      "text": "Air"
+     },
+     {
+      "heading": false,
+      "ord": 50,
+      "subheading": "Air",
+      "text": "Future legislative and regulatory programs could significantly limit allowed GHG emissions or impose a cost or tax on GHG emissions. Additionally, rules that require further GHG reductions or impose additional requirements for natural gas facilities could impose additional costs. NiSource will carefully monitor all GHG reduction proposals and regulations."
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "Air",
+      "text": "ACE Rule. On July 8, 2019, the EPA published the final ACE rule, which establishes emission guidelines for states to use when developing plans to limit carbon dioxide at coal-fired electric generating units based on heat rate improvement measures. The coal-fired units at NIPSCO's R.M. Schahfer Generating Station and Michigan City Generating Station are potentially affected sources, and compliance requirements for these units which NIPSCO plans to retire by 2023 and 2028, respectively, will be determined by future Indiana rulemaking. The ACE rule notes that states have \"broad flexibility in setting standards of performance for designated facilities\" and that a state may set a \"business as usual\" standard for sources that have a remaining useful life \"so short that imposing any costs on the electric generating unit is unreasonable.\" State plans are due by 2022, and the EPA will have six months to determine completeness and then one additional year to determine whether to approve the submitted plan. States have the discretion to determine the compliance period for each source. As a result, NIPSCO will continue to monitor this matter and cannot estimate its impact at this time."
+     },
+     {
+      "heading": true,
+      "ord": 52,
+      "text": "Waste"
+     },
+     {
+      "heading": false,
+      "ord": 53,
+      "subheading": "Waste",
+      "text": "CERCLA. Our subsidiaries are potentially responsible parties at waste disposal sites under the CERCLA (commonly known as Superfund) and similar state laws. Under CERCLA, each potentially responsible party can be held jointly, severally and strictly liable for the remediation costs as the EPA, or state, can allow the parties to pay for remedial action or perform remedial action themselves and request reimbursement from the potentially responsible parties. Our affiliates have retained CERCLA environmental liabilities, including remediation liabilities, associated with certain current and former operations. These liabilities are not material to the Consolidated Financial Statements."
+     },
+     {
+      "heading": false,
+      "ord": 54,
+      "subheading": "Waste",
+      "text": "MGP. A program has been instituted to identify and investigate former MGP sites where Gas Distribution Operations subsidiaries or predecessors may have liability. The program has identified 63 such sites where liability is probable. Remedial actions at many of these sites are being overseen by state or federal environmental agencies through consent agreements or voluntary remediation agreements."
+     },
+     {
+      "heading": false,
+      "ord": 55,
+      "subheading": "Waste",
+      "text": "We utilize a probabilistic model to estimate our future remediation costs related to MGP sites. The model was prepared with the assistance of a third party and incorporates our experience and general industry experience with remediating MGP sites. We complete an annual refresh of the model in the second quarter of each fiscal year. No material changes to the estimated future remediation costs were noted as a result of the refresh completed as of June 30, 2019. Our total estimated liability related to the facilities subject to remediation was $102.2 million and $97.5 million at December 31, 2019 and 2018, respectively. The liability represents our best estimate of the probable cost to remediate the facilities. We believe that it is reasonably possible that remediation costs could vary by as much as $20 million in addition to the costs noted above. Remediation costs are estimated based on the best available information, applicable remediation standards at the balance sheet date, and experience with similar facilities."
+     },
+     {
+      "heading": false,
+      "ord": 56,
+      "subheading": "Waste",
+      "text": "CCRs. On April 17, 2015, the EPA issued a final rule for regulation of CCRs. The rule regulates CCRs under the RCRA Subtitle D, which determines them to be nonhazardous. The rule is implemented in phases and requires increased groundwater monitoring, reporting, recordkeeping and posting of related information to the Internet. The rule also establishes requirements related to CCR management and disposal. The rule will allow NIPSCO to continue its byproduct beneficial use program."
+     },
+     {
+      "heading": false,
+      "ord": 57,
+      "subheading": "Waste",
+      "text": "To comply with the rule, NIPSCO completed capital expenditures to modify its infrastructure and manage CCRs during 2019. The CCR rule also resulted in revisions to previously recorded legal obligations associated with the retirement of certain NIPSCO facilities. The actual asset retirement costs related to the CCR rule may vary substantially from the estimates used to record the increased asset retirement obligation due to the uncertainty about the requirements that will be established by environmental authorities, compliance strategies that will be used and the preliminary nature of available data used to estimate costs. As allowed by the rule, NIPSCO will continue to collect data over time to determine the specific compliance solutions and associated costs and, as a result, the actual costs may vary. NIPSCO has filed initial CCR closure plans for R.M. Schahfer Generating Station and Michigan City Generating Station with the Indiana Department of Environmental Management."
+     },
+     {
+      "heading": true,
+      "ord": 58,
+      "text": "Water"
+     },
+     {
+      "heading": false,
+      "ord": 59,
+      "subheading": "Water",
+      "text": "ELG. On November 3, 2015, the EPA issued a final rule to amend the ELG and standards for the Steam Electric Power Generating category. Based upon a study performed in 2016 of the final rule, capital compliance costs were expected to be approximately $170.0 million. The EPA has proposed revisions to the final rule, and public comments were due on January 21, 2020. NIPSCO does not anticipate material ELG compliance costs based on the preferred option announced as part of NIPSCO's 2018 Integrated Resource Plan (discussed below)."
+     },
+     {
+      "heading": false,
+      "ord": 60,
+      "subheading": "Water",
+      "text": "E. Other Matters."
+     },
+     {
+      "heading": false,
+      "ord": 61,
+      "subheading": "Water",
+      "text": "NIPSCO 2018 Integrated Resource Plan. Multiple factors, but primarily economic ones, including low natural gas prices, advancing cost effective renewable technology and increasing capital and operating costs associated with existing coal plants, have led NIPSCO to conclude in its October 2018 Integrated Resource Plan submission that NIPSCO's current fleet of coal generation facilities will be retired earlier than previous Integrated Resource Plans had indicated."
+     },
+     {
+      "heading": false,
+      "ord": 62,
+      "subheading": "Water",
+      "text": "The Integrated Resource Plan evaluated demand-side and supply-side resource alternatives to reliably and cost effectively meet NIPSCO customers' future energy requirements over the ensuing 20 years. The preferred option within the Integrated Resource Plan retires R.M. Schahfer Generating Station (Units 14, 15, 17, and 18) by 2023 and Michigan City Generating Station (Unit 12) by 2028. These units represent 2,080 MW of generating capacity, equal to 72% of NIPSCO's remaining generating capacity (and 100% of NIPSCO's remaining coal-fired generating capacity) after the retirement of Bailly Units 7 and 8 on May 31, 2018."
+     },
+     {
+      "heading": false,
+      "ord": 63,
+      "subheading": "Water",
+      "text": "The current replacement plan includes renewable sources of energy, including wind, solar, and battery storage to be obtained through a combination of NIPSCO ownership and PPAs."
+     },
+     {
+      "heading": false,
+      "ord": 64,
+      "subheading": "Water",
+      "text": "In January 2019, NIPSCO executed two 20 year PPAs to purchase 100% of the output from renewable generation facilities at a fixed price per MWh. NIPSCO submitted the PPAs to the IURC for approval in February 2019 and the IURC approved the PPAs on June 5, 2019. Payments under the PPAs will not begin until the associated generation facilities are constructed by the owner / seller which is currently scheduled to be complete by the end of 2020 for one facility. NIPSCO has filed a notice with the IURC of its intention not to move forward with one of its approved PPAs due to the failure to meet a condition precedent in the agreement as a result of local zoning restrictions."
+     },
+     {
+      "heading": false,
+      "ord": 65,
+      "subheading": "Water",
+      "text": "Also in January 2019, NIPSCO executed a BTA with a developer to construct a renewable generation facility with a nameplate capacity of approximately 100 MW. Once complete, ownership of the facility would be transferred to a joint venture owned by NIPSCO, the developer and an unrelated tax equity partner. The aforementioned joint venture is expected to be fully owned by NIPSCO after the PTC are monetized from the project (approximately 10 years after the facility goes into service). NIPSCO's purchase requirement under the BTA is dependent on satisfactory approval of the BTA by the IURC, successful execution of an agreement with a tax equity partner, and timely completion of construction. NIPSCO submitted the BTA to the IURC for approval in February 2019 and the IURC approved the BTA on August 7, 2019. Required FERC filings occurred after receiving the IURC order and the related approvals were received. Construction of the facility is expected to be completed by the end of 2020."
+     },
+     {
+      "heading": false,
+      "ord": 66,
+      "subheading": "Water",
+      "text": "On October 1, 2019, NIPSCO announced the opening of its next round of RFP to consider potential resources to meet the future electric needs of its customers. The RFP closed on November 20, 2019, and NIPSCO continues to evaluate the results. NIPSCO is considering all sources in the RFP process."
+     },
+     {
+      "heading": false,
+      "ord": 67,
+      "subheading": "Water",
+      "text": "In October 2019, NIPSCO executed a BTA with a developer to construct an additional renewable generation facility with a nameplate capacity of approximately 300 MW. Once complete, ownership of the facility would be transferred to a joint venture owned by NIPSCO, the developer and an unrelated tax equity partner. The aforementioned joint venture is expected to be fully owned by NIPSCO after the PTC are monetized from the project (approximately 10 years after the facility goes into service). NIPSCO's purchase requirement under the BTA is dependent on satisfactory approval of the BTA by the IURC, successful execution of an agreement with a tax equity partner, and timely completion of construction. NIPSCO submitted the BTA to the IURC for approval on October 22, 2019, and the IURC approved the BTA on February 19, 2020. Required FERC filings are expected to be filed by the end of June 2020. Construction of the facility is expected to be completed by the end of 2021."
+     },
+     {
+      "heading": false,
+      "ord": 68,
+      "subheading": "Water",
+      "text": "Greater Lawrence Incident Restoration. In addition to the amounts estimated for third-party claims and fines, penalties and settlements associated with government investigations described above, since the Greater Lawrence Incident, we have recorded expenses of approximately $420 million for other incident-related costs. We estimate that total other incident-related costs will range from $450 million to $460 million, depending on the incurrence of costs associated with resolving outstanding inquiries and investigations discuss above in \" - C. Legal Proceedings.\" Such costs include certain consulting costs, legal costs, vendor costs, claims center costs, labor and related expenses incurred in connection with the incident, and insurance-related loss surcharges. The amounts set forth above do not include the capital cost of the pipeline replacement, which is set forth below, or any estimates for fines and penalties, which are discussed above in \" - C. Legal Proceedings.\""
+     },
+     {
+      "heading": false,
+      "ord": 69,
+      "subheading": "Water",
+      "text": "As discussed in \"- C. Legal Proceedings,\" the aggregate amount of third-party liability insurance coverage available for losses arising from the Greater Lawrence Incident is $800 million. We have collected the entire $800 million as of December 31, 2019. Expenses related to the incident have exceeded the total amount of insurance coverage available under our policies."
+     },
+     {
+      "heading": false,
+      "ord": 70,
+      "subheading": "Water",
+      "text": "The following table summarizes expenses incurred and insurance recoveries recorded since the Greater Lawrence Incident. This activity is presented within \"Operation and maintenance\" and \"Other, net\" in our Statements of Consolidated Income (Loss)."
+     },
+     {
+      "heading": false,
+      "ord": 71,
+      "subheading": "Water",
+      "text": "Year Ended | Year Ended\n(in millions) | December 31, 2018 | December 31, 2019 | Incident to Date\nThird-party claims and government fines, penalties and settlements | $ | 757 | $ | 284 | $ | 1,041\nOther incident-related costs | 266 | 154 | 420\nTotal | 1,023 | 438 | 1,461\nInsurance recoveries recorded | (135 | ) | (665 | ) | (800 | )\nLoss (benefit) to income before income taxes | $ | 888 | $ | (227 | ) | $ | 661"
+     },
+     {
+      "heading": false,
+      "ord": 72,
+      "subheading": "Water",
+      "text": "The following table presents activity related to our Greater Lawrence Incident insurance recovery, which we have recovered in full as of December 31, 2019."
+     },
+     {
+      "heading": false,
+      "ord": 73,
+      "subheading": "Water",
+      "text": "(in millions) | Insurance receivable(1)\nBalance, December 31, 2018 | $ | 130\nInsurance recoveries recorded in first quarter of 2019 | 100\nCash collected from insurance recoveries in the first quarter of 2019 | (108 | )\nBalance, March 31, 2019 | 122\nInsurance recoveries recorded in the second quarter of 2019 | 435\nCash collected from insurance recoveries in the second quarter of 2019 | (297 | )\nBalance, June 30, 2019 | $ | 260\nInsurance recoveries recorded in third quarter of 2019 | -\nCash collected from insurance recoveries in the third quarter of 2019 | (260 | )\nBalance, September 30, 2019 | $ | -\nInsurance recoveries recorded in the fourth quarter of 2019 | 130\nCash collected from insurance recoveries in the fourth quarter of 2019 | (130 | )\nBalance, December 31, 2019 | $ | -"
+     },
+     {
+      "heading": false,
+      "ord": 74,
+      "subheading": "Water",
+      "text": "(1)$5 million of insurance recoveries were collected during 2018."
+     },
+     {
+      "heading": false,
+      "ord": 75,
+      "subheading": "Water",
+      "text": "Greater Lawrence Pipeline Replacement. In connection with the Greater Lawrence Incident, Columbia of Massachusetts, in cooperation with the Massachusetts Governor's office, replaced the entire affected 45-mile cast iron and bare steel pipeline system that delivers gas to approximately 7,500 gas meters, the majority of which serve residences and approximately 700 of which serve businesses impacted in the Greater Lawrence Incident. This system was replaced with plastic distribution mains and service lines, as well as enhanced safety features such as pressure regulation and excess flow valves at each premise."
+     },
+     {
+      "heading": false,
+      "ord": 76,
+      "subheading": "Water",
+      "text": "Since the Greater Lawrence Incident and through December 31, 2019, we have invested approximately $258 million of capital spend for the pipeline replacement; this work was completed in 2019. We maintain property insurance for gas pipelines and other applicable property. Columbia of Massachusetts has filed a proof of loss with its property insurer for the full cost of the pipeline replacement. In January 2020, we filed a lawsuit against the property insurer, seeking payment of our property claim. We are currently unable to predict the timing or amount of any insurance recovery under the property policy. The recovery of any capital investment not reimbursed through insurance will be addressed in a future regulatory proceeding; a future regulatory proceeding is dependent on the outcome of the sale of the Massachusetts Business. The outcome of such a proceeding (if any) is uncertain. In accordance with ASC 980-360, if it becomes probable that a portion of the pipeline replacement cost will not be recoverable through customer rates and an amount can be reasonably estimated, we will reduce our regulated plant balance for the amount of the probable disallowance and record an associated charge to earnings. This could result in a material adverse effect to our financial condition, results of operations and cash flows. Additionally, if a rate order is received allowing recovery of the investment with no or reduced return on investment, a loss on disallowance may be required."
+     },
+     {
+      "heading": false,
+      "ord": 77,
+      "subheading": "Water",
+      "text": "State Income Taxes Related to Greater Lawrence Incident Expenses. As of December 31, 2018, expenses related to the Greater Lawrence Incident were $1,023 million. In the fourth quarter of 2019, we filed an application for Alternative Apportionment with the MA DOR to request an allocable approach to these expenses for purposes of Massachusetts state income taxes, which, if approved, would result in a state deferred tax asset of approximately $50 million, net. The MA DOR is expected to review the application within nine months from the date of filing, and we believe it is reasonably possible that the application will be accepted, or an alternative method proposed."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1111711/000111171120000013/ni-20191231x10k.htm"
+ },
+ "terms_not_found": [],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "Massachusetts DPU",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0001111711-19-000034",
+   "filed_date": "2019-07-31",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "On December 31, 2018, the Massachusetts Governor signed into law legislation requiring a certified professional engineer to review and approve gas pipeline work that could pose a \"material risk\" to public safety, consistent with the NTSB's recommendation. The Massachusetts DPU has issued interim guidelines and the existing moratorium has been lifted. The DPU issued an Order Opening Inquiry (Notice of Inquiry) on March 18, 2019, and Columbia of Massachusetts has submitted comments.",
+   "paragraph_id": "par_3add972ffc4b0ab7",
+   "paragraph_text": "On December 31, 2018, the Massachusetts Governor signed into law legislation requiring a certified professional engineer to review and approve gas pipeline work that could pose a \"material risk\" to public safety, consistent with the NTSB's recommendation. The Massachusetts DPU has issued interim guidelines and the existing moratorium has been lifted. The DPU issued an Order Opening Inquiry (Notice of Inquiry) on March 18, 2019, and Columbia of Massachusetts has submitted comments.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1111711/000111171119000034/ni-2019630x10q.htm"
+  },
+  "id": "inq_a37c30b1a0d04550",
+  "last_mention": [
+   {
+    "accession": "0001111711-19-000041",
+    "filed_date": "2019-10-30",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "On December 31, 2018, the Massachusetts Governor signed into law legislation requiring a certified professional engineer to review and approve gas pipeline work that could pose a \"material risk\" to public safety, consistent with the NTSB's recommendation. The Massachusetts DPU has issued interim guidelines and the existing moratorium has been lifted. The DPU issued an Order Opening Inquiry (Notice of Inquiry) on March 18, 2019, and Columbia of Massachusetts has submitted comments.",
+    "paragraph_id": "par_c939e2ab7d137e97",
+    "paragraph_text": "On December 31, 2018, the Massachusetts Governor signed into law legislation requiring a certified professional engineer to review and approve gas pipeline work that could pose a \"material risk\" to public safety, consistent with the NTSB's recommendation. The Massachusetts DPU has issued interim guidelines and the existing moratorium has been lifted. The DPU issued an Order Opening Inquiry (Notice of Inquiry) on March 18, 2019, and Columbia of Massachusetts has submitted comments.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1111711/000111171119000041/ni-2019930x10q.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Massachusetts DPU: notice of inquiry on engineer review of pipeline work"
+ },
+ "ticker": "NI",
+ "truncated": false,
+ "verify_version": "1"
+}

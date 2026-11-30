@@ -1,0 +1,179 @@
+{
+ "cik": "0000865752",
+ "company_name": "Monster Beverage Corp",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "The Company, TCCC and certain affiliates are parties to various agreements setting forth, among other things, provisions relating to TCCC's equity holding in the Company and the terms on which the Company's energy products are distributed globally by members of TCCC's distribution network."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Among other provisions, the agreements restrict TCCC from competing in the energy drink category in certain territories prior to the termination of the applicable distribution coordination agreement with TCCC, with certain exceptions."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "TCCC has developed three energy products that it believes it may market under the exception relating to the Coca-Cola brand."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "The Company is currently a defendant in a number of personal injury lawsuits, claiming that the death or other serious injury of the plaintiffs was caused by consumption of Monster Energy® brand energy drinks."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "energy"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "The Company is currently a defendant in a number of personal injury lawsuits, claiming that the death or other serious injury of the plaintiffs was caused by consumption of Monster Energy® brand energy drinks."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "monster"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "new"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "york"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001104659-19-011581",
+  "filed_date": "2019-02-28",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 2597,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 5,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The Company, TCCC and certain affiliates are parties to various agreements setting forth, among other things, provisions relating to TCCC's equity holding in the Company and the terms on which the Company's energy products are distributed globally by members of TCCC's distribution network. Among other provisions, the agreements restrict TCCC from competing in the energy drink category in certain territories prior to the termination of the applicable distribution coordination agreement with TCCC, with certain exceptions."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "TCCC has developed three energy products that it believes it may market under the exception relating to the Coca-Cola brand. The Company believes that the exception does not apply to this situation. By mutual agreement to obtain clarification, the issue was submitted to AAA arbitration on October 31, 2018. We expect a decision will be reached during the second quarter of 2019. TCCC has indicated that it has suspended the proposed launch of such products until April 2019. As the relief sought is limited, no reasonable possible range of losses, if any, can be estimated."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "The Company is currently a defendant in a number of personal injury lawsuits, claiming that the death or other serious injury of the plaintiffs was caused by consumption of Monster Energy® brand energy drinks. The plaintiffs in these lawsuits allege strict product liability, negligence, fraudulent concealment, breach of implied warranties and wrongful death. The Company believes that each complaint is without merit and plans a vigorous defense. The Company also believes that any damages, if awarded, would not have a material adverse effect on the Company's financial position or results of operations."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "Furthermore, from time to time in the normal course of business, the Company is named in other litigation, including consumer class actions, intellectual property litigation and claims from prior distributors. Although it is not possible to predict the ultimate outcome of such litigation, based on the facts known to the Company, management believes that such litigation in the aggregate will likely not have a material adverse effect on the Company's financial position or results of operations."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "The Company evaluates, on a quarterly basis, developments in legal proceedings and other matters that could cause an increase or decrease in the amount of the liability that is accrued, if any, or in the amount of any related insurance reimbursements recorded. As of December 31, 2018, the Company's consolidated balance sheet includes accrued loss contingencies of approximately $0.06 million."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465919011581/a19-30117_110k.htm"
+ },
+ "terms_not_found": [
+  "new",
+  "york"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "New York Attorney General",
+  "filings_with_mention": 3,
+  "first_mention": {
+   "accession": "0001104659-16-100960",
+   "filed_date": "2016-02-29",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "State Attorney General Inquiry - In July 2012, the Company received a subpoena from the Attorney General for the State of New York in connection with its investigation concerning the Company's advertising, marketing, promotion, ingredients, usage and sale of its Monster Energy® brand energy drinks. Production of documents pursuant to that subpoena was completed in approximately May 2014.",
+   "paragraph_id": "par_80f7fa2cf9fc938b",
+   "paragraph_text": "State Attorney General Inquiry - In July 2012, the Company received a subpoena from the Attorney General for the State of New York in connection with its investigation concerning the Company's advertising, marketing, promotion, ingredients, usage and sale of its Monster Energy® brand energy drinks. Production of documents pursuant to that subpoena was completed in approximately May 2014.",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465916100960/a15-23471_110k.htm"
+  },
+  "id": "inq_133c22eafd19f611",
+  "last_mention": [
+   {
+    "accession": "0001104659-18-014057",
+    "filed_date": "2018-03-01",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "On September 8, 2014, the Company moved to quash the second subpoena in the Supreme Court, New York County. The motion was fully briefed and was argued on March 17, 2015. On January 13, 2017, the Court issued an opinion in which it agreed with certain Company arguments regarding the scope of the subpoena and the Attorney General's investigation, but denied the motion to quash and granted the Attorney General's cross-motion to compel compliance. The Company has complied with the second subpoena. It is unknown what, if any, action the state Attorney General may take against the Company, the relief which may be sought in the event of any such proceeding or whether such proceeding could have a material adverse effect on the Company's business, financial condition or results of operations.",
+    "paragraph_id": "par_758a51106fda0bdd",
+    "paragraph_text": "On August 6, 2014, the Attorney General for the State of New York issued a second subpoena seeking additional documents and the deposition of a Company employee. On September 8, 2014, the Company moved to quash the second subpoena in the Supreme Court, New York County. The motion was fully briefed and was argued on March 17, 2015. On January 13, 2017, the Court issued an opinion in which it agreed with certain Company arguments regarding the scope of the subpoena and the Attorney General's investigation, but denied the motion to quash and granted the Attorney General's cross-motion to compel compliance. The Company has complied with the second subpoena. It is unknown what, if any, action the state Attorney General may take against the Company, the relief which may be sought in the event of any such proceeding or whether such proceeding could have a material adverse effect on the Company's business, financial condition or results of operations.",
+    "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465918014057/a18-1123_110k.htm"
+   },
+   {
+    "accession": "0001104659-18-014057",
+    "filed_date": "2018-03-01",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "State Attorney General Inquiry - In July 2012, the Company received a subpoena from the Attorney General for the State of New York in connection with its investigation concerning the Company's advertising, marketing, promotion, ingredients, usage and sale of its Monster Energy® brand energy drinks. Production of documents pursuant to that subpoena was completed in approximately May 2014.",
+    "paragraph_id": "par_f3d2e4d92b6c80da",
+    "paragraph_text": "State Attorney General Inquiry - In July 2012, the Company received a subpoena from the Attorney General for the State of New York in connection with its investigation concerning the Company's advertising, marketing, promotion, ingredients, usage and sale of its Monster Energy® brand energy drinks. Production of documents pursuant to that subpoena was completed in approximately May 2014.",
+    "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465918014057/a18-1123_110k.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 6,
+  "merged_from": [
+   "inq_e036655de99e746c",
+   "inq_7172ca5758eb3999"
+  ],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "New York AG: energy drink advertising and marketing subpoena"
+ },
+ "ticker": "MNST",
+ "truncated": false,
+ "verify_version": "1"
+}

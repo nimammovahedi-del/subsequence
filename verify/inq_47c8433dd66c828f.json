@@ -1,0 +1,491 @@
+{
+ "cik": "0001099219",
+ "company_name": "METLIFE INC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$896m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "896"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "While the potential future charges could be material in the particular quarterly or annual periods in which they are recorded, based on information currently known to management, management does not believe any such charges are likely to have a material effect on the Company's financial position."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Given the large and/or indeterminate amounts sought in certain of these matters and the inherent unpredictability of litigation, it is possible that an adverse outcome in certain matters could, from time to time, have a material effect on the Company's consolidated net income or cash flows in particular quarterly or annual periods."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "On a quarterly and annual basis, the Company reviews relevant information with respect to litigation contingencies and updates its accruals, disclosures and estimates of reasonably possible losses or ranges of loss based on such reviews."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "MLIC reevaluates on a quarterly and annual basis its exposure from asbestos litigation, including studying its claims experience, reviewing external literature regarding asbestos claims experience in the United States, assessing relevant trends impacting asbestos liability and considering numerous variables that can affect its asbestos liability exposure on an overall or per claim basis."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "annual"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "See Note 24 of the Notes to the Consolidated Financial Statements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Putative or certified class action litigation and other litigation and claims and assessments against the Company, in addition to those discussed below and those otherwise provided for in the Company's consolidated financial statements, have arisen in the course of the Company's business, including, but not limited to, in connection with its activities as an insurer, mortgage lender, employer, investor, investment advisor, broker-dealer, and taxpayer."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Given the large and/or indeterminate amounts sought in certain of these matters and the inherent unpredictability of litigation, it is possible that an adverse outcome in certain matters could, from time to time, have a material effect on the Company's consolidated net income or cash flows in particular quarterly or annual periods."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "The Company believes adequate provision has been made in its consolidated financial statements for all probable and reasonably estimable losses for asbestos-related claims."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "consolidated"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "See Note 24 of the Notes to the Consolidated Financial Statements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Putative or certified class action litigation and other litigation and claims and assessments against the Company, in addition to those discussed below and those otherwise provided for in the Company's consolidated financial statements, have arisen in the course of the Company's business, including, but not limited to, in connection with its activities as an insurer, mortgage lender, employer, investor, investment advisor, broker-dealer, and taxpayer."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The Company also receives and responds to subpoenas or other inquiries seeking a broad range of information from state regulators, including state insurance commissioners; state attorneys general or other state governmental authorities; federal regulators, including the U.S. Securities and Exchange Commission; federal governmental authorities, including congressional committees; and the Financial Industry Regulatory Authority, as well as from local and national regulators and government authorities in jurisdictions outside the United States where the Company conducts business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "While the potential future charges could be material in the particular quarterly or annual periods in which they are recorded, based on information currently known to management, management does not believe any such charges are likely to have a material effect on the Company's financial position."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "It is reasonably possible that the Company's total exposure to asbestos claims may be materially greater than the asbestos liability currently accrued and that future charges to income may be necessary, but management does not believe any such charges are likely to have a material effect on the Company's financial position."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "The Company believes adequate provision has been made in its consolidated financial statements for all probable and reasonably estimable losses for asbestos-related claims."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "financial"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "japan"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "report"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "See Note 24 of the Notes to the Consolidated Financial Statements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Putative or certified class action litigation and other litigation and claims and assessments against the Company, in addition to those discussed below and those otherwise provided for in the Company's consolidated financial statements, have arisen in the course of the Company's business, including, but not limited to, in connection with its activities as an insurer, mortgage lender, employer, investor, investment advisor, broker-dealer, and taxpayer."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "The Company believes adequate provision has been made in its consolidated financial statements for all probable and reasonably estimable losses for asbestos-related claims."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "statements"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "employee"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Given the large and/or indeterminate amounts sought in certain of these matters and the inherent unpredictability of litigation, it is possible that an adverse outcome in certain matters could, from time to time, have a material effect on the Company's consolidated net income or cash flows in particular quarterly or annual periods."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "It is reasonably possible that the Company's total exposure to asbestos claims may be materially greater than the asbestos liability currently accrued and that future charges to income may be necessary, but management does not believe any such charges are likely to have a material effect on the Company's financial position."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "income"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "retirement"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "security"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001099219-26-000013",
+  "filed_date": "2026-02-19",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 66,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "See Note 24 of the Notes to the Consolidated Financial Statements."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 24"
+   },
+   {
+    "characters": 15735,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsContingenciesAndGuaranteesTextBlock",
+    "paragraph_count": 37,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Contingencies"
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Litigation",
+      "text": "The Company is a defendant in a large number of litigation matters. Putative or certified class action litigation and other litigation and claims and assessments against the Company, in addition to those discussed below and those otherwise provided for in the Company's consolidated financial statements, have arisen in the course of the Company's business, including, but not limited to, in connection with its activities as an insurer, mortgage lender, employer, investor, investment advisor, broker-dealer, and taxpayer."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Litigation",
+      "text": "The Company also receives and responds to subpoenas or other inquiries seeking a broad range of information from state regulators, including state insurance commissioners; state attorneys general or other state governmental authorities; federal regulators, including the U.S. Securities and Exchange Commission; federal governmental authorities, including congressional committees; and the Financial Industry Regulatory Authority, as well as from local and national regulators and government authorities in jurisdictions outside the United States where the Company conducts business. The issues involved in information requests and regulatory matters vary widely, but can include inquiries or investigations concerning the Company's compliance with applicable insurance and other laws and regulations. The Company cooperates in these inquiries."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Litigation",
+      "text": "It is not possible to predict the ultimate outcome of all pending investigations and legal proceedings. The Company establishes liabilities for litigation and regulatory loss contingencies when it is probable that a loss has been incurred and the amount of the loss can be reasonably estimated. In certain circumstances where liabilities have been established there may be coverage under one or more corporate insurance policies, pursuant to which there may be an insurance recovery. Insurance recoveries are recognized as gains when any contingencies relating to the insurance claim have been resolved, which is the earlier of when the gains are realized or realizable. It is possible that some of the matters could require the Company to pay damages or make other expenditures or establish accruals in amounts that could not be reasonably estimated at December 31, 2025. While the potential future charges could be material in the particular quarterly or annual periods in which they are recorded, based on information currently known to management, management does not believe any such charges are likely to have a material effect on the Company's financial position. Given the large and/or indeterminate amounts sought in certain of these matters and the inherent unpredictability of litigation, it is possible that an adverse outcome in certain matters could, from time to time, have a material effect on the Company's consolidated net income or cash flows in particular quarterly or annual periods."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Matters as to Which an Estimate Can Be Made"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Matters as to Which an Estimate Can Be Made",
+      "text": "For some matters, the Company is able to estimate a reasonably possible range of loss. For matters where a loss is believed to be reasonably possible, but not probable, the Company has not made an accrual. As of December 31, 2025, the Company estimates the aggregate range of reasonably possible losses in excess of amounts accrued for these matters to be $0 to $125 million."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Matters as to Which an Estimate Cannot Be Made"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Matters as to Which an Estimate Cannot Be Made",
+      "text": "For other matters, the Company is not currently able to estimate the reasonably possible loss or range of loss. The Company is often unable to estimate the possible loss or range of loss until developments in such matters have provided sufficient information to support an assessment of the range of possible loss, such as quantification of a damage demand from plaintiffs, discovery from other parties and investigation of factual allegations, rulings by the court on motions or appeals, analysis by experts, and the progress of settlement negotiations. On a quarterly and annual basis, the Company reviews relevant information with respect to litigation contingencies and updates its accruals, disclosures and estimates of reasonably possible losses or ranges of loss based on such reviews."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Asbestos-Related Claims"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Asbestos-Related Claims",
+      "text": "MLIC is and has been a defendant in a large number of asbestos-related suits filed primarily in state courts. These suits principally allege that the plaintiff or plaintiffs suffered personal injury resulting from exposure to asbestos and seek both actual and punitive damages. MLIC has never engaged in the business of manufacturing or selling asbestos-containing products, nor has MLIC issued liability or workers' compensation insurance to companies in the business of manufacturing or selling asbestos-containing products. The lawsuits principally have focused on allegations with respect to certain research, publication and other activities of one or more of MLIC's employees during the period from the 1920s through approximately the 1950s and allege that MLIC learned or should have learned of certain health risks posed by asbestos and, among other things, improperly publicized or failed to disclose those health risks. MLIC believes that it should not have legal liability in these cases. The outcome of most asbestos litigation matters, however, is uncertain and can be impacted by numerous variables, including differences in legal rulings in various jurisdictions, the nature of the alleged injury and factors unrelated to the ultimate legal merit of the claims asserted against MLIC."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Asbestos-Related Claims",
+      "text": "MLIC's defenses include that: (i) MLIC owed no duty to the plaintiffs; (ii) plaintiffs did not rely on any actions of MLIC; (iii) MLIC's conduct was not the cause of the plaintiffs' injuries; and (iv) plaintiffs' exposure occurred after the dangers of asbestos were known. During the course of the litigation, certain trial courts have granted motions dismissing claims against MLIC, while other trial courts have denied MLIC's motions. There can be no assurance that MLIC will receive favorable decisions on motions in the future. While most cases brought to date have settled, MLIC intends to continue to defend aggressively against claims based on asbestos exposure, including defending claims at trials."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Asbestos-Related Claims",
+      "text": "The approximate total number of asbestos personal injury claims pending against MLIC as of the dates indicated, the approximate number of new claims during the years ended on those dates and the approximate total settlement payments made to resolve asbestos personal injury claims at or during those years are set forth in the following table:"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Asbestos-Related Claims",
+      "text": "December 31,\n2025 | 2024 | 2023\n(In millions, except number of claims)\nAsbestos personal injury claims at year end | 57,601 | 57,760 | 57,488\nNumber of new claims during the year | 2,782 | 2,936 | 2,565\nSettlement payments during the year (1) | $ | 43.6 | $ | 47.4 | $ | 50.6"
+     },
+     {
+      "heading": true,
+      "ord": 14,
+      "text": "__________________"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "__________________",
+      "text": "(1)Settlement payments represent payments made by MLIC during the year in connection with settlements made in that year and in prior years. Amounts do not include MLIC's attorneys' fees and expenses."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "__________________",
+      "text": "The number of asbestos cases that may be brought, the aggregate amount of any liability that MLIC may incur, and the total amount paid in settlements in any given year are uncertain and may vary significantly from year to year."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "__________________",
+      "text": "The ability of MLIC to estimate its ultimate asbestos exposure is subject to considerable uncertainty, and the conditions impacting its liability can be dynamic and subject to change. The availability of reliable data is limited and it is difficult to predict the numerous variables that can affect liability estimates, including the number of future claims, the cost to resolve claims, the disease mix and severity of disease in pending and future claims, the willingness of courts to allow plaintiffs to pursue claims against MLIC when exposure to asbestos took place after the dangers of asbestos exposure were well known, and the impact of any possible future adverse verdicts and their amounts."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "__________________",
+      "text": "The ability to make estimates regarding ultimate asbestos exposure declines significantly as the estimates relate to years further in the future. In the Company's judgment, there is a future point after which losses cease to be probable and reasonably estimable. It is reasonably possible that the Company's total exposure to asbestos claims may be materially greater than the asbestos liability currently accrued and that future charges to income may be necessary, but management does not believe any such charges are likely to have a material effect on the Company's financial position."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "__________________",
+      "text": "The Company believes adequate provision has been made in its consolidated financial statements for all probable and reasonably estimable losses for asbestos-related claims. MLIC's recorded asbestos liability covers pending claims, claims not yet asserted, and legal defense costs and is based on estimates and includes significant assumptions underlying its analysis."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "__________________",
+      "text": "MLIC reevaluates on a quarterly and annual basis its exposure from asbestos litigation, including studying its claims experience, reviewing external literature regarding asbestos claims experience in the United States, assessing relevant trends impacting asbestos liability and considering numerous variables that can affect its asbestos liability exposure on an overall or per claim basis. Based upon its regular reevaluation of its exposure from asbestos litigation, MLIC has updated its recorded liability for asbestos-related claims. The frequency of claims relating to asbestos has not declined as expected, and MLIC has reflected this in its provisions. Accordingly, MLIC increased its recorded liability for asbestos-related claims to $427 million at December 31, 2025. The recorded liability was $406 million at December 31, 2024."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "__________________",
+      "text": "Total Asset Recovery Services, LLC. v. MetLife, Inc., et al. (Supreme Court of the State of New York, County of New York, filed December 27, 2017)"
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "__________________",
+      "text": "Total Asset Recovery Services (the \"Relator\") brought an action under the qui tam provision of the New York False Claims Act (the \"Act\") on behalf of itself and the State of New York. The Relator originally filed this action under seal in 2010, and the complaint was unsealed on December 19, 2017. The Relator alleges that MetLife, Inc., MLIC, and several other insurance companies violated the Act by filing false unclaimed property reports with the State of New York from 1986 to 2017, to avoid having to escheat the proceeds of more than 25,000 life insurance policies, including policies for which the defendants escheated funds as part of their demutualizations in the late 1990s. The Relator seeks treble damages and other relief. In December 2020, the Appellate Division of the New York State Supreme Court, First Department, reversed the court's order granting MetLife, Inc. and MLIC's motion to dismiss and remanded the case. The Relator filed a Fourth Amended Complaint in January 2023. On October 13, 2024, the trial court denied the defendant's motion to dismiss the complaint. The Company intends to defend the action vigorously."
+     },
+     {
+      "heading": true,
+      "ord": 23,
+      "text": "Insolvency Assessments"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Insolvency Assessments",
+      "text": "Many jurisdictions in which the Company is admitted to transact business require insurers doing business within the jurisdiction to participate in guaranty associations, which are organized to pay contractual benefits owed pursuant to insurance policies issued by impaired, insolvent or failed insurers or those that may become impaired, insolvent or fail. These associations levy assessments, up to prescribed limits, on all member insurers in a particular jurisdiction on the basis of the proportionate share of the premiums written by member insurers in the lines of business in which the impaired, insolvent or failed insurer engaged. In addition, certain jurisdictions have government owned or controlled organizations providing life, health and property and casualty insurance to their citizens, whose activities could place additional stress on the adequacy of guaranty fund assessments. Many of these organizations have the power to levy assessments similar to those of the guaranty associations. Some jurisdictions permit member insurers to recover assessments paid through full or partial premium tax offsets."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Insolvency Assessments",
+      "text": "Assets and liabilities held for insolvency assessments are as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Insolvency Assessments",
+      "text": "December 31,\n2025 | 2024\n(In millions)\nOther Assets:\nPremium tax offset for future discounted and undiscounted assessments | $ | 47 | $ | 51\nPremium tax offset currently available for paid assessments | 76 | 85\n$ | 123 | $ | 136\nOther Liabilities:\nInsolvency assessments | $ | 63 | $ | 68"
+     },
+     {
+      "heading": true,
+      "ord": 27,
+      "text": "Commitments"
+     },
+     {
+      "heading": true,
+      "ord": 28,
+      "text": "Mortgage Loan Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Mortgage Loan Commitments",
+      "text": "The Company commits to lend funds under mortgage loan commitments. The amounts of these mortgage loan commitments were $2.4 billion and $1.9 billion at December 31, 2025 and 2024, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Mortgage Loan Commitments",
+      "text": "Commitments to Fund Partnership Investments, Bank Credit Facilities and Private Corporate Bond Investments"
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Mortgage Loan Commitments",
+      "text": "The Company commits to fund partnership investments and to lend funds under bank credit facilities and private corporate bond investments. The amounts of these unfunded commitments were $11.1 billion and $8.1 billion at December 31, 2025 and 2024, respectively. See Note 25 for additional information on commitments to related parties."
+     },
+     {
+      "heading": true,
+      "ord": 32,
+      "text": "Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Guarantees",
+      "text": "In the normal course of its business, the Company has provided certain indemnities and guarantees to third parties such that it may be required to make payments now or in the future. In the context of acquisition, disposition, investment and other transactions, the Company has provided indemnities and guarantees, including those related to tax, environmental and other specific liabilities and other indemnities and guarantees that are triggered by, among other things, breaches of representations, warranties or covenants provided by the Company. In addition, in the normal course of business, the Company provides indemnifications to counterparties in contracts with triggers similar to the foregoing, as well as for certain other liabilities, such as third-party lawsuits. These obligations are often subject to time limitations that vary in duration, including contractual limitations and those that arise by operation of law, such as applicable statutes of limitation. In some cases, the maximum potential obligation under the indemnities and guarantees is subject to a contractual limitation ranging from less than $1 million to $329 million, with a cumulative maximum of $628 million, while in other cases such limitations are not specified or applicable. Since certain of these obligations are not subject to limitations, the Company does not believe that it is possible to determine the maximum potential amount that could become due under these guarantees in the future. Management believes that it is unlikely the Company will have to make any material payments under these indemnities or guarantees."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Guarantees",
+      "text": "In addition, the Company indemnifies its directors and officers as provided in its charters and by-laws. Also, the Company indemnifies its agents for liabilities incurred as a result of their representation of the Company's interests. Since these indemnities are generally not subject to limitation with respect to duration or amount, the Company does not believe that it is possible to determine the maximum potential amount that could become due under these indemnities in the future."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Guarantees",
+      "text": "The Company also has minimum fund yield requirements on certain pension funds. Since these guarantees are not subject to limitation with respect to duration or amount, the Company does not believe that it is possible to determine the maximum potential amount that could become due under these guarantees in the future."
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "Guarantees",
+      "text": "The Company's recorded liabilities were $19 million at both December 31, 2025 and 2024, for indemnities and guarantees."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000013/met-20251231.htm"
+ },
+ "terms_not_found": [
+  "$896m",
+  "896",
+  "japan",
+  "report",
+  "employee",
+  "retirement",
+  "security"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "SEC",
+  "filings_with_mention": 29,
+  "first_mention": {
+   "accession": "0000937834-18-000022",
+   "filed_date": "2018-05-08",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "The Company informed the SEC that as a result of its review of the calculation of reserves associated with certain variable annuity guarantees assumed from the former operating joint venture in Japan, the Company had identified a material weakness in its internal control over financial reporting related to these reserves. In conjunction with the material weakness, the Company decreased these reserves by $896 million pre-tax at December 31, 2017. See Note 1 of the Notes to the Consolidated Financial Statements included in the 2017 Annual Report. The Division of Enforcement of the SEC is investigating this matter and the Company has informed other regulators. It is possible that other regulators may pursue similar investigations or inquiries.",
+   "paragraph_id": "par_bf9a2d0784724362",
+   "paragraph_text": "The Company informed the SEC that as a result of its review of the calculation of reserves associated with certain variable annuity guarantees assumed from the former operating joint venture in Japan, the Company had identified a material weakness in its internal control over financial reporting related to these reserves. In conjunction with the material weakness, the Company decreased these reserves by $896 million pre-tax at December 31, 2017. See Note 1 of the Notes to the Consolidated Financial Statements included in the 2017 Annual Report. The Division of Enforcement of the SEC is investigating this matter and the Company has informed other regulators. It is possible that other regulators may pursue similar investigations or inquiries.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000093783418000022/met-2018331x10q.htm"
+  },
+  "id": "inq_47c8433dd66c828f",
+  "last_mention": [
+   {
+    "accession": "0001099219-25-000193",
+    "filed_date": "2025-08-07",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In 2018, the Company announced that it identified a material weakness in its internal control over financial reporting related to the practices and procedures for estimating reserves for certain group annuity benefits. Several regulators have made inquiries into the issue, and it is possible that other jurisdictions may pursue similar investigations or inquiries. The Company could be exposed to lawsuits and additional legal actions relating to the issue. These may result in payments, including damages, fines, penalties, interest and other amounts assessed or awarded by courts or regulatory authorities under applicable escheat, tax, securities, Employee Retirement Income Security Act of 1974, or other laws or regulations. The Company could incur significant costs in connection with these actions.",
+    "paragraph_id": "par_d655286f49508ab4",
+    "paragraph_text": "In 2018, the Company announced that it identified a material weakness in its internal control over financial reporting related to the practices and procedures for estimating reserves for certain group annuity benefits. Several regulators have made inquiries into the issue, and it is possible that other jurisdictions may pursue similar investigations or inquiries. The Company could be exposed to lawsuits and additional legal actions relating to the issue. These may result in payments, including damages, fines, penalties, interest and other amounts assessed or awarded by courts or regulatory authorities under applicable escheat, tax, securities, Employee Retirement Income Security Act of 1974, or other laws or regulations. The Company could incur significant costs in connection with these actions.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921925000193/met-20250630.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 29,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "SEC: variable annuity reserves material weakness investigation"
+ },
+ "ticker": "MET",
+ "truncated": false,
+ "verify_version": "1"
+}

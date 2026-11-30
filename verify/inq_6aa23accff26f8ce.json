@@ -1,0 +1,557 @@
+{
+ "cik": "0001140536",
+ "company_name": "WILLIS TOWERS WATSON PLC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "area"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "economic"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "european"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "advised"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "aerospace"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "aviation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "broking"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "civil"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "close"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "commercially"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "competition"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "competitors"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "concern"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "coordination"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "decided"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "disclosed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "entities"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "finding"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "firms"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "infringement"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "initiation"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "Errors and omissions claims, lawsuits, and other proceedings arising in the ordinary course of business are covered in part by professional indemnity or other appropriate insurance."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "The terms of this insurance vary by policy year."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Nonetheless, given the large or indeterminate amounts sought in certain of these actions, and the inherent unpredictability of litigation and disputes with insurance companies, it is possible that an adverse outcome or settlement in certain matters could, from time to time, have a material adverse effect on the Company's results of operations or cash flows in particular quarterly or annual periods."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "During 2020 the Company recognized $65 million of expense, net of $25 million of insurance and other recoveries."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Additional insurance recoveries are possible."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "insurance"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "investigate"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "involving"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "merely"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "parent"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "It is not possible to predict the maximum potential amount of future payments that may become due under these indemnification agreements because of the conditional nature of the Company's obligations and the unique facts of each particular agreement."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Nonetheless, given the large or indeterminate amounts sought in certain of these actions, and the inherent unpredictability of litigation and disputes with insurance companies, it is possible that an adverse outcome or settlement in certain matters could, from time to time, have a material adverse effect on the Company's results of operations or cash flows in particular quarterly or annual periods."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "particular"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "principal"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "The disclosure called for by Item 3 regarding our legal proceedings is incorporated by reference herein from Note 15 - Commitments and Contingencies, within Item 8 in this Annual Report on Form 10-K."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "Legal Proceedings"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "In the ordinary course of business, the Company is subject to various actual and potential claims, lawsuits and other proceedings."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "Some of the claims, lawsuits and other proceedings seek damages in amounts which could, if assessed, be significant."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "Errors and omissions claims, lawsuits, and other proceedings arising in the ordinary course of business are covered in part by professional indemnity or other appropriate insurance."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "On the basis of current information, the Company does not expect that the actual claims, lawsuits and other proceedings to which it is subject, or potential claims, lawsuits, and other proceedings relating to matters of which it is aware, will ultimately have a material adverse effect on its financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "In addition, given the early stages of some litigation or regulatory proceedings described below, it may not be possible to predict their outcomes or resolutions, and it is possible that any one or more of these events may have a material adverse effect on the Company."
+    }
+   ],
+   "sentences_with_term": 7,
+   "term": "proceedings"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "products"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "reinsurance"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "relation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "rules"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "sensitive"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "services"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "stated"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "subsidiary"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "suspected"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "taking"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000950170-22-001932",
+  "filed_date": "2022-02-24",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 326,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "From time to time, we are party to various lawsuits, arbitrations or mediations that arise in the ordinary course of business. The disclosure called for by Item 3 regarding our legal proceedings is incorporated by reference herein from Note 15 - Commitments and Contingencies, within Item 8 in this Annual Report on Form 10-K."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 15"
+   },
+   {
+    "characters": 8947,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 20,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Guarantees",
+      "text": "Guarantees issued by certain of WTW's subsidiaries with respect to the senior notes and credit facilities are discussed in Note 11 - Debt."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Guarantees",
+      "text": "Certain of WTW's subsidiaries in the U.S. and the U.K. have given the landlords of some leased properties occupied by the Company guarantees with respect to the repayment of the lease obligations. The operating lease obligations subject to such guarantees amounted to $498 million and $566 million at December 31, 2021 and 2020, respectively. The finance lease obligations subject to such guarantees amounted to $4 million and $5 million at December 31, 2021 and 2020, respectively."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Acquisition liabilities"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Acquisition liabilities",
+      "text": "The Company has deferred and contingent consideration related to acquisitions due to be paid until 2024 totaling $51 million at December 31, 2021. Total deferred and contingent consideration paid during the year ended December 31, 2021 was $19 million."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Other contractual obligations"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Other contractual obligations",
+      "text": "For certain subsidiaries and associates, the Company has the right to purchase shares (a call option) from co-shareholders at various dates in the future. In addition, the co-shareholders of certain subsidiaries and associates have the right to sell their shares (a put option) to the Company at various dates in the future. Generally, the exercise price of such put options and call options is formula-based (using revenue and earnings) and is designed to reflect fair value. Based on current projections of profitability and exchange rates, and assuming the put options are exercised, the potential amount payable from these put options is not expected to exceed $17 million."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Other contractual obligations",
+      "text": "Additionally, the Company has capital commitments with Trident V Parallel Fund, LP, an investment fund managed by Stone Point Capital, and Dowling Capital Partners I, LP. At December 31, 2021, the Company is obligated to make capital contributions of approximately $2 million, collectively, to these funds."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Indemnification Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Indemnification Agreements",
+      "text": "WTW has various agreements which provide that it may be obligated to indemnify the other party to the agreement with respect to certain matters. Generally, these indemnification provisions are included in contracts arising in the normal course of business and in connection with the purchase and sale of certain businesses, including the disposal of Willis Re. It is not possible to predict the maximum potential amount of future payments that may become due under these indemnification agreements because of the conditional nature of the Company's obligations and the unique facts of each particular agreement. However, we do not believe that any potential liability that may arise from such indemnity provisions is probable or material."
+     },
+     {
+      "heading": true,
+      "ord": 10,
+      "text": "Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Legal Proceedings",
+      "text": "In the ordinary course of business, the Company is subject to various actual and potential claims, lawsuits and other proceedings. Some of the claims, lawsuits and other proceedings seek damages in amounts which could, if assessed, be significant. We expect the impact of claims or demands not described below to be immaterial to the Company's consolidated financial statements. The Company also receives subpoenas in the ordinary course of business and, from time to time, receives requests for information in connection with governmental investigations."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Legal Proceedings",
+      "text": "Errors and omissions claims, lawsuits, and other proceedings arising in the ordinary course of business are covered in part by professional indemnity or other appropriate insurance. The terms of this insurance vary by policy year. Regarding self-insured risks, the Company has established provisions which are believed to be adequate in light of current information and legal advice, or, in certain cases, where a range of loss exists, the Company accrues the minimum amount in the range if no amount within the range is a better estimate than any other amount. The Company adjusts such provisions from time to time according to developments. See Note 16 - Supplementary Information for Certain Balance Sheet Accounts for the amounts accrued at December 31, 2021 and 2020 in the consolidated balance sheets."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Legal Proceedings",
+      "text": "On the basis of current information, the Company does not expect that the actual claims, lawsuits and other proceedings to which it is subject, or potential claims, lawsuits, and other proceedings relating to matters of which it is aware, will ultimately have a material adverse effect on its financial condition, results of operations or liquidity. Nonetheless, given the large or indeterminate amounts sought in certain of these actions, and the inherent unpredictability of litigation and disputes with insurance companies, it is possible that an adverse outcome or settlement in certain matters could, from time to time, have a material adverse effect on the Company's results of operations or cash flows in particular quarterly or annual periods. In addition, given the early stages of some litigation or regulatory proceedings described below, it may not be possible to predict their outcomes or resolutions, and it is possible that any one or more of these events may have a material adverse effect on the Company."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Legal Proceedings",
+      "text": "The Company provides for contingent liabilities based on ASC 450, Contingencies, when it is determined that a liability, inclusive of defense costs, is probable and reasonably estimable. The contingent liabilities recorded are primarily developed actuarially. Litigation is subject to many factors which are difficult to predict so there can be no assurance that in the event of a material unfavorable result in one or more claims, we will not incur material costs."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "WTW Merger-Related Securities Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "WTW Merger-Related Securities Litigation",
+      "text": "The Company was named as a defendant in two consolidated actions arising out of the 2016 'merger of equals' between Towers Watson and Willis (the 'Merger'), consisting of a consolidated shareholder class action pending in the United States District Court for the Eastern District of Virginia, captioned 'In re Willis Towers Watson plc Proxy Litigation,' Master File No. 1:17-cv-1338-AJT-JFA (the 'Federal Action'), and a consolidated putative shareholder class action pending in the Delaware Court of Chancery, captioned 'In re Towers Watson & Co. Stockholders Litigation,' C.A. No. 2018-0132-KSJM (the 'Delaware Action'). The complaints in these actions generally allege that the defendants omitted material information from the proxy disclosures relating to the Merger, including with respect to potential conflicts of interest, and, as a result, that Towers Watson's stockholders approved the Merger based on inadequate information. Based on these allegations, among others, the complaint in the Federal Action asserts claims under Sections 14(a) and 20(a) of the Securities Exchange Act of 1934, and the complaint in the Delaware Action asserts claims under Delaware state law for breach of fiduciary duty and aiding and abetting breach of fiduciary duty."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "WTW Merger-Related Securities Litigation",
+      "text": "On or about November 19, 2020, the parties to the Federal Action and the Delaware Action reached an agreement in principle to resolve the Federal Action and the Delaware Action for $75 million and $15 million, respectively. The Company agreed to the settlement and the payment of the settlement amounts to eliminate the distraction, burden, expense and uncertainty of further litigation. Further, in reaching the settlement, the parties understood and agreed that there is no admission of liability or wrongdoing by the Company or any of the other defendants in either the Federal Action or the Delaware Action. The Company and the other defendants expressly deny any liability or wrongdoing with respect to the matters alleged in the Federal Action and the Delaware Action."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "WTW Merger-Related Securities Litigation",
+      "text": "On January 15, 2021, the parties to the Federal Action and the Delaware Action signed formal stipulations of settlement, which memorialized the terms of the agreement in principle, and which the plaintiffs in the Federal Action and the Delaware Action then filed with each of the respective courts. Also on January 15, 2021, the plaintiff in the Federal Action filed a motion to preliminarily approve the settlement. On January 21, 2021 the court in the Federal Action preliminarily approved the settlement, approved the form of notice to be disseminated to class members, and scheduled a final fairness hearing on the settlement for May 21, 2021. On May 21, 2021, following the final fairness hearing, the court in the Federal Action finally approved the settlement. On January 25, 2021 the court in the Delaware Action approved the form of notice to be disseminated to class members and scheduled a final fairness hearing on the settlement for May 25, 2021. On May 25, 2021, following the final fairness hearing, the court in the Delaware Action finally approved the settlement. The Company made the $90 million aggregate settlement payment in escrow in February 2021."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "WTW Merger-Related Securities Litigation",
+      "text": "During 2020 the Company recognized $65 million of expense, net of $25 million of insurance and other recoveries. Additional insurance recoveries are possible."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1140536/000095017022001932/wtw-20211231.htm"
+ },
+ "terms_not_found": [
+  "area",
+  "economic",
+  "european",
+  "advised",
+  "aerospace",
+  "aviation",
+  "broking",
+  "civil",
+  "close",
+  "commercially",
+  "competition",
+  "competitors",
+  "concern",
+  "coordination",
+  "decided",
+  "disclosed",
+  "entities",
+  "finding",
+  "firms",
+  "infringement",
+  "initiation",
+  "investigate",
+  "involving",
+  "merely",
+  "parent",
+  "principal",
+  "products",
+  "reinsurance",
+  "relation",
+  "rules",
+  "sensitive",
+  "services",
+  "stated",
+  "subsidiary",
+  "suspected",
+  "taking"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EC",
+  "filings_with_mention": 15,
+  "first_mention": {
+   "accession": "0001140536-17-000034",
+   "filed_date": "2017-11-06",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "In October 2017, the European Commission ('Commission') disclosed to us that it has initiated civil investigation proceedings in respect of a suspected infringement of E.U. competition rules involving several broking firms, including our principal U.K. broking subsidiary and one of its parent entities. In particular, the Commission has stated that the civil proceedings concern the exchange of commercially sensitive information between competitors in relation to aviation and aerospace insurance and reinsurance broking products and services in the European Economic Area, as well as possible coordination between competitors. The initiation of proceedings does not mean there has been a finding of infringement, merely that the Commission will investigate the case.",
+   "paragraph_id": "par_9261c442325bc21a",
+   "paragraph_text": "In October 2017, the European Commission ('Commission') disclosed to us that it has initiated civil investigation proceedings in respect of a suspected infringement of E.U. competition rules involving several broking firms, including our principal U.K. broking subsidiary and one of its parent entities. In particular, the Commission has stated that the civil proceedings concern the exchange of commercially sensitive information between competitors in relation to aviation and aerospace insurance and reinsurance broking products and services in the European Economic Area, as well as possible coordination between competitors. The initiation of proceedings does not mean there has been a finding of infringement, merely that the Commission will investigate the case.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1140536/000114053617000034/wltw-20170930_10q.htm"
+  },
+  "id": "inq_6aa23accff26f8ce",
+  "last_mention": [
+   {
+    "accession": "0001564590-21-021810",
+    "filed_date": "2021-04-29",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In October 2017, the European Commission ('Commission') disclosed to us that it has initiated civil investigation proceedings in respect of a suspected infringement of E.U. competition rules involving several broking firms, including our principal U.K. broking subsidiary and one of its parent entities. In particular, the Commission has stated that the civil proceedings concern the exchange of commercially sensitive information between competitors in relation to aviation and aerospace insurance and reinsurance broking products and services in the European Economic Area, as well as possible coordination between competitors. In November 2020, the Commission advised us that it has decided to close the proceedings against us without taking further action.",
+    "paragraph_id": "par_ad54ccc352c0fada",
+    "paragraph_text": "In October 2017, the European Commission ('Commission') disclosed to us that it has initiated civil investigation proceedings in respect of a suspected infringement of E.U. competition rules involving several broking firms, including our principal U.K. broking subsidiary and one of its parent entities. In particular, the Commission has stated that the civil proceedings concern the exchange of commercially sensitive information between competitors in relation to aviation and aerospace insurance and reinsurance broking products and services in the European Economic Area, as well as possible coordination between competitors. In November 2020, the Commission advised us that it has decided to close the proceedings against us without taking further action.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1140536/000156459021021810/wltw-10q_20210331.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 15,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "European Commission: aviation broking competition proceedings"
+ },
+ "ticker": "WTW",
+ "truncated": false,
+ "verify_version": "1"
+}
