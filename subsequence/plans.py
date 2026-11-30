@@ -561,6 +561,33 @@ def _plan_record(cik, company_name, person, role, event, date, row, detail, extr
     }
 
 
+def normalize_plan_records(recs: list[dict]) -> list[dict]:
+    """A filing cannot report a termination that has not happened yet. When a
+    "terminated" record carries a date after its own filing date, that date is
+    the plan's scheduled end: the record becomes an adoption (dated at the
+    adoption date) with the end date kept as the expiration, or is left out when
+    no adoption date is known or the adoption is already recorded."""
+    out, seen = [], set()
+    for r in recs:
+        if r.get("event") == "adopted":
+            seen.add((r.get("cik"), (r.get("detail") or {}).get("person_key"), r.get("date")))
+    for r in recs:
+        det = r.get("detail") or {}
+        filed = det.get("filed") or ""
+        if r.get("event") == "terminated" and filed and (r.get("date") or "") > filed:
+            adopted = det.get("adoption_date")
+            key = (r.get("cik"), det.get("person_key"), adopted)
+            if not adopted or adopted > filed or key in seen:
+                continue
+            seen.add(key)
+            det = {**det, "expiration_date": det.get("expiration_date") or r["date"],
+                   "expiration_source": det.get("expiration_source") or "termination_date_after_filing",
+                   "termination_date": None, "termination_date_is_scheduled_end": True}
+            r = {**r, "event": "adopted", "date": adopted, "detail": det}
+        out.append(r)
+    return out
+
+
 def plan_records_from_item408(cik, company_name, row, parsed: dict) -> list[dict]:
     cik = pad_cik(cik)
     out = []

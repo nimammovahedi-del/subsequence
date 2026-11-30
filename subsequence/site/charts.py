@@ -243,10 +243,10 @@ def network(d: SiteData) -> str:
     picture."""
     pair, pq, atot, ctot = Counter(), set(), Counter(), Counter()
     for i in d.inquiries:
+        ctot[i["cik"]] += 1
         for a in agencies(i):
             pair[(i["cik"], a)] += 1
             atot[a] += 1
-            ctot[i["cik"]] += 1
             if i["id"] in d.verified_ids:
                 pq.add((i["cik"], a))
     ags = [a for a, _ in sorted(atot.items(), key=lambda kv: (-kv[1], kv[0]))[:NET_AGENCIES]]
