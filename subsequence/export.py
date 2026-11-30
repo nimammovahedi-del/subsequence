@@ -236,8 +236,9 @@ def feed_records(con, source=None) -> tuple[list[dict], list[dict], list[str]]:
     without one the stored records are used. Returns (flags, plans, notes)."""
     notes = refresh_feeds(con, source) if source is not None else []
     key = lambda r: (r.get("cik", ""), r.get("date") or "", r.get("id", ""))  # noqa: E731
-    return (sorted(store.feed_records(con, "flag"), key=key), sorted(store.feed_records(con, "plan"), key=key),
-            notes)
+    from .plans import normalize_plan_records
+    return (sorted(store.feed_records(con, "flag"), key=key),
+            sorted(normalize_plan_records(store.feed_records(con, "plan")), key=key), notes)
 
 
 def _has_meta(con) -> bool:
