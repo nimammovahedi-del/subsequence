@@ -14,7 +14,17 @@ from subsequence.site.text import display_name, short_name, status_label, worddi
 
 ROOT = Path(__file__).resolve().parent.parent
 SEC = "https://www.sec.gov/Archives/edgar/data/"
-EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")
+EMAIL_ANY = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")
+# the public corrections address is the only email allowed on the site
+CORRECTIONS = "contactunvault" + "@" + "gmail.com"
+
+
+class _Email:
+    def search(self, t):
+        return EMAIL_ANY.search(t.replace(CORRECTIONS, ""))
+
+
+EMAIL = _Email()
 FORBIDDEN = re.compile(r"\b(closed|dropped|resolved|ended)\b", re.I)
 
 
@@ -350,7 +360,7 @@ def test_no_third_party_requests(site):
         for tag, url in re.findall(r"<(script|link|img|iframe|source)\b[^>]*?(?:src|href)=\"([^\"]+)\"", h):
             assert url.startswith("/"), (p, tag, url)
         for url in re.findall(r'href="([^"#][^"]*)"', h):
-            assert url.startswith("/") or url.startswith("https://www.sec.gov/"), (p, url)
+            assert url.startswith("/") or url.startswith("https://www.sec.gov/") or url == "mailto:" + CORRECTIONS, (p, url)
     css = page(root, "assets/site.css")
     assert "http" not in css.replace("https://www.sec.gov", "")
     js = page(root, "assets/site.js")
