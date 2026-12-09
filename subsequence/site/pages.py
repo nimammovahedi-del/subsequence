@@ -1194,7 +1194,7 @@ _HOW_LIMITS = """<ul>
 
 _HOW_CORR = """<p>Every entry on this site comes from a company’s own SEC filing and links to it. If an entry misstates what a filing says, links two different matters, splits one matter in two, or has a misleading title, it is corrected at the source: the rule or the review label that produced it is fixed, and the next build republishes every affected page and data file.</p>
 <p>Corrections are never made by editing a page by hand, so a fix also reaches the data downloads. A correction to an inquiry thread may change which filing it was last mentioned in, or remove it from the went-quiet list.</p>
-<p>A contact address for reporting errors will be published on this page soon.</p>"""
+<p>To report an error, email <a href="mailto:contactunvault@gmail.com">contactunvault@gmail.com</a> with a link to the entry and what is wrong.</p>"""
 
 _HOW_ADVICE = """<p>Subsequence reports what companies wrote in their own filings. It is not legal or investment advice, and nothing here is a finding about any company or person. Read the linked filing before relying on an entry. See <a href="/legal/">Legal</a> for the full terms.</p>"""
 
@@ -1285,7 +1285,7 @@ def legal_page(L: Layout) -> str:
 <h2 class="h3">Accuracy</h2>
 <p>The site is built by software from public documents and reviewed in batches, as described under <a href="/how-it-works/">Method</a>. It can contain errors, omissions and out-of-date entries, and it is provided as is, without warranties of any kind. The filing on sec.gov is the record; where this site and the filing differ, the filing governs. To the extent the law allows, the operators of this site are not liable for losses that arise from relying on it.</p>
 <h2 class="h3">Corrections</h2>
-<p>Errors are fixed in the data and the site is rebuilt. See <a href="/how-it-works/#corrections">Corrections</a> for how that works.</p>
+<p>Errors are fixed in the data and the site is rebuilt. Report an error to <a href="mailto:contactunvault@gmail.com">contactunvault@gmail.com</a>. See <a href="/how-it-works/#corrections">Corrections</a> for how that works.</p>
 <h2 class="h3">Using the data</h2>
 <p>SEC filings are public documents. You may use, quote and republish the data files offered under <a href="/data/">Data downloads</a>; please cite the underlying filing and check it before relying on a record. Company names and trademarks belong to their owners and are used only to identify the filer.</p>
 <h2 class="h3">Privacy</h2>
