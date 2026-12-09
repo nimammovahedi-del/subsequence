@@ -1,0 +1,399 @@
+{
+ "cik": "0001166003",
+ "company_name": "XPO, Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "These proceedings may include, among other matters, claims for property damage or personal injury incurred in connection with the transportation of freight, claims regarding anti-competitive practices, and employment-related claims, including claims involving asserted breaches of employee restrictive covenants and tortious interference with contract."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "These proceedings also include numerous purported class-action lawsuits, multi-plaintiff and individual lawsuits and state tax and other administrative proceedings that claim either that our owner operators or contract carriers should be treated as employees, rather than independent contractors, or that certain of our drivers were not paid for all compensable time or were not provided with required meal or rest breaks."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "These proceedings may include, among other matters, claims for property damage or personal injury incurred in connection with the transportation of freight, claims regarding anti-competitive practices, and employment-related claims, including claims involving asserted breaches of employee restrictive covenants and tortious interference with contract."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "These proceedings also include numerous purported class action lawsuits, multi-plaintiff and individual lawsuits and state tax and other administrative proceedings that claim either that the Company's owner operators or contract carriers should be treated as employees, rather than independent contractors, or that certain of the Company's drivers were not paid for all compensable time or were not provided with required meal or rest breaks."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Certain of the Company's last mile logistics subsidiaries are party to several putative class action litigations brought by independent contract carriers who contracted with these subsidiaries in which the contract carriers assert that they should be classified as employees, rather than independent contractors."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "The particular claims asserted vary from case to case, but the claims generally allege unpaid wages, unpaid overtime, or failure to provide meal and rest periods, and seek reimbursement of the contract carriers' business expenses."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "contract"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "dtci"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Putative class actions against the Company's subsidiaries are pending, or have recently been settled, in California (Fernando Ruiz v. Affinity Logistics Corp., filed in May 2005, in the Federal District Court, Southern District of California - the Company has reached an agreement to settle this litigation, the court has granted final approval, and the Company has accrued the full amount of the settlement; and four related cases all pending in the Federal District Court, Northern District of California: Ron Carter, Juan Estrada, Jerry Green, Burl Malmgren, Bill McDonald and Joel Morales v. XPO Logistics, Inc., filed in March 2016;"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Ramon Garcia v. Macy's and XPO Logistics Inc., filed in July 2016;"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Kevin Kramer v. XPO Logistics Inc., filed in September 2016; and Hector Ibanez v. XPO Last Mile, Inc., filed in May 2017);"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "New Jersey (Leonardo Alegre v. Atlantic Central Logistics, Simply Logistics, Inc., filed in March 2015 in the Federal District Court, New Jersey and settled in November 2017); and Connecticut (Carlos Taveras v. XPO Last Mile, Inc., filed in November 2015 in the Federal District Court, Connecticut and settled in August 2017)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "The Company is a party to a putative class action litigation (Leung v. XPO Logistics, Inc., filed in May 2015 in the U.S. District Court, Illinois) alleging violations of the Telephone Consumer Protection Act (\"TCPA\") related to an automated customer call system used by a last mile logistics business that the Company acquired."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "xpo"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "command"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "The primary case is Jose Alberto Fonseca Pina, et al. v. Con-way Freight Inc., et al. and was initially filed in November 2009 in Monterey County Superior Court and then removed to the U.S. District Court of California, Northern District."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "con"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "The Company carries liability and excess umbrella insurance policies that it deems sufficient to cover potential legal claims arising in the normal course of conducting its operations as a transportation and logistics company."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Last Mile Logistics Classification Claims"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Certain of the Company's last mile logistics subsidiaries are party to several putative class action litigations brought by independent contract carriers who contracted with these subsidiaries in which the contract carriers assert that they should be classified as employees, rather than independent contractors."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Putative class actions against the Company's subsidiaries are pending, or have recently been settled, in California (Fernando Ruiz v. Affinity Logistics Corp., filed in May 2005, in the Federal District Court, Southern District of California - the Company has reached an agreement to settle this litigation, the court has granted final approval, and the Company has accrued the full amount of the settlement; and four related cases all pending in the Federal District Court, Northern District of California: Ron Carter, Juan Estrada, Jerry Green, Burl Malmgren, Bill McDonald and Joel Morales v. XPO Logistics, Inc., filed in March 2016;"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Ramon Garcia v. Macy's and XPO Logistics Inc., filed in July 2016;"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Kevin Kramer v. XPO Logistics Inc., filed in September 2016; and Hector Ibanez v. XPO Last Mile, Inc., filed in May 2017);"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "New Jersey (Leonardo Alegre v. Atlantic Central Logistics, Simply Logistics, Inc., filed in March 2015 in the Federal District Court, New Jersey and settled in November 2017); and Connecticut (Carlos Taveras v. XPO Last Mile, Inc., filed in November 2015 in the Federal District Court, Connecticut and settled in August 2017)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "The Company is a party to a putative class action litigation (Leung v. XPO Logistics, Inc., filed in May 2015 in the U.S. District Court, Illinois) alleging violations of the Telephone Consumer Protection Act (\"TCPA\") related to an automated customer call system used by a last mile logistics business that the Company acquired."
+    }
+   ],
+   "sentences_with_term": 8,
+   "term": "logistics"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "menlo"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "These proceedings may include, among other matters, claims for property damage or personal injury incurred in connection with the transportation of freight, claims regarding anti-competitive practices, and employment-related claims, including claims involving asserted breaches of employee restrictive covenants and tortious interference with contract."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Under operating leases, the Company is required to make payments for various real estate, double-stack railcars, containers, chassis, tractors, data processing equipment, transportation and office equipment leases that have an initial or remaining non-cancelable lease term."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "These proceedings may include, among other matters, claims for property damage or personal injury incurred in connection with the transportation of freight, claims regarding anti-competitive practices, and employment-related claims, including claims involving asserted breaches of employee restrictive covenants and tortious interference with contract."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "The Company carries liability and excess umbrella insurance policies that it deems sufficient to cover potential legal claims arising in the normal course of conducting its operations as a transportation and logistics company."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "transportation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "worldwide"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001166003-18-000022",
+  "filed_date": "2018-02-12",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 1948,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 2,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We are involved, and will continue to be involved, in numerous legal proceedings arising out of the conduct of our business. These proceedings may include, among other matters, claims for property damage or personal injury incurred in connection with the transportation of freight, claims regarding anti-competitive practices, and employment-related claims, including claims involving asserted breaches of employee restrictive covenants and tortious interference with contract. These proceedings also include numerous purported class-action lawsuits, multi-plaintiff and individual lawsuits and state tax and other administrative proceedings that claim either that our owner operators or contract carriers should be treated as employees, rather than independent contractors, or that certain of our drivers were not paid for all compensable time or were not provided with required meal or rest breaks. We are currently engaged in several alleged independent contractor misclassification claims or other wage and hour claims involving certain companies that we have acquired in our last mile, LTL, and intermodal businesses. These lawsuits and proceedings may seek substantial monetary damages (including claims for unpaid wages, overtime, failure to provide meal and rest periods, unreimbursed business expenses and other items), injunctive relief, or both. For additional information about these matters, please refer to Note 16-Commitments and Contingencies of Item 8, \"Financial Statements and Supplementary Data.\""
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "We do not believe that the ultimate resolution of any matters to which we are presently party will have a material adverse effect on our results of operations, financial condition or cash flows. However, the results of these matters cannot be predicted with certainty, and an unfavorable resolution of one or more of these matters could have a material adverse effect on our financial condition, results of operations or cash flows."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 11510,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 19,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Lease Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Lease Commitments",
+      "text": "Under operating leases, the Company is required to make payments for various real estate, double-stack railcars, containers, chassis, tractors, data processing equipment, transportation and office equipment leases that have an initial or remaining non-cancelable lease term. Certain leases also contain provisions that allow the Company to extend the leases for various renewal periods."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Lease Commitments",
+      "text": "Under certain capital lease agreements, the Company guarantees the residual value of tractors at the end of the lease term. The stated amounts of the residual-value guarantees have been included in the minimum lease payments below."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Lease Commitments",
+      "text": "Future minimum lease payments with initial or remaining non-cancelable lease terms in excess of one year, at December 31, 2017, were as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Lease Commitments",
+      "text": "(In millions) | Capital Leases | Operating Leases\nYear ending December 31:\n2018 | $ | 50.0 | $ | 517.9\n2019 | 44.0 | 385.0\n2020 | 41.9 | 291.3\n2021 | 39.3 | 220.3\n2022 | 34.9 | 168.2\nThereafter | 53.4 | 395.8\nTotal minimum lease payments | $ | 263.5 | $ | 1,978.5\nAmount representing interest | (15.3 | )\nPresent value of minimum lease payments | $ | 248.2"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Lease Commitments",
+      "text": "Rent expense was approximately $716.3 million, $677.2 million and $412.1 million for the years ended December 31, 2017, 2016 and 2015, respectively."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Litigation",
+      "text": "The Company is involved, and will continue to be involved, in numerous proceedings arising out of the conduct of its business. These proceedings may include, among other matters, claims for property damage or personal injury incurred in connection with the transportation of freight, claims regarding anti-competitive practices, and employment-related claims, including claims involving asserted breaches of employee restrictive covenants and tortious interference with contract. These proceedings also include numerous purported class action lawsuits, multi-plaintiff and individual lawsuits and state tax and other administrative proceedings that claim either that the Company's owner operators or contract carriers should be treated as employees, rather than independent contractors, or that certain of the Company's drivers were not paid for all compensable time or were not provided with required meal or rest breaks. These lawsuits and proceedings may seek substantial monetary damages (including claims for unpaid wages, overtime, failure to provide meal and rest periods, unreimbursed business expenses and other items), injunctive relief, or both."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Litigation",
+      "text": "The Company establishes accruals for specific legal proceedings when it is considered probable that a loss has been incurred and the amount of the loss can be reasonably estimated. Accruals for loss contingencies are reviewed quarterly and adjusted as additional information becomes available. In connection with certain acquisitions of privately-held businesses, the Company has retained purchase price holdbacks or escrows to provide security for a negotiated duration with respect to damages incurred in connection with pre-acquisition claims and litigation matters. If a loss is not both probable and reasonably estimable, or if an exposure to loss exists in excess of the amount accrued therefor or the applicable purchase price holdback or escrow, the Company assesses whether there is at least a reasonable possibility that a loss, or additional loss, may have been incurred. If there is a reasonable possibility that a loss, or additional loss, may have been incurred, the Company discloses the estimate of the possible loss or range of loss if it is material and an estimate can be made, or states that such an estimate cannot be made. The evaluation as to whether a loss is reasonably possible or probable is based on the Company's assessment, in conjunction with legal counsel, regarding the ultimate outcome of the matter."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Litigation",
+      "text": "The Company believes that it has adequately accrued for, or has adequate purchase price holdbacks or escrows with respect to, the potential impact of loss contingencies that are probable and reasonably estimable. The Company does not believe that the ultimate resolution of any matters to which the Company is presently a party will have a material adverse effect on its results of operations, financial condition or cash flows. However, the results of these matters cannot be predicted with certainty, and an unfavorable resolution of one or more of these matters could have a material adverse effect on the Company's financial condition, results of operations or cash flows. Legal costs incurred related to these matters are expensed as incurred."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Litigation",
+      "text": "The Company carries liability and excess umbrella insurance policies that it deems sufficient to cover potential legal claims arising in the normal course of conducting its operations as a transportation and logistics company. The liability and excess umbrella insurance policies generally do not cover the misclassification claims described in this Note. In the event the Company is required to satisfy a legal claim outside the scope of the coverage provided by insurance, the Company's financial condition, results of operations or cash flows could be negatively impacted."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "Intermodal Drayage Classification Claims"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Intermodal Drayage Classification Claims",
+      "text": "Certain of the Company's intermodal drayage subsidiaries received notices from the California Labor Commissioner, Division of Labor Standards Enforcement (the \"DLSE\"), that a total of approximately 150 owner operators contracted with these subsidiaries filed claims in 2012 with the DLSE in which they assert that they should be classified as employees, rather than independent contractors. These claims seek reimbursement for the owner operators' business expenses, including fuel, tractor maintenance and tractor lease payments. After a decision was rendered by a DLSE hearing officer in seven of these claims, in 2014, the Company appealed the decision to California Superior Court, San Diego, where a de novo trial was held on the merits of those claims. On July 17, 2015, the court issued a final statement of decision finding that the seven claimants were employees rather than independent contractors, and awarding an aggregate of $2.9 million plus post-judgment interest and attorneys' fees to the claimants. The Company has exhausted its appeals in this matter and the Superior Court entered final judgment against the Company in January 2018. Separate decisions were rendered in June 2015 by a DLSE hearing officer in claims involving five additional plaintiffs, resulting in an award for the plaintiffs in an aggregate amount of approximately $0.9 million, following which the Company appealed the decisions in the U.S. District Court for the Central District of California. On May 16, 2017, the Court issued judgment finding that the five claimants were employees rather than independent contractors, and awarding an aggregate of approximately $1.0 million plus post-judgment interest and attorneys' fees to the claimants. The Company has appealed this judgment, but cannot provide assurance that such appeal will be successful. In addition, separate decisions were rendered in April 2017 by a DLSE hearing officer in claims involving four additional plaintiffs, resulting in an award for the plaintiffs in an aggregate amount of approximately $0.9 million, which the Company has appealed to the California Superior Court, Long Beach. The remaining DLSE claims have been transferred to California Superior Court in three separate actions involving approximately 200 claimants, including the approximately 150 claimants mentioned above. The Company believes that it has adequately accrued for the potential impact of loss contingencies that are probable and reasonably estimable relating to the claims referenced above. The Company is unable at this time to estimate the amount of the possible loss or range of loss, if any, in excess of its accrued liability that it may incur as a result of these claims given, among other reasons, that the range of potential loss could be impacted substantially by future rulings by the courts involved, including on the merits of the claims."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Last Mile Logistics Classification Claims"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Last Mile Logistics Classification Claims",
+      "text": "Certain of the Company's last mile logistics subsidiaries are party to several putative class action litigations brought by independent contract carriers who contracted with these subsidiaries in which the contract carriers assert that they should be classified as employees, rather than independent contractors. The particular claims asserted vary from case to case, but the claims generally allege unpaid wages, unpaid overtime, or failure to provide meal and rest periods, and seek reimbursement of the contract carriers' business expenses. Putative class actions against the Company's subsidiaries are pending, or have recently been settled, in California (Fernando Ruiz v. Affinity Logistics Corp., filed in May 2005, in the Federal District Court, Southern District of California - the Company has reached an agreement to settle this litigation, the court has granted final approval, and the Company has accrued the full amount of the settlement; and four related cases all pending in the Federal District Court, Northern District of California: Ron Carter, Juan Estrada, Jerry Green, Burl Malmgren, Bill McDonald and Joel Morales v. XPO Logistics, Inc., filed in March 2016; Ramon Garcia v. Macy's and XPO Logistics Inc., filed in July 2016; Kevin Kramer v. XPO Logistics Inc., filed in September 2016; and Hector Ibanez v. XPO Last Mile, Inc., filed in May 2017); New Jersey (Leonardo Alegre v. Atlantic Central Logistics, Simply Logistics, Inc., filed in March 2015 in the Federal District Court, New Jersey and settled in November 2017); and Connecticut (Carlos Taveras v. XPO Last Mile, Inc., filed in November 2015 in the Federal District Court, Connecticut and settled in August 2017). The Company believes that it has adequately accrued for the potential impact of loss contingencies relating to the foregoing claims that are probable and reasonably estimable. The Company is unable at this time to estimate the amount of the possible loss or range of loss, if any, in excess of its accrued liability that it may incur as a result of these claims given, among other reasons, that the number and identities of plaintiffs in these lawsuits are uncertain and the range of potential loss could be impacted substantially by future rulings by the courts involved, including on the merits of the claims."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "Last Mile TCPA Claims"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Last Mile TCPA Claims",
+      "text": "The Company is a party to a putative class action litigation (Leung v. XPO Logistics, Inc., filed in May 2015 in the U.S. District Court, Illinois) alleging violations of the Telephone Consumer Protection Act (\"TCPA\") related to an automated customer call system used by a last mile logistics business that the Company acquired. The Company has reached an agreement to resolve the Leung case and awaits final court approval of the settlement. The Company has accrued the full amount of the proposed settlement."
+     },
+     {
+      "heading": true,
+      "ord": 17,
+      "text": "Less-Than-Truckload Meal Break Claims"
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Less-Than-Truckload Meal Break Claims",
+      "text": "The Company's LTL subsidiary has been a party to class action litigation alleging violations of the state of California's wage and hour laws, including alleged failure to provide its driver employees with required meal breaks and rest breaks. The primary case is Jose Alberto Fonseca Pina, et al. v. Con-way Freight Inc., et al. and was initially filed in November 2009 in Monterey County Superior Court and then removed to the U.S. District Court of California, Northern District. The Pina case was settled in November 2017 and the matter is now resolved."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "16. Commitments and Contingencies",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1166003/000116600318000022/xpo201710-k.htm"
+ },
+ "terms_not_found": [
+  "dtci",
+  "command",
+  "menlo",
+  "worldwide"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "DoD OIG; DOJ",
+  "filings_with_mention": 3,
+  "first_mention": {
+   "accession": "0001628280-16-011979",
+   "filed_date": "2016-02-29",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "Government Services received a follow-on Civil Investigative Demand from the U.S. Department of Justice dated September 30, 2015, related to the same or related matters. The Company believes that Government Services has fully complied in all material respects with the terms and conditions of the DTCI Contract. Government Services and XPO have cooperated fully in the investigation and intend to continue to do so. The Company is unable at this time to predict the outcome of the investigation. The Company has incurred and will continue to incur legal costs in connection with the investigation, and could incur additional costs, damages or penalties, depending on its outcome. The Company believes that it has adequately accrued for the potential impact of loss contingencies relating to this investigation that are probable and reasonably estimable. The Company is unable at this time to estimate the amount of the possible loss or range of loss, if any, in excess of its accrued liability that it may incur as a result of the investigation.",
+   "paragraph_id": "par_88ab7df300183a58",
+   "paragraph_text": "On June 11, 2014, XPO Logistics Worldwide Government Services, LLC, formerly known as Menlo Worldwide Government Services, LLC (\"Government Services\"), a subsidiary of the contract logistics business that the Company acquired through the Con-way transaction, received a subpoena duces tecum from the U.S. Department of Defense Inspector General requesting records relating to an investigation of its compliance with the terms and conditions of its contractual arrangements with the United States Transportation Command (the \"DTCI Contract\"). Government Services received a follow-on Civil Investigative Demand from the U.S. Department of Justice dated September 30, 2015, related to the same or related matters. The Company believes that Government Services has fully complied in all material respects with the terms and conditions of the DTCI Contract. Government Services and XPO have cooperated fully in the investigation and intend to continue to do so. The Company is unable at this time to predict the outcome of the investigation. The Company has incurred and will continue to incur legal costs in connection with the investigation, and could incur additional costs, damages or penalties, depending on its outcome. The Company believes that it has adequately accrued for the potential impact of loss contingencies relating to this investigation that are probable and reasonably estimable. The Company is unable at this time to estimate the amount of the possible loss or range of loss, if any, in excess of its accrued liability that it may incur as a result of the investigation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1166003/000162828016011979/xpo201510-k.htm"
+  },
+  "id": "inq_2af6f30f35199d30",
+  "last_mention": [
+   {
+    "accession": "0001628280-17-001912",
+    "filed_date": "2017-02-28",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "On June 11, 2014, XPO Logistics Worldwide Government Services, LLC, formerly known as Menlo Worldwide Government Services, LLC (\"Government Services\"), a subsidiary of the contract logistics business that the Company acquired through the Con-way transaction, received a subpoena duces tecum from the U.S. Department of Defense Inspector General requesting records relating to an investigation into compliance with the terms and conditions of its contractual arrangements with the United States Transportation Command (the \"DTCI Contract\") for work performed prior to the acquisition of Government Services by the Company.",
+    "paragraph_id": "par_fd33fd38f9d5c78a",
+    "paragraph_text": "On June 11, 2014, XPO Logistics Worldwide Government Services, LLC, formerly known as Menlo Worldwide Government Services, LLC (\"Government Services\"), a subsidiary of the contract logistics business that the Company acquired through the Con-way transaction, received a subpoena duces tecum from the U.S. Department of Defense Inspector General requesting records relating to an investigation into compliance with the terms and conditions of its contractual arrangements with the United States Transportation Command (the \"DTCI Contract\") for work performed prior to the acquisition of Government Services by the Company. Government Services received a follow-on Civil Investigative Demand from the U.S. Department of Justice dated September 30, 2015, related to the same or related matters. On April 23, 2016, the Company entered into a settlement agreement with the United States Department of Justice regarding the foregoing investigation. The settlement fully resolves disputed charges under the DTCI Contract, and all related claims have been dismissed with prejudice, waived and released. The Company denied that any wrongdoing occurred.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1166003/000162828017001912/xpo201610-k.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 3,
+  "merged_from": [
+   "inq_89bd01d753e44658"
+  ],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "DoD OIG and DOJ: Government Services DTCI contract investigation"
+ },
+ "ticker": "XPO",
+ "truncated": false,
+ "verify_version": "1"
+}

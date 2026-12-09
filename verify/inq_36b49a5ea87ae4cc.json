@@ -1,0 +1,377 @@
+{
+ "cik": "0000034088",
+ "company_name": "EXXON MOBIL CORP",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$100000"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "The civil penalty vacated by the Federal Court was in the amount of $2,000,000."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "100"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "baytown"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Where guarantees for environmental remediation and other similar matters do not include a stated cap, the amounts reflect management's estimate of the maximum potential exposure."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "environmental"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "quality"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "refinery"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "tceq"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Regarding a matter last reported in the Corporation's Form 10-Q for the third quarter of 2019, on December 31, 2019, the United States Federal District Court, Northern District of Texas (the Federal Court), vacated the civil penalty assessed by the United States Department of Treasury, Office of Foreign Assets Control (OFAC) against Exxon Mobil Corporation, ExxonMobil Development Company and ExxonMobil Oil Corporation on July 20, 2017, for allegedly violating the Ukraine-Related Sanctions Regulations, 31 C.F.R. part 589."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "texas"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "title"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$28298"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$56596"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "298"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "596"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "agreed"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Regarding a matter last reported in the Corporation's Form 10-Q for the third quarter of 2019, on December 31, 2019, the United States Federal District Court, Northern District of Texas (the Federal Court), vacated the civil penalty assessed by the United States Department of Treasury, Office of Foreign Assets Control (OFAC) against Exxon Mobil Corporation, ExxonMobil Development Company and ExxonMobil Oil Corporation on July 20, 2017, for allegedly violating the Ukraine-Related Sanctions Regulations, 31 C.F.R. part 589."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "A variety of claims have been made against ExxonMobil and certain of its consolidated subsidiaries in a number of pending lawsuits."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "ExxonMobil will continue to defend itself vigorously in these matters."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "Based on a consideration of all relevant facts and circumstances, the Corporation does not believe the ultimate outcome of any currently pending lawsuit against ExxonMobil will have a material adverse effect upon the Corporation's operations, financial condition, or financial statements taken as a whole."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "December 31, 2019\nEquity Company | Other Third-Party\nObligations (1) | Obligations | Total\n(millions of dollars)\nGuarantees\nDebt-related | 827 | 104 | 931\nOther | 873 | 5,151 | 6,024\nTotal | 1,700 | 5,255 | 6,955\n(1) | ExxonMobil share."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "ExxonMobil refused to accede to the terms proffered by the government, and on June 27, 2007, the government expropriated ExxonMobil's 41.67 percent interest in the Cerro Negro Project."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "ExxonMobil collected awards of $908 million in an arbitration against PdVSA under the rules of the International Chamber of Commerce in respect of an indemnity related to the Cerro Negro Project and $260 million in an arbitration for compensation due for the La Ceiba Project and for export curtailments at the Cerro Negro Project under rules of International Centre for Settlement of Investment Disputes (ICSID)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "ExxonMobil filed a new claim seeking to restore the original award of damages for the Cerro Negro Project with ICSID on September 26, 2018."
+    }
+   ],
+   "sentences_with_term": 10,
+   "term": "exxonmobil"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Regarding a matter last reported in the Corporation's Form 10-Q for the third quarter of 2019, on December 31, 2019, the United States Federal District Court, Northern District of Texas (the Federal Court), vacated the civil penalty assessed by the United States Department of Treasury, Office of Foreign Assets Control (OFAC) against Exxon Mobil Corporation, ExxonMobil Development Company and ExxonMobil Oil Corporation on July 20, 2017, for allegedly violating the Ukraine-Related Sanctions Regulations, 31 C.F.R. part 589."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "form"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "In accordance with a Venezuelan nationalization decree issued in February 2007, a subsidiary of the Venezuelan National Oil Company (PdVSA) assumed the operatorship of the Cerro Negro Heavy Oil Project."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "The decree also required conversion of the Cerro Negro Project into a \"mixed enterprise\" and an increase in PdVSA's or one of its affiliate's ownership interest in the Project."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "ExxonMobil refused to accede to the terms proffered by the government, and on June 27, 2007, the government expropriated ExxonMobil's 41.67 percent interest in the Cerro Negro Project."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "ExxonMobil collected awards of $908 million in an arbitration against PdVSA under the rules of the International Chamber of Commerce in respect of an indemnity related to the Cerro Negro Project and $260 million in an arbitration for compensation due for the La Ceiba Project and for export curtailments at the Cerro Negro Project under rules of International Centre for Settlement of Investment Disputes (ICSID)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "An ICSID arbitration award relating to the Cerro Negro Project's expropriation ($1.4 billion) was annulled based on a determination that a prior Tribunal failed to adequately explain why the cap on damages in the indemnity owed by PdVSA did not affect or limit the amount owed for the expropriation of the Cerro Negro Project."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "ExxonMobil filed a new claim seeking to restore the original award of damages for the Cerro Negro Project with ICSID on September 26, 2018."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "project"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "supplemental"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000034088-20-000016",
+  "filed_date": "2020-02-26",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 885,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 2,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Regarding a matter last reported in the Corporation's Form 10-Q for the third quarter of 2019, on December 31, 2019, the United States Federal District Court, Northern District of Texas (the Federal Court), vacated the civil penalty assessed by the United States Department of Treasury, Office of Foreign Assets Control (OFAC) against Exxon Mobil Corporation, ExxonMobil Development Company and ExxonMobil Oil Corporation on July 20, 2017, for allegedly violating the Ukraine-Related Sanctions Regulations, 31 C.F.R. part 589. The civil penalty vacated by the Federal Court was in the amount of $2,000,000. OFAC is currently determining whether to appeal the Federal Court's order to the 5th Circuit Court of Appeals."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Refer to the relevant portions of \"Note 16: Litigation and Other Contingencies\" of the Financial Section of this report for additional information on legal proceedings."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 16"
+   },
+   {
+    "characters": 6649,
+    "kind": "contingencies",
+    "method": "ixbrl:LegalMattersAndContingenciesTextBlock",
+    "paragraph_count": 8,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Litigation. A variety of claims have been made against ExxonMobil and certain of its consolidated subsidiaries in a number of pending lawsuits. Management has regular litigation reviews, including updates from corporate and outside counsel, to assess the need for accounting recognition or disclosure of these contingencies. The Corporation accrues an undiscounted liability for those contingencies where the incurrence of a loss is probable and the amount can be reasonably estimated. If a range of amounts can be reasonably estimated and no amount within the range is a better estimate than any other amount, then the minimum of the range is accrued. The Corporation does not record liabilities when the likelihood that the liability has been incurred is probable but the amount cannot be reasonably estimated or when the liability is believed to be only reasonably possible or remote. For contingencies where an unfavorable outcome is reasonably possible and which are significant, the Corporation discloses the nature of the contingency and, where feasible, an estimate of the possible loss. For purposes of our contingency disclosures, \"significant\" includes material matters, as well as other matters, which management believes should be disclosed. ExxonMobil will continue to defend itself vigorously in these matters. Based on a consideration of all relevant facts and circumstances, the Corporation does not believe the ultimate outcome of any currently pending lawsuit against ExxonMobil will have a material adverse effect upon the Corporation's operations, financial condition, or financial statements taken as a whole."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Other Contingencies. The Corporation and certain of its consolidated subsidiaries were contingently liable at December 31, 2019, for guarantees relating to notes, loans and performance under contracts. Where guarantees for environmental remediation and other similar matters do not include a stated cap, the amounts reflect management's estimate of the maximum potential exposure."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "December 31, 2019\nEquity Company | Other Third-Party\nObligations (1) | Obligations | Total\n(millions of dollars)\nGuarantees\nDebt-related | 827 | 104 | 931\nOther | 873 | 5,151 | 6,024\nTotal | 1,700 | 5,255 | 6,955\n(1) | ExxonMobil share."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "Additionally, the Corporation and its affiliates have numerous long-term sales and purchase commitments in their various business activities, all of which are expected to be fulfilled with no adverse consequences material to the Corporation's operations or financial condition."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "In accordance with a Venezuelan nationalization decree issued in February 2007, a subsidiary of the Venezuelan National Oil Company (PdVSA) assumed the operatorship of the Cerro Negro Heavy Oil Project. The decree also required conversion of the Cerro Negro Project into a \"mixed enterprise\" and an increase in PdVSA's or one of its affiliate's ownership interest in the Project. ExxonMobil refused to accede to the terms proffered by the government, and on June 27, 2007, the government expropriated ExxonMobil's 41.67 percent interest in the Cerro Negro Project."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "ExxonMobil collected awards of $908 million in an arbitration against PdVSA under the rules of the International Chamber of Commerce in respect of an indemnity related to the Cerro Negro Project and $260 million in an arbitration for compensation due for the La Ceiba Project and for export curtailments at the Cerro Negro Project under rules of International Centre for Settlement of Investment Disputes (ICSID). An ICSID arbitration award relating to the Cerro Negro Project's expropriation ($1.4 billion) was annulled based on a determination that a prior Tribunal failed to adequately explain why the cap on damages in the indemnity owed by PdVSA did not affect or limit the amount owed for the expropriation of the Cerro Negro Project. ExxonMobil filed a new claim seeking to restore the original award of damages for the Cerro Negro Project with ICSID on September 26, 2018."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "The net impact of this matter on the Corporation's consolidated financial results cannot be reasonably estimated. Regardless, the Corporation does not expect the resolution to have a material effect upon the Corporation's operations or financial condition."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "An affiliate of ExxonMobil is one of the Contractors under a Production Sharing Contract (PSC) with the Nigerian National Petroleum Corporation (NNPC) covering the Erha block located in the offshore waters of Nigeria. ExxonMobil's affiliate is the operator of the block and owns a 56.25 percent interest under the PSC. The Contractors are in dispute with NNPC regarding NNPC's lifting of crude oil in excess of its entitlement under the terms of the PSC. In accordance with the terms of the PSC, the Contractors initiated arbitration in Abuja, Nigeria, under the Nigerian Arbitration and Conciliation Act. On October 24, 2011, a three-member arbitral Tribunal issued an award upholding the Contractors' position in all material respects and awarding damages to the Contractors jointly in an amount of approximately $1.8 billion plus $234 million in accrued interest. The Contractors petitioned a Nigerian federal court for enforcement of the award, and NNPC petitioned the same court to have the award set aside. On May 22, 2012, the court set aside the award. The Contractors appealed that judgment to the Court of Appeal, Abuja Judicial Division. On July 22, 2016, the Court of Appeal upheld the decision of the lower court setting aside the award. On October 21, 2016, the Contractors appealed the decision to the Supreme Court of Nigeria. In June 2013, the Contractors filed a lawsuit against NNPC in the Nigerian federal high court in order to preserve their ability to seek enforcement of the PSC in the courts if necessary. Following dismissal by this court, the Contractors appealed to the Nigerian Court of Appeal in June 2016. In October 2014, the Contractors filed suit in the United States District Court for the Southern District of New York (SDNY) to enforce, if necessary, the arbitration award against NNPC assets residing within that jurisdiction. NNPC moved to dismiss the lawsuit. On September 4, 2019, the SDNY dismissed the Contractors' petition to recognize and enforce the Erha arbitration award. The Contractors filed a notice of appeal in the Second Circuit on October 2, 2019. At this time, the net impact of this matter on the Corporation's consolidated financial results cannot be reasonably estimated. However, regardless of the outcome of enforcement proceedings, the Corporation does not expect the proceedings to have a material effect upon the Corporation's operations or financial condition."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408820000016/xom10k2019.htm"
+ },
+ "terms_not_found": [
+  "$100000",
+  "100",
+  "baytown",
+  "quality",
+  "refinery",
+  "tceq",
+  "title",
+  "$28298",
+  "$56596",
+  "298",
+  "596",
+  "agreed",
+  "supplemental"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "TCEQ",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0000034088-18-000024",
+   "filed_date": "2018-05-03",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "On March 26, 2018, the Corporation received a proposed agreed order from the Texas Commission on Environmental Quality (TCEQ), dated March 15, 2018, related to routine Title V air operating permit investigations conducted by the TCEQ in 2017 of the Baytown Refinery in Texas. The proposed agreed order alleges that the refinery failed to authorize, monitor, or keep records on certain equipment and to comply with certain flare or fuel gas monitoring system availability requirements or concentration limits. The administrative penalty proposed by the TCEQ is in excess of $100,000. ExxonMobil is evaluating the proposal and alleged violations.",
+   "paragraph_id": "par_374fab26496b5cd0",
+   "paragraph_text": "On March 26, 2018, the Corporation received a proposed agreed order from the Texas Commission on Environmental Quality (TCEQ), dated March 15, 2018, related to routine Title V air operating permit investigations conducted by the TCEQ in 2017 of the Baytown Refinery in Texas. The proposed agreed order alleges that the refinery failed to authorize, monitor, or keep records on certain equipment and to comply with certain flare or fuel gas monitoring system availability requirements or concentration limits. The administrative penalty proposed by the TCEQ is in excess of $100,000. ExxonMobil is evaluating the proposal and alleged violations.",
+   "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408818000024/xom10q1q2018.htm"
+  },
+  "id": "inq_36b49a5ea87ae4cc",
+  "last_mention": [
+   {
+    "accession": "0000034088-19-000010",
+    "filed_date": "2019-02-27",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "As reported in the Corporation's Form 10-Q for the first quarter of 2018, the Corporation received a proposed agreed order from the Texas Commission on Environmental Quality (TCEQ), dated March 15, 2018, related to routine Title V air operating permit investigations conducted by the TCEQ in 2017 of the Baytown Refinery in Texas. The proposed agreed order alleged that the refinery failed to authorize, monitor, or keep records on certain equipment and to comply with certain flare or fuel gas monitoring system availability requirements or concentration limits. After receipt of additional information from ExxonMobil and further evaluation of the alleged violations, the TCEQ has issued a revised proposed agreed order, reducing the number of alleged violations and agreeing to an administrative penalty of $56,596 in settlement of these matters. The Agreed Order was signed by ExxonMobil on December 18, 2018, and ExxonMobil paid $28,298 on January 10, 2019. The balance will be paid to a Supplemental Environmental Project upon endorsement by the TCEQ.",
+    "paragraph_id": "par_8f1605dd169dfdf8",
+    "paragraph_text": "As reported in the Corporation's Form 10-Q for the first quarter of 2018, the Corporation received a proposed agreed order from the Texas Commission on Environmental Quality (TCEQ), dated March 15, 2018, related to routine Title V air operating permit investigations conducted by the TCEQ in 2017 of the Baytown Refinery in Texas. The proposed agreed order alleged that the refinery failed to authorize, monitor, or keep records on certain equipment and to comply with certain flare or fuel gas monitoring system availability requirements or concentration limits. After receipt of additional information from ExxonMobil and further evaluation of the alleged violations, the TCEQ has issued a revised proposed agreed order, reducing the number of alleged violations and agreeing to an administrative penalty of $56,596 in settlement of these matters. The Agreed Order was signed by ExxonMobil on December 18, 2018, and ExxonMobil paid $28,298 on January 10, 2019. The balance will be paid to a Supplemental Environmental Project upon endorsement by the TCEQ.",
+    "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408819000010/xom10k2018.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "TCEQ: Baytown Refinery Title V permit proposed agreed order"
+ },
+ "ticker": "",
+ "truncated": false,
+ "verify_version": "1"
+}

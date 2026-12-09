@@ -1,0 +1,338 @@
+{
+ "cik": "0001324424",
+ "company_name": "Expedia Group, Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$11m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$23m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$34m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$44.7m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "acl"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "australia"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "australian"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "A number of jurisdictions in the United States have filed lawsuits against online travel companies, including Expedia Group companies such as Hotels.com, Expedia, Hotwire, Orbitz and HomeAway, claiming that such travel companies have failed to collect and/or pay taxes (e.g., occupancy taxes, business privilege taxes, excise taxes, sales taxes, etc.), as well as related claims such as unjust enrichment, restitution, conversion and violation of consumer protection statutes, and seeking monetary (including tax, interest, and penalties), injunctive and/or declaratory relief."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 12,
+     "sentence": "The plaintiff generally alleges that the defendants violated Israeli consumer laws by limiting hotel price competition."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "consumer"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001324424-26-000008",
+  "filed_date": "2026-02-13",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 6503,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 16,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "In the ordinary course of business, Expedia Group and its subsidiaries are parties to legal proceedings and claims involving property, personal injury, contract, alleged infringement of third-party intellectual property rights and other statutory and common law claims. The amounts that may be recovered in such matters may be subject to insurance coverage."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Rules of the SEC require the description of material pending legal proceedings, other than ordinary, routine litigation incident to the registrant's business, and advise that proceedings ordinarily need not be described if they primarily involve damages claims for amounts (exclusive of interest and costs) not individually exceeding 10% of the current assets of the registrant and its subsidiaries on a consolidated basis. In the judgment of management, none of the pending litigation matters that the Company and its subsidiaries are defending, including those described below, involves or is likely to involve amounts of that magnitude. The litigation matters described below involve issues or claims that may be of particular interest to our stockholders, regardless of whether any of these matters may be material to our financial position or results of operations based upon the standard set forth in the SEC's rules."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Litigation Relating to Occupancy and Other Taxes"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Litigation Relating to Occupancy and Other Taxes",
+      "text": "A number of jurisdictions in the United States have filed lawsuits against online travel companies, including Expedia Group companies such as Hotels.com, Expedia, Hotwire, Orbitz and HomeAway, claiming that such travel companies have failed to collect and/or pay taxes (e.g., occupancy taxes, business privilege taxes, excise taxes, sales taxes, etc.), as well as related claims such as unjust enrichment, restitution, conversion and violation of consumer protection statutes, and seeking monetary (including tax, interest, and penalties), injunctive and/or declaratory relief. In addition, we may file complaints contesting tax assessments made by states, counties and municipalities seeking to obligate online travel companies, including certain Expedia Group companies, to collect and remit certain taxes, either retroactively or prospectively, or both. Moreover, certain jurisdictions may require us to pay tax assessments prior to contesting any such assessments. This requirement is commonly referred to as \"pay-to-play.\" Payment of these amounts is not an admission that we believe we are subject to such taxes and, even when such payments are made, we continue to defend our position vigorously."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "Actions Involving Tax Related Claims by Individual States, Cities and Counties"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Actions Involving Tax Related Claims by Individual States, Cities and Counties",
+      "text": "Jasper County Development District #1, Texas Litigation. On August 17, 2020, Jasper County Development District # 1 filed a lawsuit in Texas state court against Expedia and HomeAway alleging claims for declaratory judgment, damages and for a legal accounting. The parties have reached a settlement agreement and, on January 5, 2026, the court dismissed the action, thereby ending the matter."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Actions Involving Tax Related Claims by Individual States, Cities and Counties",
+      "text": "City of Charleston, South Carolina Litigation. During 2021 and 2022, sixteen local governmental entities in South Carolina brought suit in state circuit court against HomeAway.com, Inc. and many other vacation rental listing companies. The complaint alleges the defendants failed to register with, and remit taxes and business license fees to, the plaintiffs as allegedly required by certain local accommodations tax and business license ordinances. The complaint further alleges claims for violation of the South Carolina Unfair Trade Practices Act, and seeks declaratory and injunctive relief, a legal accounting and damages. No date for trial has been set."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Actions Involving Tax Related Claims by Individual States, Cities and Counties",
+      "text": "State of Michigan Use Tax Litigation. On December 18, 2025, HomeAway.com, Inc. filed a complaint in the Michigan Court of Claims against the Michigan Department of Treasury challenging assessments for use tax and interest. HomeAway maintains that the assessments are legally and factually invalid."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Notices of Audit or Tax Assessments"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Notices of Audit or Tax Assessments",
+      "text": "At various times, the Company has also received notices of audit or tax assessments from states, counties, municipalities and other local taxing jurisdictions concerning its possible obligations with respect to state and local taxes (e.g. occupancy taxes, business privilege taxes, excise taxes, sales taxes, withholding taxes, etc.)."
+     },
+     {
+      "heading": true,
+      "ord": 10,
+      "text": "Non-Tax Litigation and Other Legal Proceedings"
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "Putative Class Action Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Putative Class Action Litigation",
+      "text": "Israeli Putative Class Action Lawsuit (Ze'ev). In or around January 2018, a putative class action lawsuit was filed in the District Court in Lod, Israel against a number of online travel companies including Expedia, Inc. and Hotels.com. The plaintiff generally alleges that the defendants violated Israeli consumer laws by limiting hotel price competition. The plaintiff has filed a motion for class certification which defendants have opposed. The motion remains pending."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Other Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Other Legal Proceedings",
+      "text": "Helms-Burton Litigation. Eight complaints have been filed against Expedia Group companies by parties alleging violations of Title III of the Cuban Liberty and Democratic Solidarity Act, also known as the Helms-Burton Act, of which four remain active. On May 2, 2025, plaintiffs in Echevarria v. Expedia Group, Inc., et al. (Echevarria II) filed an amended complaint. Defendants' motion to dismiss is pending. On July 14, 2025, plaintiffs in Mata et al. v. Expedia Group, Inc. et al. (Mata) filed a third amended complaint. On July 30, 2025, the jury in Central Santa Lucia, LLC v. Expedia Group, Inc. (CSL) returned a verdict in favor of Expedia. Defendant's motion for sanctions and plaintiff's motion for equitable relief remain pending. On September 5, 2025, the court in Echevarria v. Expedia Group, Inc. et al. (Echevarria I) entered an order setting aside the jury verdict and entering judgment in favor of defendants. On October 9, 2025, plaintiff filed a notice of appeal with the Eleventh Circuit, which remains pending."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Other Legal Proceedings",
+      "text": "Paris City Hall Litigation. On January 28, 2021, Paris City Hall filed an action against HomeAway UK Ltd. (\"HomeAway UK\") alleging that HomeAway UK had failed to comply with regulations relating to the sharing of supplier booking data in 2019 and 2020. On November 30, 2022, the court ruled in HomeAway UK's favor dismissing all claims. On October 22, 2024, the appellate court issued an opinion affirming the trial court's dismissal of all claims against HomeAway UK. On December 16, 2024, Paris City Hall filed an appeal with the French Supreme Court, which remains pending."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   },
+   {
+    "characters": 8108,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 15,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Letters of Credit, Purchase Obligations and Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Letters of Credit, Purchase Obligations and Guarantees",
+      "text": "We have commitments and obligations that include purchase obligations, guarantees and LOCs, which could potentially require our payment in the event of demands by third parties or contingent events. The following table presents these commitments and obligations as of December 31, 2025:"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Letters of Credit, Purchase Obligations and Guarantees",
+      "text": "By Period\nTotal | Less than 1 year | 1 to 3 years | 3 to 5 years | More than 5 years\n(In millions)\nPurchase obligations | $ | 176 | $ | 81 | $ | 93 | $ | 2 | $ | -\nGuarantees | 63 | 63 | - | - | -\nLetters of credit | 49 | 48 | 1 | - | -\n$ | 288 | $ | 192 | $ | 94 | $ | 2 | $ | -"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Letters of Credit, Purchase Obligations and Guarantees",
+      "text": "Our purchase obligations represent the minimum obligations we have under agreements with certain of our vendors. These minimum obligations are less than our projected use for those periods. Payments may be more than the minimum obligations based on actual use."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Letters of Credit, Purchase Obligations and Guarantees",
+      "text": "We have guarantees which consist primarily of bonds relating to tax assessments that we are contesting as well as bonds required by certain foreign countries' aviation authorities for the potential non-delivery, by us, of packaged travel sold in those countries. The authorities also require that a portion of the total amount of packaged travel sold be bonded. Our guarantees also include certain surety bonds related to various company performance obligations."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Letters of Credit, Purchase Obligations and Guarantees",
+      "text": "Our LOCs consist of stand-by LOCs, underwritten by a group of lenders, which we primarily issue for certain regulatory purposes as well as to certain hotel properties to secure our payment for hotel room transactions. The contractual expiration dates of these LOCs are shown in the table above. There were no material claims made against any stand-by LOCs during the years ended December 31, 2025, 2024 and 2023."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Legal Proceedings",
+      "text": "In the ordinary course of business, we are a party to various lawsuits. Management does not expect these lawsuits to have a material impact on the liquidity, results of operations, or financial condition of Expedia Group. We also evaluate other potential contingent matters, including value-added tax, excise tax, sales tax, transient occupancy or accommodation tax and similar matters. We do not believe that the aggregate amount of liability that could be reasonably possible with respect to these matters would have a material adverse effect on our financial results; however, litigation is inherently uncertain and the actual losses incurred in the event that our legal proceedings were to result in unfavorable outcomes could have a material adverse effect on our business and financial performance."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Legal Proceedings",
+      "text": "Litigation Relating to Occupancy Taxes. We currently have two lawsuits involving hotel occupancy taxes and we continue to defend against the claims made in them vigorously. With respect to the principal claims in these and previous similar matters, we believe that the statutes or ordinances at issue do not apply to us or the services we provide and, therefore, that we do not owe the taxes that are claimed to be owed. We believe that the statutes or ordinances at issue generally impose occupancy and other taxes on entities that own, operate or control hotels (or similar businesses) or furnish or provide hotel rooms or similar accommodations. We have established a reserve for the potential settlement of issues related to hotel occupancy and other taxes, consistent with applicable accounting principles and in light of all current facts and circumstances, which were not material as of both December 31, 2025 and 2024. Our settlement reserve is based on our best estimate of probable losses and the ultimate resolution of these contingencies may be greater or less than the liabilities recorded. An estimate for a reasonably possible loss or range of loss in excess of the amount reserved cannot be made. Changes to the settlement reserve are included within legal reserves, occupancy tax and other in the consolidated statements of operations."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Legal Proceedings",
+      "text": "Pay-to-Play. Certain jurisdictions may assert that we are required to pay any assessed taxes prior to being allowed to contest or litigate the applicability of the ordinances. This prepayment of contested taxes is referred to as \"pay-to-play.\" Payment of these amounts is not an admission that we believe we are subject to such taxes and, even when such payments are made, we continue to defend our position vigorously. If we prevail in the litigation, for which a pay-to-play payment was made, the jurisdiction collecting the payment will be required to repay such amounts and also may be required to pay interest."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Legal Proceedings",
+      "text": "We are in various stages of inquiry or audit with various tax authorities, some of which may impose a pay-to-play requirement to challenge an adverse inquiry or audit result in court."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Legal Proceedings",
+      "text": "Matters Relating to International VAT. We are in various stages of inquiry or audit in multiple European Union jurisdictions regarding the application of VAT to our European Union related transactions. While we believe we comply with applicable VAT laws, rules and regulations in the relevant jurisdictions, the tax authorities may determine that we owe additional taxes."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Legal Proceedings",
+      "text": "During the third quarter of 2024, we entered into discussions with Italian tax authorities to resolve matters raised in an audit of the 2016 to 2022 tax years regarding the Company's purported Italian VAT obligations. In 2024, we recorded a reserve for the potential settlement of these matters, consistent with applicable accounting principles and in light of facts and circumstances at that time, in the amount of $107 million within legal reserves, occupancy tax and other in the consolidated statements of operations. While we continued to believe Expedia Group was compliant with Italian tax laws, on November 21, 2024, we reached an agreement with the Italian tax authorities and paid $71 million for tax years 2016 to 2022. During 2025, we also reached an agreement with the Italian tax authorities related to tax years 2023 and 2024 and paid $33 million."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Legal Proceedings",
+      "text": "In certain jurisdictions, including the United Kingdom and Italy, we may be required to \"pay-to-play\" any VAT assessment prior to contesting its validity. While we believe that we will be successful based on the merits of our positions with regard to audits in pay-to-play jurisdictions, it is nevertheless reasonably possible that we could be required to pay any assessed amounts in order to contest or litigate the applicability of any assessments and an estimate for a reasonably possible amount of any such payments cannot be made."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Legal Proceedings",
+      "text": "International Withholding Tax. In July 2025, the Guardia di Finanza (\"GdF\") of Milan issued a tax audit report to Expedia Group, proposing an amount of unpaid withholding tax to the Italian Tax Authorities (\"ITA\") of 150 million Euros ($175 million), excluding penalties and interest, for the years 2017 through 2023. The GdF's tax audit report purports the Company had an obligation under a 2017 law to withhold and remit 21% income tax from certain short-term rental partners in Italy. In the third quarter of 2025, we entered into discussions with the ITA to resolve this matter and we recorded a reserve for the potential settlement of this matter, consistent with applicable accounting principles and in light of all current facts and circumstances, in the amount of $90 million within legal reserves, occupancy tax and other in the consolidated statements of operations. In the fourth quarter of 2025, we recorded additional expense of $88 million related to this matter. While we continued to believe Expedia Group was compliant with Italian tax laws, on December 10, 2025, we reached an agreement with the Italian tax authorities and paid $156 million for tax years 2017 to 2023. We are in ongoing discussions with the Italian tax authorities to resolve withholding tax claims related to subsequent years. As of December 31, 2025, our remaining settlement reserve was approximately $22 million included within accrued expenses and other current liabilities. Our settlement reserve is based on our reasonable estimate, and the ultimate resolution of the contingency may be greater than the liability recorded."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000008/expe-20251231.htm"
+ },
+ "terms_not_found": [
+  "$11m",
+  "$23m",
+  "$34m",
+  "$44.7m",
+  "acl",
+  "australia",
+  "australian"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "UK CMA; ACCC",
+  "filings_with_mention": 20,
+  "first_mention": {
+   "accession": "0001324424-18-000053",
+   "filed_date": "2018-10-26",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "On June 28, 2018, the CMA announced that it will be requiring hotel booking websites to take action to address concerns identified in the course of its ongoing investigation.",
+   "paragraph_id": "par_c4a861924c0eb8f6",
+   "paragraph_text": "In addition, regulatory authorities in Europe (including the UK Competition and Markets Authority, or \"CMA\"), Australia, and elsewhere have initiated market studies and/or inquiries and investigations into online marketplaces and how information is presented to consumers using those marketplaces, investigating practices such as search results rankings and algorithms, discount claims, disclosure of charges, and availability and similar messaging. On June 28, 2018, the CMA announced that it will be requiring hotel booking websites to take action to address concerns identified in the course of its ongoing investigation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1324424/000132442418000053/a10-qxq32018.htm"
+  },
+  "id": "inq_c04825ddf5f4e4aa",
+  "last_mention": [
+   {
+    "accession": "0001324424-25-000008",
+    "filed_date": "2025-02-07",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "Competition and Consumer Matters. On August 23, 2018, the Australian Competition and Consumer Commission, or \"ACCC\", instituted proceedings in the Australian Federal Court against trivago. The ACCC alleged breaches of Australian Consumer Law, or \"ACL,\" relating to trivago's advertisements in Australia concerning the hotel prices available on trivago's Australian site, trivago's strike-through pricing practice and other aspects of the way offers for accommodation were displayed on trivago's Australian website. On January 20, 2020, the Australian Federal Court issued a judgment finding trivago had engaged in conduct in breach of the ACL. On October 18 and 19, 2021, the court heard submissions from the parties regarding penalties and other orders. On April 22, 2022, the Australian Federal Court issued a judgment ordering trivago to pay a penalty of AU$44.7 million, which was paid in the second quarter of 2022, and to cover the ACCC's costs arising from the proceedings. The court also enjoined trivago from engaging in misleading conduct of the type found by the Australian Federal Court to be in contravention of the ACL. We recorded an estimated loss of approximately $11 million with respect to these proceedings in a previous period and an additional loss of approximately $23 million during the first quarter of 2022, for a total of approximately $34 million previously included in accrued expenses and other current liabilities as of March 31, 2022.",
+    "paragraph_id": "par_db54759139375216",
+    "paragraph_text": "Competition and Consumer Matters. On August 23, 2018, the Australian Competition and Consumer Commission, or \"ACCC\", instituted proceedings in the Australian Federal Court against trivago. The ACCC alleged breaches of Australian Consumer Law, or \"ACL,\" relating to trivago's advertisements in Australia concerning the hotel prices available on trivago's Australian site, trivago's strike-through pricing practice and other aspects of the way offers for accommodation were displayed on trivago's Australian website. On January 20, 2020, the Australian Federal Court issued a judgment finding trivago had engaged in conduct in breach of the ACL. On October 18 and 19, 2021, the court heard submissions from the parties regarding penalties and other orders. On April 22, 2022, the Australian Federal Court issued a judgment ordering trivago to pay a penalty of AU$44.7 million, which was paid in the second quarter of 2022, and to cover the ACCC's costs arising from the proceedings. The court also enjoined trivago from engaging in misleading conduct of the type found by the Australian Federal Court to be in contravention of the ACL. We recorded an estimated loss of approximately $11 million with respect to these proceedings in a previous period and an additional loss of approximately $23 million during the first quarter of 2022, for a total of approximately $34 million previously included in accrued expenses and other current liabilities as of March 31, 2022.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1324424/000132442425000008/expe-20241231.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 33,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "UK CMA and ACCC: hotel pricing presentation proceedings"
+ },
+ "ticker": "EXPE",
+ "truncated": false,
+ "verify_version": "1"
+}

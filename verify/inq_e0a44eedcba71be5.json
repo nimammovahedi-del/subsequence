@@ -1,0 +1,323 @@
+{
+ "cik": "0001281761",
+ "company_name": "REGIONS FINANCIAL CORP",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "anti"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "bank"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "d:eastern new york"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "laundering"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "money"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "new"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Regions issues off-balance sheet financial instruments in connection with lending activities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "The credit risk associated with these instruments is essentially the same as that involved in extending loans to customers and is subject to Regions' normal credit approval policies and procedures."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Regions measures inherent risk associated with these instruments by recording a reserve for unfunded commitments based on an assessment of the likelihood that the guarantee will be funded and the creditworthiness of the customer or counterparty."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Unused commitments to extend credit-To accommodate the financial needs of its customers, Regions makes commitments under various terms to lend funds to consumers, businesses and other entities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Standby letters of credit-Standby letters of credit are also issued to customers which commit Regions to make payments on behalf of customers if certain specified future events occur."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Regions has recourse against the customer for any amount required to be paid to a third party under a standby letter of credit."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "The contractual amount of standby letters of credit represents the maximum potential amount of future payments Regions could be required to make and represents Regions' maximum credit risk."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "Regions and its subsidiaries are subject to loss contingencies related to litigation, claims, investigations and legal and administrative cases and proceedings arising in the ordinary course of business."
+    }
+   ],
+   "sentences_with_term": 33,
+   "term": "regions"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "secrecy"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "york"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001281761-21-000012",
+  "filed_date": "2021-02-24",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 222,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Information required by this item is set forth in Note 24 \"Commitments, Contingencies and Guarantees\" in the Notes to the Consolidated Financial Statements, which are included in Item 8. of this Annual Report on Form 10-K."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 24"
+   },
+   {
+    "characters": 10807,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsContingenciesAndGuaranteesTextBlock",
+    "paragraph_count": 21,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "COMMERCIAL COMMITMENTS"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "COMMERCIAL COMMITMENTS",
+      "text": "Regions issues off-balance sheet financial instruments in connection with lending activities. The credit risk associated with these instruments is essentially the same as that involved in extending loans to customers and is subject to Regions' normal credit approval policies and procedures. Regions measures inherent risk associated with these instruments by recording a reserve for unfunded commitments based on an assessment of the likelihood that the guarantee will be funded and the creditworthiness of the customer or counterparty. Collateral is obtained based on management's assessment of the creditworthiness of the customer."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "COMMERCIAL COMMITMENTS",
+      "text": "Credit risk associated with these instruments as of December 31 is represented by the contractual amounts indicated in the following table:"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "COMMERCIAL COMMITMENTS",
+      "text": "2020 | 2019\n(In millions)\nUnused commitments to extend credit | $ | 56,644 | $ | 52,976\nStandby letters of credit | 1,742 | 1,521\nCommercial letters of credit | 132 | 59\nLiabilities associated with standby letters of credit | 25 | 22\nAssets associated with standby letters of credit | 25 | 23\nReserve for unfunded credit commitments | 126 | 45"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "COMMERCIAL COMMITMENTS",
+      "text": "Unused commitments to extend credit-To accommodate the financial needs of its customers, Regions makes commitments under various terms to lend funds to consumers, businesses and other entities. These commitments include (among others) credit card and other revolving credit agreements, term loan commitments and short-term borrowing agreements. Many of these loan commitments have fixed expiration dates or other termination clauses and may require payment of a fee. Since many of these commitments are expected to expire without being funded, the total commitment amounts do not necessarily represent future liquidity requirements."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "COMMERCIAL COMMITMENTS",
+      "text": "Standby letters of credit-Standby letters of credit are also issued to customers which commit Regions to make payments on behalf of customers if certain specified future events occur. Regions has recourse against the customer for any amount required to be paid to a third party under a standby letter of credit. The credit risk involved in the issuance of these guarantees is essentially the same as that involved in extending loans to clients and as such, the instruments are collateralized when necessary. Historically, a large percentage of standby letters of credit expire without being funded. The contractual amount of standby letters of credit represents the maximum potential amount of future payments Regions could be required to make and represents Regions' maximum credit risk."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "COMMERCIAL COMMITMENTS",
+      "text": "Commercial letters of credit-Commercial letters of credit are issued to facilitate foreign or domestic trade transactions for customers. As a general rule, drafts will be drawn when the goods underlying the transaction are in transit."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "LEGAL CONTINGENCIES"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "LEGAL CONTINGENCIES",
+      "text": "Regions and its subsidiaries are subject to loss contingencies related to litigation, claims, investigations and legal and administrative cases and proceedings arising in the ordinary course of business. Regions evaluates these contingencies based on information currently available, including advice of counsel. Regions establishes accruals for those matters when a loss contingency is considered probable and the related amount is reasonably estimable. Any accruals are periodically reviewed and may be adjusted as circumstances change. Some of Regions' exposure with respect to loss contingencies may be offset by applicable insurance coverage. In determining the amounts of any accruals or estimates of possible loss contingencies however, Regions does not take into account the availability of insurance coverage. To the extent that Regions has an insurance recovery, the proceeds are recorded in the period the recovery is received."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "LEGAL CONTINGENCIES",
+      "text": "When it is practicable, Regions estimates possible loss contingencies, whether or not there is an accrued probable loss. When Regions is able to estimate such possible losses, and when it is reasonably possible Regions could incur losses in excess of amounts accrued, Regions discloses the aggregate estimation of such possible losses. Regions currently estimates that it is reasonably possible that it may experience losses in excess of what Regions has accrued in an aggregate amount of up to approximately $20 million as of December 31, 2020, with it also being reasonably possible that Regions could incur no losses in excess of amounts accrued. However, as available information changes, the matters for which Regions is able to estimate, as well as the estimates themselves will be adjusted accordingly. The reasonably possible estimate includes a legal contingency that is subject to an indemnification agreement."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "LEGAL CONTINGENCIES",
+      "text": "Assessments of litigation and claims exposure are difficult because they involve inherently unpredictable factors including, but not limited to, the following: whether the proceeding is in the early stages; whether damages are unspecified, unsupported, or uncertain; whether there is a potential for punitive or other pecuniary damages; whether the matter involves legal uncertainties, including novel issues of law; whether the matter involves multiple parties and/or jurisdictions; whether discovery has begun or is not complete; whether meaningful settlement discussions have commenced; and whether the lawsuit involves class allegations. Assessments of class action litigation, which is generally more complex than other types of litigation, are particularly difficult, especially in the early stages of the proceeding when it is not known whether a class will be certified or how a potential class, if certified, will be defined. As a result, Regions may be unable to estimate reasonably possible losses with respect to some of the matters disclosed below, and the aggregated estimated amount discussed above may not include an estimate for every matter disclosed below."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "LEGAL CONTINGENCIES",
+      "text": "Regions is involved in formal and informal information-gathering requests, investigations, reviews, examinations and proceedings by various governmental regulatory agencies, law enforcement authorities and self-regulatory bodies regarding Regions' business, Regions' business practices and policies, and the conduct of persons with whom Regions does business. As previously disclosed, Regions is cooperating with an investigation by the CFPB into certain of Regions' overdraft practices and policies. Additional inquiries will arise from time to time. In connection with those inquiries, Regions receives document requests, subpoenas and other requests for information. The inquiries could develop into administrative, civil or criminal proceedings or enforcement actions that could result in consequences that have a material effect on Regions' consolidated financial position, results of operations or cash flows as a whole. Such consequences could include adverse judgments, findings, settlements, penalties, fines, orders, injunctions, restitution, or alterations in our business practices, and could result in additional expenses and collateral costs, including reputational damage."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "LEGAL CONTINGENCIES",
+      "text": "While the final outcome of litigation and claims exposures or of any inquiries is inherently unpredictable, management is currently of the opinion that the outcome of pending and threatened litigation and inquiries will not have a material effect on Regions' business, consolidated financial position, results of operations or cash flows as a whole. However, in the event of unexpected future developments, it is reasonably possible that an adverse outcome in any of the matters discussed above could be material to Regions' business, consolidated financial position, results of operations or cash flows for any particular reporting period of occurrence."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "GUARANTEES"
+     },
+     {
+      "heading": true,
+      "ord": 14,
+      "text": "INDEMNIFICATION OBLIGATION"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "INDEMNIFICATION OBLIGATION",
+      "text": "As discussed in Note 3, on April 2, 2012 (\"Closing Date\"), Regions closed the sale of Morgan Keegan and related affiliates to Raymond James. In connection with the sale, Regions agreed to indemnify Raymond James for all legal matters related to pre-closing activities, including matters filed subsequent to the Closing Date that relate to actions that occurred prior to closing. Losses under the indemnification include legal and other expenses, such as costs for judgments, settlements and awards associated with the defense and resolution of the indemnified matters. The maximum potential amount of future payments that Regions could be required to make under the indemnification is indeterminable due to the indefinite term of some of the obligations. As of December 31, 2020, the carrying value and fair value of the indemnification obligation were immaterial."
+     },
+     {
+      "heading": true,
+      "ord": 16,
+      "text": "FANNIE MAE DUS LOSS SHARE GUARANTEE"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "FANNIE MAE DUS LOSS SHARE GUARANTEE",
+      "text": "Regions is a DUS lender. The DUS program provides liquidity to the multi-family housing market. Regions services loans sold to Fannie Mae and is required to provide a loss share guarantee equal to one-third of the principal balance for the majority of its DUS servicing portfolio. At December 31, 2020 and 2019, the Company's DUS servicing portfolio totaled approximately $4.5 billion and $3.9 billion, respectively. Regions' maximum quantifiable contingent liability related to its loss share guarantee was approximately $1.5 billion and $1.3 billion at December 31, 2020 and 2019, respectively. The Company would be liable for this amount only if all of the loans it services for Fannie Mae, for which the Company retains some risk of loss, were to default and all of the collateral underlying these loans was determined to be without value at the time of settlement. Therefore, the maximum quantifiable contingent liability is not representative of the actual loss the Company would be expected to incur. The estimated fair value of the associated loss share guarantee recorded as a liability on the Company's consolidated balance sheets was approximately $5 million and $4 million at December 31, 2020 and 2019, respectively. Refer to Note 1 for additional information."
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "VISA INDEMNIFICATION"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "VISA INDEMNIFICATION",
+      "text": "As a member of the Visa USA network, Regions, along with other members, indemnified Visa USA against litigation. On October 3, 2007, Visa USA was restructured and acquired several Visa affiliates. In conjunction with this restructuring, Regions' indemnification of Visa USA was modified to cover specific litigation (\"covered litigation\")."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "VISA INDEMNIFICATION",
+      "text": "A portion of Visa's proceeds from its IPO was put into escrow to fund the covered litigation. To the extent that the amount available under the escrow arrangement, or subsequent fundings of the escrow account resulting from reductions in the class B share conversion ratio, is insufficient to fully resolve the covered litigation, Visa will enforce the indemnification obligations of Visa USA's members for any excess amount. At this time, Regions has concluded that it is not probable that covered litigation exposure will exceed the class B share value."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1281761/000128176121000012/rf-20201231.htm"
+ },
+ "terms_not_found": [
+  "anti",
+  "bank",
+  "d:eastern new york",
+  "laundering",
+  "money",
+  "new",
+  "secrecy",
+  "york"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "U.S. Attorney's Office E.D. New York",
+  "filings_with_mention": 13,
+  "first_mention": {
+   "accession": "0001281761-17-000078",
+   "filed_date": "2017-08-04",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "Regions is cooperating with an investigation by the United States Attorney's Office for the Eastern District of New York pertaining to Regions ' banking relationship with a former customer and accounts maintained by entities and individuals affiliated with the customer who may be involved in criminal activity, as well as related aspects of Regions' Anti-Money Laundering and Bank Secrecy Act compliance program.",
+   "paragraph_id": "par_712c00ccd8a33a4b",
+   "paragraph_text": "Regions is cooperating with an investigation by the United States Attorney's Office for the Eastern District of New York pertaining to Regions ' banking relationship with a former customer and accounts maintained by entities and individuals affiliated with the customer who may be involved in criminal activity, as well as related aspects of Regions' Anti-Money Laundering and Bank Secrecy Act compliance program.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1281761/000128176117000078/rf-2017063010xq.htm"
+  },
+  "id": "inq_e0a44eedcba71be5",
+  "last_mention": [
+   {
+    "accession": "0001281761-20-000075",
+    "filed_date": "2020-08-05",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "Regions is cooperating with an investigation by the United States Attorney's Office for the Eastern District of New York pertaining to Regions' banking relationship with a former customer and accounts maintained by related entities and individuals affiliated with the customer who may be involved in criminal activity, as well as related aspects of Regions' Anti-Money Laundering and Bank Secrecy Act compliance program.",
+    "paragraph_id": "par_78aded20e260ce19",
+    "paragraph_text": "Regions is cooperating with an investigation by the United States Attorney's Office for the Eastern District of New York pertaining to Regions' banking relationship with a former customer and accounts maintained by related entities and individuals affiliated with the customer who may be involved in criminal activity, as well as related aspects of Regions' Anti-Money Laundering and Bank Secrecy Act compliance program.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1281761/000128176120000075/rf-2020630x10xq.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 13,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "USAO EDNY: former customer banking relationship and AML review"
+ },
+ "ticker": "RF",
+ "truncated": false,
+ "verify_version": "1"
+}

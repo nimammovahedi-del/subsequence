@@ -1,0 +1,1088 @@
+{
+ "cik": "0000200406",
+ "company_name": "JOHNSON & JOHNSON",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "The information called for by this item is incorporated herein by reference to the information set forth in Note 19 \"Legal Proceedings\" of the Notes to Consolidated Financial Statements included in Item 8 of this Report."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "In the Company's opinion, based on its examination of these matters, its experience to date and discussions with counsel, the ultimate outcome of legal proceedings, net of liabilities accrued in the Company's balance sheet, is not expected to have a material adverse effect on the Company's financial position."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "financial"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "Johnson & Johnson and certain of its subsidiaries are involved in various lawsuits and claims regarding product liability; intellectual property; commercial; indemnification and other matters; governmental investigations; and other legal proceedings that arise from time to time in the ordinary course of their business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "RISPERDAL; body powders containing talc, primarily JOHNSON'S Baby Powder;"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "A significant number of personal injury claims alleging that talc causes cancer were made against Johnson & Johnson Consumer Inc. and the Company arising out of the use of body powders containing talc, primarily JOHNSON'S Baby Powder."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "In June 2020, the Missouri Court of Appeals reversed in part and affirmed in part a July 2018 verdict of $4.7 billion in Ingham v. Johnson & Johnson, et al., No. ED 207476 (Mo."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "In October 2021, Johnson & Johnson Consumer Inc. (Old JJCI) implemented a corporate restructuring (the 2021 Corporate Restructuring)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "(b) Royalty A&M LLC, a North Carolina limited liability company and a direct subsidiary of LTL (RAM); and (c) the Debtor's direct parent, Johnson & Johnson Consumer Inc., a New Jersey company (New JJCI)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 29,
+     "sentence": "In February 2018, a securities class action lawsuit was filed against the Company and certain named officers in the United States District Court for the District of New Jersey, alleging that the Company violated the federal securities laws by failing to disclose alleged asbestos contamination in body powders containing talc, primarily JOHNSON'S Baby Powder, and that purchasers of the Company's shares suffered losses as a result."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 30,
+     "sentence": "A lawsuit was brought against the Company in the Superior Court of California for the County of San Diego alleging violations of California's Consumer Legal Remedies Act (CLRA) relating to JOHNSON'S Baby Powder."
+    }
+   ],
+   "sentences_with_term": 27,
+   "term": "johnson"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "The Company has accrued for these matters and will continue to monitor each related legal issue and adjust accruals as might be warranted based on new information and further developments in accordance with ASC 450-20-25."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Beginning on June 1, 2022, the Judicial Panel on Multidistrict Litigation ceased transfer of new cases into the Texas MDL, and there are now cases pending in federal court outside the Texas MDL."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "A multi-county litigation (MCL) also has been formed in New Jersey state court and assigned to Atlantic County for cases pending in New Jersey."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "In addition to the matters in the MDL and MCL, there are additional lawsuits pending in the United States District Court for the Southern District of Ohio, which are part of the MDL for polypropylene mesh devices manufactured by C.R. Bard, Inc., and lawsuits pending in two New Jersey MCLs formed for Proceed/Proceed Ventral Patch and Prolene Hernia systems, and lawsuits pending outside the United States."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "In March 2019, the New Jersey Supreme Court entered an order consolidating these cases pending in New Jersey as an MCL in Atlantic County Superior Court."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "In January 2020, the New Jersey Supreme Court created an MCL in Atlantic County Superior Court to handle such cases."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "All litigation activities in the two New Jersey MCLs are stayed pending resolution of the proposed settlement."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "Future cases that are filed in the New Jersey MCLs will be subject to docket control orders requiring early expert reports and discovery requirements."
+    }
+   ],
+   "sentences_with_term": 72,
+   "term": "new"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "nydfs"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 34,
+     "sentence": "In October 2022, lawsuits filed in federal courts in the United States were organized as a multi-district litigation in the United States District Court for the Southern District of New York."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 107,
+     "sentence": "To date, complaints against pharmaceutical manufacturers, including the Company and JPI, have been filed by the state Attorneys General in Arkansas, Florida, Idaho, Illinois, Kentucky, Louisiana, Mississippi, Missouri, Nevada, New Hampshire, New Jersey, New Mexico, New York, Ohio, Oklahoma, South Dakota, Texas, Washington and West Virginia."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 110,
+     "sentence": "Based on expected participation, the Company committed in advance to proceed with the settlement in five of the participating states (New York, Texas, Florida, Nevada, and New Mexico) and with tribal governments."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 112,
+     "sentence": "In August 2019, the Company received a grand jury subpoena from the United States Attorney's Office for the Eastern District of New York for documents related to the Company's anti-diversion policies and procedures and distribution of its opioid medications, in what the Company understands to be part of a broader investigation into manufacturers' and distributors' monitoring programs and reporting under the Controlled Substances Act."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 140,
+     "sentence": "Beginning in May 2021, multiple putative class actions were filed in state and federal courts (California, Florida, New York, and New Jersey) against various Johnson & Johnson entities alleging violations of state consumer fraud statutes based on nondisclosure of alleged benzene contamination of certain Neutrogena and Aveeno sunscreen products and the affirmative promotion of those products as \"safe\"; and, in at least one case, alleging a strict liability manufacturing defect and failure to warn claims, asserting that the named plaintiffs suffered unspecified injuries as a result of alleged exposure to benzene."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "york"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000200406-23-000016",
+  "filed_date": "2023-02-16",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 220,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The information called for by this item is incorporated herein by reference to the information set forth in Note 19 \"Legal Proceedings\" of the Notes to Consolidated Financial Statements included in Item 8 of this Report."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 19"
+   },
+   {
+    "characters": 104936,
+    "kind": "contingencies",
+    "method": "ixbrl:LegalMattersAndContingenciesTextBlock",
+    "paragraph_count": 143,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Johnson & Johnson and certain of its subsidiaries are involved in various lawsuits and claims regarding product liability; intellectual property; commercial; indemnification and other matters; governmental investigations; and other legal proceedings that arise from time to time in the ordinary course of their business."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "The Company records accruals for loss contingencies associated with these legal matters when it is probable that a liability will be incurred, and the amount of the loss can be reasonably estimated. As of January 1, 2023, the Company has determined that the liabilities associated with certain litigation matters are probable and can be reasonably estimated. The Company has accrued for these matters and will continue to monitor each related legal issue and adjust accruals as might be warranted based on new information and further developments in accordance with ASC 450-20-25. For these and other litigation and regulatory matters discussed below for which a loss is probable or reasonably possible, the Company is unable to estimate the possible loss or range of loss beyond the amounts accrued. Amounts accrued for legal contingencies often result from a complex series of judgments about future events and uncertainties that rely heavily on estimates and assumptions including timing of related payments. The ability to make such estimates and judgments can be affected by various factors including, among other things, whether damages sought in the proceedings are unsubstantiated or indeterminate; scientific and legal discovery has not commenced or is not complete; proceedings are in early stages; matters present legal uncertainties; there are significant facts in dispute; procedural or jurisdictional issues; the uncertainty and unpredictability of the number of potential claims; ability to achieve comprehensive multi-party settlements; complexity of related cross-claims and counterclaims; and/or there are numerous parties involved. To the extent adverse awards, judgments or verdicts have been rendered against the Company, the Company does not record an accrual until a loss is determined to be probable and can be reasonably estimated."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "In the Company's opinion, based on its examination of these matters, its experience to date and discussions with counsel, the ultimate outcome of legal proceedings, net of liabilities accrued in the Company's balance sheet, is not expected to have a material adverse effect on the Company's financial position. However, the resolution of, or increase in accruals for, one or more of these matters in any reporting period may have a material adverse effect on the Company's results of operations and cash flows for that period."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "PRODUCT LIABILITY"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "The Company and certain of its subsidiaries are involved in numerous product liability claims and lawsuits involving multiple products. Claimants in these cases seek substantial compensatory and, where available, punitive damages. While the Company believes it has substantial defenses, it is not feasible to predict the ultimate outcome of litigation. From time to time, even if it has substantial defenses, the Company considers isolated settlements based on a variety of circumstances. The Company has established accruals for product liability claims and lawsuits in compliance with ASC 450-20 based on currently available information, which in some cases may be limited. The Company accrues an estimate of the legal defense costs needed to defend each matter when those costs are probable and can be reasonably estimated. For certain of these matters, the Company has accrued additional amounts such as estimated costs associated with settlements, damages and other losses. Product liability accruals can represent projected product liability for thousands of claims around the world, each in different litigation environments and with different fact patterns. Changes to the accruals may be required in the future as additional information becomes available."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "The most significant of these cases include: the DePuy ASR XL Acetabular System and DePuy ASR Hip Resurfacing System; the PINNACLE Acetabular Cup System; pelvic meshes; RISPERDAL; body powders containing talc, primarily JOHNSON'S Baby Powder; ETHICON PHYSIOMESH Flexible Composite Mesh; ELMIRON; and TYLENOL. As of January 1, 2023, in the United States there were approximately 170 plaintiffs with direct claims in pending lawsuits regarding injuries allegedly due to the DePuy ASR XL Acetabular System and DePuy ASR Hip Resurfacing System; 1,400 with respect to the PINNACLE Acetabular Cup System; 9,000 with respect to pelvic meshes; 1,100 with respect to RISPERDAL; 40,300 with respect to body powders containing talc; 2,100 with respect to ETHICON PHYSIOMESH Flexible Composite Mesh; 2,000 with respect to ELMIRON; and 170 with respect to TYLENOL. The number of pending lawsuits is expected to fluctuate as certain lawsuits are settled or dismissed and additional lawsuits are filed."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "In August 2010, DePuy Orthopaedics, Inc. (DePuy) announced a worldwide voluntary recall of its ASR XL Acetabular System and DePuy ASR Hip Resurfacing System (ASR Hip) used in hip replacement surgery. Claims for personal injury have been made against DePuy and the Company. Cases filed in federal courts in the United States have been organized as a multi-district litigation in the United States District Court for the Northern District of Ohio. Litigation has also been filed in countries outside of the United States, primarily in the United Kingdom, Canada, Australia, Ireland, Germany, India and Italy. In November 2013, DePuy reached an agreement with a Court-appointed committee of lawyers representing ASR Hip plaintiffs to establish a program to settle claims with eligible ASR Hip patients in the United States who had surgery to replace their ASR Hips, known as revision surgery, as of August 2013. DePuy reached additional agreements in February 2015 and March 2017, which further extended the settlement program to include ASR Hip patients who had revision surgeries after August 2013 and prior to February 15, 2017. This settlement program has resolved more than 10,000 claims, thereby bringing to resolution significant ASR Hip litigation activity in the United States. However, lawsuits in the United States remain, and the settlement program does not address litigation outside of the United States. In Australia, a class action settlement was reached that resolved the claims of the majority of ASR Hip patients in that country. In Canada, the Company has reached agreements to settle the class actions filed in that country. The Company continues to receive information with respect to potential additional costs associated with this recall on a worldwide basis. The Company has established accruals for the costs associated with the United States settlement program and ASR Hip-related product liability litigation."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "Claims for personal injury have also been made against DePuy Orthopaedics, Inc. and the Company (collectively, DePuy) relating to the PINNACLE Acetabular Cup System used in hip replacement surgery. Product liability lawsuits continue to be filed, and the Company continues to receive information with respect to potential costs and the anticipated number of cases. Most cases filed in federal courts in the United States have been organized as a multi-district litigation in the United States District Court for the Northern District of Texas (Texas MDL). Beginning on June 1, 2022, the Judicial Panel on Multidistrict Litigation ceased transfer of new cases into the Texas MDL, and there are now cases pending in federal court outside the Texas MDL. Litigation also has been filed in state courts and in countries outside of the United States. Prior to 2019, several adverse verdicts had been rendered against DePuy, one of which was reversed on appeal and remanded for retrial. During the first quarter of 2019, DePuy established a United States settlement program to resolve these cases. As part of the settlement program, adverse verdicts have been settled. The Company has established an accrual for product liability litigation associated with the PINNACLE Acetabular Cup System and the related settlement program."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "Claims for personal injury have been made against Ethicon, Inc. (Ethicon) and the Company arising out of Ethicon's pelvic mesh devices used to treat stress urinary incontinence and pelvic organ prolapse. The Company continues to receive information with respect to potential costs and additional cases. Cases filed in federal courts in the United States had been organized as a multi-district litigation (MDL) in the United States District Court for the Southern District of West Virginia. In March 2021, the MDL Court entered an order closing the MDL. The MDL Court has remanded cases for trial to the jurisdictions where the case was originally filed and additional pelvic mesh lawsuits have been filed, and remain, outside of the MDL. The Company has settled or otherwise resolved the majority of the United States cases and the estimated costs associated with these settlements and the remaining cases are reflected in the Company's accruals. In addition, class actions and individual personal injury cases or claims seeking damages for alleged injury resulting from Ethicon's pelvic mesh devices have been commenced in various countries outside of the United States, including claims and cases in the United Kingdom, the Netherlands, Belgium, France, Ireland, Italy, Spain and Slovenia and class actions in Israel, Australia, Canada and South Africa. In November 2019, the Federal Court of Australia issued a judgment regarding its findings with respect to liability in relation to the three Lead Applicants and generally in relation to the design, manufacture, pre and post-market assessments and testing, and supply and promotion of the devices in Australia used to treat stress urinary incontinence and pelvic organ prolapse. In September 2022, after exhausting its appeals, the Company reached an in-principle agreement to resolve the two pelvic mesh class actions in Australia, pending Federal Court approval. In November 2022, the application for approval of the settlement was filed, and a hearing on the settlement has been scheduled for the end of February 2023. The class actions in Canada were discontinued in 2020 as a result of a settlement of a group of cases and an agreement to resolve the Israeli class action was reached in May 2021. The parties in the Israeli class action are currently finalizing the terms of the settlement. A motion to approve the settlement was filed with the Court. The Company has established accruals with respect to product liability litigation associated with Ethicon's pelvic mesh products."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "Following a June 2016 worldwide market withdrawal of ETHICON PHYSIOMESH Flexible Composite Mesh (Physiomesh), claims for personal injury have been made against Ethicon, Inc. (Ethicon) and the Company alleging personal injury arising out of the use of this hernia mesh device. Cases filed in federal courts in the United States have been organized as a multi-district litigation (MDL) in the United States District Court for the Northern District of Georgia. A multi-county litigation (MCL) also has been formed in New Jersey state court and assigned to Atlantic County for cases pending in New Jersey. In addition to the matters in the MDL and MCL, there are additional lawsuits pending in the United States District Court for the Southern District of Ohio, which are part of the MDL for polypropylene mesh devices manufactured by C.R. Bard, Inc., and lawsuits pending in two New Jersey MCLs formed for Proceed/Proceed Ventral Patch and Prolene Hernia systems, and lawsuits pending outside the United States. In May 2021, Ethicon and lead counsel for the plaintiffs entered into a term sheet to resolve approximately 3,600 Physiomesh cases (covering approximately 4,300 plaintiffs) pending in the MDL and MCL at that time. A master settlement agreement (MSA) was entered into in September 2021 and includes 3,729 cases in the MDL and MCL. All deadlines and trial settings in those proceedings are currently stayed pending the completion of the settlement agreement. Of the cases subject to the MSA, 2,236 have been dismissed with prejudice. Post-settlement cases in the Physiomesh MDL and MCL are subject to docket control orders requiring early expert reports and discovery requirements. As of January 2023, there are approximately 208 active cases subject to these orders which are being reviewed and evaluated."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "Claims have also been filed against Ethicon and the Company alleging personal injuries arising from the PROCEED Mesh and PROCEED Ventral Patch hernia mesh products. In March 2019, the New Jersey Supreme Court entered an order consolidating these cases pending in New Jersey as an MCL in Atlantic County Superior Court. Additional cases have been filed in various federal and state courts in the United States, and in jurisdictions outside the United States."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "Ethicon and the Company also have been subject to claims for personal injuries arising from the PROLENE Polypropylene Hernia System. In January 2020, the New Jersey Supreme Court created an MCL in Atlantic County Superior Court to handle such cases. Cases involving this product have also been filed in other federal and state courts in the United States."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "In October 2022, an agreement in principle, subject to various conditions, was reached to settle the majority of the pending cases involving Proceed, Proceed Ventral Patch, Prolene Hernia System and related multi-layered mesh products. All litigation activities in the two New Jersey MCLs are stayed pending resolution of the proposed settlement. Future cases that are filed in the New Jersey MCLs will be subject to docket control orders requiring early expert reports and discovery requirements."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "The Company has established accruals with respect to product liability litigation associated with ETHICON PHYSIOMESH Flexible Composite Mesh, PROCEED Mesh and PROCEED Ventral Patch, and PROLENE Polypropylene Hernia System products."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "Claims for personal injury have been made against Janssen Pharmaceuticals, Inc. and the Company arising out of the use of RISPERDAL, and related compounds, indicated for the treatment of schizophrenia, acute manic or mixed episodes associated with bipolar I disorder and irritability associated with autism. Lawsuits primarily have been filed in state courts in Pennsylvania, California, and Missouri. Other actions are pending in various courts in the United States and Canada. Product liability lawsuits continue to be filed, and the Company continues to receive information with respect to potential costs and the anticipated number of cases. The Company has successfully defended a number of these cases but there have been verdicts against the Company, including a verdict in October 2019 of $8.0 billion of punitive damages related to one plaintiff, which the trial judge reduced to $6.8 million in January 2020. In September 2021, the Company entered into a settlement in principle with the counsel representing plaintiffs in this matter and in substantially all of the outstanding cases in the United States. The costs associated with this and other settlements are reflected in the Company's accruals."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "Claims for personal injury arising out of the use of XARELTO, an oral anticoagulant, have been made against Janssen Pharmaceuticals, Inc. (JPI); the Company; and JPI's collaboration partner for XARELTO, Bayer Healthcare AG, and certain of its affiliates. Cases filed in federal courts in the United States have been organized as a multi-district litigation in the United States District Court for the Eastern District of Louisiana. In addition, cases were filed in state courts across the United States. Many of these cases were consolidated into a state mass tort litigation in Philadelphia, Pennsylvania and in a coordinated proceeding in Los Angeles, California. Class action lawsuits also have been filed in Canada. In March 2019, JPI and the Company announced an agreement in principle to settle the XARELTO cases in the United States; the settlement agreement was executed in May 2019, the settlement became final in December 2019, and the settlement was funded in January 2020. This resolved the majority of cases pending in the United States. The Company has established accruals for its costs associated with the United States settlement program and XARELTO related product liability litigation."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "A significant number of personal injury claims alleging that talc causes cancer were made against Johnson & Johnson Consumer Inc. and the Company arising out of the use of body powders containing talc, primarily JOHNSON'S Baby Powder. The number of these personal injury lawsuits, filed in state and federal courts in the United States as well as outside of the United States, continued to increase."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "In talc cases that previously have gone to trial, the Company has obtained a number of defense verdicts, but there also have been verdicts against the Company, many of which have been reversed on appeal. In June 2020, the Missouri Court of Appeals reversed in part and affirmed in part a July 2018 verdict of $4.7 billion in Ingham v. Johnson & Johnson, et al., No. ED 207476 (Mo. App.), reducing the overall award to $2.1 billion. An application for transfer of the case to the Missouri Supreme Court was subsequently denied and in June 2021, a petition for certiorari, seeking a review of the Ingham decision by the United States Supreme Court, was denied. In June 2021, the Company paid the award, which, including interest, totaled approximately $2.5 billion. The facts and circumstances, including the terms of the award, were unique to the Ingham decision and not representative of other claims brought against the Company. The Company continues to believe that it has strong legal grounds to contest the other talc verdicts that it has appealed. Notwithstanding the Company's confidence in the safety of its talc products, in certain circumstances the Company has settled cases."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "In October 2021, Johnson & Johnson Consumer Inc. (Old JJCI) implemented a corporate restructuring (the 2021 Corporate Restructuring). As a result of that restructuring, Old JJCI ceased to exist and three new entities were created: (a) LTL Management LLC, a North Carolina limited liability company (LTL or Debtor); (b) Royalty A&M LLC, a North Carolina limited liability company and a direct subsidiary of LTL (RAM); and (c) the Debtor's direct parent, Johnson & Johnson Consumer Inc., a New Jersey company (New JJCI). The Debtor received certain of Old JJCI's assets and became solely responsible for the talc-related liabilities of Old JJCI, including all liabilities related in any way to injury or damage, or alleged injury or damage, sustained or incurred in the purchase or use of, or exposure to, talc, including talc contained in any product, or to the risk of, or responsibility for, any such damage or injury, except for any liabilities for which the exclusive remedy is provided under a workers' compensation statute or act (the Talc-Related Liabilities)."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "In October 2021, notwithstanding the Company's confidence in the safety of its talc products, the Debtor filed a voluntary petition with the United States Bankruptcy Court for the Western District of North Carolina, Charlotte Division, seeking relief under chapter 11 of the Bankruptcy Code (the LTL Bankruptcy Case). As a result of the LTL Bankruptcy Case, the North Carolina Bankruptcy Court entered a temporary restraining order staying all litigation against LTL and Old JJCI. On November 15, 2021, the North Carolina Bankruptcy Court confirmed the scope of the stay, issuing a Preliminary Injunction (PI) prohibiting and enjoining the commencement and prosecution of talc-related claims against LTL, Old JJCI, New JJCI, the Company, other of their corporate affiliates, identified retailers, insurance companies, and certain other parties (the Protected Parties). The LTL Bankruptcy Case was transferred to the United States Bankruptcy Court for the District of New Jersey in November 2021, and that court extended the PI through the end of February 2022. Claimants filed motions to dismiss the LTL Bankruptcy Case and, following a multiple day hearing, the New Jersey Bankruptcy Court denied those motions by order issued in March 2022. The New Jersey Bankruptcy Court simultaneously issued another order extending the stay as to the Protected Parties. The claimants subsequently filed notices of appeal as to the denial of the motions to dismiss and the extension of the stay. In May 2022, the Third Circuit Court of Appeals granted the petitions to appeal. The briefing and oral argument on the appeal were completed in September 2022. On January 30, 2023, the Third Circuit reversed the Bankruptcy Court's ruling and remanded to the Bankruptcy Court to dismiss the LTL bankruptcy. LTL filed a petition for rehearing on the decision."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "While the New Jersey Bankruptcy Court's order effectively stays all of the Company's talc-related personal injury litigation, LTL has agreed to lift the stay on a small number of appeals where appeal bonds have been filed."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "The Company has agreed to provide funding to LTL for the payment of amounts the New Jersey Bankruptcy Court determines are owed by LTL and the establishment of a $2 billion trust in furtherance of this purpose. The Company has established a reserve for approximately $2 billion in connection with the aforementioned trust. After and as a result of the filing of the LTL Bankruptcy Case, the Company de-consolidated LTL, which is a related party. The impact of the de-consolidation is not material to the Company. The parties have not yet reached a resolution of all talc matters in the LTL Bankruptcy Case, and the Company is unable to estimate the possible loss or range of loss beyond the amount accrued."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "A class action advancing claims relating to industrial talc was filed against the Company and others in New Jersey state court in May 2022 (the Edley Class Action). The Edley Class Action asserts, among other things, that the Company fraudulently defended past asbestos personal injury lawsuits arising from exposure to industrial talc mined, milled, and manufactured before January 6, 1989 by the Company's then wholly owned subsidiary, Windsor Minerals, Inc., which is currently a debtor in the Imerys Bankruptcy described hereafter. The Company removed the Edley Class Action to federal court in the District of New Jersey. In July 2022, Imerys filed a motion in the Imerys Bankruptcy to stay the Edley Class Action, which was denied in August 2022. In October 2022, the Company filed motions to dismiss and to deny certification of a class to pursue the Edley Class Action in the New Jersey District Court."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "In February 2019, the Company's talc supplier, Imerys Talc America, Inc. and two of its affiliates, Imerys Talc Vermont, Inc. and Imerys Talc Canada, Inc. (collectively, Imerys) filed a voluntary petition under chapter 11 of the United States Code (the Bankruptcy Code) in the United States Bankruptcy Court for the District of Delaware (Imerys Bankruptcy). The Imerys Bankruptcy relates to Imerys's potential liability for personal injury from exposure to talcum powder sold by Imerys. In its bankruptcy, Imerys alleges it has claims against the Company for indemnification and rights to joint insurance proceeds. In May 2020, Imerys, its parent Imerys S.A., the Tort Claimants' Committee (TCC), and the Future Claimants' Representative (FCR) (collectively, the Plan Proponents) filed their Plan of Reorganization (the Plan) and the Disclosure Statement related thereto. The Plan Proponents have since filed numerous amendments to the Plan and Disclosure Statement. A hearing on the Plan Proponent's Disclosure Statement was held in January 2021, and the Court entered an order approving the Disclosure Statement, allowing Imerys to proceed with soliciting votes on the Plan."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "In March 2021, the Company voted to reject the Plan and opted out of the consensual releases in the Plan. In April 2021, the Plan Proponents announced the Plan had received the requisite number of accepting votes to confirm the Plan. The Company challenged certain improprieties with respect to portions of the vote and sought to disqualify those votes. In October 2021, the Bankruptcy Court issued a ruling deeming thousands of votes as withdrawn."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "In October 2021, Imerys cancelled the confirmation hearing on the Plan. Imerys, the TCC, the FCR, certain of Imerys's insurers, and certain parties in the Cyprus Mines chapter 11 case (described below) (collectively the Mediation Parties) agreed to engage in mediation. The most recent term of the mediation ended on December 31, 2022."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "In July 2021, Imerys commenced an adversary proceeding against the Company in the Imerys Bankruptcy (the Imerys Adversary Proceeding). The Imerys Adversary Proceeding sought, among other things, certain declarations with respect to the indemnification obligations allegedly owed by the Company to Imerys. The TCC and FCR simultaneously filed a motion for temporary restraining order and preliminary injunction seeking to enjoin the Company from undergoing a corporate restructuring that would separate the Company's talc liabilities from its other assets. The Bankruptcy Court denied the motion. The Company thereafter filed a motion to dismiss the adversary proceeding. The Bankruptcy Court has not yet decided the motion to dismiss. In October 2021, the Company filed a Notice of Bankruptcy Filing and Stay of Proceedings clarifying that the automatic stay arising upon the filing of the LTL Bankruptcy Case should apply to the Imerys Adversary Proceeding."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "In June 2020, Cyprus Mines Corporation and its parent, Cyprus Amax Minerals Company (CAMC) (together, Cyprus), which had owned certain Imerys talc mines, filed an adversary proceeding against the Company and Imerys in the Imerys Bankruptcy seeking a declaration of indemnity rights under certain contractual agreements (the Cyprus Adversary Proceeding). The Company denies such indemnification is owed, and filed a motion to dismiss the adversary complaint. In February 2021, Cyprus filed a voluntary petition for relief under chapter 11 of the Bankruptcy Code and filed its Disclosure Statement and Plan (the Cyprus Plan). The Cyprus Plan contemplates a settlement with Imerys and talc claimants where Cyprus would make a monetary contribution to a trust established under the Imerys Plan in exchange for an injunction against talc claims asserted against it and certain protected parties. Cyprus has not yet sought approval of its Disclosure Statement and Plan. Cyprus, along with the TCC and FCR appointed in the Cyprus chapter 11 case, have agreed to participate in the mediation with the Mediation Parties. In October 2021, the Company filed a Notice of Bankruptcy Filing and Stay of Proceedings clarifying that the automatic stay arising upon the filing of the LTL Bankruptcy Case should apply to the Cyprus Adversary Proceeding. In June 2022, Cyprus commenced an Adversary Proceeding in its chapter 11 case seeking an order enforcing the automatic stay by enjoining parties from commencing or continuing \"talc-related claims\" against CAMC. In June 2022, the court entered a preliminary injunction order enjoining claimants from pursuing talc-related claims against CAMC through January 2023."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "In February 2021, several of the Company's insurers involved in coverage litigation in New Jersey State Court (the Coverage Action) filed a motion in the Imerys Bankruptcy Court proceeding seeking a determination that the automatic stay does not apply to the Coverage Action and, in the alternative, seeking relief from the automatic stay to allow them to continue to litigate their claims in the Coverage Action. In March 2021, the Company filed a limited response and reservation of rights with respect to the motion. The Court entered an agreed order modifying the stay to allow the litigation in the Coverage Action to continue. In October 2021, LTL filed a Notice of Bankruptcy Filing and Stay of Proceedings clarifying that the automatic stay arising upon the filing of the LTL Bankruptcy Case should apply to the Coverage Action. In March 2022, the New Jersey Bankruptcy Court ruled that the LTL automatic stay applied to the Coverage Action."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "In February 2018, a securities class action lawsuit was filed against the Company and certain named officers in the United States District Court for the District of New Jersey, alleging that the Company violated the federal securities laws by failing to disclose alleged asbestos contamination in body powders containing talc, primarily JOHNSON'S Baby Powder, and that purchasers of the Company's shares suffered losses as a result. Plaintiff is seeking damages. In April 2019, the Company moved to dismiss the complaint and briefing on the motion was complete as of August 2019. In December 2019, the Court denied, in part, the motion to dismiss. In March 2020, the Company answered the complaint. In April 2021, briefing on Plaintiff's motion for class certification was completed. In July 2021, the Company filed a notice of supplemental authority in opposition to Plaintiff's motion for class certification, and Plaintiff filed a response. In December 2021, the Company filed a motion to supplement the class certification record, and in January 2022, Plaintiff responded. In March 2022, LTL asked the New Jersey Bankruptcy Court to stay the securities class action. In April 2022, Defendants filed a second motion to supplement the class certification record. In May 2022, the New Jersey Bankruptcy Court entered an order staying the securities class action. Plaintiff has appealed the Bankruptcy Court's order."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "A lawsuit was brought against the Company in the Superior Court of California for the County of San Diego alleging violations of California's Consumer Legal Remedies Act (CLRA) relating to JOHNSON'S Baby Powder. In that lawsuit, the plaintiffs allege that the Company violated the CLRA by failing to provide required Proposition 65 warnings. In July 2019, the Company filed a notice of removal to the United States District Court for the Southern District of California and plaintiffs filed a second amended complaint shortly thereafter. In October 2019, the Company moved to dismiss the second amended complaint for failure to state a claim upon which relief may be granted. In response to those motions, plaintiffs filed a third amended complaint. In December 2019, the Company moved to dismiss the third amended complaint for failure to state a claim upon which relief may be granted. In April 2020, the Court granted the motion to dismiss but granted leave to amend. In May 2020, plaintiffs filed a Fourth Amended Complaint but indicated that they would be filing a motion for leave to file a fifth amended complaint. Plaintiffs filed a Fifth Amended Complaint in August 2020. The Company moved to dismiss the Fifth Amended Complaint for failure to state a claim upon which relief may be granted. In January 2021, the Court issued an Order and opinion ruling in the Company's favor and granting the motion to dismiss with prejudice. In February 2021, Plaintiffs filed a Notice of Appeal with the Ninth Circuit. Plaintiffs filed their opening brief in July 2021. The company filed its responsive brief in October 2021. In October 2021, Notice of Suggestion of Bankruptcy was filed with the Ninth Circuit. A bankruptcy stay was imposed in December 2021, and the Court held the reply deadline in abeyance. In February 2022, the Bankruptcy Court issued an order extending the stay. The appeal continues to be held in abeyance, with the Company being required to file periodic status updates."
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "In addition, the Company has received inquiries, subpoenas, and requests to produce documents regarding talc matters and the LTL Bankruptcy Case from various governmental authorities. The Company has produced documents and responded to inquiries, and will continue to cooperate with government inquiries."
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "Claims for personal injury have been made against a number of Johnson & Johnson companies, including Janssen Pharmaceuticals, Inc. and the Company, arising out of the use of INVOKANA, a prescription medication indicated to improve glycemic control in adults with Type 2 diabetes. In December 2016, lawsuits filed in federal courts in the United States were organized as a multi-district litigation in the United States District Court for the District of New Jersey. Cases have also been filed in state courts. Class action lawsuits have been filed in Canada. Product liability lawsuits continue to be filed, and the Company continues to receive information with respect to potential costs and the anticipated number of cases. The Company has settled or otherwise resolved many of the cases and claims in the United States and the costs associated with these settlements are reflected in the Company's accruals."
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "Claims for personal injury have been made against a number of Johnson & Johnson companies, including Janssen Pharmaceuticals, Inc. and the Company, arising out of the use of ELMIRON, a prescription medication indicated for the relief of bladder pain or discomfort associated with interstitial cystitis. These lawsuits, which allege that ELMIRON contributes to the development of permanent retinal injury and vision loss, have been filed in both state and federal courts across the United States. In December 2020, lawsuits filed in federal courts in the United States, including putative class action cases seeking medical monitoring, were organized as a multi-district litigation in the United States District Court for the District of New Jersey. In addition, cases have been filed in various state courts of New Jersey, which have been coordinated in a multi-county litigation in Bergen County, as well as the Court of Common Pleas in Philadelphia, which have been coordinated and granted mass tort designation. In addition, three class action lawsuits have been filed in Canada. Product liability lawsuits continue to be filed, and the Company continues to receive information with respect to potential costs and the anticipated number of cases. The Company has established accruals for defense and indemnity costs associated with ELMIRON related product liability litigation."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "PRODUCT LIABILITY",
+      "text": "Claims for personal injury have been made against Johnson and Johnson Consumer Inc. (JJCI), arising out of the use of TYLENOL, an over-the-counter pain medication, alleging that prenatal exposure to acetaminophen is associated with the development of autism spectrum disorder and/or attention-deficit/hyperactivity disorder. In October 2022, lawsuits filed in federal courts in the United States were organized as a multi-district litigation in the United States District Court for the Southern District of New York. In addition, lawsuits have been filed in Canada. Product liability lawsuits continue to be filed, and the Company continues to receive information with respect to potential costs and the anticipated number of cases. The Company has established accruals for defense costs associated with TYLENOL related product liability litigation."
+     },
+     {
+      "heading": true,
+      "ord": 35,
+      "text": "INTELLECTUAL PROPERTY"
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "INTELLECTUAL PROPERTY",
+      "text": "Certain subsidiaries of the Company are subject, from time to time, to legal proceedings and claims related to patent, trademark and other intellectual property matters arising out of their businesses. Many of these matters involve challenges to the coverage and/or validity of the patents on various products and allegations that certain of the Company's products infringe the patents of third parties. Although these subsidiaries believe that they have substantial defenses to these challenges and allegations with respect to all significant patents, there can be no assurance as to the outcome of these matters. A loss in any of these cases could adversely affect the ability of these subsidiaries to sell their products, result in loss of sales due to loss of market exclusivity, require the payment of past damages and future royalties, and may result in a non-cash impairment charge for any associated intangible asset. Significant matters are described below."
+     },
+     {
+      "heading": true,
+      "ord": 37,
+      "text": "MedTech"
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "MedTech",
+      "text": "In August 2018, Intuitive Surgical, Inc. and Intuitive Surgical Operations, Inc. (collectively, Intuitive) filed a patent infringement suit against Auris Health, Inc. (Auris) in United States District Court for the District of Delaware. In the suit, Intuitive alleges willful infringement of U.S. Patent Nos. 6,522,906 ('906); 6,800,056 ('056); 8,142,447 ('447); and 9,452,276 ('276) based on Auris' MONARCH Platform. Auris filed IPR Petitions with the U.S. Patent and Trademark Office (USPTO) regarding the '056, '447, '276 and '906 patents. In December 2019, the USPTO denied review of the '056 patent. In February and March 2020, the USPTO instituted review of the '447, and '906 patents and denied review of the '276 patent. In March 2021, the USPTO ruled that the challenged claims of the '447 and '906 patents are not invalid. Auris appealed, and in April 2022, the United States Court of Appeals for the Federal Circuit vacated the decision that the '447 patent was not invalid and remanded the decision to the USPTO for further review. In May 2022, the United States Court of Appeals for the Federal Circuit confirmed the ruling that claim 53 of the '906 patent was not invalid, vacated the decision that the remaining claims of the '906 patent were not invalid and remanded the decision to the USPTO for further review. Auris filed a request for reexamination of the '276 patent in November 2021, and in January 2022, the USPTO granted the reexamination request. Trial is scheduled to begin in September 2023."
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "MedTech",
+      "text": "In August 2019, RSB Spine LLC (RSB Spine) filed a patent infringement suit against DePuy Synthes, Inc. in the United States District Court for the District of Delaware. In October 2019, RSB Spine amended the complaint to change the named defendants to DePuy Synthes Sales, Inc. and DePuy Synthes Products, Inc. In the suit, RSB Spine alleges willful infringement of U.S. Patent Nos. 6,984,234 ('234) and 9,713,537 ('537) by one or more of the following products: ZERO-P-VA Spacer, ZERO-P Spacer, ZERO-P NATURAL Plate, SYNFIX LR Spacer and SYNFIX Evolution System. RSB Spine seeks monetary damages and injunctive relief. In November 2019, the suit was consolidated for pre-trial purposes with other patent infringement suits brought by RSB Spine in the United States District Court for the District of Delaware against Life Spine, Inc., Medacta USA, Inc., and Precision Spine, Inc. In June 2022, DePuy filed potentially dispositive summary judgment motions that the '234 patent is invalid as anticipated and the '537 patent is not infringed. In November 2022, the Court granted DePuy's summary judgment motion that the '234 patent is invalid as anticipated and denied DePuy's motion that the '537 patent is not infringed. In December 2022, the Court conducted a jury trial on the '537 patent where the jury found that the '537 patent was not literally infringed, but that DePuy infringed under the doctrine of equivalents (DOE). The jury awarded RSB $12 million in damages subject to post-trial motions and appeals."
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "MedTech",
+      "text": "In October 2020, Rasmussen Instruments, LLC (Rasmussen) filed a patent infringement suit against DePuy Synthes Products, Inc., DePuy Synthes Sales, Inc. and Medical Device Business Services, Inc. (collectively, DePuy) in the United States District Court for the District of Massachusetts. Rasmussen alleges that DePuy willfully infringes U.S. Patent Nos. 9,492,180 ('180) and 10,517,583 ('583) by making and selling the Attune Balanced Sizer. In April 2021, Rasmussen sought permission to amend its infringement contentions to allege that DePuy also willfully infringes the '583 patent by making and selling the Attune Balancing Blocks. Rasmussen seeks treble damages for willful infringement. Trial concluded in March 2022, with the jury returning a verdict in favor of Rasmussen, finding willful infringement of the '180 patent, and awarding damages in the amount of $20 million. DePuy challenged the verdict in its post-trial motions. In July 2022, a hearing was held on the post-trial motions."
+     },
+     {
+      "heading": true,
+      "ord": 41,
+      "text": "Pharmaceutical"
+     },
+     {
+      "heading": true,
+      "ord": 42,
+      "text": "Litigation Against Filers of Abbreviated New Drug Applications (ANDAs)"
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "Litigation Against Filers of Abbreviated New Drug Applications (ANDAs)",
+      "text": "The following summarizes lawsuits the Company's subsidiaries have brought against generic companies that have filed ANDAs with the U.S. FDA or undertaken similar regulatory processes outside of the United States, seeking to market generic forms of products sold by various subsidiaries of the Company prior to expiration of the applicable patents covering those products. These ANDAs typically include allegations of non-infringement and invalidity of the applicable patents. The Inter Partes Review (IPR) process with the USPTO, created under the 2011 America Invents Act, is also being used at times by generic companies in conjunction with ANDAs and lawsuits, to challenge the applicable patents. In the event the Company's subsidiaries are not successful in an action, or the automatic statutory stay of the ANDAs expires before the United States District Court rulings are obtained, the generic companies involved would have the ability, upon approval of the U.S. FDA, to introduce generic versions of their products to the market, resulting in the potential for substantial market share and revenue losses for the applicable products, and which may result in a non-cash impairment charge in any associated intangible asset. In addition, from time to time, the Company's subsidiaries may settle these types of actions and such settlements can involve the introduction of generic versions of the products at issue to the market prior to the expiration of the relevant patents."
+     },
+     {
+      "heading": true,
+      "ord": 44,
+      "text": "ZYTIGA"
+     },
+     {
+      "heading": false,
+      "ord": 45,
+      "subheading": "ZYTIGA",
+      "text": "Beginning in January 2019, Janssen Inc., Janssen Oncology, Inc., and BTG International Ltd. (collectively, Janssen) initiated Statements of Claim under Section 6 of the Patented Medicines (Notice of Compliance) Regulations in Canada against Apotex Inc. (Apotex), Pharmascience Inc. (Pharmascience) and Dr. Reddy's Laboratories Ltd. and Dr. Reddy's Laboratories, Inc. (collectively, DRL) in response to those parties' filing of Abbreviated New Drug Submissions (ANDS) seeking approval to market generic versions of ZYTIGA before the expiration of the Canadian Patent No. 2,661,422 ('422). The trial in these actions concluded in November 2020, and the Court issued a decision holding the '422 patent invalid in January 2021. In February 2021, Janssen appealed the decision. The appeal hearing took place in September 2022. In November 2022, Janssen's appeal was dismissed."
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "ZYTIGA",
+      "text": "In April 2021, July 2021 and April 2022, respectively, Apotex, DRL and Pharmascience initiated Statements of Claim under Section 8 of the Patented Medicines (Notice of Compliance) Regulations against Janssen seeking damages in respect of those parties generic Zytiga tablets. Trials against Apotex and DRL are scheduled for June 2023. A trial date for the Pharmascience action has not been set."
+     },
+     {
+      "heading": true,
+      "ord": 47,
+      "text": "XARELTO"
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "XARELTO",
+      "text": "Beginning in March 2021, Janssen Pharmaceuticals, Inc. (JPI) and Bayer Pharma AG and Bayer AG (collectively, Bayer) filed patent infringement lawsuits in the United States District Court for the District of Delaware against a number of generic companies who filed ANDAs seeking approval to market generic versions of XARELTO (2.5 mg) before expiration of U.S. Patent No. 10,828,310 ('310). The following generic drug companies are named defendants: Dr. Reddy's Laboratories, Inc. and Dr. Reddy's Laboratories, Ltd.; Lupin Limited and Lupin Pharmaceuticals, Inc.; Taro Pharmaceutical Industries Ltd. and Taro Pharmaceuticals U.S.A., Inc.; and Teva Pharmaceuticals USA, Inc. In October 2021, the court consolidated the Delaware lawsuits for all purposes, including trial. Trial for the consolidated Delaware lawsuits is scheduled to begin in May 2023."
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "XARELTO",
+      "text": "In July 2021, JPI and Bayer filed a patent infringement lawsuit in the United States District Court for the Northern District of West Virginia against Mylan Pharmaceuticals Inc. and Mylan Inc. (collectively, Mylan) which filed an ANDA seeking approval to market a generic version of XARELTO (2.5 mg) before expiration of the '310 patent. In August 2021, JPI and Bayer filed a motion before the United States Judicial Panel on Multidistrict Litigation (the MDL panel) to transfer this lawsuit to the United States District Court for the District of Delaware for coordinated and consolidated pretrial proceedings. In December 2021, the MDL panel granted the motion. In August 2022, after receiving a second notice letter from Mylan regarding the same ANDA, JPI and Bayer filed a second patent infringement lawsuit in the United States District Court for the Northern District of West Virginia against Mylan. In September 2022, Mylan moved to dismiss the second lawsuit. In September 2022, the MDL panel transferred the second lawsuit to the District of Delaware. No trial date has been set for these two lawsuits. In October 2022, Mylan voluntarily withdrew its motion to dismiss."
+     },
+     {
+      "heading": false,
+      "ord": 50,
+      "subheading": "XARELTO",
+      "text": "In each of these lawsuits, JPI and Bayer are seeking an order enjoining defendants from marketing their generic version of XARELTO (2.5 mg) before the expiration of the '310 patent. In January 2023, the court issued an order staying the lawsuits until after a final written decision is issued in the Inter Partes Review proceedings on the '310 patent."
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "XARELTO",
+      "text": "In February 2022, Mylan Pharmaceuticals Inc. filed a Petition for Inter Partes Review (IPR) with the United States Patent and Trademark Office (USPTO), seeking to invalidate the '310 patent. In August 2022, the Patent Trial and Appeal Board (PTAB) issued a decision instituting IPR."
+     },
+     {
+      "heading": false,
+      "ord": 52,
+      "subheading": "XARELTO",
+      "text": "In September 2022, InvaGen Pharmaceuticals, Inc. filed a Petition for IPR with the USPTO seeking to invalidate the '310 patent. Also in September 2022, Teva Pharmaceuticals USA, Inc. filed a Petition for IPR with the USPTO seeking to invalidate the '310 patent. In October 2022, the PTAB issued decisions instituting IPR in both proceedings and joining them with the earlier IPR proceeding filed by Mylan Pharmaceuticals Inc."
+     },
+     {
+      "heading": false,
+      "ord": 53,
+      "subheading": "XARELTO",
+      "text": "In September 2022, JPI, Bayer, and Bayer Intellectual Property GmbH (BIP) initiated a patent infringement lawsuit in the United States District Court for the District of New Jersey against USV Private Limited (USV), who filed an ANDA seeking approval to market generic versions of XARELTO (2.5 mg, 10 mg, 15 mg, and 20 mg) before the expiration of the '310 patent and U.S. Patent No. 9,539,218 ('218). JPI, Bayer, and BIP are seeking an order enjoining USV from marketing its generic version of XARELTO (2.5 mg) before the expiration of the '310 patent, and its generic versions of XARELTO (10 mg, 15 mg, and 20 mg) before the expiration of the '218 patent. In November 2022, the MDL panel transferred this lawsuit to the United States District Court for the District of Delaware."
+     },
+     {
+      "heading": false,
+      "ord": 54,
+      "subheading": "XARELTO",
+      "text": "In September 2022, JPI, Bayer AG, and BIP initiated a patent infringement lawsuit in the United States District Court for the District of New Jersey against Mankind Pharma Limited (Mankind), who filed an ANDA seeking approval to market generic versions of XARELTO (10 mg, 15 mg, and 20 mg) before the expiration of the '218 patent. JPI, Bayer AG, and BIP are seeking an order enjoining Mankind from marketing its generic versions of XARELTO before the expiration of the '218 patent."
+     },
+     {
+      "heading": false,
+      "ord": 55,
+      "subheading": "XARELTO",
+      "text": "In November 2022, JPI, Bayer, and BIP initiated a patent infringement lawsuit in the United States District Court for the District of Delaware against Epic Pharma, LLC (Epic), who filed an ANDA seeking approval to market generic versions of XARELTO (2.5 mg, 10 mg, 15 mg, and 20 mg) before the expiration of the '310 patent and the '218 patent. JPI, Bayer, and BIP are seeking an order enjoining Epic from marketing its generic version of XARELTO (2.5 mg) before the expiration of the '310 patent, and its generic versions of XARELTO (10 mg, 15 mg, and 20 mg) before the expiration of the '218 patent."
+     },
+     {
+      "heading": false,
+      "ord": 56,
+      "subheading": "XARELTO",
+      "text": "In December 2022, JPI and Bayer initiated a patent infringement lawsuit in the United States District Court for the District of Delaware against Apotex Inc. and Apotex Corp. (collectively, Apotex), who filed an ANDA seeking approval to market generic versions of XARELTO (2.5 mg) before the expiration of the '310 patent. JPI and Bayer are seeking an order enjoining Apotex from marketing its generic version of XARELTO (2.5 mg) before the expiration of the '310 patent."
+     },
+     {
+      "heading": true,
+      "ord": 57,
+      "text": "OPSUMIT"
+     },
+     {
+      "heading": false,
+      "ord": 58,
+      "subheading": "OPSUMIT",
+      "text": "In May 2020, Janssen Inc. (Janssen) and Actelion Pharmaceuticals Ltd (Actelion) initiated a Statement of Claim under Section 6 of the Patented Medicines (Notice of Compliance) Regulations against Sandoz Canada Inc. (Sandoz) in Canada in response to Sandoz's filing of an ANDS seeking approval to market a generic version of OPSUMIT 10 mg, before the expiration of Canadian Patent No. 2,659,770 ('770). Sandoz stipulated to infringement of the '770 patent. Trial against Sandoz on the issue of validity concluded in February 2022, and in May 2022, the Court issued a decision in favor of Janssen and Actelion. In June 2022, Sandoz appealed the decision."
+     },
+     {
+      "heading": false,
+      "ord": 59,
+      "subheading": "OPSUMIT",
+      "text": "In May 2020, Janssen and Actelion initiated a Statement of Claim under Section 6 of the Patented Medicines (Notice of Compliance) Regulations against Apotex Inc. (Apotex) in Canada in response to Apotex's filing of an ANDS seeking approval to market a generic version of OPSUMIT 10 mg, before the expiration of the '770 patent. Apotex stipulated to validity of the '770 patent. Trial against Apotex on the issue of infringement concluded in March 2022, and in May 2022, the Court issued a decision in favor of Janssen and Actelion. In June 2022, Apotex appealed the decision."
+     },
+     {
+      "heading": false,
+      "ord": 60,
+      "subheading": "OPSUMIT",
+      "text": "In January 2023, Janssen and Actelion initiated a Statement of Claim under Section 6 of the Patented Medicines (Notice of Compliance) Regulations against Generic Medical Partners Inc. (GMP) in Canada in response to GMP's filing of an ANDS seeking approval to market a generic version of OPSUMIT 10 mg, before the expiration of Canadian Patent Nos. 2,659,770 and 2,621,273."
+     },
+     {
+      "heading": false,
+      "ord": 61,
+      "subheading": "OPSUMIT",
+      "text": "In each of these Canadian actions, Janssen and Actelion are seeking an order enjoining the defendants from marketing their generic versions of OPSUMIT before the expiration of the relevant patents."
+     },
+     {
+      "heading": false,
+      "ord": 62,
+      "subheading": "OPSUMIT",
+      "text": "In January 2023, Actelion Pharmaceuticals Ltd and Actelion Pharmaceuticals US, Inc. (collectively, Actelion) initiated a patent infringement lawsuit in the United States District Court for the District of New Jersey against Sun Pharmaceutical Industries Limited and Sun Pharmaceutical Industries, Inc. (collectively, Sun) who filed an ANDA seeking approval to market a generic version of OPSUMIT before the expiration of U.S. Patent Nos. 7,094,781 ('781) and 10,946,015 ('015). Actelion is seeking an order enjoining Sun from marketing their generic versions of OPSUMIT before the expiration of the '781 and '015 patents."
+     },
+     {
+      "heading": true,
+      "ord": 63,
+      "text": "INVEGA SUSTENNA"
+     },
+     {
+      "heading": false,
+      "ord": 64,
+      "subheading": "INVEGA SUSTENNA",
+      "text": "In January 2018, Janssen Pharmaceutica NV and Janssen Pharmaceuticals, Inc. (collectively, Janssen) initiated a patent infringement lawsuit in the United States District Court for the District of New Jersey against Teva Pharmaceuticals USA, Inc. (Teva), which filed an ANDA seeking approval to market a generic version of INVEGA SUSTENNA before the expiration of U.S. Patent No. 9,439,906 ('906). Trial concluded in October 2020. In October 2021, the court issued a decision in Janssen's favor. Teva has appealed the decision."
+     },
+     {
+      "heading": false,
+      "ord": 65,
+      "subheading": "INVEGA SUSTENNA",
+      "text": "In August 2019, Janssen initiated a patent infringement lawsuit in the United States District Court for the District of New Jersey against Mylan Laboratories Limited (Mylan), which filed an ANDA seeking approval to market a generic version of INVEGA SUSTENNA before the expiration of the '906 patent. Pursuant to an agreement by the parties, judgment in favor of Janssen was entered in December 2021. Mylan appealed."
+     },
+     {
+      "heading": false,
+      "ord": 66,
+      "subheading": "INVEGA SUSTENNA",
+      "text": "In December 2019, Janssen initiated a patent infringement lawsuit in the United States District Courts for the Districts of New Jersey and Delaware against Pharmascience Inc., Mallinckrodt PLC and Specgx LLC (collectively, Pharmascience), which filed an ANDA seeking approval to market a generic version of INVEGA SUSTENNA before the expiration of the '906 patent."
+     },
+     {
+      "heading": false,
+      "ord": 67,
+      "subheading": "INVEGA SUSTENNA",
+      "text": "In November 2021, Janssen initiated a patent infringement lawsuit in the United States District Court for the District of Delaware against Tolmar, Inc., Tolmar Therapeutics, Inc., Tolmar Pharmaceuticals, Inc. and Tolmar Holding, Inc. (collectively, Tolmar), which filed an ANDA seeking approval to market a generic version of INVEGA SUSTENNA before the expiration of the '906 patent. A trial is scheduled to begin in October 2023."
+     },
+     {
+      "heading": false,
+      "ord": 68,
+      "subheading": "INVEGA SUSTENNA",
+      "text": "In February 2022, Janssen initiated a patent infringement lawsuit in the United States District Court for the District of New Jersey against Accord Healthcare, Inc., Accord Healthcare, Ltd. and Intas Pharmaceuticals, Ltd. (collectively, Accord), who filed an ANDA seeking approval to market a generic version of INVEGA SUSTENNA before the expiration of the '906 patent."
+     },
+     {
+      "heading": false,
+      "ord": 69,
+      "subheading": "INVEGA SUSTENNA",
+      "text": "In each of these U.S. lawsuits, Janssen is seeking an order enjoining the defendant from marketing a generic version of INVEGA SUSTENNA before the expiration of the relevant patents."
+     },
+     {
+      "heading": false,
+      "ord": 70,
+      "subheading": "INVEGA SUSTENNA",
+      "text": "In February 2018, Janssen Inc. and Janssen Pharmaceutica NV (collectively, Janssen Canada) initiated a Statement of Claim under Section 6 of the Patented Medicines (Notice of Compliance) Regulations against Teva Canada Limited (Teva Canada) in response to Teva's filing of an ANDS seeking approval to market a generic version of INVEGA SUSTENNA before the expiration of Canadian Patent Nos. 2,309,629 ('629) and 2,655,335 ('335). Janssen subsequently discontinued the portion of the lawsuit relating to the '629 patent. In May 2020, the Canadian Federal Court issued a Public Judgment and Reasons declaring that Teva Canada's generic version of INVEGA SUSTENNA, if approved, would infringe certain claims of the '335 patent and that the claims of the '335 patent are not invalid. Teva Canada appealed."
+     },
+     {
+      "heading": false,
+      "ord": 71,
+      "subheading": "INVEGA SUSTENNA",
+      "text": "In November 2020, Janssen Canada initiated a Statement of Claim under Section 6 of the Patented Medicines (Notice of Compliance) Regulations against Pharmascience Inc. in response to Pharmascience Inc.'s filing of an ANDS seeking approval to market a generic version of INVEGA SUSTENNA before the expiration of the '335 patent. A summary trial on the issue of infringement took place in November 2021. In January 2022, the Court issued a decision in favor of Janssen on the issue of infringement. Pharmascience filed an appeal. In March 2022, Janssen Canada initiated a Statement of Claim under Section 6 of the Patented Medicines (Notice of Compliance) Regulations against Pharmascience in response to Pharmascience's filing of an ANDS seeking approval to market a generic version of an additional strength of INVEGA SUSTENNA before the expiration of the '335 patent. The action has been consolidated with the November 2020 action for trial, which took place in July 2022. In August 2022, the Court issued a decision finding the claims of the'335 patent are not invalid. Pharmascience appealed."
+     },
+     {
+      "heading": false,
+      "ord": 72,
+      "subheading": "INVEGA SUSTENNA",
+      "text": "In January 2021, Janssen Canada initiated a Statement of Claim under Section 6 of the Patented Medicines (Notice of Compliance) Regulations against Apotex Inc. (Apotex) in response to Apotex's filing of an ANDS (original ANDS) seeking approval to market a generic version of INVEGA SUSTENNA before the expiration of the '335 patent. A summary trial on the issue of infringement took place in December 2021. In January 2022, the Court issued a decision in favor of Janssen on the issue of infringement. Apotex appealed."
+     },
+     {
+      "heading": false,
+      "ord": 73,
+      "subheading": "INVEGA SUSTENNA",
+      "text": "In June 2022, Janssen Canada initiated Statements of Claim under Section 6 of the Patented Medicines (Notice of Compliance) Regulations against Apotex in response to Apotex's Notice of Allegation of invalidity with respect to the original ANDS and in response to Apotex's filing of an ANDS seeking approval to market a generic version of an additional strength of INVEGA SUSTENNA before the expiration of the '335 patent. A trial is scheduled to begin in March 2024."
+     },
+     {
+      "heading": false,
+      "ord": 74,
+      "subheading": "INVEGA SUSTENNA",
+      "text": "In each of these Canadian lawsuits, Janssen Canada is seeking an order enjoining the defendant from marketing a generic version of INVEGA SUSTENNA before the expiration of the relevant patents."
+     },
+     {
+      "heading": true,
+      "ord": 75,
+      "text": "INVEGA TRINZA"
+     },
+     {
+      "heading": false,
+      "ord": 76,
+      "subheading": "INVEGA TRINZA",
+      "text": "In September 2020, Janssen Pharmaceuticals, Inc., Janssen Pharmaceutica NV, and Janssen Research & Development, LLC (collectively, Janssen) initiated a patent infringement lawsuit in the United States District Court for the District of New Jersey against Mylan Laboratories Limited, Mylan Pharmaceuticals Inc., and Mylan Institutional LLC (collectively, Mylan). Mylan filed an ANDA seeking approval to market generic versions of INVEGA TRINZA (546 mg) before expiration of U.S. Patent No. 10,143,693 ('693) relating to INVEGA TRINZA (546 mg)."
+     },
+     {
+      "heading": false,
+      "ord": 77,
+      "subheading": "INVEGA TRINZA",
+      "text": "In August 2021, Janssen initiated a patent infringement lawsuit in the United States District Court for the District of New Jersey against Mylan. Mylan filed an ANDA seeking approval to market generic versions of INVEGA TRINZA (819 mg) before expiration of the '693 patent."
+     },
+     {
+      "heading": false,
+      "ord": 78,
+      "subheading": "INVEGA TRINZA",
+      "text": "In October 2021, Janssen initiated a patent infringement lawsuit in the United States District Court for the District of New Jersey against Mylan. Mylan filed an ANDA seeking approval to market generic versions of INVEGA TRINZA (273 mg and 410 mg) before expiration of the '693 patent."
+     },
+     {
+      "heading": false,
+      "ord": 79,
+      "subheading": "INVEGA TRINZA",
+      "text": "In January 2022, the court consolidated the three cases into the case filed in September 2020. In each of these consolidated cases, Janssen is seeking an order enjoining Mylan from marketing its generic versions of INVEGA TRINZA before expiration of the '693 patent. Trial was conducted in November and December 2022, and post-trial briefing is proceeding. Closing arguments will be held in March 2023."
+     },
+     {
+      "heading": true,
+      "ord": 80,
+      "text": "IMBRUVICA"
+     },
+     {
+      "heading": false,
+      "ord": 81,
+      "subheading": "IMBRUVICA",
+      "text": "In March 2019, Pharmacyclics LLC (Pharmacyclics) and Janssen Biotech, Inc. (JBI) filed a patent infringement lawsuit in the United States District Court for the District of Delaware against Alvogen Pine Brook LLC and Natco Pharma Ltd. (collectively, Alvogen), which filed an ANDA seeking approval to market generic versions of IMBRUVICA tablets, asserting infringement of U.S. Patent Nos. 7,514,444; 8,003,309; 8,476,284; 8,497,277; 8,697,711; 8,753,403; 8,754,090; 8,754,091; 8,952,015; 8,957,079; 9,181,257; 9,296,753; 9,655,857; 9,725,455; 10,010,507; 10,106,548; and 10,125,140. In June 2019, Pharmacyclics and JBI amended their complaint against Alvogen to further allege infringement of U.S. Patent No. 10,213,386."
+     },
+     {
+      "heading": false,
+      "ord": 82,
+      "subheading": "IMBRUVICA",
+      "text": "Trial against Alvogen took place in October 2020. In August 2021, the District Court issued a decision in favor of Pharmacyclics and Janssen finding the asserted claims against Alvogen to be infringed and not invalid. In November 2022, the United States Court of Appeals for the Federal Circuit affirmed the District Court's decision."
+     },
+     {
+      "heading": false,
+      "ord": 83,
+      "subheading": "IMBRUVICA",
+      "text": "In September 2021, Pharmacyclics and Janssen Inc. (Janssen Canada) initiated Statements of Claim under Section 6 of the Patented Medicines (Notice of Compliance) Regulations against Natco Pharma (Canada) Inc. (Natco) in response to Natco's filing of two ANDSs seeking approval to market generic versions of IMBRUVICA capsules before the expiration of Canadian Patent Nos. 2,663,116 ('116); 2,928,721 ('721); 2,800,913 ('913); 3,007,787 ('787); 3,007,788 ('788); 2,875,986 ('986); and 3,022,256 ('256). In this lawsuit, Pharmacyclics and Janssen Canada are seeking an order enjoining Natco from marketing its generic version of IMBRUVICA before the expiration of the relevant patents. Trial is scheduled to begin in July 2023."
+     },
+     {
+      "heading": false,
+      "ord": 84,
+      "subheading": "IMBRUVICA",
+      "text": "In October 2022, Pharmacyclics and Janssen Canada initiated a second Statement of Claim under Section 6 of the Patented Medicines (Notice of Compliance) Regulations against Natco in response to Natco's filing of an ANDS seeking approval to market a generic version of IMBRUVICA capsules before the expiration of the '116, '721, '913, '787, and '788 patents and Canadian Patent No. 2,851,808. In this lawsuit, Pharmacyclics and Janssen Canada are seeking an order enjoining Natco from marketing its generic version of IMBRUVICA capsules before the expiration of the relevant patents. Trial in this second action is scheduled to begin in August 2024."
+     },
+     {
+      "heading": false,
+      "ord": 85,
+      "subheading": "IMBRUVICA",
+      "text": "In February 2023, Pharmacyclics and Janssen Canada initiated a Statement of Claim under Section 6 of the Patented Medicines (Notice of Compliance) Regulations against Sandoz Canada Inc. (Sandoz) in response to Sandoz's filing of an ANDS seeking approval to market a generic version of IMBRUVICA capsules before the expiration of the '116, '913, '787, and '788 patents. Also in February 2023, Pharmacyclics and Janssen initiated a Statement of Claim under Section 8.2 of the Patented Medicines (Notice of Compliance) Regulations against Sandoz asserting the '721 and '256 patents, which are also listed in Health Canada's Patent Register for IMBRUVICA. In these lawsuits, Pharmacyclics and Janssen Canada are seeking an order enjoining Sandoz from marketing its generic version of IMBRUVICA capsules before the expiration of the relevant patents. A trial date for these actions has not been set."
+     },
+     {
+      "heading": true,
+      "ord": 86,
+      "text": "SYMTUZA"
+     },
+     {
+      "heading": false,
+      "ord": 87,
+      "subheading": "SYMTUZA",
+      "text": "In November 2021, Janssen Products, L.P. and Janssen Sciences Ireland Unlimited Company (collectively, Janssen) and Gilead Sciences, Inc. and Gilead Sciences Ireland UC (collectively, Gilead) initiated a patent infringement lawsuit in the United States District Court for the District of Delaware against Lupin Limited, Lupin Pharmaceuticals, Inc., MSN Laboratories Private Ltd., MSN Life Sciences Private Ltd., and MSN Pharmaceuticals Inc. (collectively, Lupin), which filed an ANDA seeking approval to market a generic version of SYMTUZA before the expiration of U.S. Patent Nos. 10,039,718 ('718) and 10,786,518 ('518). The trial is scheduled to begin in October 2023."
+     },
+     {
+      "heading": false,
+      "ord": 88,
+      "subheading": "SYMTUZA",
+      "text": "In October 2022, Janssen Products, L.P. and Janssen Sciences Ireland Unlimited Company (collectively, Janssen) and Gilead Sciences, Inc. and Gilead Sciences Ireland UC (collectively, Gilead) initiated a patent infringement lawsuit in the United States District Court for the District of Delaware against Apotex Inc. and Apotex Corp. (collectively, Apotex), which filed an ANDA seeking approval to market a generic version of SYMTUZA before the expiration of the '718 and '518 patents."
+     },
+     {
+      "heading": false,
+      "ord": 89,
+      "subheading": "SYMTUZA",
+      "text": "In each of these U.S. lawsuits, Janssen is seeking an order enjoining the defendant from marketing a generic version of SYMTUZA before the expiration of the relevant patents."
+     },
+     {
+      "heading": true,
+      "ord": 90,
+      "text": "ERLEADA"
+     },
+     {
+      "heading": false,
+      "ord": 91,
+      "subheading": "ERLEADA",
+      "text": "In May 2022, Aragon Pharmaceuticals, Inc. and Janssen Biotech, Inc. (collectively, Janssen) and Sloan Kettering Institute for Cancer Research (SKI) initiated patent infringement lawsuits in United States District Court for the Districts of New Jersey and Delaware against Lupin Limited and Lupin Pharmaceuticals, Inc. (collectively, Lupin), which filed an ANDA seeking approval to market a generic version of ERLEADA before the expiration of U.S. Patent No. 9,481,663 ('663). In August 2022, Janssen and SKI filed a first amended complaint against Lupin adding U.S. Patent Nos. 9,884,054 ('054), 10,052,314 ('314), 10,702,508 ('508) and 10,849,888 ('888) to the suit. Janssen and SKI are seeking an order enjoining Lupin from marketing its generic version of ERLEADA before the expiration of the '663, '054, '314, '508, and '888 patents. In August 2022, Janssen and SKI voluntarily dismissed the Delaware complaint. The New Jersey action is proceeding."
+     },
+     {
+      "heading": false,
+      "ord": 92,
+      "subheading": "ERLEADA",
+      "text": "In May 2022, Janssen and SKI initiated a patent infringement lawsuit in United States District Court for the District of New Jersey against Zydus Worldwide DMCC, Zydus Pharmaceuticals (USA), Inc., and Zydus Lifesciences Limited (collectively, Zydus), which filed an ANDA seeking approval to market a generic version of ERLEADA before the expiration of the '663, '054, '314, '508, and '888 patents. Janssen and SKI are seeking an order enjoining Zydus from marketing its generic version of ERLEADA before the expiration of the '663, '054, '314, '508, and '888 patents."
+     },
+     {
+      "heading": false,
+      "ord": 93,
+      "subheading": "ERLEADA",
+      "text": "In May 2022, Janssen, The Regents of the University of California (UC), and SKI initiated patent infringement lawsuits in United States District Court for the Districts of New Jersey and Delaware against Sandoz Inc. (Sandoz), which filed an ANDA seeking approval to market a generic version of ERLEADA before the expiration of the '663 patent and U.S. Patent Nos. 8,445,507 ('507), 8,802,689 ('689), 9,338,159 ('159), and 9,987,261 ('261). In August 2022, Janssen, UC, and SKI filed a first amended complaint against Sandoz adding the '054, '314, '508, and '888 patents to the suit. In August 2022, Janssen, UC, and SKI voluntarily dismissed the Delaware complaint. In December 2022, Janssen, UC, and SKI filed a second amended complaint against Sandoz withdrawing the '054, '314, '508, and '888 patents from the suit without prejudice. Janssen, UC, and SKI are seeking an order enjoining Sandoz from marketing its generic version of ERLEADA before the expiration of the '663, '507, '689, '159, and '261 patents. The New Jersey action is proceeding."
+     },
+     {
+      "heading": false,
+      "ord": 94,
+      "subheading": "ERLEADA",
+      "text": "In May 2022, Janssen, UC, and SKI initiated patent infringement lawsuits in United States District Court for the Districts of New Jersey and Delaware against Eugia Pharma Specialities Limited, Aurobindo Pharma USA, Inc., and Auromedics Pharma LLC (collectively, Eugia), which filed an ANDA seeking approval to market a generic version of ERLEADA before the expiration of the '663, '507, '689, '159 and '261 patents. In September 2022, Janssen, UC, and SKI filed a first amended complaint against Eugia adding U.S. Patent Nos. 9,884,054 ('054), 10,052,314 ('314), 10,702,508 ('508) and 10,849,888 ('888) to the suit. In September 2022, Janssen, UC, and SKI voluntarily dismissed the Delaware complaint. Janssen, UC, and SKI are seeking an order enjoining Eugia from marketing its generic version of ERLEADA before the expiration of the '663,'507, '689, '159, '261, '054, '314, '508, and '888 patents. The New Jersey action is proceeding."
+     },
+     {
+      "heading": false,
+      "ord": 95,
+      "subheading": "ERLEADA",
+      "text": "In May 2022, Janssen, UC, and SKI initiated patent infringement lawsuits in United States District Court for the Districts of New Jersey and Delaware against Hetero Labs Limited Unit V and Hetero USA, Inc. (collectively, Hetero), which filed an ANDA seeking approval to market a generic version of ERLEADA before the expiration of the '663, '507,'054, '314,'508, and '888 patents. Janssen, UC, and SKI are seeking an order enjoining Hetero from marketing its generic version of ERLEADA before the expiration of the '663, '507, '054, '314, '508 and '888 patents. In August 2022, Janssen, UC, and SKI voluntarily dismissed the Delaware complaint. The New Jersey action is proceeding."
+     },
+     {
+      "heading": true,
+      "ord": 96,
+      "text": "UPTRAVI"
+     },
+     {
+      "heading": false,
+      "ord": 97,
+      "subheading": "UPTRAVI",
+      "text": "In August 2022, Actelion Pharmaceuticals Ltd, and Janssen Inc. (collectively, Janssen) and Nippon Shinyaku Co. (Nippon Shinyaku) initiated a Statement of Claim under Section 6 of the Patented Medicines (Notice of Compliance) Regulations against Sandoz Canada Inc. in response to Sandoz's filing of an ANDS seeking approval to market generic versions of UPTRAVI tablets before the expiration of Canadian Patent Nos. 2,731,370 and 2,764,475. In this lawsuit, Janssen and Nippon Shinyaku are seeking an order enjoining Sandoz from marketing its generic version of UPTRAVI before the expiration of the relevant patents. A trial is scheduled to begin in May 2024."
+     },
+     {
+      "heading": false,
+      "ord": 98,
+      "subheading": "UPTRAVI",
+      "text": "In November 2022, Actelion Pharmaceuticals US Inc. and Actelion Pharmaceuticals Ltd (collectively, Actelion) and Nippon Shinyaku Co., Ltd. (Nippon Shinyaku) initiated a patent infringement lawsuit in the United States District Court for the District of Delaware against Alembic Pharmaceuticals Limited and Alembic Pharmaceuticals Inc. (collectively, Alembic) who filed an ANDA seeking approval to market generic versions of UPTRAVI injection for intravenous use before expiration of U.S. Patent Nos. 8,791,122 ('122) and 9,284,280 ('280) relating to UPTRAVI. In this lawsuit, Actelion and Nippon Shinyaku are seeking an order enjoining Alembic from marketing a generic version of UPTRAVI before the expiration of the relevant patents. A trial date has not been set."
+     },
+     {
+      "heading": false,
+      "ord": 99,
+      "subheading": "UPTRAVI",
+      "text": "In February 2023, Actelion and Nippon Shinyaku initiated a patent infringement lawsuit in the United States District Court for the District of Delaware against Lupin Ltd. and Lupin Pharmaceuticals, Inc. (collectively, Lupin) who filed an ANDA seeking approval to market generic versions of UPTRAVI injection for intravenous use before expiration of the '122 and '280 patents relating to UPTRAVI. In this lawsuit, Actelion and Nippon Shinyaku are seeking an order enjoining Lupin from marketing a generic version of UPTRAVI before the expiration of the relevant patents. A trial date has not been set."
+     },
+     {
+      "heading": true,
+      "ord": 100,
+      "text": "Other Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 101,
+      "subheading": "Other Litigation",
+      "text": "In November 2021, Janssen Pharmaceutica N.V. (Janssen) provided to Alkermes Pharma Ireland Limited, Elan Pharma International Limited, and Elan Drug Delivery, Inc. three-months' notice of termination of a License Agreement by and among Elan Pharmaceutical Research Corp., d/b/a Nanosystems, Elan Pharma International Limited and Janssen, executed in March, 1999. In November 2021, Janssen also provided to Alkermes Pharma Ireland Limited three-months' notice of termination of a License Agreement between Elan Pharma International Limited and Janssen executed in July 2003. In April 2022, in response to these notices, Alkermes Pharma Ireland Limited (Alkermes) initiated arbitration in the International Institute for Conflict Prevention and Resolution. The parties exchanged opening briefs in July 2022 and responsive briefs in September 2022. In December 2022, the Arbitration Tribunal issued an Interim Decision finding that Janssen may terminate the agreements, but it may not continue to sell products developed during the term of the agreements without continuing to pay royalties to Alkermes."
+     },
+     {
+      "heading": true,
+      "ord": 102,
+      "text": "GOVERNMENT PROCEEDINGS"
+     },
+     {
+      "heading": false,
+      "ord": 103,
+      "subheading": "GOVERNMENT PROCEEDINGS",
+      "text": "Like other companies in the pharmaceutical, consumer health and medical devices industries, the Company and certain of its subsidiaries are subject to extensive regulation by national, state and local government agencies in the United States and other countries in which they operate. Such regulation has been the basis of government investigations and litigations. The most significant litigation brought by, and investigations conducted by, government agencies are listed below. It is possible that criminal charges and substantial fines and/or civil penalties or damages could result from government investigations or litigation."
+     },
+     {
+      "heading": true,
+      "ord": 104,
+      "text": "Average Wholesale Price (AWP) Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 105,
+      "subheading": "Average Wholesale Price (AWP) Litigation",
+      "text": "The Company and several of its pharmaceutical subsidiaries (the J&J AWP Defendants), along with numerous other pharmaceutical companies, were named as defendants in a series of lawsuits in state and federal courts involving allegations that the pricing and marketing of certain pharmaceutical products amounted to fraudulent and otherwise actionable conduct because, among other things, the companies allegedly reported an inflated Average Wholesale Price (AWP) for the drugs at issue. Payors alleged that they used those AWPs in calculating provider reimbursement levels. The plaintiffs in these cases included three classes of private persons or entities that paid for any portion of the purchase of the drugs at issue based on AWP, and state government entities that made Medicaid payments for the drugs at issue based on AWP. Many of these cases, both federal actions and state actions removed to federal court, were consolidated for pre-trial purposes in a multi-district litigation in the United States District Court for the District of Massachusetts, where all claims against the J&J AWP Defendants were ultimately dismissed. The J&J AWP Defendants also prevailed in a case brought by the Commonwealth of Pennsylvania. Other AWP cases have been resolved through court order or settlement. The case brought by Illinois was settled after trial. In New Jersey, a putative class action based upon AWP allegations is pending against Centocor, Inc. and Ortho Biotech Inc. (both now Janssen Biotech, Inc.), the Company and ALZA Corporation. All other cases have been resolved."
+     },
+     {
+      "heading": true,
+      "ord": 106,
+      "text": "Opioid Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 107,
+      "subheading": "Opioid Litigation",
+      "text": "Beginning in 2014 and continuing to the present, the Company and Janssen Pharmaceuticals, Inc. (JPI), along with other pharmaceutical companies, have been named in close to 3,500 lawsuits related to the marketing of opioids, including DURAGESIC, NUCYNTA and NUCYNTA ER. The suits also raise allegations related to previously owned active pharmaceutical ingredient supplier subsidiaries, Tasmanian Alkaloids Pty, Ltd. and Noramco, Inc. (both subsidiaries were divested in 2016). The majority of the cases have been filed by state and local governments. Similar lawsuits have also been filed by private plaintiffs and organizations, including but not limited to the following: individual plaintiffs on behalf of children born with Neonatal Abstinence Syndrome; hospitals; and health insurers/payors. To date, complaints against pharmaceutical manufacturers, including the Company and JPI, have been filed by the state Attorneys General in Arkansas, Florida, Idaho, Illinois, Kentucky, Louisiana, Mississippi, Missouri, Nevada, New Hampshire, New Jersey, New Mexico, New York, Ohio, Oklahoma, South Dakota, Texas, Washington and West Virginia. Complaints against the manufacturers also have been filed in state or federal court by city, county and local government agencies in every state but Alaska. The Government of Puerto Rico filed suit in Superior Court of San Juan."
+     },
+     {
+      "heading": false,
+      "ord": 108,
+      "subheading": "Opioid Litigation",
+      "text": "The Company, JPI and other pharmaceutical companies had also received subpoenas or requests for information related to opioids marketing practices from the following state Attorneys General: Alaska, Indiana, Montana, New Hampshire, South Carolina, Tennessee, Texas and Washington. In September 2017, the Company and JPI were contacted by the Texas and Colorado Attorney General's Offices on behalf of approximately 38 states regarding a multi-state Attorney General investigation."
+     },
+     {
+      "heading": false,
+      "ord": 109,
+      "subheading": "Opioid Litigation",
+      "text": "In 2019, the trial in the matter filed by the Oklahoma Attorney General resulted in a judgment against the Company and JPI in the amount of $465 million. The Company and JPI appealed the judgment, and in November 2021, the Oklahoma Supreme Court reversed the trial court's judgment and directed entry of judgment for Defendants. In October 2019 the Company and JPI announced a settlement of the first case set for trial in the MDL with two counties in Ohio. In April 2021, three California counties and the City of Oakland commenced a trial in California state court against the Company and JPI, and other affiliates, as well as three other pharmaceutical manufacturers. The trial concluded in October 2021, and in December 2021, the Court entered a final trial judgment in favor of Defendants on all claims. In February 2022, Plaintiffs' motion to set aside and vacate the judgment was denied. Plaintiffs appealed the judgment, but later filed a request to dismiss the appeal after electing to participate in the national settlement agreement."
+     },
+     {
+      "heading": false,
+      "ord": 110,
+      "subheading": "Opioid Litigation",
+      "text": "In October 2019, the Company announced a proposed agreement in principle that would include the Company paying $4 billion as settlement of these matters that had not been tried or settled. In October 2020, the Company agreed to contribute up to an additional $1 billion to an all-in settlement amount that would resolve opioid lawsuits filed and future claims by states, cities, counties and tribal governments, for a total of $5 billion which has been accrued, subject to various conditions and an agreement being finalized. This agreement is not an admission of liability or wrong-doing. In July 2021, the Company announced that the terms of the agreement to settle the state and subdivision claims had been finalized and approximately half of the all-in settlement was expected to be paid by the end of fiscal year 2022, depending upon the level of participation by the states and their subdivisions. The terms provided a period of time for states to elect to participate in the agreement and, thereafter, a period for the subdivisions of the participating states to opt-in. Based on expected participation, the Company committed in advance to proceed with the settlement in five of the participating states (New York, Texas, Florida, Nevada, and New Mexico) and with tribal governments. By late February 2022, 45 states, five territories, the District of Columbia, and the vast majority of eligible subdivisions had elected to participate in the settlement, and the Company confirmed that the level of participation was sufficient to proceed with the agreement as to all participants. The agreement was effective in April 2022. Also in April 2022, the Company entered into settlement agreements with the states of Alabama and West Virginia and their participating subdivisions. In July 2022, the Company reached a settlement agreement with all litigating Oklahoma subdivisions, and in September 2022, the Company settled with the State of New Hampshire and its participating subdivisions. Consequently, by the end of the fiscal year 2022, the Company had settled the opioid claims advanced by all states except Washington."
+     },
+     {
+      "heading": false,
+      "ord": 111,
+      "subheading": "Opioid Litigation",
+      "text": "There are approximately 60 cases remaining post-settlement in various state courts. There are approximately 570 remaining federal cases against the Company and JPI coordinated in a federal Multi-District Litigation (MDL) pending in the U.S. District Court for the Northern District of Ohio, and approximately 20 additional cases pending against the Company and JPI in other federal courts. In addition, the Province of British Columbia filed suit against the Company and its Canadian affiliate Janssen Inc., and many other industry members, in Canada, and is seeking to have that action certified as an opt in class action on behalf of other provincial/territorial and the federal governments in Canada. Additional proposed class actions have been filed in Canada against the Company and Janssen Inc., and many other industry members, by and on behalf of people who used opioids (for personal injuries), municipalities and First Nations bands. In October 2019, an antitrust complaint was filed by private plaintiffs in federal court in Tennessee and is pending transfer to the MDL. These actions allege a variety of claims related to opioid marketing practices, including false advertising, unfair competition, public nuisance, consumer fraud violations, deceptive acts and practices, false claims and unjust enrichment. The suits generally seek penalties and/or injunctive and monetary relief and, in some of the suits, the plaintiffs are seeking joint and several liability among the defendants. An adverse judgment in any of these lawsuits could result in the imposition of large monetary penalties and significant damages including, punitive damages, cost of abatement, substantial fines, equitable remedies and other sanctions."
+     },
+     {
+      "heading": false,
+      "ord": 112,
+      "subheading": "Opioid Litigation",
+      "text": "In August 2019, the Company received a grand jury subpoena from the United States Attorney's Office for the Eastern District of New York for documents related to the Company's anti-diversion policies and procedures and distribution of its opioid medications, in what the Company understands to be part of a broader investigation into manufacturers' and distributors' monitoring programs and reporting under the Controlled Substances Act."
+     },
+     {
+      "heading": false,
+      "ord": 113,
+      "subheading": "Opioid Litigation",
+      "text": "From June 2017 through December 2019, the Company's Board of Directors received a series of shareholder demand letters alleging breaches of fiduciary duties related to the marketing of opioids. The Board retained independent counsel to investigate the allegations in the demands, and in April 2020, independent counsel delivered a report to the Board recommending that the Company reject the shareholder demands and take the steps that are necessary or appropriate to secure dismissal of related derivative litigation. The Board unanimously adopted the recommendations of the independent counsel's report."
+     },
+     {
+      "heading": false,
+      "ord": 114,
+      "subheading": "Opioid Litigation",
+      "text": "In November 2019, one of the shareholders who sent a demand filed a derivative complaint against the Company as the nominal defendant and certain current and former directors and officers as defendants in the Superior Court of New Jersey. The complaint alleges breaches of fiduciary duties related to the marketing of opioids, and that the Company has suffered damages as a result of those alleged breaches. A series of additional derivative complaints making similar allegations against the same and similar defendants were filed in New Jersey state and federal courts in 2019 and 2020. By 2022, all but two state court cases had been voluntarily dismissed. In February 2022, the state court granted the Company's motion to dismiss one of the two cases, and the shareholder that brought the second case filed a notice of dismissal. The shareholder whose complaint was dismissed filed a motion for reconsideration. In May 2022, the state court held oral argument on the motion for reconsideration and subsequently denied the motion. The shareholder has appealed the state court's dismissal order."
+     },
+     {
+      "heading": true,
+      "ord": 115,
+      "text": "Other"
+     },
+     {
+      "heading": false,
+      "ord": 116,
+      "subheading": "Other",
+      "text": "In August 2012, DePuy Orthopaedics, Inc., DePuy, Inc. (now known as DePuy Synthes, Inc.), and Johnson & Johnson Services, Inc. (collectively DePuy) received an informal request from the United States Attorney's Office for the District of Massachusetts and the Civil Division of the United States Department of Justice (the United States) for the production of materials relating to the DePuy ASR XL Hip device. In July 2014, the United States notified the United States District Court for the District of Massachusetts that it had declined to intervene in a qui tam case filed pursuant to the False Claims Act against the companies concerning the hip devices. In February 2016, the District Court granted the companies' motion to dismiss with prejudice, unsealed the qui tam complaint, and denied the qui tam relators' request for leave to file a further amended complaint. The qui tam relators appealed the case to the United States Court of Appeals for the First Circuit. In July 2017, the First Circuit affirmed the District Court's dismissal in part, reversed in part, and affirmed the decision to deny the relators' request to file a third amended complaint. In March 2021, DePuy filed its motion to strike and dismiss the relators' second amended complaint; the District Court denied DePuy's motion to strike and dismiss in July 2021. DePuy filed a motion for reconsideration of the District Court's July 2021 ruling. In November 2021, the District Court granted DePuy's motion for reconsideration and dismissed the case with prejudice. The District Court's order was unsealed in December 2021. The relators filed several post-dismissal motions, including a January 2022 omnibus motion for reconsideration, which the District Court denied. Following the District Court's order dismissing the case with prejudice, DePuy filed a December 2021 motion seeking the recovery of attorneys' fees and costs, which the District Court denied except as to costs. The Relators have appealed the District Court's dismissal of the case to the First Circuit. The briefing on the appeal is complete, the First Circuit held oral argument on December 6, 2022, and the First Circuit's decision remains pending."
+     },
+     {
+      "heading": false,
+      "ord": 117,
+      "subheading": "Other",
+      "text": "In October 2012, the Company was contacted by the California Attorney General's office regarding a multi-state Attorney General investigation of the marketing of surgical mesh products for hernia and urogynecological purposes by the Company's subsidiary, Ethicon, Inc. (Ethicon). In May 2016, California and Washington filed civil complaints against the Company, Ethicon and Ethicon US, LLC alleging violations of their consumer protection statutes. Similar complaints were filed against the companies by the following states: Kentucky, Mississippi, West Virginia and Oregon. In April 2019, the Company and Ethicon settled the Washington case. In October 2019, the Company and Ethicon settled the multi-state investigation with 41 other states and the District of Columbia. In April 2020, the Company settled the West Virginia case. In October 2020, the Company settled with the Attorney General of Oregon. In November 2020, the Company settled with the Attorney General of Mississippi. Trial in the Kentucky matter is scheduled for June 2023. The California case started trial in July 2019 and concluded in September 2019. In January 2020, the Court in California issued a statement of decision, finding in favor of the State of California, and awarded civil penalties in the amount of $344 million. In April 2020, the Court in California denied the Company's motion for a new trial. In August 2020, the Court entered judgment with respect to the penalties of $344 million, but denied the Attorney General's request for injunctive relief. The Company appealed the penalty judgment. In April 2022, the Court of Appeals reduced the judgment to $302 million, but otherwise denied the appeal. In July 2022, the Supreme Court of California denied the Company's petition to review the Court of Appeals decision, and the Company recorded a charge to reflect the judgment in the second quarter of 2022. In November 2022, the Company petitioned the United States Supreme Court for review."
+     },
+     {
+      "heading": false,
+      "ord": 118,
+      "subheading": "Other",
+      "text": "In June 2014, the Mississippi Attorney General filed a complaint in Chancery Court of The First Judicial District of Hinds County, Mississippi against the Company and Johnson & Johnson Consumer Companies, Inc. (now known as Johnson & Johnson Consumer Inc.) (collectively, JJCI). The complaint alleges that JJCI violated the Mississippi Consumer Protection Act by failing to disclose alleged health risks associated with female consumers' use of talc contained in JOHNSON'S Baby Powder and JOHNSON'S Shower to Shower (a product divested in 2012) and seeks injunctive and monetary relief. The Company and JJCI moved for summary judgment on the grounds that the State's claim was barred by preemption, which the trial court denied. The Mississippi Supreme Court granted the Company and JJCI's request to file an interlocutory appeal of the denial of the motion for summary judgment in late 2019. Briefing and oral argument were completed. Thereafter, the Court rejected the interlocutory appeal in April 2021 and remanded the matter to the trial court. In August 2021, JJCI filed a Petition for Writ of Certiorari in the United States Supreme Court as to the Mississippi Supreme Court's ruling of April 2021. In December 2021 the United States Supreme Court denied the Petition for Writ of Certiorari. After the Mississippi Supreme Court remanded the matter to the trial court, the State moved for a trial setting. JJCI objected to any trial setting as barred by the stay arising from the LTL Bankruptcy Case, referenced above, while the State argued that the stay did not apply. In January 2022, the Court granted the State's motion for trial setting and directed the parties to consult with the Court administrator to secure a trial date. In February 2022, the trial court set the case for trial to begin in February 2023. However, given the efforts to resolve talc-related claims in the LTL Bankruptcy Case, the Company and the State agreed to a temporary stay of discovery until May 2022. The temporary stay expired in May 2022. LTL thereafter moved to enjoin prosecution of the case in the LTL Bankruptcy Case. In October 2022, the bankruptcy court issued an order staying the case. The State filed an appeal to the Third Circuit concerning the stay order."
+     },
+     {
+      "heading": false,
+      "ord": 119,
+      "subheading": "Other",
+      "text": "In January 2020, the State of New Mexico filed a consumer protection case alleging that the Company deceptively marketed and sold its talcum powder products by making misrepresentations about the safety of the products and the presence of carcinogens, including asbestos. The State of New Mexico filed an Amended Complaint in March 2020. The Company moved to dismiss certain of the claims in the Amended Complaint, which was granted. The Company then filed a motion for partial judgment on the pleadings in December 2020, which was denied. In March 2022, the New Mexico court denied the Company's motion to compel the State of New Mexico to engage in discovery of state agencies and denied the Company's request for interlocutory appeal of that decision. The Company then filed a Petition for Writ of Superintending Control and a Request for a Stay to the New Mexico Supreme Court on the issue of the State of New Mexico's discovery obligations. In April 2022, in view of the efforts to resolve talc-related claims in the LTL Bankruptcy Case, the Company and the State agreed to a 60-day stay of all matters except for the pending writ before the New Mexico Supreme Court, which expired in June 2022. Thereafter, the Company moved to enjoin prosecution of the case in the LTL Bankruptcy Case. In October 2022, the bankruptcy court issued an order staying the case. In December 2022, the State filed an appeal to the Third Circuit concerning the stay order. Separately, in September 2022, the New Mexico Supreme Court granted the Company's request for a stay pending further briefing on the scope of the State of New Mexico's discovery obligations."
+     },
+     {
+      "heading": false,
+      "ord": 120,
+      "subheading": "Other",
+      "text": "Forty-two states and the District of Columbia have commenced a joint investigation into the Company's marketing of its talcum powder products. At this time, the multi-state group has not asserted any claims against the Company. Five states have issued Civil Investigative Demands seeking documents and other information. The Company has produced documents to Arizona, North Carolina, Texas, and Washington and entered into confidentiality agreements. The Company has not received any follow up requests from those states. In March 2022, each of the forty-two states (including Mississippi and New Mexico) agreed to mediation of their claims in the LTL Bankruptcy Case. In July 2022, New Mexico and Mississippi indicated they would no longer voluntarily submit to further mediation in the LTL Bankruptcy and would proceed with their respective cases in state court. LTL moved the New Jersey Bankruptcy Court for an order staying further proceedings in those two actions, which the Bankruptcy Court granted in October 2022. In December 2022, the Bankruptcy Court allowed New Mexico and Mississippi to file a direct appeal of its stay."
+     },
+     {
+      "heading": false,
+      "ord": 121,
+      "subheading": "Other",
+      "text": "In July 2016, the Company and Janssen Products, LP were served with a qui tam complaint pursuant to the False Claims Act filed in the United States District Court for the District of New Jersey alleging the off-label promotion of two HIV products, PREZISTA and INTELENCE, and anti-kickback violations in connection with the promotion of these products. The complaint was filed under seal in December 2012. The federal and state governments have declined to intervene, and the lawsuit is being prosecuted by the relators. The Court denied summary judgment on all claims in December 2021. Daubert motions were granted in part and denied in part in January 2022, and the case is proceeding to trial."
+     },
+     {
+      "heading": false,
+      "ord": 122,
+      "subheading": "Other",
+      "text": "In March 2017, Janssen Biotech, Inc. (JBI) received a Civil Investigative Demand from the United States Department of Justice regarding a False Claims Act investigation concerning management and advisory services provided to rheumatology and gastroenterology practices that purchased REMICADE or SIMPONI ARIA. In August 2019, the United States Department of Justice notified JBI that it was closing the investigation. Subsequently, the United States District Court for the District of Massachusetts unsealed a qui tam False Claims Act complaint, which was served on the Company. The Department of Justice had declined to intervene in the qui tam lawsuit in August 2019. The Company filed a motion to dismiss, which was granted in part and denied in part. Discovery is underway."
+     },
+     {
+      "heading": false,
+      "ord": 123,
+      "subheading": "Other",
+      "text": "In April and September 2017, the Company received subpoenas from the United States Attorney for the District of Massachusetts seeking documents broadly relating to pharmaceutical copayment support programs for DARZALEX, OLYSIO, REMICADE, SIMPONI, STELARA and ZYTIGA. The subpoenas also seek documents relating to Average Manufacturer Price and Best Price reporting to the Center for Medicare and Medicaid Services related to those products, as well as rebate payments to state Medicaid agencies. The Company has provided documents in response to the subpoenas."
+     },
+     {
+      "heading": false,
+      "ord": 124,
+      "subheading": "Other",
+      "text": "In June 2017, the Company received a subpoena from the United States Attorney's Office for the District of Massachusetts seeking information regarding practices pertaining to the sterilization of DePuy Synthes, Inc. (DePuy) spinal implants at three hospitals in Boston as well as interactions of employees of Company subsidiaries with physicians at these hospitals. The Company and DePuy fully cooperated with the government's investigation. In January 2023, the Company, DePuy Synthes, Inc., and DePuy Synthes Sales Inc. entered into a settlement agreement with the United States resolving the matter for an immaterial amount."
+     },
+     {
+      "heading": false,
+      "ord": 125,
+      "subheading": "Other",
+      "text": "In July 2018, the Public Prosecution Service in Rio de Janeiro and representatives from the Brazilian antitrust authority CADE inspected the offices of more than 30 companies including Johnson & Johnson do Brasil Indústria e Comércio de Produtos para Saúde Ltda. The authorities appear to be investigating allegations of possible anti-competitive behavior and possible improper payments in the medical device industry. The Company continues to respond to inquiries regarding the Foreign Corrupt Practices Act from the United States Department of Justice and the United States Securities and Exchange Commission."
+     },
+     {
+      "heading": false,
+      "ord": 126,
+      "subheading": "Other",
+      "text": "From time to time, the Company has received requests from a variety of United States Congressional Committees to produce information relevant to ongoing congressional inquiries. It is the policy of Johnson & Johnson to cooperate with these inquiries by producing the requested information."
+     },
+     {
+      "heading": true,
+      "ord": 127,
+      "text": "GENERAL LITIGATION"
+     },
+     {
+      "heading": false,
+      "ord": 128,
+      "subheading": "GENERAL LITIGATION",
+      "text": "Beginning in September 2017, multiple purported class actions were filed on behalf of indirect purchasers of REMICADE against the Company and Janssen Biotech, Inc. (collectively, Janssen) alleging that Janssen has violated federal antitrust laws through its contracting strategies for REMICADE. The cases were consolidated for pre-trial purposes as In re REMICADE Antitrust Litigation in United States District Court for the Eastern District of Pennsylvania. This case was settled in February 2022. The final approval hearing is scheduled for February 2023."
+     },
+     {
+      "heading": false,
+      "ord": 129,
+      "subheading": "GENERAL LITIGATION",
+      "text": "In June 2019, the United States Federal Trade Commission (FTC) issued a Civil Investigative Demand to the Company and Janssen Biotech, Inc. (collectively, Janssen) in connection with its investigation of whether Janssen's REMICADE contracting practices violate federal antitrust laws. The Company has produced documents and information responsive to the Civil Investigative Demand. Janssen is in ongoing discussions with the FTC staff regarding its inquiry."
+     },
+     {
+      "heading": false,
+      "ord": 130,
+      "subheading": "GENERAL LITIGATION",
+      "text": "In February 2022, the United States Federal Trade Commission (FTC) issued Civil Investigative Demands to Johnson & Johnson and Janssen Biotech, Inc. (collectively, Janssen) in connection with its investigation of whether advertising practices for REMICADE violate federal law. Janssen has produced documents and information responsive to the Civil Investigative Demands. Janssen is in ongoing discussions with the FTC staff regarding the inquiry."
+     },
+     {
+      "heading": false,
+      "ord": 131,
+      "subheading": "GENERAL LITIGATION",
+      "text": "In June 2022, Genmab A/S filed a Notice for Arbitration with International Institute for Conflict Prevention and Resolution (CPR) against Janssen Biotech, Inc. seeking milestones and an extended royalty term for Darzalex FASPRO. Janssen filed its Notice of Defense in July 2022. Genmab and Janssen have cross-moved for early disposition of the arbitration. Argument was had in January 2023."
+     },
+     {
+      "heading": false,
+      "ord": 132,
+      "subheading": "GENERAL LITIGATION",
+      "text": "In October 2017, certain United States service members and their families brought a complaint against a number of pharmaceutical and medical devices companies, including Johnson & Johnson and certain of its subsidiaries in United States District Court for the District of Columbia, alleging that the defendants violated the United States Anti-Terrorism Act. The complaint alleges that the defendants provided funding for terrorist organizations through their sales practices pursuant to pharmaceutical and medical device contracts with the Iraqi Ministry of Health. In July 2020, the District Court dismissed the complaint. In January 2022, the United States Court of Appeals for the District of Columbia Circuit reversed the District Court's decision. In February 2022, defendants petitioned for rehearing en banc."
+     },
+     {
+      "heading": false,
+      "ord": 133,
+      "subheading": "GENERAL LITIGATION",
+      "text": "In October 2018, two separate putative class actions were filed against Actelion Pharmaceutical Ltd., Actelion Pharmaceuticals U.S., Inc., and Actelion Clinical Research, Inc. (collectively Actelion) in United States District Court for the District of Maryland and United States District Court for the District of Columbia. The complaints allege that Actelion violated state and federal antitrust and unfair competition laws by allegedly refusing to supply generic pharmaceutical manufacturers with samples of TRACLEER. TRACLEER is subject to a Risk Evaluation and Mitigation Strategy required by the Food and Drug Administration, which imposes restrictions on distribution of the product. In January 2019, the plaintiffs dismissed the District of Columbia case and filed a consolidated complaint in the United States District Court for the District of Maryland. In October 2019, the Court granted Actelion's motion to dismiss the amended complaint. In April 2021, the United States Court of Appeals for the Fourth Circuit reversed and remanded. Discovery is ongoing."
+     },
+     {
+      "heading": false,
+      "ord": 134,
+      "subheading": "GENERAL LITIGATION",
+      "text": "In May 2019, a class action antitrust complaint was filed against Janssen R&D Ireland (Janssen) and Johnson & Johnson in the United States District Court for the Northern District of California. The complaint alleges that Janssen violated federal and state antitrust and consumer protection laws by agreeing to exclusivity provisions in its agreements with Gilead concerning the development and marketing of combination antiretroviral therapies (cART) to treat HIV. The complaint also alleges that Gilead entered into similar agreements with Bristol-Myers Squibb and Japan Tobacco. In March 2020, the Court granted in part and denied in part defendants' motions to dismiss. Plaintiffs filed an amended complaint in April 2020. Defendants moved to dismiss the amended complaint. In July 2020, the Court granted in part and denied in part the renewed motion to dismiss. In December 2021, several insurance companies and other payers filed individual \"Opt-Out\" complaints containing allegations similar to the original complaint. In September 2022, the Court granted in part and denied in part plaintiff's motion for class certification. In January 2023, the Court granted in part and denied in part defendants' motion for summary judgment. Trial is scheduled for May 2023."
+     },
+     {
+      "heading": false,
+      "ord": 135,
+      "subheading": "GENERAL LITIGATION",
+      "text": "In October 2019, Innovative Health, LLC filed a complaint against Biosense Webster, Inc. (BWI) in the United States District Court for the Middle District of California. The complaint alleges that certain of BWI's business practices and contractual terms violate the antitrust laws of the United States and the State of California by restricting competition in the sale of High Density Mapping Catheters and Ultrasound Catheters. In January 2020, BWI filed a motion to dismiss the complaint. In August 2020, the Court granted in part and denied in part BWI's motion to dismiss. In December 2021, BWI filed a motion for summary judgment. In March 2022, the Court granted BWI's motion for summary judgment. In April 2022, Innovative appealed this ruling to the United States Court of Appeals for the Ninth Circuit."
+     },
+     {
+      "heading": false,
+      "ord": 136,
+      "subheading": "GENERAL LITIGATION",
+      "text": "In November 2019, the Company received a demand for indemnification from Pfizer Inc. (Pfizer), pursuant to the 2006 Stock and Asset Purchase Agreement between the Company and Pfizer. Also in November 2019, Johnson & Johnson Inc. received notice reserving rights to claim indemnification from Sanofi Consumer Health, Inc. (Sanofi), pursuant to the 2016 Asset Purchase Agreement between Johnson & Johnson Inc. and Sanofi. In January 2020, Johnson & Johnson received a demand for indemnification from Boehringer Ingelheim Pharmaceuticals, Inc. (Boehringer Ingelheim), pursuant to the 2006 Asset Purchase Agreement among the Company, Pfizer, and Boehringer Ingelheim. In November 2022, Johnson & Johnson received a demand for indemnification from GlaxoSmithKline LLC (GSK), pursuant to the 2006 Stock and Asset Purchase Agreement between the Company and Pfizer, and certain 1993, 1998, and 2002 agreements between Glaxo Wellcome and Warner-Lambert entities. The notices seek indemnification for legal claims related to over-the-counter ZANTAC (ranitidine) products. Plaintiffs in the underlying actions allege that ZANTAC and other over-the-counter ranitidine medications contain unsafe levels of NDMA (N-nitrosodimethylamine) and can cause and/or have caused various cancers in patients using the products, and seek injunctive and monetary relief. The Company and Johnson & Johnson Inc. have also been named in putative class actions filed in Canada with similar allegations regarding ZANTAC or ranitidine use. Johnson & Johnson Inc. was also named as a defendant along with other manufacturers in various personal injury actions in Canada related to ZANTAC products. Johnson & Johnson Inc. has provided Sanofi notice reserving rights to claim indemnification pursuant to the 2016 Asset Purchase Agreement related to the class actions and personal injury actions."
+     },
+     {
+      "heading": false,
+      "ord": 137,
+      "subheading": "GENERAL LITIGATION",
+      "text": "In October 2020, Fortis Advisors LLC (Fortis), in its capacity as representative of the former stockholders of Auris Health Inc. (Auris), filed a complaint against the Company, Ethicon Inc., and certain named officers and employees (collectively, Ethicon) in the Court of Chancery of the State of Delaware. The complaint alleges breach of contract, fraud, and other causes of action against Ethicon in connection with Ethicon's acquisition of Auris in 2019. The complaint seeks damages and other relief. In December 2021, the Court granted in part and denied in part defendants' motion to dismiss certain causes of action. All claims against the individual defendants were dismissed. The trial is scheduled for January 2024."
+     },
+     {
+      "heading": false,
+      "ord": 138,
+      "subheading": "GENERAL LITIGATION",
+      "text": "In June 2022, Janssen Pharmaceuticals, Inc. filed a Demand for Arbitration against Emergent Biosolutions Inc. et al (\"EBSI\") with the American Arbitration Association, alleging that EBSI breached the parties' Manufacturing Services Agreement for the Company's COVID-19 vaccine. In July 2022, Emergent filed its answering statement and counterclaims."
+     },
+     {
+      "heading": false,
+      "ord": 139,
+      "subheading": "GENERAL LITIGATION",
+      "text": "In October 2022, Janssen Pharmaceuticals, Inc. filed a Demand for Arbitration against Merck Sharp & Dohme Corp. with the American Arbitration Association pursuant to the Parties' agreements relating to production of drug substance and drug product for the Company's COVID-19 vaccine. Also in October 2022, Merck filed its answer and counterclaims."
+     },
+     {
+      "heading": false,
+      "ord": 140,
+      "subheading": "GENERAL LITIGATION",
+      "text": "Beginning in May 2021, multiple putative class actions were filed in state and federal courts (California, Florida, New York, and New Jersey) against various Johnson & Johnson entities alleging violations of state consumer fraud statutes based on nondisclosure of alleged benzene contamination of certain Neutrogena and Aveeno sunscreen products and the affirmative promotion of those products as \"safe\"; and, in at least one case, alleging a strict liability manufacturing defect and failure to warn claims, asserting that the named plaintiffs suffered unspecified injuries as a result of alleged exposure to benzene. The Judicial Panel on Multi-District Litigation has consolidated all pending actions, except one product liability case and one case pending in New Jersey state court, in the United States District Court for the Southern District of Florida, Fort Lauderdale Division. In October 2021, the Company reached an agreement in principle for the settlement of a nationwide class, encompassing the claims of the consolidated actions, subject to approval by the Florida federal Court. In December 2021, plaintiffs in the consolidated actions filed a motion for preliminary approval of a nationwide class settlement. The settlement was preliminarily approved by the court in March 2022."
+     },
+     {
+      "heading": false,
+      "ord": 141,
+      "subheading": "GENERAL LITIGATION",
+      "text": "The Company (subsequently substituted by Johnson & Johnson Consumer Inc. (JJCI)) along with more than 120 other companies, is a defendant in a cost recovery and contribution action brought by Occidental Chemical Corporation in June 2018 in the United States District Court for the District of New Jersey, related to the clean-up of a section of the Lower Passaic River in New Jersey."
+     },
+     {
+      "heading": false,
+      "ord": 142,
+      "subheading": "GENERAL LITIGATION",
+      "text": "The Company or its subsidiaries are also parties to various proceedings brought under the Comprehensive Environmental Response, Compensation, and Liability Act, commonly known as Superfund, and comparable state, local or foreign laws in which the primary relief sought is the cost of past and/or future remediation."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000016/jnj-20230101.htm"
+ },
+ "terms_not_found": [
+  "nydfs"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "New York State Department of Financial Services",
+  "filings_with_mention": 10,
+  "first_mention": {
+   "accession": "0000200406-19-000066",
+   "filed_date": "2019-10-28",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "In September 2019, Johnson & Johnson received subpoenas from the New York State Department of Financial Services (NYDFS) as part of an industry-wide inquiry into the effect of opioid prescriptions on New York health insurance premiums. The Company is cooperating with NYDFS's inquiry and producing documents in response to the various subpoenas and requests for information.",
+   "paragraph_id": "par_e7bba2381101c216",
+   "paragraph_text": "In August 2019, Johnson & Johnson received a grand jury subpoena from the United States Attorney's Office for the Eastern District of New York for documents related to the Company's anti-diversion policies and procedures and distribution of its opioid medications, in what the Company understands to be part of a broader investigation into manufacturers' and distributors' monitoring programs and reporting under the Controlled Substances Act. In September 2019, Johnson & Johnson received subpoenas from the New York State Department of Financial Services (NYDFS) as part of an industry-wide inquiry into the effect of opioid prescriptions on New York health insurance premiums. The Company is cooperating with NYDFS's inquiry and producing documents in response to the various subpoenas and requests for information.",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040619000066/a3q10q09-29x19.htm"
+  },
+  "id": "inq_81f7cce145264076",
+  "last_mention": [
+   {
+    "accession": "0000200406-22-000022",
+    "filed_date": "2022-02-17",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "In September 2019, Johnson & Johnson received subpoenas from the New York State Department of Financial Services (NYDFS) as part of an industry-wide inquiry into the effect of opioid prescriptions on New York health insurance premiums. In September 2020, the Company learned that NYDFS filed a statement of charges related to this investigation.",
+    "paragraph_id": "par_76a86abb9e415b56",
+    "paragraph_text": "In August 2019, Johnson & Johnson received a grand jury subpoena from the United States Attorney's Office for the Eastern District of New York for documents related to the Company's anti-diversion policies and procedures and distribution of its opioid medications, in what the Company understands to be part of a broader investigation into manufacturers' and distributors' monitoring programs and reporting under the Controlled Substances Act. In September 2019, Johnson & Johnson received subpoenas from the New York State Department of Financial Services (NYDFS) as part of an industry-wide inquiry into the effect of opioid prescriptions on New York health insurance premiums. In September 2020, the Company learned that NYDFS filed a statement of charges related to this investigation.",
+    "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040622000022/jnj-20220102.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 10,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "NYDFS: opioid prescriptions and insurance premiums subpoenas"
+ },
+ "ticker": "JNJ",
+ "truncated": false,
+ "verify_version": "1"
+}

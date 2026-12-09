@@ -1,0 +1,2714 @@
+{
+ "cik": "0000019617",
+ "company_name": "JPMORGAN CHASE & CO",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "For a description of the Firm's material legal proceedings, see Note 29."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "The Firm's contingency funding plan (\"CFP\"), which is approved by the firmwide ALCO and the DRPC, is a compilation of procedures and action plans for managing liquidity through stress events."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "These limits and indicators are reviewed regularly to identify the emergence of risks or vulnerabilities in the Firm's liquidity position."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "The CFP identifies the alternative contingent funding and liquidity resources available to the Firm and its legal entities in a period of stress."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "The LCR rule requires the Firm to maintain an amount of unencumbered HQLA that is sufficient to meet its estimated total net cash outflows over a prospective 30 calendar-day period of significant stress."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "Under the LCR rule, the amount of HQLA held by JPMorgan Chase Bank N.A. and Chase Bank USA, N.A that are in excess of each entity's standalone 100% minimum LCR requirement, and that are not transferable to non-bank affiliates, must be excluded from the Firm's reported HQLA."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Beginning with the second quarter of 2017, the Firm disclosed its average LCR for the quarter and the key quantitative components of the average LCR, along with a qualitative discussion of material drivers of the ratio, changes over time, and causes of such changes."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "The Firm will continue to make available its U.S. LCR Disclosure report on a quarterly basis on the Firm's website at: (https://investor.shareholder.com/jpmorganchase/basel.cfm)"
+    }
+   ],
+   "sentences_with_term": 225,
+   "term": "firm"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "(b) | Predominantly U.S. Agency MBS, U.S. Treasuries, and sovereign bonds net of applicable haircuts under the LCR rules"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 42,
+     "sentence": "These instruments are secured predominantly by high-quality securities collateral, including government-issued debt and agency MBS, and constitute a significant portion of the federal funds purchased and securities loaned or sold under repurchase agreements on the Consolidated balance sheets."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "mbs"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "conducted"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "criminal"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "division"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "enforcement"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "informal"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "See the discussion below for additional information relating to Deposits, Short-term funding, and Long-term funding and issuance."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 44,
+     "sentence": "The increase in short-term unsecured funding was primarily due to higher issuance of commercial paper reflecting in part a change in the mix of funding from securities sold under repurchase agreements for CIB Markets activities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 45,
+     "sentence": "Long-term funding and issuance"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 47,
+     "sentence": "The following table summarizes long-term unsecured issuance and maturities or redemptions for the years ended December 31, 2017 and 2016."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 48,
+     "sentence": "Long-term unsecured funding\nYear ended December 31, (in millions) | 2017 | 2016\nIssuance\nSenior notes issued in the U.S. market | $ | 21,192 | $ | 25,639\nSenior notes issued in non-U.S. markets | 2,210 | 7,063\nTotal senior notes | 23,402 | 32,702\nSubordinated debt | - | 1,093\nStructured notes | 29,040 | 22,865\nTotal long-term unsecured funding - issuance | $ | 52,442 | $ | 56,660\nMaturities/redemptions\nSenior notes | $ | 22,337 | $ | 29,989\nTrust preferred securities | - | 1,630\nSubordinated debt | 6,901 | 3,596\nStructured notes | 22,581 | 15,925\nTotal long-term unsecured funding - maturities/redemptions | $ | 51,819 | $ | 51,140"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 50,
+     "sentence": "The following table summarizes the securitization issuance and FHLB advances and their respective maturities or redemption for the years ended December 31, 2017 and 2016."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 51,
+     "sentence": "Long-term secured funding\nYear ended December 31, | Issuance | Maturities/Redemptions\n(in millions) | 2017 | 2016 | 2017 | 2016\nCredit card securitization | $ | 1,545 | $ | 8,277 | $ | 11,470 | $ | 5,025\nOther securitizations(a) | - | 55 | 233\nFHLB advances | - | 17,150 | 18,900 | 9,209\nOther long-term secured funding(b) | 2,354 | 455 | 731 | 2,645\nTotal long-term secured funding | $ | 3,899 | $ | 25,882 | $ | 31,156 | $ | 17,112"
+    }
+   ],
+   "sentences_with_term": 7,
+   "term": "issuance"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 65,
+     "sentence": "Rating agencies continue to evaluate economic and geopolitical trends, regulatory developments, future profitability, risk management practices, and litigation matters, as well as their broader ratings methodologies."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "litigation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "mbs-related"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "offerings"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "offices"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "The Firm's average LCR may fluctuate from period to period, due to changes in its HQLA and estimated net cash outflows under the LCR as a result of ongoing business activity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 42,
+     "sentence": "The balances associated with securities loaned or sold under agreements to repurchase fluctuate over time due to customers' investment and financing activities; the Firm's demand for financing; the ongoing management of the mix of the Firm's liabilities, including its secured and unsecured financing (for both the investment"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 193,
+     "sentence": "The wholesale portfolio is actively managed, in part by conducting ongoing, in-depth reviews of client credit quality and transaction structure inclusive of collateral where applicable, and of industry, product and client concentrations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 343,
+     "sentence": "Senior management, including the Firm's CEO and CRO, are responsible for reviewing and approving certain of these risk limits on an ongoing basis."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "ongoing"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 122,
+     "sentence": "Originated mortgage loans are retained in the mortgage portfolio, securitized or sold to U.S. government agencies and U.S. government-sponsored enterprises; other types of consumer loans are typically retained on the balance sheet."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "securitized"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 211,
+     "sentence": "Wholesale credit exposure - industries(a)\nSelected metrics\n30 days or more past due and accruing loans | Net charge-offs/ (recoveries) | Credit derivative hedges(f) | Liquid securities and other cash collateral held against derivative receivables\nNoninvestment-grade\nCredit exposure(e) | Investment- grade | Noncriticized | Criticized performing | Criticized nonperforming\nAs of or for the year ended December 31, 2017 (in millions)\nReal Estate | $ | 139,409 | $ | 115,401 | $ | 23,012 | $ | 859 | $ | 137 | $ | 254 | $ | (4 | ) | $ | - | $ | (2 | )\nConsumer & Retail | 87,679 | 55,737 | 29,619 | 1,791 | 532 | 30 | 34 | (275 | ) | (9 | )\nTechnology, Media & Telecommunications | 59,274 | 36,510 | [TRUNCATED: 697 of 2311 characters shown]"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 212,
+     "sentence": "Selected metrics\n30 days or more past due and accruing loans | Net charge-offs/ (recoveries) | Credit derivative hedges(f) | Liquid securities and other cash collateral held against derivative receivables(g)\nNoninvestment-grade\nCredit exposure(e) | Investment- grade | Noncriticized | Criticized performing | Criticized nonperforming\nAs of or for the year ended December 31, 2016 (in millions)\nReal Estate | $ | 134,287 | $ | 104,869 | $ | 28,281 | $ | 937 | $ | 200 | $ | 206 | $ | (7 | ) | $ | (54 | ) | $ | (11 | )\nConsumer & Retail | 84,804 | 54,730 | 28,255 | 1,571 | 248 | 75 | 24 | (424 | ) | (69 | )\nTechnology, Media & Telecommunications | 63,324 | 39,998 | 21,751 | 1,559 | 16 | 9 | 2 | [TRUNCATED: 696 of 2292 characters shown]"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 214,
+     "sentence": "(b) In addition to the credit risk exposure to states and municipal governments (both U.S. and non-U.S.) at December 31, 2017 and 2016, noted above, the Firm held: $9.8 billion and $9.1 billion, respectively, of trading securities; $32.3 billion and $31.6 billion, respectively, of AFS securities; and $14.4 billion and $14.5 billion, respectively, of HTM securities, issued by U.S. state and municipal governments."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "state"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 58,
+     "sentence": "The credit ratings of the Parent Company and the Firm's principal bank and non-bank subsidiaries as of December 31, 2017, were as follows."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "subsidiaries"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 72,
+     "sentence": "In its wholesale businesses, the Firm is exposed to credit risk through its underwriting, lending, market-making, and hedging activities with and for clients and counterparties, as well as through its operating services activities (such as cash management and clearing activities), securities financing activities, investment securities portfolio, and cash placed with banks."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 76,
+     "sentence": "* | Setting industry concentration limits and establishing underwriting guidelines"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 85,
+     "sentence": "Credit loss analyses also consider, as appropriate, uncertainties and other factors, including those related to current macroeconomic and political conditions, the quality of underwriting standards, and other internal and external factors."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 92,
+     "sentence": "Consumer credit risk is monitored for delinquency and other trends, including any concentrations at the portfolio level, as certain of these trends can be modified through changes in underwriting policies and portfolio guidelines."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 96,
+     "sentence": "* | Loan underwriting and credit approval process"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 104,
+     "sentence": "* Evaluating the effectiveness of business units' credit management processes, including the adequacy of credit analyses and risk grading/LGD rationales, proper monitoring and management of credit exposures, and compliance with applicable grading policies and underwriting guidelines."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 122,
+     "sentence": "The credit performance of the consumer portfolio continues to benefit from discipline in credit underwriting as well as improvement in the economy driven by increasing home prices and low unemployment."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 192,
+     "sentence": "In its wholesale businesses, the Firm is exposed to credit risk through its underwriting, lending, market-making, and hedging activities with and for clients and counterparties, as well as through its operating services activities (such as cash management and clearing activities), securities financing activities, investment securities portfolio, and cash placed with banks."
+    }
+   ],
+   "sentences_with_term": 9,
+   "term": "underwriting"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000019617-18-000057",
+  "filed_date": "2018-02-27",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 72,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "For a description of the Firm's material legal proceedings, see Note 29."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": "Note 29"
+   },
+   {
+    "characters": 131112,
+    "kind": "contingencies",
+    "method": "title_heading",
+    "paragraph_count": 399,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The Firm's contingency funding plan (\"CFP\"), which is approved by the firmwide ALCO and the DRPC, is a compilation of procedures and action plans for managing liquidity through stress events. The CFP incorporates the limits and indicators set by the Liquidity Risk Oversight group. These limits and indicators are reviewed regularly to identify the emergence of risks or vulnerabilities in the Firm's liquidity position. The CFP identifies the alternative contingent funding and liquidity resources available to the Firm and its legal entities in a period of stress."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "LCR and HQLA"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "LCR and HQLA",
+      "text": "The LCR rule requires the Firm to maintain an amount of unencumbered HQLA that is sufficient to meet its estimated total net cash outflows over a prospective 30 calendar-day period of significant stress. HQLA is the amount of liquid assets that qualify for inclusion in the LCR. HQLA primarily consist of unencumbered cash and certain high quality liquid securities as defined in the LCR rule."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "LCR and HQLA",
+      "text": "Under the LCR rule, the amount of HQLA held by JPMorgan Chase Bank N.A. and Chase Bank USA, N.A that are in excess of each entity's standalone 100% minimum LCR requirement, and that are not transferable to non-bank affiliates, must be excluded from the Firm's reported HQLA. Effective January 1, 2017, the LCR is required to be a minimum of 100%."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "LCR and HQLA",
+      "text": "On December 19, 2016, the Federal Reserve published final LCR public disclosure requirements for certain BHCs and non-bank financial companies. Beginning with the second quarter of 2017, the Firm disclosed its average LCR for the quarter and the key quantitative components of the average LCR, along with a qualitative discussion of material drivers of the ratio, changes over time, and causes of such changes. The Firm will continue to make available its U.S. LCR Disclosure report on a quarterly basis on the Firm's website at: (https://investor.shareholder.com/jpmorganchase/basel.cfm)"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "LCR and HQLA",
+      "text": "The following table summarizes the Firm's average LCR for the three months ended December 31, 2017 based on the Firm's current interpretation of the finalized LCR framework."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "LCR and HQLA",
+      "text": "Average amount (in millions) | Three months ended December 31, 2017\nHQLA\nEligible cash(a) | $ | 370,126\nEligible securities(b)(c) | 189,955\nTotal HQLA(d) | $ | 560,081\nNet cash outflows | $ | 472,078\nLCR | 119 | %\nNet excess HQLA (d) | $ | 88,003"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "LCR and HQLA",
+      "text": "(a) | Represents cash on deposit at central banks, primarily Federal Reserve Banks."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "LCR and HQLA",
+      "text": "(b) | Predominantly U.S. Agency MBS, U.S. Treasuries, and sovereign bonds net of applicable haircuts under the LCR rules"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "LCR and HQLA",
+      "text": "(c) | HQLA eligible securities may be reported in securities borrowed or purchased under resale agreements, trading assets, or securities on the Firm's Consolidated balance sheets."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "LCR and HQLA",
+      "text": "(d) | Excludes average excess HQLA at JPMorgan Chase Bank, N.A. and Chase Bank USA, N.A. that are not transferable to non-bank affiliates."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "LCR and HQLA",
+      "text": "For the three months ended December 31, 2017, the Firm's average LCR was 119%, compared with an average of 120% for the three months ended September 30, 2017. The decrease in the ratio was largely attributable to a decrease in average HQLA, driven primarily by long-term debt maturities. The Firm's average LCR may fluctuate from period to period, due to changes in its HQLA and estimated net cash outflows under the LCR as a result of ongoing business activity. The Firm's HQLA are expected to be available to meet its liquidity needs in a time of stress."
+     },
+     {
+      "heading": true,
+      "ord": 12,
+      "text": "Other liquidity sources"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Other liquidity sources",
+      "text": "As of December 31, 2017, in addition to assets reported in the Firm's HQLA under the LCR rule, the Firm had approximately $208 billion of unencumbered marketable securities, such as equity securities and fixed income debt securities, available to raise liquidity, if required. This includes HQLA-eligible securities included as part of the excess liquidity at JPMorgan Chase Bank, N.A. that are not transferable to non-bank affiliates."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Other liquidity sources",
+      "text": "As of December 31, 2017, the Firm also had approximately $277 billion of available borrowing capacity at various Federal Home Loan Banks (\"FHLBs\"), discount windows at Federal Reserve Banks and various other central banks as a result of collateral pledged by the Firm to such banks. This borrowing capacity excludes the benefit of securities reported in the Firm's HQLA or other unencumbered securities that are currently pledged at Federal Reserve Bank discount windows. Although available, the Firm does not view the borrowing capacity at Federal Reserve Bank discount windows and the various other central banks as a primary source of liquidity."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "NSFR"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "NSFR",
+      "text": "The net stable funding ratio (\"NSFR\") is intended to measure the adequacy of \"available\" and \"required\" amounts of stable funding over a one-year horizon. On April 26, 2016, the U.S. NSFR proposal was released for large banks and BHCs and was largely consistent with the Basel Committee's final standard."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "NSFR",
+      "text": "While the final U.S. NSFR rule has yet to be released, as of December 31, 2017 the Firm estimates that it was compliant with the proposed 100% minimum NSFR based on its current understanding of the proposed rule."
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "Funding"
+     },
+     {
+      "heading": true,
+      "ord": 19,
+      "text": "Sources of funds"
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Sources of funds",
+      "text": "Management believes that the Firm's unsecured and secured funding capacity is sufficient to meet its on- and off-balance sheet obligations."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Sources of funds",
+      "text": "The Firm funds its global balance sheet through diverse sources of funding including a stable deposit franchise as well as secured and unsecured funding in the capital markets. The Firm's loan portfolio is funded with a portion of the Firm's deposits, through securitizations and, with respect to a portion of the Firm's real estate-related loans, with secured borrowings from the FHLBs. Deposits in excess of the amount utilized to fund loans are primarily invested in the Firm's investment securities portfolio or deployed in cash or other short-term liquid investments based on their interest rate and liquidity risk characteristics. Securities"
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Sources of funds",
+      "text": "borrowed or purchased under resale agreements and trading assets-debt and equity instruments are primarily funded by the Firm's securities loaned or sold under agreements to repurchase, trading liabilities-debt and equity instruments, and a portion of the Firm's long-term debt and stockholders' equity. In addition to funding securities borrowed or purchased under resale agreements and trading assets-debt and equity instruments, proceeds from the Firm's debt and equity issuances are used to fund certain loans and other financial and non-financial assets, or may be invested in the Firm's investment securities portfolio. See the discussion below for additional information relating to Deposits, Short-term funding, and Long-term funding and issuance."
+     },
+     {
+      "heading": true,
+      "ord": 23,
+      "text": "Deposits"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Deposits",
+      "text": "The table below summarizes, by line of business, the period-end and average deposit balances as of and for the years ended December 31, 2017 and 2016."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Deposits",
+      "text": "Deposits | Year ended December 31,\nAs of or for the year ended December 31, | Average\n(in millions) | 2017 | 2016 | 2017 | 2016\nConsumer & Community Banking | $ | 659,885 | $ | 618,337 | $ | 640,219 | $ | 586,637\nCorporate & Investment Bank | 455,883 | 412,434 | 447,697 | 409,680\nCommercial Banking | 181,512 | 179,532 | 176,884 | 172,835\nAsset & Wealth Management | 146,407 | 161,577 | 148,982 | 153,334\nCorporate | 295 | 3,299 | 3,604 | 5,482\nTotal Firm | $ | 1,443,982 | $ | 1,375,179 | $ | 1,417,386 | $ | 1,327,968"
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Deposits",
+      "text": "A key strength of the Firm is its diversified deposit franchise, through each of its lines of business, which provides a stable source of funding and limits reliance on the wholesale funding markets. A significant portion of the Firm's deposits are consumer and wholesale operating deposits, which are both considered to be stable sources of liquidity. Wholesale operating deposits are considered to be stable sources of liquidity because they are generated from customers that maintain operating service relationships with the Firm."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Deposits",
+      "text": "The table below shows the loan and deposit balances, the loans-to-deposits ratios, and deposits as a percentage of total liabilities, as of December 31, 2017 and 2016."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Deposits",
+      "text": "As of December 31, (in billions except ratios)\n2017 | 2016\nDeposits | $ | 1,444.0 | $ | 1,375.2\nDeposits as a % of total liabilities | 63 | % | 61 | %\nLoans | 930.7 | 894.8\nLoans-to-deposits ratio | 64 | % | 65 | %"
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Deposits",
+      "text": "Deposits increased due to both higher consumer and wholesale deposits. The higher consumer deposits reflect the continuation of strong growth from new and existing customers, and low attrition rates. The higher wholesale deposits largely were driven by growth in client cash management activity in CIB's Securities Services business, partially offset by lower balances in AWM reflecting balance migration predominantly into the Firm's investment-related products."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Deposits",
+      "text": "The Firm believes average deposit balances are generally more representative of deposit trends than period-end deposit balances. The increase in average deposits for the year ended December 31, 2017 compared with the year ended December 31, 2016, was driven by an increase in both consumer and wholesale deposits. For further discussions of deposit and liability balance trends, see the discussion of the Firm's business segments results and the Consolidated Balance Sheet Analysis on pages 55-74 and pages 47-48, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Deposits",
+      "text": "The following table summarizes short-term and long-term funding, excluding deposits, as of December 31, 2017 and 2016, and average balances for the years ended December 31, 2017 and 2016. For additional information, see the Consolidated Balance Sheets Analysis on pages 47-48 and Note 19."
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Deposits",
+      "text": "Sources of funds (excluding deposits)\nAs of or for the year ended December 31, | Average\n(in millions) | 2017 | 2016 | 2017 | 2016\nCommercial paper | $ | 24,186 | $ | 11,738 | $ | 19,920 | $ | 15,001\nOther borrowed funds | 27,616 | 22,705 | 26,612 | 21,139\nTotal short-term borrowings | $ | 51,802 | $ | 34,443 | $ | 46,532 | $ | 36,140\nObligations of Firm-administered multi-seller conduits(a) | $ | 3,045 | $ | 2,719 | $ | 3,206 | $ | 5,153\nSecurities loaned or sold under agreements to repurchase:\nSecurities sold under agreements to repurchase(b) | $ | 146,432 | $ | 149,826 | $ | 171,973 | $ | 160,458\nSecurities loaned(c) | 7,910 | 12,137 | 11,526 | 13,195\nTotal securities loaned or sold under agreements to repurchase(d) | $ | 154,342 | $ | 161,963 | $ | 183,499 | $ | 173,653\nSenior notes | $ | 155,852 | $ | 151,042 | $ | 154,352 | $ | 153,768\nTrust preferred securities(e) | 690 | 2,345 | 2,276 | 3,724\nSubordinated debt(e) | 16,553 | 21,940 | 18,832 | 24,224\nStructured notes | 45,727 | 37,292 | 42,918 | 35,978\nTotal long-term unsecured funding | $ | 218,822 | $ | 212,619 | $ | 218,378 | $ | 217,694\nCredit card securitization(a) | $ | 21,278 | $ | 31,181 | $ | 25,933 | $ | 29,428\nOther securitizations(a)(f) | - | 1,527 | 626 | 1,669\nFHLB advances | 60,617 | 79,519 | 69,916 | 73,260\nOther long-term secured funding(g) | 4,641 | 3,107 | 3,195 | 4,619\nTotal long-term secured funding | $ | 86,536 | $ | 115,334 | $ | 99,670 | $ | 108,976\nPreferred stock(h) | $ | 26,068 | $ | 26,068 | 26,212 | $ | 26,068\nCommon stockholders' equity(h) | $ | 229,625 | $ | 228,122 | 230,350 | $ | 224,631"
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Deposits",
+      "text": "(a) | Included in beneficial interest issued by consolidated variable interest entities on the Firm's Consolidated balance sheets."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Deposits",
+      "text": "(b) Excludes long-term structured repurchase agreements of $1.3 billion and $1.8 billion as of December 31, 2017 and 2016, respectively, and average balances of $1.5 billion and $2.9 billion for the years ended December 31, 2017 and 2016, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Deposits",
+      "text": "(c) Excludes long-term securities loaned of $1.3 billion and $1.2 billion as of December 31, 2017 and 2016, respectively, and average balances of $1.3 billion for both the years ended December 31, 2017 and 2016."
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "Deposits",
+      "text": "(d) | Excludes federal funds purchased."
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "Deposits",
+      "text": "(e) Subordinated debt includes $1.6 billion of junior subordinated debentures distributed pro rata to the holders of the $1.6 billion of trust preferred securities which were cancelled on December 18, 2017. For further information see Note 19 ."
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "Deposits",
+      "text": "(f) Other securitizations includes securitizations of student loans. The Firm deconsolidated the student loan securitization entities in the second quarter of 2017 as it no longer had a controlling financial interest in these entities as a result of the sale of the student loan portfolio. The Firm's wholesale businesses also securitize loans for client-driven transactions, which are not considered to be a source of funding for the Firm and are not included in the table."
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Deposits",
+      "text": "(g) | Includes long-term structured notes which are secured."
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "Deposits",
+      "text": "(h) For additional information on preferred stock and common stockholders' equity see Capital Risk Management on pages 82-91, Consolidated statements of changes in stockholders' equity, Note 20 and Note 21."
+     },
+     {
+      "heading": true,
+      "ord": 41,
+      "text": "Short-term funding"
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "Short-term funding",
+      "text": "The Firm's sources of short-term secured funding primarily consist of securities loaned or sold under agreements to repurchase. These instruments are secured predominantly by high-quality securities collateral, including government-issued debt and agency MBS, and constitute a significant portion of the federal funds purchased and securities loaned or sold under repurchase agreements on the Consolidated balance sheets. The increase in the average balance of securities loaned or sold under agreements to repurchase for the year ended December 31, 2017, compared to December 31, 2016, was largely due to client activities in CIB. The balances associated with securities loaned or sold under agreements to repurchase fluctuate over time due to customers' investment and financing activities; the Firm's demand for financing; the ongoing management of the mix of the Firm's liabilities, including its secured and unsecured financing (for both the investment"
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "Short-term funding",
+      "text": "securities and market-making portfolios); and other market and portfolio factors."
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "Short-term funding",
+      "text": "The Firm's sources of short-term unsecured funding primarily consist of issuances of wholesale commercial paper. The increase in short-term unsecured funding was primarily due to higher issuance of commercial paper reflecting in part a change in the mix of funding from securities sold under repurchase agreements for CIB Markets activities."
+     },
+     {
+      "heading": true,
+      "ord": 45,
+      "text": "Long-term funding and issuance"
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "Long-term funding and issuance",
+      "text": "Long-term funding provides additional sources of stable funding and liquidity for the Firm. The Firm's long-term funding plan is driven primarily by expected client activity, liquidity considerations, and regulatory requirements, including TLAC. Long-term funding objectives include maintaining diversification, maximizing market access and optimizing funding costs. The Firm evaluates various funding markets, tenors and currencies in creating its optimal long-term funding plan."
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "Long-term funding and issuance",
+      "text": "The significant majority of the Firm's long-term unsecured funding is issued by the Parent Company to provide maximum flexibility in support of both bank and non-bank subsidiary funding needs. The Parent Company advances substantially all net funding proceeds to its subsidiary, the IHC. The IHC does not issue debt to external counterparties. The following table summarizes long-term unsecured issuance and maturities or redemptions for the years ended December 31, 2017 and 2016. For additional information, see Note 19."
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "Long-term funding and issuance",
+      "text": "Long-term unsecured funding\nYear ended December 31, (in millions) | 2017 | 2016\nIssuance\nSenior notes issued in the U.S. market | $ | 21,192 | $ | 25,639\nSenior notes issued in non-U.S. markets | 2,210 | 7,063\nTotal senior notes | 23,402 | 32,702\nSubordinated debt | - | 1,093\nStructured notes | 29,040 | 22,865\nTotal long-term unsecured funding - issuance | $ | 52,442 | $ | 56,660\nMaturities/redemptions\nSenior notes | $ | 22,337 | $ | 29,989\nTrust preferred securities | - | 1,630\nSubordinated debt | 6,901 | 3,596\nStructured notes | 22,581 | 15,925\nTotal long-term unsecured funding - maturities/redemptions | $ | 51,819 | $ | 51,140"
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "Long-term funding and issuance",
+      "text": "The Firm raises secured long-term funding through securitization of consumer credit card loans and advances from the FHLBs."
+     },
+     {
+      "heading": false,
+      "ord": 50,
+      "subheading": "Long-term funding and issuance",
+      "text": "The following table summarizes the securitization issuance and FHLB advances and their respective maturities or redemption for the years ended December 31, 2017 and 2016."
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "Long-term funding and issuance",
+      "text": "Long-term secured funding\nYear ended December 31, | Issuance | Maturities/Redemptions\n(in millions) | 2017 | 2016 | 2017 | 2016\nCredit card securitization | $ | 1,545 | $ | 8,277 | $ | 11,470 | $ | 5,025\nOther securitizations(a) | - | 55 | 233\nFHLB advances | - | 17,150 | 18,900 | 9,209\nOther long-term secured funding(b) | 2,354 | 455 | 731 | 2,645\nTotal long-term secured funding | $ | 3,899 | $ | 25,882 | $ | 31,156 | $ | 17,112"
+     },
+     {
+      "heading": false,
+      "ord": 52,
+      "subheading": "Long-term funding and issuance",
+      "text": "(a) Other securitizations includes securitizations of student loans. The Firm deconsolidated the student loan securitization entities in the second quarter of 2017 as it no longer had a controlling financial interest in these entities as a result of the sale of the student loan portfolio."
+     },
+     {
+      "heading": false,
+      "ord": 53,
+      "subheading": "Long-term funding and issuance",
+      "text": "(b) | Includes long-term structured notes which are secured."
+     },
+     {
+      "heading": false,
+      "ord": 54,
+      "subheading": "Long-term funding and issuance",
+      "text": "The Firm's wholesale businesses also securitize loans for client-driven transactions; those client-driven loan securitizations are not considered to be a source of funding for the Firm and are not included in the table above. For further description of the client-driven loan securitizations, see Note 14."
+     },
+     {
+      "heading": true,
+      "ord": 55,
+      "text": "Credit ratings"
+     },
+     {
+      "heading": false,
+      "ord": 56,
+      "subheading": "Credit ratings",
+      "text": "The cost and availability of financing are influenced by credit ratings. Reductions in these ratings could have an adverse effect on the Firm's access to liquidity sources, increase the cost of funds, trigger additional collateral or funding requirements and decrease the number of investors and counterparties willing to lend to the Firm. Additionally, the Firm's funding requirements for VIEs and other third-"
+     },
+     {
+      "heading": false,
+      "ord": 57,
+      "subheading": "Credit ratings",
+      "text": "party commitments may be adversely affected by a decline in credit ratings. For additional information on the impact of a credit ratings downgrade on the funding requirements for VIEs, and on derivatives and collateral agreements, see SPEs on page 50, and credit risk, liquidity risk and credit-related contingent features in Note 5 on page 186."
+     },
+     {
+      "heading": false,
+      "ord": 58,
+      "subheading": "Credit ratings",
+      "text": "The credit ratings of the Parent Company and the Firm's principal bank and non-bank subsidiaries as of December 31, 2017, were as follows."
+     },
+     {
+      "heading": false,
+      "ord": 59,
+      "subheading": "Credit ratings",
+      "text": "JPMorgan Chase & Co. | JPMorgan Chase Bank, N.A. Chase Bank USA, N.A. | J.P. Morgan Securities LLC J.P. Morgan Securities plc\nDecember 31, 2017 | Long-term issuer | Short-term issuer | Outlook | Long-term issuer | Short-term issuer | Outlook | Long-term issuer | Short-term issuer | Outlook\nMoody's Investors Service | A3 | P-2 | Stable | Aa3 | P-1 | Stable | A1 | P-1 | Stable\nStandard & Poor's | A- | A-2 | Stable | A+ | A-1 | Stable | A+ | A-1 | Stable\nFitch Ratings | A+ | F1 | Stable | AA- | F1+ | Stable | AA- | F1+ | Stable"
+     },
+     {
+      "heading": false,
+      "ord": 60,
+      "subheading": "Credit ratings",
+      "text": "On February 22, 2017, Moody's published its updated rating methodologies for securities firms. As a result of this methodology change, J.P. Morgan Securities LLC's long-term issuer rating was downgraded by one notch from Aa3 to A1; the short-term issuer rating was unchanged and the outlook remained stable."
+     },
+     {
+      "heading": false,
+      "ord": 61,
+      "subheading": "Credit ratings",
+      "text": "On June 1, 2017, JPMorgan Chase Bank, N.A. terminated its guarantee of the payment of all obligations of J.P. Morgan Securities plc arising after such termination. J.P. Morgan Securities plc, whose credit ratings previously reflected the benefit of this guarantee, is now rated on a stand-alone, non-guaranteed basis."
+     },
+     {
+      "heading": false,
+      "ord": 62,
+      "subheading": "Credit ratings",
+      "text": "Downgrades of the Firm's long-term ratings by one or two notches could result in an increase in its cost of funds, and access to certain funding markets could be reduced as noted above. The nature and magnitude of the impact of ratings downgrades depends on numerous contractual and behavioral factors which the Firm believes are incorporated in its liquidity risk and stress testing metrics. The Firm believes that it maintains sufficient liquidity to withstand a"
+     },
+     {
+      "heading": false,
+      "ord": 63,
+      "subheading": "Credit ratings",
+      "text": "potential decrease in funding capacity due to ratings downgrades."
+     },
+     {
+      "heading": false,
+      "ord": 64,
+      "subheading": "Credit ratings",
+      "text": "JPMorgan Chase's unsecured debt does not contain requirements that would call for an acceleration of payments, maturities or changes in the structure of the existing debt, provide any limitations on future borrowings or require additional collateral, based on unfavorable changes in the Firm's credit ratings, financial ratios, earnings, or stock price."
+     },
+     {
+      "heading": false,
+      "ord": 65,
+      "subheading": "Credit ratings",
+      "text": "Critical factors in maintaining high credit ratings include a stable and diverse earnings stream, strong capital ratios, strong credit quality and risk management controls, diverse funding sources, and disciplined liquidity monitoring procedures. Rating agencies continue to evaluate economic and geopolitical trends, regulatory developments, future profitability, risk management practices, and litigation matters, as well as their broader ratings methodologies. Changes in any of these factors could lead to changes in the Firm's credit ratings."
+     },
+     {
+      "heading": true,
+      "ord": 66,
+      "text": "REPUTATION RISK MANAGEMENT"
+     },
+     {
+      "heading": false,
+      "ord": 67,
+      "subheading": "REPUTATION RISK MANAGEMENT",
+      "text": "Reputation risk is the potential that an action, inaction, transaction, investment or event will reduce trust in the Firm's integrity or competence by its various constituents, including clients, counterparties, investors, regulators, employees and the broader public. Maintaining the Firm's reputation is the responsibility of each individual employee of the Firm. The Firm's Reputation Risk Governance policy explicitly vests each employee with the responsibility to consider the reputation of the Firm when engaging in any activity. Because the types of events that could harm the Firm's reputation are so varied across the Firm's lines of business, each line of business has a separate reputation risk governance infrastructure in place, which consists of"
+     },
+     {
+      "heading": false,
+      "ord": 68,
+      "subheading": "REPUTATION RISK MANAGEMENT",
+      "text": "three key elements: clear, documented escalation criteria appropriate to the business; a designated primary discussion forum - in most cases, one or more dedicated reputation risk committees; and a list of designated contacts to whom questions relating to reputation risk should be referred. Any matter giving rise to reputation risk that originates in a corporate function is required to be escalated directly to Firmwide Reputation Risk Governance (\"FRRG\") or to the relevant Risk Committee. Reputation risk governance is overseen by FRRG, which provides oversight of the governance infrastructure and process to support the consistent identification, escalation, management and monitoring of reputation risk issues firmwide."
+     },
+     {
+      "heading": true,
+      "ord": 69,
+      "text": "CREDIT AND INVESTMENT RISK MANAGEMENT"
+     },
+     {
+      "heading": false,
+      "ord": 70,
+      "subheading": "CREDIT AND INVESTMENT RISK MANAGEMENT",
+      "text": "Credit and investment risk is the risk associated with the default or change in credit profile of a client, counterparty or customer; or loss of principal or a reduction in expected returns on investments."
+     },
+     {
+      "heading": true,
+      "ord": 71,
+      "text": "Credit risk management"
+     },
+     {
+      "heading": false,
+      "ord": 72,
+      "subheading": "Credit risk management",
+      "text": "Credit risk is the risk associated with the default or change in credit profile of a client, counterparty or customer. The Firm provides credit to a variety of customers, ranging from large corporate and institutional clients to individual consumers and small businesses. In its consumer businesses, the Firm is exposed to credit risk primarily through its home lending, credit card, auto, and business banking businesses. In its wholesale businesses, the Firm is exposed to credit risk through its underwriting, lending, market-making, and hedging activities with and for clients and counterparties, as well as through its operating services activities (such as cash management and clearing activities), securities financing activities, investment securities portfolio, and cash placed with banks."
+     },
+     {
+      "heading": false,
+      "ord": 73,
+      "subheading": "Credit risk management",
+      "text": "Credit risk management is an independent risk management function that monitors, measures and manages credit risk throughout the Firm and defines credit risk policies and procedures. The credit risk function reports to the Firm's CRO. The Firm's credit risk management governance includes the following activities:"
+     },
+     {
+      "heading": false,
+      "ord": 74,
+      "subheading": "Credit risk management",
+      "text": "* | Establishing a comprehensive credit risk policy framework"
+     },
+     {
+      "heading": false,
+      "ord": 75,
+      "subheading": "Credit risk management",
+      "text": "* | Monitoring, measuring and managing credit risk across all portfolio segments, including transaction and exposure approval"
+     },
+     {
+      "heading": false,
+      "ord": 76,
+      "subheading": "Credit risk management",
+      "text": "* | Setting industry concentration limits and establishing underwriting guidelines"
+     },
+     {
+      "heading": false,
+      "ord": 77,
+      "subheading": "Credit risk management",
+      "text": "* | Assigning and managing credit authorities in connection with the approval of all credit exposure"
+     },
+     {
+      "heading": false,
+      "ord": 78,
+      "subheading": "Credit risk management",
+      "text": "* | Managing criticized exposures and delinquent loans"
+     },
+     {
+      "heading": false,
+      "ord": 79,
+      "subheading": "Credit risk management",
+      "text": "* | Estimating credit losses and ensuring appropriate credit risk-based capital management"
+     },
+     {
+      "heading": true,
+      "ord": 80,
+      "text": "Risk identification and measurement"
+     },
+     {
+      "heading": false,
+      "ord": 81,
+      "subheading": "Risk identification and measurement",
+      "text": "The Credit Risk Management function monitors, measures, manages and limits credit risk across the Firm's businesses. To measure credit risk, the Firm employs several methodologies for estimating the likelihood of obligor or counterparty default. Methodologies for measuring credit risk vary depending on several factors, including type of asset (e.g., consumer versus wholesale), risk measurement parameters (e.g., delinquency status and borrower's credit score versus wholesale risk-rating) and risk management and collection processes (e.g., retail collection center versus centrally managed workout groups). Credit risk measurement is based on the probability of default of an obligor or counterparty, the loss severity given a default event and the exposure at default."
+     },
+     {
+      "heading": false,
+      "ord": 82,
+      "subheading": "Risk identification and measurement",
+      "text": "Based on these factors and related market-based inputs, the Firm estimates credit losses for its exposures. Probable credit losses inherent in the consumer and wholesale held-for-investment loan portfolios are reflected in the allowance for loan losses, and probable credit losses inherent in lending-related commitments are reflected in the allowance for lending-related commitments. These losses are estimated using statistical analyses and other factors as described in Note 13. In addition, potential and unexpected credit losses are reflected in the allocation of credit risk capital and represent the potential volatility of actual losses relative to the established allowances for loan losses and lending-related commitments. The analyses for these losses include stress testing that considers alternative economic scenarios as described in the Stress testing section below. For further information, see Critical Accounting Estimates used by the Firm on pages 138-140."
+     },
+     {
+      "heading": false,
+      "ord": 83,
+      "subheading": "Risk identification and measurement",
+      "text": "The methodologies used to estimate credit losses depend on the characteristics of the credit exposure, as described below."
+     },
+     {
+      "heading": true,
+      "ord": 84,
+      "text": "Scored exposure"
+     },
+     {
+      "heading": false,
+      "ord": 85,
+      "subheading": "Scored exposure",
+      "text": "The scored portfolio is generally held in CCB and predominantly includes residential real estate loans, credit card loans, and certain auto and business banking loans. For the scored portfolio, credit loss estimates are based on statistical analysis of credit losses over discrete periods of time. The statistical analysis uses portfolio modeling, credit scoring, and decision-support tools, which consider loan-level factors such as delinquency status, credit scores, collateral values, and other risk factors. Credit loss analyses also consider, as appropriate, uncertainties and other factors, including those related to current macroeconomic and political conditions, the quality of underwriting standards, and other internal and external factors. The factors and analysis are updated on a quarterly basis or more frequently as market conditions dictate."
+     },
+     {
+      "heading": true,
+      "ord": 86,
+      "text": "Risk-rated exposure"
+     },
+     {
+      "heading": false,
+      "ord": 87,
+      "subheading": "Risk-rated exposure",
+      "text": "Risk-rated portfolios are generally held in CIB, CB and AWM, but also include certain business banking and auto dealer loans held in CCB that are risk-rated because they have characteristics similar to commercial loans. For the risk-rated portfolio, credit loss estimates are based on estimates of the probability of default (\"PD\") and loss severity given a default. The probability of default is the likelihood that a borrower will default on its obligation; the loss given default (\"LGD\") is the estimated loss on the loan that would be realized upon the default and takes into consideration collateral and structural support for each credit facility. The estimation process includes assigning risk ratings to each borrower and credit facility to differentiate risk within the portfolio. These risk ratings are reviewed regularly by Credit Risk Management and revised as needed to reflect the borrower's current financial position, risk profile and related collateral. The calculations and assumptions are based on both internal and external historical experience and management judgment and are reviewed regularly."
+     },
+     {
+      "heading": true,
+      "ord": 88,
+      "text": "Stress testing"
+     },
+     {
+      "heading": false,
+      "ord": 89,
+      "subheading": "Stress testing",
+      "text": "Stress testing is important in measuring and managing credit risk in the Firm's credit portfolio. The process assesses the potential impact of alternative economic and business scenarios on estimated credit losses for the Firm. Economic scenarios and the underlying parameters are defined centrally, articulated in terms of macroeconomic factors and applied across the businesses. The stress test results may indicate credit migration, changes in delinquency trends and potential losses in the credit portfolio. In addition to the periodic stress testing processes, management also considers additional stresses outside these scenarios, including industry and country- specific stress scenarios, as necessary. The Firm uses stress testing to inform decisions on setting risk appetite both at a Firm and LOB level, as well as to assess the impact of stress on individual counterparties."
+     },
+     {
+      "heading": true,
+      "ord": 90,
+      "text": "Risk monitoring and management"
+     },
+     {
+      "heading": false,
+      "ord": 91,
+      "subheading": "Risk monitoring and management",
+      "text": "The Firm has developed policies and practices that are designed to preserve the independence and integrity of the approval and decision-making process of extending credit to ensure credit risks are assessed accurately, approved properly, monitored regularly and managed actively at both the transaction and portfolio levels. The policy framework establishes credit approval authorities, concentration limits, risk-rating methodologies, portfolio review parameters and guidelines for management of distressed exposures. In addition, certain models, assumptions and inputs used in evaluating and monitoring credit risk are independently validated by groups that are separate from the line of businesses."
+     },
+     {
+      "heading": false,
+      "ord": 92,
+      "subheading": "Risk monitoring and management",
+      "text": "Consumer credit risk is monitored for delinquency and other trends, including any concentrations at the portfolio level, as certain of these trends can be modified through changes in underwriting policies and portfolio guidelines. Consumer Risk Management evaluates delinquency and other trends against business expectations, current and forecasted economic conditions, and industry benchmarks. Historical and forecasted economic performance and trends are incorporated into the modeling of estimated consumer credit losses and are part of the monitoring of the credit risk profile of the portfolio."
+     },
+     {
+      "heading": false,
+      "ord": 93,
+      "subheading": "Risk monitoring and management",
+      "text": "Wholesale credit risk is monitored regularly at an aggregate portfolio, industry, and individual client and counterparty level with established concentration limits that are reviewed and revised as deemed appropriate by management, typically on an annual basis. Industry and counterparty limits, as measured in terms of exposure and economic risk appetite, are subject to stress-based loss constraints. In addition, wrong-way risk - the risk that exposure to a counterparty is positively correlated with the impact of a default by the same counterparty, which could cause exposure to increase at the same time as the counterparty's capacity to meet its obligations is decreasing - is actively"
+     },
+     {
+      "heading": false,
+      "ord": 94,
+      "subheading": "Risk monitoring and management",
+      "text": "monitored as this risk could result in greater exposure at default compared with a transaction with another counterparty that does not have this risk."
+     },
+     {
+      "heading": false,
+      "ord": 95,
+      "subheading": "Risk monitoring and management",
+      "text": "Management of the Firm's wholesale credit risk exposure is accomplished through a number of means, including:"
+     },
+     {
+      "heading": false,
+      "ord": 96,
+      "subheading": "Risk monitoring and management",
+      "text": "* | Loan underwriting and credit approval process"
+     },
+     {
+      "heading": false,
+      "ord": 97,
+      "subheading": "Risk monitoring and management",
+      "text": "* | Loan syndications and participations"
+     },
+     {
+      "heading": false,
+      "ord": 98,
+      "subheading": "Risk monitoring and management",
+      "text": "* | Loan sales and securitizations"
+     },
+     {
+      "heading": false,
+      "ord": 99,
+      "subheading": "Risk monitoring and management",
+      "text": "* | Credit derivatives"
+     },
+     {
+      "heading": false,
+      "ord": 100,
+      "subheading": "Risk monitoring and management",
+      "text": "* | Master netting agreements"
+     },
+     {
+      "heading": false,
+      "ord": 101,
+      "subheading": "Risk monitoring and management",
+      "text": "* | Collateral and other risk-reduction techniques"
+     },
+     {
+      "heading": false,
+      "ord": 102,
+      "subheading": "Risk monitoring and management",
+      "text": "In addition to Credit Risk Management, an independent Credit Review function is responsible for:"
+     },
+     {
+      "heading": false,
+      "ord": 103,
+      "subheading": "Risk monitoring and management",
+      "text": "* Independently validating or changing the risk grades assigned to exposures in the Firm's wholesale and commercial-oriented retail credit portfolios, and assessing the timeliness of risk grade changes initiated by responsible business units; and"
+     },
+     {
+      "heading": false,
+      "ord": 104,
+      "subheading": "Risk monitoring and management",
+      "text": "* Evaluating the effectiveness of business units' credit management processes, including the adequacy of credit analyses and risk grading/LGD rationales, proper monitoring and management of credit exposures, and compliance with applicable grading policies and underwriting guidelines."
+     },
+     {
+      "heading": false,
+      "ord": 105,
+      "subheading": "Risk monitoring and management",
+      "text": "For further discussion of consumer and wholesale loans, see Note 12."
+     },
+     {
+      "heading": true,
+      "ord": 106,
+      "text": "Risk reporting"
+     },
+     {
+      "heading": false,
+      "ord": 107,
+      "subheading": "Risk reporting",
+      "text": "To enable monitoring of credit risk and effective decision-making, aggregate credit exposure, credit quality forecasts, concentration levels and risk profile changes are reported regularly to senior members of Credit Risk Management. Detailed portfolio reporting of industry; clients, counterparties and customers; product and geographic concentrations occurs monthly, and the appropriateness of the allowance for credit losses is reviewed by senior management at least on a quarterly basis. Through the risk reporting and governance structure, credit risk trends and limit exceptions are provided regularly to, and discussed with, risk committees, senior management and the Board of Directors as appropriate."
+     },
+     {
+      "heading": true,
+      "ord": 108,
+      "text": "CREDIT PORTFOLIO"
+     },
+     {
+      "heading": false,
+      "ord": 109,
+      "subheading": "CREDIT PORTFOLIO",
+      "text": "In the following tables, reported loans include loans retained (i.e., held-for-investment); loans held-for-sale; and certain loans accounted for at fair value. The following tables do not include certain loans the Firm accounts for at fair value and classifies as trading assets. For further information regarding these loans, see Note 2 and Note 3. For additional information on the Firm's loans, lending-related commitments, and derivative receivables, including the Firm's accounting policies, see Note 12, Note 27, and Note 5, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 110,
+      "subheading": "CREDIT PORTFOLIO",
+      "text": "For further information regarding the credit risk inherent in the Firm's cash placed with banks, investment securities portfolio, and securities financing portfolio, see Note 4, Note 10, and Note 11, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 111,
+      "subheading": "CREDIT PORTFOLIO",
+      "text": "For discussion of the consumer credit environment and consumer loans, see Consumer Credit Portfolio on pages 102-107 and Note 12. For discussion of the wholesale credit environment and wholesale loans, see Wholesale Credit Portfolio on pages 108-116 and Note 12."
+     },
+     {
+      "heading": false,
+      "ord": 112,
+      "subheading": "CREDIT PORTFOLIO",
+      "text": "Total credit portfolio\nDecember 31, (in millions) | Credit exposure | Nonperforming(e)(f)\n2017 | 2016 | 2017 | 2016\nLoans retained | $ | 924,838 | $ | 889,907 | $ | 5,943 | $ | 6,721\nLoans held-for-sale | 3,351 | 2,628 | - | 162\nLoans at fair value | 2,508 | 2,230 | - | -\nTotal loans - reported | 930,697 | 894,765 | 5,943 | 6,883\nDerivative receivables | 56,523 | 64,078 | 130 | 223\nReceivables from customers and other (a) | 26,272 | 17,560 | - | -\nTotal credit-related assets | 1,013,492 | 976,403 | 6,073 | 7,106\nAssets acquired in loan satisfactions\nReal estate owned | NA | NA | 311 | 370\nOther | NA | NA | 42 | 59\nTotal assets acquired in loan satisfactions | NA | NA | 353 | 429\nLending-related commitments | 991,482 | 975,152 | (d) | 731 | 506\nTotal credit portfolio | $ | 2,004,974 | $ | 1,951,555 | (d) | $ | 7,157 | $ | 8,041\nCredit derivatives used in credit portfolio management activities(b) | $ | (17,609 | ) | $ | (22,114 | ) | $ | - | $ | -\nLiquid securities and other cash collateral held against derivatives(c) | (16,108 | ) | (22,705 | ) | NA | NA"
+     },
+     {
+      "heading": false,
+      "ord": 113,
+      "subheading": "CREDIT PORTFOLIO",
+      "text": "Year ended December 31, (in millions, except ratios) | 2017 | 2016\nNet charge-offs(g) | $ | 5,387 | $ | 4,692\nAverage retained loans\nLoans | 898,979 | 861,345\nLoans - reported, excluding residential real estate PCI loans | 865,887 | 822,973\nNet charge-off rates(g)\nLoans | 0.60 | % | 0.54 | %\nLoans - excluding PCI | 0.62 | 0.57"
+     },
+     {
+      "heading": false,
+      "ord": 114,
+      "subheading": "CREDIT PORTFOLIO",
+      "text": "(a) | Receivables from customers and other primarily represents held-for-investment margin loans to brokerage customers."
+     },
+     {
+      "heading": false,
+      "ord": 115,
+      "subheading": "CREDIT PORTFOLIO",
+      "text": "(b) Represents the net notional amount of protection purchased and sold through credit derivatives used to manage both performing and nonperforming wholesale credit exposures; these derivatives do not qualify for hedge accounting under U.S. GAAP. For additional information, see Credit derivatives on pages 115-116 and Note 5."
+     },
+     {
+      "heading": false,
+      "ord": 116,
+      "subheading": "CREDIT PORTFOLIO",
+      "text": "(c) | Includes collateral related to derivative instruments where an appropriate legal opinion has not been either sought or obtained."
+     },
+     {
+      "heading": false,
+      "ord": 117,
+      "subheading": "CREDIT PORTFOLIO",
+      "text": "(d) | The prior period amounts have been revised to conform with the current period presentation."
+     },
+     {
+      "heading": false,
+      "ord": 118,
+      "subheading": "CREDIT PORTFOLIO",
+      "text": "(e) | Excludes PCI loans. The Firm is recognizing interest income on each pool of PCI loans as each of the pools is performing."
+     },
+     {
+      "heading": false,
+      "ord": 119,
+      "subheading": "CREDIT PORTFOLIO",
+      "text": "(f) At December 31, 2017 and 2016, nonperforming assets excluded: (1) mortgage loans insured by U.S. government agencies of $4.3 billion and $5.0 billion, respectively, that are 90 or more days past due; (2) student loans insured by U.S. government agencies under the FFELP of zero and $263 million, respectively, that are 90 or more days past due; and (3) Real estate owned (\"REO\") insured by U.S. government agencies of $95 million and $142 million, respectively. These amounts have been excluded based upon the government guarantee. In addition, the Firm's policy is generally to exempt credit card loans from being placed on nonaccrual status as permitted by regulatory guidance issued by the Federal Financial Institutions Examination Council (\"FFIEC\")."
+     },
+     {
+      "heading": false,
+      "ord": 120,
+      "subheading": "CREDIT PORTFOLIO",
+      "text": "(g) For the year ended December 31, 2017, excluding net charge-offs of $467 million related to the student loan portfolio sale, the net charge-off rate for loans would have been 0.55% and for loans - excluding PCI would have been 0.57%."
+     },
+     {
+      "heading": true,
+      "ord": 121,
+      "text": "CONSUMER CREDIT PORTFOLIO"
+     },
+     {
+      "heading": false,
+      "ord": 122,
+      "subheading": "CONSUMER CREDIT PORTFOLIO",
+      "text": "The Firm's retained consumer portfolio consists primarily of residential real estate loans, credit card loans, auto loans, and business banking loans, as well as associated lending-related commitments. The Firm's focus is on serving primarily the prime segment of the consumer credit market. Originated mortgage loans are retained in the mortgage portfolio, securitized or sold to U.S. government agencies and U.S. government-sponsored enterprises; other types of consumer loans are typically retained on the balance sheet. The credit performance of the consumer portfolio continues to benefit from discipline in credit underwriting as well as improvement in the economy driven by increasing home prices and low unemployment. The total amount of residential real estate loans delinquent 30+ days, excluding government guaranteed and purchased credit impaired loans, increased from December 31, 2016 due to the impact of recent hurricanes; however, the 30+ day delinquency rate decreased due to growth in the portfolio. The Credit Card 30+ day delinquency rate and the net charge-off rate increased from the prior year, in line with expectations. For further information on consumer loans, see Note 12. For further information on lending-related commitments, see Note 27."
+     },
+     {
+      "heading": false,
+      "ord": 123,
+      "subheading": "CONSUMER CREDIT PORTFOLIO",
+      "text": "The following table presents consumer credit-related information with respect to the credit portfolio held by CCB, prime mortgage and home equity loans held by AWM, and prime mortgage loans held by Corporate. For further information about the Firm's nonaccrual and charge-off accounting policies, see Note 12."
+     },
+     {
+      "heading": false,
+      "ord": 124,
+      "subheading": "CONSUMER CREDIT PORTFOLIO",
+      "text": "Consumer credit portfolio\nAs of or for the year ended December 31, (in millions, except ratios) | Credit exposure | Nonaccrual loans(k)(l) | Net charge-offs/(recoveries)(e)(m)(n) | Average annual net charge-off rate(e)(m)(n)\n2017 | 2016 | 2017 | 2016 | 2017 | 2016 | 2017 | 2016\nConsumer, excluding credit card\nLoans, excluding PCI loans and loans held-for-sale\nResidential mortgage(a) | $ | 216,496 | $ | 192,486 | $ | 2,175 | $ | 2,256 | $ | (10 | ) | $ | 16 | - | % | 0.01 | %\nHome equity | 33,450 | 39,063 | 1,610 | 1,845 | 69 | 189 | 0.19 | 0.45\nAuto(b)(c) | 66,242 | 65,814 | 141 | 214 | 331 | 285 | 0.51 | 0.45\nConsumer & Business Banking(a)(c)(d) | 25,789 | 24,307 | 283 | 287 | 257 | 257 | 1.03 | 1.10\nStudent(a)(e) | - | 7,057 | - | 165 | 498 | 162 | NM | 2.13\nTotal loans, excluding PCI loans and loans held-for-sale | 341,977 | 328,727 | 4,209 | 4,767 | 1,145 | 909 | 0.34 | 0.28\nLoans - PCI\nHome equity | 10,799 | 12,902 | NA | NA | NA | NA | NA | NA\nPrime mortgage | 6,479 | 7,602 | NA | NA | NA | NA | NA | NA\nSubprime mortgage | 2,609 | 2,941 | NA | NA | NA | NA | NA | NA\nOption ARMs(f) | 10,689 | 12,234 | NA | NA | NA | NA | NA | NA\nTotal loans - PCI | 30,576 | 35,679 | NA | NA | NA | NA | NA | NA\nTotal loans - retained | 372,553 | 364,406 | 4,209 | 4,767 | 1,145 | 909 | 0.31 | 0.25\nLoans held-for-sale | 128 | 238 | - | 53 | - | - | - | -\nTotal consumer, excluding credit card loans | 372,681 | 364,644 | 4,209 | 4,820 | 1,145 | 909 | 0.31 | 0.25\nLending-related commitments(g) | 48,553 | 53,247 | (j)\nReceivables from customers(h) | 133 | 120\nTotal consumer exposure, excluding credit card | 421,367 | 418,011 | (j)\nCredit Card\nLoans retained(i) | 149,387 | 141,711 | - | - | 4,123 | 3,442 | 2.95 | 2.63\nLoans held-for-sale | 124 | 105 | - | - | - | - | - | -\nTotal credit card loans | 149,511 | 141,816 | - | - | 4,123 | 3,442 | 2.95 | 2.63\nLending-related commitments(g) | 572,831 | 553,891\nTotal credit card exposure | 722,342 | 695,707\nTotal consumer credit portfolio | $ | 1,143,709 | $ | 1,113,718 | (j) | $ | 4,209 | $ | 4,820 | $ | 5,268 | $ | 4,351 | 1.04 | % | 0.89 | %\nMemo: Total consumer credit portfolio, excluding PCI | $ | 1,113,133 | $ | 1,078,039 | (j) | $ | 4,209 | $ | 4,820 | $ | 5,268 | $ | 4,351 | 1.11 | % | 0.96 | %"
+     },
+     {
+      "heading": false,
+      "ord": 125,
+      "subheading": "CONSUMER CREDIT PORTFOLIO",
+      "text": "(a) | Certain loan portfolios have been reclassified. The prior period amounts have been revised to conform with the current period presentation."
+     },
+     {
+      "heading": false,
+      "ord": 126,
+      "subheading": "CONSUMER CREDIT PORTFOLIO",
+      "text": "(b) At December 31, 2017 and 2016, excluded operating lease assets of $17.1 billion and $13.2 billion, respectively. These operating lease assets are included in other assets on the Firm's Consolidated balance sheets. The risk of loss on these assets relates to the residual value of the leased vehicles, which is managed through projection of the lease residual value at lease origination, periodic review of residual values, and through arrangements with certain auto manufacturers that mitigates this risk."
+     },
+     {
+      "heading": false,
+      "ord": 127,
+      "subheading": "CONSUMER CREDIT PORTFOLIO",
+      "text": "(c) Includes certain business banking and auto dealer risk-rated loans that apply the wholesale methodology for determining the allowance for loan losses; these loans are managed by CCB, and therefore, for consistency in presentation, are included within the consumer portfolio."
+     },
+     {
+      "heading": false,
+      "ord": 128,
+      "subheading": "CONSUMER CREDIT PORTFOLIO",
+      "text": "(d) | Predominantly includes Business Banking loans."
+     },
+     {
+      "heading": false,
+      "ord": 129,
+      "subheading": "CONSUMER CREDIT PORTFOLIO",
+      "text": "(e) For the year ended December 31, 2017, excluding net charge-offs of $467 million related to the student loan portfolio sale, the net charge-off rate for Total consumer, excluding credit card and PCI loans and loans held-for-sale would have been 0.20%; Total consumer - retained excluding credit card loans would have been 0.18%; Total consumer credit portfolio would have been 0.95%; and Total consumer credit portfolio, excluding PCI loans would have been 1.01%."
+     },
+     {
+      "heading": false,
+      "ord": 130,
+      "subheading": "CONSUMER CREDIT PORTFOLIO",
+      "text": "(f) | At December 31, 2017 and 2016, approximately 68% and 66%, respectively, of the PCI option adjustable rate mortgages (\"ARMs\") portfolio has been modified into fixed-rate, fully amortizing loans."
+     },
+     {
+      "heading": false,
+      "ord": 131,
+      "subheading": "CONSUMER CREDIT PORTFOLIO",
+      "text": "(g) Credit card and home equity lending-related commitments represent the total available lines of credit for these products. The Firm has not experienced, and does not anticipate, that all available lines of credit would be used at the same time. For credit card and home equity commitments (if certain conditions are met), the Firm can reduce or cancel these lines of credit by providing the borrower notice or, in some cases as permitted by law, without notice. For further information, see Note 27."
+     },
+     {
+      "heading": false,
+      "ord": 132,
+      "subheading": "CONSUMER CREDIT PORTFOLIO",
+      "text": "(h) Receivables from customers represent held-for-investment margin loans to brokerage customers that are collateralized through assets maintained in the clients' brokerage accounts. These receivables are reported within accrued interest and accounts receivable on the Firm's Consolidated balance sheets."
+     },
+     {
+      "heading": false,
+      "ord": 133,
+      "subheading": "CONSUMER CREDIT PORTFOLIO",
+      "text": "(i) | Includes billed interest and fees net of an allowance for uncollectible interest and fees."
+     },
+     {
+      "heading": false,
+      "ord": 134,
+      "subheading": "CONSUMER CREDIT PORTFOLIO",
+      "text": "(j) | The prior period amounts have been revised to conform with the current period presentation."
+     },
+     {
+      "heading": false,
+      "ord": 135,
+      "subheading": "CONSUMER CREDIT PORTFOLIO",
+      "text": "(k) At December 31, 2017 and 2016, nonaccrual loans excluded loans 90 or more days past due as follows: (1) mortgage loans insured by U.S. government agencies of $4.3 billion and $5.0 billion, respectively; and (2) student loans insured by U.S. government agencies under the FFELP of zero and $263 million, respectively. These amounts have been excluded from nonaccrual loans based upon the government guarantee. In addition, the Firm's policy is generally to exempt credit card loans from being placed on nonaccrual status, as permitted by regulatory guidance issued by the FFIEC."
+     },
+     {
+      "heading": false,
+      "ord": 136,
+      "subheading": "CONSUMER CREDIT PORTFOLIO",
+      "text": "(l) | Excludes PCI loans. The Firm is recognizing interest income on each pool of PCI loans as each of the pools is performing."
+     },
+     {
+      "heading": false,
+      "ord": 137,
+      "subheading": "CONSUMER CREDIT PORTFOLIO",
+      "text": "(m) Net charge-offs and net charge-off rates excluded write-offs in the PCI portfolio of $86 million and $156 million for the years ended December 31, 2017 and 2016. These write-offs decreased the allowance for loan losses for PCI loans. See Allowance for Credit Losses on pages 117-119 for further details."
+     },
+     {
+      "heading": false,
+      "ord": 138,
+      "subheading": "CONSUMER CREDIT PORTFOLIO",
+      "text": "(n) Average consumer loans held-for-sale were $1.5 billion and $496 million for the years ended December 31, 2017 and 2016, respectively. These amounts were excluded when calculating net charge-off rates."
+     },
+     {
+      "heading": true,
+      "ord": 139,
+      "text": "Consumer, excluding credit card"
+     },
+     {
+      "heading": true,
+      "ord": 140,
+      "text": "Portfolio analysis"
+     },
+     {
+      "heading": false,
+      "ord": 141,
+      "subheading": "Portfolio analysis",
+      "text": "Consumer loan balances increased from December 31, 2016 predominantly due to originations of high-quality prime mortgage loans that have been retained on the balance sheet, partially offset by the sale of the student loan portfolio as well as paydowns and the charge-off or liquidation of delinquent loans."
+     },
+     {
+      "heading": false,
+      "ord": 142,
+      "subheading": "Portfolio analysis",
+      "text": "PCI loans are excluded from the following discussions of individual loan products and are addressed separately below. For further information about the Firm's consumer portfolio, including information about delinquencies, loan modifications and other credit quality indicators, see"
+     },
+     {
+      "heading": false,
+      "ord": 143,
+      "subheading": "Portfolio analysis",
+      "text": "Note 12."
+     },
+     {
+      "heading": false,
+      "ord": 144,
+      "subheading": "Portfolio analysis",
+      "text": "Residential mortgage: The residential mortgage portfolio predominantly consists of high-quality prime mortgage loans with a small component (approximately 1%) of subprime mortgage loans. These subprime mortgage loans continue to run-off and are performing in line with expectations. The residential mortgage portfolio, including loans held-for-sale, increased from December 31, 2016 due to retained originations of primarily high-quality fixed rate prime mortgage loans partially offset by paydowns. Residential mortgage 30+ day delinquencies increased from December 31, 2016 due to the impact of recent hurricanes. Nonaccrual loans decreased from the prior year primarily as a result of loss mitigation activities. There was a net recovery for the year ended December 31, 2017 compared to a net charge-off for the year ended December 31, 2016, reflecting continued improvement in home prices and delinquencies."
+     },
+     {
+      "heading": false,
+      "ord": 145,
+      "subheading": "Portfolio analysis",
+      "text": "At December 31, 2017 and 2016, the Firm's residential mortgage portfolio, including loans held-for-sale, included $8.6 billion and $9.5 billion, respectively, of mortgage loans insured and/or guaranteed by U.S. government agencies, of which $6.2 billion and $7.0 billion, respectively, were 30 days or more past due (of these past due loans, $4.3 billion and $5.0 billion, respectively, were 90 days or more past due). The Firm monitors its exposure to certain potential unrecoverable claim payments related to government insured loans and considers this exposure in estimating the allowance for loan losses."
+     },
+     {
+      "heading": false,
+      "ord": 146,
+      "subheading": "Portfolio analysis",
+      "text": "At December 31, 2017 and 2016, the Firm's residential mortgage portfolio included $20.2 billion and $19.1 billion, respectively, of interest-only loans. These loans have an interest-only payment period generally followed by an adjustable-rate or fixed-rate fully amortizing payment period to maturity and are typically originated as higher-balance loans to higher-income borrowers. To date, losses on this portfolio generally have been consistent with the broader residential mortgage portfolio. The Firm continues to monitor the risks associated with these loans."
+     },
+     {
+      "heading": false,
+      "ord": 147,
+      "subheading": "Portfolio analysis",
+      "text": "Home equity: The home equity portfolio declined from December 31, 2016 primarily reflecting loan paydowns. The amount of 30+ day delinquencies decreased from December 31, 2016 but was impacted by recent hurricanes. Nonaccrual loans decreased from December 31, 2016 primarily as a result of loss mitigation activities. Net charge-offs for the year ended December 31, 2017 declined when compared with the prior year, partially as a result of lower loan balances."
+     },
+     {
+      "heading": false,
+      "ord": 148,
+      "subheading": "Portfolio analysis",
+      "text": "At December 31, 2017, approximately 90% of the Firm's home equity portfolio consists of home equity lines of credit (\"HELOCs\") and the remainder consists of home equity loans (\"HELOANs\"). HELOANs are generally fixed-rate, closed-end, amortizing loans, with terms ranging from 3-30 years. In general, HELOCs originated by the Firm are revolving loans for a 10-year period, after which time the HELOC recasts into a loan with a 20-year amortization period."
+     },
+     {
+      "heading": false,
+      "ord": 149,
+      "subheading": "Portfolio analysis",
+      "text": "The carrying value of HELOCs outstanding was $30 billion at December 31, 2017. Of such amounts, $14 billion have recast from interest-only to fully amortizing payments or have been modified and $5 billion are interest-only balloon HELOCs, which primarily mature after 2030. The Firm manages the risk of HELOCs during their revolving period by closing or reducing the undrawn line to the extent permitted by law when borrowers are exhibiting a material deterioration in their credit risk profile."
+     },
+     {
+      "heading": false,
+      "ord": 150,
+      "subheading": "Portfolio analysis",
+      "text": "The Firm monitors risks associated with junior lien loans where the borrower has a senior lien loan that is more than 90 days delinquent or has been modified. These loans are considered \"high-risk seconds\" and are classified as nonaccrual as they are considered to pose a higher risk of default than other junior lien loans. At December 31, 2017, the Firm estimated that the carrying value of its home equity portfolio contained approximately $725 million of current junior lien loans that were considered high-risk seconds, compared with $1.1 billion at December 31, 2016. For further information, see Note 12."
+     },
+     {
+      "heading": false,
+      "ord": 151,
+      "subheading": "Portfolio analysis",
+      "text": "Auto: The auto loan portfolio, which predominantly consists of prime-quality loans, was relatively flat compared with December 31, 2016, as new originations were largely offset by paydowns and the charge-off or liquidation of delinquent loans. Nonaccrual loans decreased compared with December 31, 2016. Net charge-offs for the year ended December 31, 2017 increased compared with the prior year, primarily as a result of an incremental adjustment recorded in accordance with regulatory guidance regarding the timing of loss recognition for certain loans in bankruptcy and loans where assets were acquired in loan satisfaction."
+     },
+     {
+      "heading": false,
+      "ord": 152,
+      "subheading": "Portfolio analysis",
+      "text": "Consumer & Business banking: Consumer & Business Banking loans increased compared with December 31, 2016 as growth due to loan originations was partially offset by paydowns and the charge-off or liquidation of delinquent loans. Nonaccrual loans and net charge-offs were relatively flat compared with prior year."
+     },
+     {
+      "heading": false,
+      "ord": 153,
+      "subheading": "Portfolio analysis",
+      "text": "Student: The Firm wrote down and subsequently sold the student loan portfolio during 2017. Net charge-offs for the year ended December 31, 2017 increased as a result of the write-down."
+     },
+     {
+      "heading": false,
+      "ord": 154,
+      "subheading": "Portfolio analysis",
+      "text": "Purchased credit-impaired loans: PCI loans decreased as the portfolio continues to run off. As of December 31, 2017, approximately 11% of the option ARM PCI loans were delinquent and approximately 68% of the portfolio had been modified into fixed-rate, fully amortizing loans. The borrowers for substantially all of the remaining loans are making amortizing payments, although such payments are not necessarily fully amortizing. This latter group of loans is subject to the risk of payment shock due to future payment recast. Default rates generally increase on option ARM loans when payment recast results in a payment increase. The expected increase in default rates is considered in the Firm's quarterly impairment assessment."
+     },
+     {
+      "heading": false,
+      "ord": 155,
+      "subheading": "Portfolio analysis",
+      "text": "The following table provides a summary of lifetime principal loss estimates included in either the nonaccretable difference or the allowance for loan losses."
+     },
+     {
+      "heading": false,
+      "ord": 156,
+      "subheading": "Portfolio analysis",
+      "text": "Summary of PCI loans lifetime principal loss estimates\nLifetime loss estimates(a) | Life-to-date liquidation losses(b)\nDecember 31, (in billions) | 2017 | 2016 | 2017 | 2016\nHome equity | $ | 14.2 | $ | 14.4 | $ | 12.9 | $ | 12.8\nPrime mortgage | 4.0 | 4.0 | 3.8 | 3.7\nSubprime mortgage | 3.3 | 3.2 | 3.1 | 3.1\nOption ARMs | 10.0 | 10.0 | 9.7 | 9.7\nTotal | $ | 31.5 | $ | 31.6 | $ | 29.5 | $ | 29.3"
+     },
+     {
+      "heading": false,
+      "ord": 157,
+      "subheading": "Portfolio analysis",
+      "text": "(a) Includes the original nonaccretable difference established in purchase accounting of $30.5 billion for principal losses plus additional principal losses recognized subsequent to acquisition through the provision and allowance for loan losses. The remaining nonaccretable difference for principal losses was $842 million and $1.1 billion at December 31, 2017 and 2016, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 158,
+      "subheading": "Portfolio analysis",
+      "text": "(b) | Represents both realization of loss upon loan resolution and any principal forgiven upon modification."
+     },
+     {
+      "heading": false,
+      "ord": 159,
+      "subheading": "Portfolio analysis",
+      "text": "For further information on the Firm's PCI loans, including write-offs, see Note 12."
+     },
+     {
+      "heading": true,
+      "ord": 160,
+      "text": "Geographic composition of residential real estate loans"
+     },
+     {
+      "heading": false,
+      "ord": 161,
+      "subheading": "Geographic composition of residential real estate loans",
+      "text": "At December 31, 2017, $152.8 billion, or 63% of the total retained residential real estate loan portfolio, excluding mortgage loans insured by U.S. government agencies and PCI loans, were concentrated in California, New York, Illinois, Texas and Florida, compared with $139.9 billion, or 63%, at December 31, 2016. For additional information on the geographic composition of the Firm's residential real estate loans, see Note 12."
+     },
+     {
+      "heading": true,
+      "ord": 162,
+      "text": "Current estimated loan-to-values of residential real estate loans"
+     },
+     {
+      "heading": false,
+      "ord": 163,
+      "subheading": "Current estimated loan-to-values of residential real estate loans",
+      "text": "Average current estimated loan-to-value (\"LTV\") ratios have declined consistent with improvements in home prices, customer pay downs, and charge-offs or liquidations of higher LTV loans. For further information on current estimated LTVs of residential real estate loans, see Note 12."
+     },
+     {
+      "heading": true,
+      "ord": 164,
+      "text": "Loan modification activities for residential real estate loans"
+     },
+     {
+      "heading": false,
+      "ord": 165,
+      "subheading": "Loan modification activities for residential real estate loans",
+      "text": "The performance of modified loans generally differs by product type due to differences in both the credit quality and the types of modifications provided. Performance metrics for modifications to the residential real estate portfolio, excluding PCI loans, that have been seasoned more than six months show weighted-average redefault rates of 24% for residential mortgages and 21% for home equity. The cumulative performance metrics for modifications to the PCI residential real estate portfolio that have been seasoned more than six months show weighted average redefault rates of 20% for home equity, 19% for prime mortgages, 16% for option ARMs and 34% for subprime mortgages. The cumulative redefault rates reflect the performance of modifications completed under both the U.S. Government's Home Affordable Modification Program (\"HAMP\") and the Firm's proprietary modification programs (primarily the Firm's modification program that was modeled after HAMP) from October 1, 2009, through December 31, 2017."
+     },
+     {
+      "heading": false,
+      "ord": 166,
+      "subheading": "Loan modification activities for residential real estate loans",
+      "text": "Certain loans that were modified under HAMP and the Firm's proprietary modification programs have interest rate reset provisions (\"step-rate modifications\"). Interest rates on these loans generally began to increase commencing in 2014 by 1% per year, and will continue to do so until the rate reaches a specified cap. The cap on these loans is typically at a prevailing market interest rate for a fixed-rate mortgage loan as of the modification date. At December 31, 2017, the carrying value of non-PCI loans and the unpaid principal balance of PCI loans modified in step-rate modifications, which have not yet met their specified caps, were $3 billion and $7 billion, respectively. The Firm continues to monitor this risk exposure and the impact of these potential interest rate increases is considered in the Firm's allowance for loan losses."
+     },
+     {
+      "heading": false,
+      "ord": 167,
+      "subheading": "Loan modification activities for residential real estate loans",
+      "text": "The following table presents information as of December 31, 2017 and 2016, relating to modified retained residential real estate loans for which concessions have been granted to borrowers experiencing financial difficulty. For further information on modifications for the years ended December 31, 2017 and 2016, see Note 12."
+     },
+     {
+      "heading": false,
+      "ord": 168,
+      "subheading": "Loan modification activities for residential real estate loans",
+      "text": "Modified residential real estate loans\n2017 | 2016\nDecember 31, (in millions) | Retained loans | Nonaccrual retained loans(d) | Retained loans | Nonaccrual retained loans(d)\nModified residential real estate loans, excluding PCI loans(a)(b)\nResidential mortgage | 5,620 | 1,743 | 6,032 | 1,755\nHome equity | $ | 2,118 | $ | 1,032 | $ | 2,264 | $ | 1,116\nTotal modified residential real estate loans, excluding PCI loans | $ | 7,738 | $ | 2,775 | $ | 8,296 | $ | 2,871\nModified PCI loans(c)\nHome equity | $ | 2,277 | NA | $ | 2,447 | NA\nPrime mortgage | 4,490 | NA | 5,052 | NA\nSubprime mortgage | 2,678 | NA | 2,951 | NA\nOption ARMs | 8,276 | NA | 9,295 | NA\nTotal modified PCI loans | $ | 17,721 | NA | $ | 19,745 | NA"
+     },
+     {
+      "heading": false,
+      "ord": 169,
+      "subheading": "Loan modification activities for residential real estate loans",
+      "text": "(a) | Amounts represent the carrying value of modified residential real estate loans."
+     },
+     {
+      "heading": false,
+      "ord": 170,
+      "subheading": "Loan modification activities for residential real estate loans",
+      "text": "(b) At December 31, 2017 and 2016, $3.8 billion and $3.4 billion, respectively, of loans modified subsequent to repurchase from Ginnie Mae in accordance with the standards of the appropriate government agency (i.e., Federal Housing Administration (\"FHA\"), U.S. Department of Veterans Affairs (\"VA\"), Rural Housing Service of the U.S. Department of Agriculture (\"RHS\")) are not included in the table above. When such loans perform subsequent to modification in accordance with Ginnie Mae guidelines, they are generally sold back into Ginnie Mae loan pools. Modified loans that do not re-perform become subject to foreclosure. For additional information about sales of loans in securitization transactions with Ginnie Mae, see Note 14."
+     },
+     {
+      "heading": false,
+      "ord": 171,
+      "subheading": "Loan modification activities for residential real estate loans",
+      "text": "(c) | Amounts represent the unpaid principal balance of modified PCI loans."
+     },
+     {
+      "heading": false,
+      "ord": 172,
+      "subheading": "Loan modification activities for residential real estate loans",
+      "text": "(d) As of December 31, 2017 and 2016, nonaccrual loans included $2.2 billion and $2.3 billion, respectively, of troubled debt restructuring (\"TDRs\") for which the borrowers were less than 90 days past due. For additional information about loans modified in a TDR that are on nonaccrual status, see Note 12."
+     },
+     {
+      "heading": true,
+      "ord": 173,
+      "text": "Nonperforming assets"
+     },
+     {
+      "heading": false,
+      "ord": 174,
+      "subheading": "Nonperforming assets",
+      "text": "The following table presents information as of December 31, 2017 and 2016, about consumer, excluding credit card, nonperforming assets."
+     },
+     {
+      "heading": false,
+      "ord": 175,
+      "subheading": "Nonperforming assets",
+      "text": "Nonperforming assets(a)\nDecember 31, (in millions) | 2017 | 2016\nNonaccrual loans(b)\nResidential real estate(c) | $ | 3,785 | $ | 4,154\nOther consumer(c) | 424 | 666\nTotal nonaccrual loans | 4,209 | 4,820\nAssets acquired in loan satisfactions\nReal estate owned | 225 | 292\nOther | 40 | 57\nTotal assets acquired in loan satisfactions | 265 | 349\nTotal nonperforming assets | $ | 4,474 | $ | 5,169"
+     },
+     {
+      "heading": false,
+      "ord": 176,
+      "subheading": "Nonperforming assets",
+      "text": "(a) At December 31, 2017 and 2016, nonperforming assets excluded: (1) mortgage loans insured by U.S. government agencies of $4.3 billion and $5.0 billion, respectively, that are 90 or more days past due; (2) student loans insured by U.S. government agencies under the FFELP of zero and $263 million, respectively, that are 90 or more days past due; and (3) real estate owned insured by U.S. government agencies of $95 million and $142 million, respectively. These amounts have been excluded based upon the government guarantee."
+     },
+     {
+      "heading": false,
+      "ord": 177,
+      "subheading": "Nonperforming assets",
+      "text": "(b) Excludes PCI loans which are accounted for on a pool basis. Since each pool is accounted for as a single asset with a single composite interest rate and an aggregate expectation of cash flows, the past-due status of the pools, or that of individual loans within the pools, is not meaningful. The Firm is recognizing interest income on each pool of loans as each of the pools is performing."
+     },
+     {
+      "heading": false,
+      "ord": 178,
+      "subheading": "Nonperforming assets",
+      "text": "(c) | Certain loan portfolios have been reclassified. The prior period amounts have been revised to conform with the current period presentation."
+     },
+     {
+      "heading": false,
+      "ord": 179,
+      "subheading": "Nonperforming assets",
+      "text": "Nonaccrual loans in the residential real estate portfolio at December 31, 2017 decreased to $3.8 billion from $4.2 billion at December 31, 2016, of which 26% and 29% were greater than 150 days past due, respectively. In the aggregate, the unpaid principal balance of residential real estate loans greater than 150 days past due was charged down by approximately 40% and 43% to the estimated net realizable value of the collateral at December 31, 2017 and 2016, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 180,
+      "subheading": "Nonperforming assets",
+      "text": "Active and suspended foreclosure: For information on loans that were in the process of active or suspended foreclosure, see Note 12."
+     },
+     {
+      "heading": false,
+      "ord": 181,
+      "subheading": "Nonperforming assets",
+      "text": "Nonaccrual loans: The following table presents changes in the consumer, excluding credit card, nonaccrual loans for the years ended December 31, 2017 and 2016."
+     },
+     {
+      "heading": false,
+      "ord": 182,
+      "subheading": "Nonperforming assets",
+      "text": "Nonaccrual loan activity\nYear ended December 31,\n(in millions) | 2017 | 2016\nBeginning balance | $ | 4,820 | $ | 5,413\nAdditions | 3,525 | 3,858\nReductions:\nPrincipal payments and other(a) | 1,577 | 1,437\nCharge-offs | 699 | 843\nReturned to performing status | 1,509 | 1,589\nForeclosures and other liquidations | 351 | 582\nTotal reductions | 4,136 | 4,451\nNet changes | (611 | ) | (593 | )\nEnding balance | $ | 4,209 | $ | 4,820"
+     },
+     {
+      "heading": false,
+      "ord": 183,
+      "subheading": "Nonperforming assets",
+      "text": "(a) | Other reductions includes loan sales."
+     },
+     {
+      "heading": true,
+      "ord": 184,
+      "text": "Credit card"
+     },
+     {
+      "heading": false,
+      "ord": 185,
+      "subheading": "Credit card",
+      "text": "Total credit card loans increased from December 31, 2016 due to strong new account growth and higher sales volume. The December 31, 2017 30+ day delinquency rate increased to 1.80% from 1.61% at December 31, 2016, while the December 31, 2017 90+ day delinquency rate increased to 0.92% from 0.81% at December 31, 2016, in line with expectations. Net charge-offs increased for the year ended December 31, 2017 primarily due to growth in newer vintages which, as anticipated, have higher loss rates than the more seasoned portion of the portfolio. The credit card portfolio continues to reflect a largely well-seasoned portfolio that has strong U.S. geographic diversification."
+     },
+     {
+      "heading": false,
+      "ord": 186,
+      "subheading": "Credit card",
+      "text": "Loans outstanding in the top five states of California, Texas, New York, Florida and Illinois consisted of $67.2 billion in receivables, or 45% of the retained loan portfolio, at December 31, 2017, compared with $62.8 billion, or 44%, at December 31, 2016. For more information on the geographic and FICO composition of the Firm's credit card loans, see Note 12."
+     },
+     {
+      "heading": true,
+      "ord": 187,
+      "text": "Modifications of credit card loans"
+     },
+     {
+      "heading": false,
+      "ord": 188,
+      "subheading": "Modifications of credit card loans",
+      "text": "At both December 31, 2017 and 2016, the Firm had $1.2 billion of credit card loans outstanding that have been modified in TDRs. These balances included both credit card loans with modified payment terms and credit card loans that reverted back to their pre-modification payment terms because the cardholder did not comply with the modified payment terms."
+     },
+     {
+      "heading": false,
+      "ord": 189,
+      "subheading": "Modifications of credit card loans",
+      "text": "Consistent with the Firm's policy, all credit card loans typically remain on accrual status until charged off. However, the Firm establishes an allowance, which is offset against loans and charged to interest income, for the estimated uncollectible portion of accrued and billed interest and fee income."
+     },
+     {
+      "heading": false,
+      "ord": 190,
+      "subheading": "Modifications of credit card loans",
+      "text": "For additional information about loan modification programs to borrowers, see Note 12."
+     },
+     {
+      "heading": true,
+      "ord": 191,
+      "text": "WHOLESALE CREDIT PORTFOLIO"
+     },
+     {
+      "heading": false,
+      "ord": 192,
+      "subheading": "WHOLESALE CREDIT PORTFOLIO",
+      "text": "In its wholesale businesses, the Firm is exposed to credit risk through its underwriting, lending, market-making, and hedging activities with and for clients and counterparties, as well as through its operating services activities (such as cash management and clearing activities), securities financing activities, investment securities portfolio, and cash placed with banks. A portion of the loans originated or acquired by the Firm's wholesale businesses is generally retained on the balance sheet. The Firm distributes a significant percentage of the loans it originates into the market as part of its syndicated loan business and to manage portfolio concentrations and credit risk."
+     },
+     {
+      "heading": false,
+      "ord": 193,
+      "subheading": "WHOLESALE CREDIT PORTFOLIO",
+      "text": "The wholesale credit portfolio was stable for the year ended December 31, 2017, characterized by low levels of criticized exposure, nonaccrual loans and charge-offs. See industry discussion on pages 109-112 for further information. The increase in retained loans was driven by new originations in CB and higher loans to Private Banking clients in AWM, which was partially offset by paydowns in CIB. Discipline in underwriting across all areas of lending continues to be a key point of focus. The wholesale portfolio is actively managed, in part by conducting ongoing, in-depth reviews of client credit quality and transaction structure inclusive of collateral where applicable, and of industry, product and client concentrations."
+     },
+     {
+      "heading": false,
+      "ord": 194,
+      "subheading": "WHOLESALE CREDIT PORTFOLIO",
+      "text": "In the following tables, the Firm's wholesale credit portfolio includes exposure held in CIB, CB, AWM and Corporate, and excludes all exposure managed by CCB."
+     },
+     {
+      "heading": false,
+      "ord": 195,
+      "subheading": "WHOLESALE CREDIT PORTFOLIO",
+      "text": "Wholesale credit portfolio\nDecember 31, (in millions) | Credit exposure | Nonperforming(c)\n2017 | 2016 | 2017 | 2016\nLoans retained | $ | 402,898 | $ | 383,790 | $ | 1,734 | $ | 1,954\nLoans held-for-sale | 3,099 | 2,285 | - | 109\nLoans at fair value | 2,508 | 2,230 | - | -\nLoans - reported | 408,505 | 388,305 | 1,734 | 2,063\nDerivative receivables | 56,523 | 64,078 | 130 | 223\nReceivables from customers and other(a) | 26,139 | 17,440 | - | -\nTotal wholesale credit-related assets | 491,167 | 469,823 | 1,864 | 2,286\nLending-related commitments | 370,098 | 368,014 | 731 | 506\nTotal wholesale credit exposure | $ | 861,265 | $ | 837,837 | $ | 2,595 | $ | 2,792\nCredit derivatives used in credit portfolio management activities(b) | $ | (17,609 | ) | $ | (22,114 | ) | $ | - | $ | -\nLiquid securities and other cash collateral held against derivatives | (16,108 | ) | (22,705 | ) | NA | NA"
+     },
+     {
+      "heading": false,
+      "ord": 196,
+      "subheading": "WHOLESALE CREDIT PORTFOLIO",
+      "text": "(a) Receivables from customers and other include $26.0 billion and $17.3 billion of held-for-investment margin loans at December 31, 2017 and 2016, respectively, to brokerage customers in CIB Prime Services and in AWM; these are classified in accrued interest and accounts receivable on the Consolidated balance sheets."
+     },
+     {
+      "heading": false,
+      "ord": 197,
+      "subheading": "WHOLESALE CREDIT PORTFOLIO",
+      "text": "(b) Represents the net notional amount of protection purchased and sold through credit derivatives used to manage both performing and nonperforming wholesale credit exposures; these derivatives do not qualify for hedge accounting under U.S. GAAP. For additional information, see Credit derivatives on pages 115-116, and Note 5."
+     },
+     {
+      "heading": false,
+      "ord": 198,
+      "subheading": "WHOLESALE CREDIT PORTFOLIO",
+      "text": "(c) | Excludes assets acquired in loan satisfactions."
+     },
+     {
+      "heading": false,
+      "ord": 199,
+      "subheading": "WHOLESALE CREDIT PORTFOLIO",
+      "text": "The following tables present the maturity and ratings profiles of the wholesale credit portfolio as of December 31, 2017 and 2016. The ratings scale is based on the Firm's internal risk ratings, which generally correspond to the ratings assigned by S&P and Moody's. For additional information on wholesale loan portfolio risk ratings, see Note 12."
+     },
+     {
+      "heading": false,
+      "ord": 200,
+      "subheading": "WHOLESALE CREDIT PORTFOLIO",
+      "text": "Wholesale credit exposure - maturity and ratings profile\nMaturity profile(d) | Ratings profile\nDue in 1 year or less | Due after 1 year through 5 years | Due after 5 years | Total | Investment-grade | Noninvestment-grade | Total | Total % of IG\nDecember 31, 2017 (in millions, except ratios) | AAA/Aaa to BBB-/Baa3 | BB+/Ba1 & below\nLoans retained | $ | 121,643 | $ | 177,033 | $ | 104,222 | $ | 402,898 | $ | 311,681 | $ | 91,217 | $ | 402,898 | 77 | %\nDerivative receivables | 56,523 | 56,523\nLess: Liquid securities and other cash collateral held against derivatives | (16,108 | ) | (16,108 | )\nTotal derivative receivables, net of all collateral | 9,882 | 10,463 | 20,070 | 40,415 | 32,373 | 8,042 | 40,415 | 80\nLending-related commitments | 80,273 | 275,317 | 14,508 | 370,098 | 274,127 | 95,971 | 370,098 | 74\nSubtotal | 211,798 | 462,813 | 138,800 | 813,411 | 618,181 | 195,230 | 813,411 | 76\nLoans held-for-sale and loans at fair value(a) | 5,607 | 5,607\nReceivables from customers and other | 26,139 | 26,139\nTotal exposure - net of liquid securities and other cash collateral held against derivatives | $ | 845,157 | $ | 845,157\nCredit derivatives used in credit portfolio management activities(b)(c) | $ | (1,807 | ) | $ | (11,011 | ) | $ | (4,791 | ) | $ | (17,609 | ) | $ | (14,984 | ) | $ | (2,625 | ) | $ | (17,609 | ) | 85 | %"
+     },
+     {
+      "heading": false,
+      "ord": 201,
+      "subheading": "WHOLESALE CREDIT PORTFOLIO",
+      "text": "Maturity profile(d) | Ratings profile\nDue in 1 year or less | Due after 1 year through 5 years | Due after 5 years | Total | Investment-grade | Noninvestment-grade | Total | Total % of IG\nDecember 31, 2016 (in millions, except ratios) | AAA/Aaa to BBB-/Baa3 | BB+/Ba1 & below\nLoans retained | $ | 117,238 | $ | 167,235 | $ | 99,317 | $ | 383,790 | $ | 289,923 | $ | 93,867 | $ | 383,790 | 76 | %\nDerivative receivables | 64,078 | 64,078\nLess: Liquid securities and other cash collateral held against derivatives | (22,705 | ) | (22,705 | )\nTotal derivative receivables, net of all collateral | 14,019 | 8,510 | 18,844 | 41,373 | 33,081 | 8,292 | 41,373 | 80\nLending-related commitments | 88,399 | 271,825 | 7,790 | 368,014 | 269,820 | 98,194 | 368,014 | 73\nSubtotal | 219,656 | 447,570 | 125,951 | 793,177 | 592,824 | 200,353 | 793,177 | 75\nLoans held-for-sale and loans at fair value(a) | 4,515 | 4,515\nReceivables from customers and other | 17,440 | 17,440\nTotal exposure - net of liquid securities and other cash collateral held against derivatives | $ | 815,132 | $ | 815,132\nCredit derivatives used in credit portfolio management activities (b)(c) | $ | (1,354 | ) | $ | (16,537 | ) | $ | (4,223 | ) | $ | (22,114 | ) | $ | (18,710 | ) | $ | (3,404 | ) | $ | (22,114 | ) | 85 | %"
+     },
+     {
+      "heading": false,
+      "ord": 202,
+      "subheading": "WHOLESALE CREDIT PORTFOLIO",
+      "text": "(a) | Represents loans held-for-sale, primarily related to syndicated loans and loans transferred from the retained portfolio, and loans at fair value."
+     },
+     {
+      "heading": false,
+      "ord": 203,
+      "subheading": "WHOLESALE CREDIT PORTFOLIO",
+      "text": "(b) | These derivatives do not qualify for hedge accounting under U.S. GAAP."
+     },
+     {
+      "heading": false,
+      "ord": 204,
+      "subheading": "WHOLESALE CREDIT PORTFOLIO",
+      "text": "(c) The notional amounts are presented on a net basis by underlying reference entity and the ratings profile shown is based on the ratings of the reference entity on which protection has been purchased. Predominantly all of the credit derivatives entered into by the Firm where it has purchased protection used in credit portfolio management activities, are executed with investment-grade counterparties."
+     },
+     {
+      "heading": false,
+      "ord": 205,
+      "subheading": "WHOLESALE CREDIT PORTFOLIO",
+      "text": "(d) The maturity profile of retained loans, lending-related commitments and derivative receivables is based on remaining contractual maturity. Derivative contracts that are in a receivable position at December 31, 2017, may become payable prior to maturity based on their cash flow profile or changes in market conditions."
+     },
+     {
+      "heading": true,
+      "ord": 206,
+      "text": "Wholesale credit exposure - industry exposures"
+     },
+     {
+      "heading": false,
+      "ord": 207,
+      "subheading": "Wholesale credit exposure - industry exposures",
+      "text": "The Firm focuses on the management and diversification of its industry exposures, and pays particular attention to industries with actual or potential credit concerns. Exposures deemed criticized align with the U.S. banking regulators' definition of criticized exposures, which consist"
+     },
+     {
+      "heading": false,
+      "ord": 208,
+      "subheading": "Wholesale credit exposure - industry exposures",
+      "text": "of the special mention, substandard and doubtful categories. The total criticized component of the portfolio, excluding loans held-for-sale and loans at fair value, was $15.6 billion at December 31, 2017, compared with $19.8 billion at December 31, 2016, driven by a 47% decrease in the Oil & Gas portfolio."
+     },
+     {
+      "heading": false,
+      "ord": 209,
+      "subheading": "Wholesale credit exposure - industry exposures",
+      "text": "In 2017, the Firm revised its methodology for the assignment of industry classifications, to better monitor and manage concentrations. This largely resulted in the re-assignment of holding companies from All other to the industry of risk category based on the primary business activity of the holding company's underlying entities. In the tables and industry discussions below, the prior period amounts have been revised to conform with the current period presentation."
+     },
+     {
+      "heading": false,
+      "ord": 210,
+      "subheading": "Wholesale credit exposure - industry exposures",
+      "text": "Below are summaries of the Firm's exposures as of December 31, 2017 and 2016. For additional information on industry concentrations, see Note 4."
+     },
+     {
+      "heading": false,
+      "ord": 211,
+      "subheading": "Wholesale credit exposure - industry exposures",
+      "text": "Wholesale credit exposure - industries(a)\nSelected metrics\n30 days or more past due and accruing loans | Net charge-offs/ (recoveries) | Credit derivative hedges(f) | Liquid securities and other cash collateral held against derivative receivables\nNoninvestment-grade\nCredit exposure(e) | Investment- grade | Noncriticized | Criticized performing | Criticized nonperforming\nAs of or for the year ended December 31, 2017 (in millions)\nReal Estate | $ | 139,409 | $ | 115,401 | $ | 23,012 | $ | 859 | $ | 137 | $ | 254 | $ | (4 | ) | $ | - | $ | (2 | )\nConsumer & Retail | 87,679 | 55,737 | 29,619 | 1,791 | 532 | 30 | 34 | (275 | ) | (9 | )\nTechnology, Media & Telecommunications | 59,274 | 36,510 | 20,453 | 2,258 | 53 | 14 | (12 | ) | (910 | ) | (19 | )\nHealthcare | 55,997 | 42,643 | 12,731 | 585 | 38 | 82 | (1 | ) | - | (207 | )\nIndustrials | 55,272 | 37,198 | 16,770 | 1,159 | 145 | 150 | (1 | ) | (196 | ) | (21 | )\nBanks & Finance Cos | 49,037 | 34,654 | 13,767 | 612 | 4 | 1 | 6 | (1,216 | ) | (3,174 | )\nOil & Gas | 41,317 | 21,430 | 14,854 | 4,046 | 987 | 22 | 71 | (747 | ) | (1 | )\nAsset Managers | 32,531 | 28,029 | 4,484 | 4 | 14 | 27 | - | - | (5,290 | )\nUtilities | 29,317 | 24,486 | 4,383 | 227 | 221 | - | 11 | (160 | ) | (56 | )\nState & Municipal Govt(b) | 28,633 | 27,977 | 656 | - | - | 12 | 5 | (130 | ) | (524 | )\nCentral Govt | 19,182 | 18,741 | 376 | 65 | - | 4 | - | (10,095 | ) | (2,520 | )\nChemicals & Plastics | 15,945 | 11,107 | 4,764 | 74 | - | 4 | - | - | -\nTransportation | 15,797 | 9,870 | 5,302 | 527 | 98 | 9 | 14 | (32 | ) | (131 | )\nAutomotive | 14,820 | 9,321 | 5,278 | 221 | - | 10 | 1 | (284 | ) | -\nMetals & Mining | 14,171 | 6,989 | 6,822 | 321 | 39 | 3 | (13 | ) | (316 | ) | (1 | )\nInsurance | 14,089 | 11,028 | 2,981 | - | 80 | 1 | - | (157 | ) | (2,195 | )\nFinancial Markets Infrastructure | 5,036 | 4,775 | 261 | - | - | - | - | - | (23 | )\nSecurities Firms | 4,113 | 2,559 | 1,553 | 1 | - | - | - | (274 | ) | (335 | )\nAll other(c) | 147,900 | 134,110 | 13,283 | 260 | 247 | 901 | 8 | (2,817 | ) | (1,600 | )\nSubtotal | $ | 829,519 | $ | 632,565 | $ | 181,349 | $ | 13,010 | $ | 2,595 | $ | 1,524 | $ | 119 | $ | (17,609 | ) | $ | (16,108 | )\nLoans held-for-sale and loans at fair value | 5,607\nReceivables from customers and other | 26,139\nTotal(d) | $ | 861,265"
+     },
+     {
+      "heading": false,
+      "ord": 212,
+      "subheading": "Wholesale credit exposure - industry exposures",
+      "text": "Selected metrics\n30 days or more past due and accruing loans | Net charge-offs/ (recoveries) | Credit derivative hedges(f) | Liquid securities and other cash collateral held against derivative receivables(g)\nNoninvestment-grade\nCredit exposure(e) | Investment- grade | Noncriticized | Criticized performing | Criticized nonperforming\nAs of or for the year ended December 31, 2016 (in millions)\nReal Estate | $ | 134,287 | $ | 104,869 | $ | 28,281 | $ | 937 | $ | 200 | $ | 206 | $ | (7 | ) | $ | (54 | ) | $ | (11 | )\nConsumer & Retail | 84,804 | 54,730 | 28,255 | 1,571 | 248 | 75 | 24 | (424 | ) | (69 | )\nTechnology, Media & Telecommunications | 63,324 | 39,998 | 21,751 | 1,559 | 16 | 9 | 2 | (589 | ) | (30 | )\nHealthcare | 49,445 | 39,244 | 9,279 | 882 | 40 | 86 | 37 | (286 | ) | (246 | )\nIndustrials | 55,733 | 36,710 | 17,854 | 1,033 | 136 | 128 | 3 | (434 | ) | (40 | )\nBanks & Finance Cos | 48,393 | 35,385 | 12,560 | 438 | 10 | 21 | (2 | ) | (1,336 | ) | (7,337 | )\nOil & Gas | 40,367 | 18,629 | 12,274 | 8,069 | 1,395 | 31 | 233 | (1,532 | ) | (18 | )\nAsset Managers | 33,201 | 29,194 | 4,006 | 1 | - | 17 | - | - | (5,737 | )\nUtilities | 29,672 | 24,203 | 4,959 | 424 | 86 | 8 | - | (306 | ) | -\nState & Municipal Govt(b) | 28,263 | 27,603 | 624 | 6 | 30 | 107 | (1 | ) | (130 | ) | -\nCentral Govt | 20,408 | 20,123 | 276 | 9 | - | 4 | - | (11,691 | ) | (4,183 | )\nChemicals & Plastics | 15,043 | 10,405 | 4,452 | 156 | 30 | 3 | - | (35 | ) | (3 | )\nTransportation | 19,096 | 12,178 | 6,421 | 444 | 53 | 9 | 10 | (93 | ) | (188 | )\nAutomotive | 16,736 | 9,235 | 7,299 | 201 | 1 | 7 | - | (401 | ) | (14 | )\nMetals & Mining | 13,419 | 5,523 | 6,744 | 1,133 | 19 | - | 36 | (621 | ) | (62 | )\nInsurance | 13,510 | 10,918 | 2,459 | - | 133 | 9 | - | (275 | ) | (2,538 | )\nFinancial Markets Infrastructure | 8,732 | 7,980 | 752 | - | - | - | - | - | (390 | )\nSecurities Firms | 4,211 | 1,812 | 2,399 | - | - | - | - | (273 | ) | (491 | )\nAll other(c) | 137,238 | 124,661 | 11,988 | 303 | 286 | 598 | 6 | (3,634 | ) | (1,348 | )\nSubtotal | $ | 815,882 | $ | 613,400 | $ | 182,633 | $ | 17,166 | $ | 2,683 | $ | 1,318 | $ | 341 | $ | (22,114 | ) | $ | (22,705 | )\nLoans held-for-sale and loans at fair value | 4,515\nReceivables from customers and other | 17,440\nTotal(d) | $ | 837,837"
+     },
+     {
+      "heading": false,
+      "ord": 213,
+      "subheading": "Wholesale credit exposure - industry exposures",
+      "text": "(a) The industry rankings presented in the table as of December 31, 2016, are based on the industry rankings of the corresponding exposures at December 31, 2017, not actual rankings of such exposures at December 31, 2016."
+     },
+     {
+      "heading": false,
+      "ord": 214,
+      "subheading": "Wholesale credit exposure - industry exposures",
+      "text": "(b) In addition to the credit risk exposure to states and municipal governments (both U.S. and non-U.S.) at December 31, 2017 and 2016, noted above, the Firm held: $9.8 billion and $9.1 billion, respectively, of trading securities; $32.3 billion and $31.6 billion, respectively, of AFS securities; and $14.4 billion and $14.5 billion, respectively, of HTM securities, issued by U.S. state and municipal governments. For further information, see Note 2 and Note 10."
+     },
+     {
+      "heading": false,
+      "ord": 215,
+      "subheading": "Wholesale credit exposure - industry exposures",
+      "text": "(c) | All other includes: individuals; SPEs; and private education and civic organizations, representing approximately 59%, 37% and 4%, respectively, at both December 31, 2017 and December 31, 2016."
+     },
+     {
+      "heading": false,
+      "ord": 216,
+      "subheading": "Wholesale credit exposure - industry exposures",
+      "text": "(d) Excludes cash placed with banks of $421.0 billion and $380.2 billion, at December 31, 2017 and 2016, respectively, which is predominantly placed with various central banks, primarily Federal Reserve Banks."
+     },
+     {
+      "heading": false,
+      "ord": 217,
+      "subheading": "Wholesale credit exposure - industry exposures",
+      "text": "(e) Credit exposure is net of risk participations and excludes the benefit of credit derivatives used in credit portfolio management activities held against derivative receivables or loans and liquid securities and other cash collateral held against derivative receivables."
+     },
+     {
+      "heading": false,
+      "ord": 218,
+      "subheading": "Wholesale credit exposure - industry exposures",
+      "text": "(f) Represents the net notional amounts of protection purchased and sold through credit derivatives used to manage the credit exposures; these derivatives do not qualify for hedge accounting under U.S. GAAP. The All other category includes purchased credit protection on certain credit indices."
+     },
+     {
+      "heading": false,
+      "ord": 219,
+      "subheading": "Wholesale credit exposure - industry exposures",
+      "text": "(g) | Prior period amounts have been revised to conform with the current period presentation."
+     },
+     {
+      "heading": false,
+      "ord": 220,
+      "subheading": "Wholesale credit exposure - industry exposures",
+      "text": "Presented below is additional detail on certain industries to which the Firm has exposure."
+     },
+     {
+      "heading": true,
+      "ord": 221,
+      "text": "Real Estate"
+     },
+     {
+      "heading": false,
+      "ord": 222,
+      "subheading": "Real Estate",
+      "text": "Exposure to the Real Estate industry increased $5.1 billion during the year ended December 31, 2017, to $139.4 billion predominantly driven by multifamily lending within CB. For the year ended December 31, 2017, the investment-grade percentage of the portfolio was 83%, up from 78% for the year ended December 31, 2016. For further information on Real Estate loans, see Note 12."
+     },
+     {
+      "heading": false,
+      "ord": 223,
+      "subheading": "Real Estate",
+      "text": "December 31, 2017\n(in millions, except ratios) | Loans and Lending-related Commitments | Derivative Receivables | Credit exposure | % Investment-grade | % Drawn(c)\nMultifamily(a) | $ | 84,635 | $ | 34 | $ | 84,669 | 89 | % | 92 | %\nOther | 54,620 | 120 | 54,740 | 74 | 66\nTotal Real Estate Exposure(b) | 139,255 | 154 | 139,409 | 83 | 82\nDecember 31, 2016\n(in millions, except ratios) | Loans and Lending-related Commitments | Derivative Receivables | Credit exposure | % Investment- grade | % Drawn(c)\nMultifamily(a) | $ | 80,280 | $ | 34 | $ | 80,314 | 82 | % | 90 | %\nOther | 53,801 | 172 | 53,973 | 72 | 62\nTotal Real Estate Exposure(b) | 134,081 | 207 | 134,287 | 78 | 79"
+     },
+     {
+      "heading": false,
+      "ord": 224,
+      "subheading": "Real Estate",
+      "text": "(a) | Multifamily exposure is largely in California."
+     },
+     {
+      "heading": false,
+      "ord": 225,
+      "subheading": "Real Estate",
+      "text": "(b) | Real Estate exposure is predominantly secured; unsecured exposure is largely investment-grade."
+     },
+     {
+      "heading": false,
+      "ord": 226,
+      "subheading": "Real Estate",
+      "text": "(c) | Represents drawn exposure as a percentage of credit exposure."
+     },
+     {
+      "heading": true,
+      "ord": 227,
+      "text": "Oil & Gas and Natural Gas Pipelines"
+     },
+     {
+      "heading": false,
+      "ord": 228,
+      "subheading": "Oil & Gas and Natural Gas Pipelines",
+      "text": "Exposure to the Oil & Gas and Natural Gas Pipeline portfolios increased by $1.1 billion during the year ended December 31, 2017 to $45.9 billion. During the year ended December 31, 2017, the credit quality of this exposure continued to improve, with the investment-grade percentage increasing from 48% to 53% and criticized exposure decreasing by $4.5 billion."
+     },
+     {
+      "heading": false,
+      "ord": 229,
+      "subheading": "Oil & Gas and Natural Gas Pipelines",
+      "text": "December 31, 2017\n(in millions, except ratios) | Loans and Lending-related Commitments | Derivative Receivables | Credit exposure | % Investment-grade | % Drawn(d)\nExploration & Production (\"E&P\") and Oilfield Services | $ | 20,558 | $ | 1,175 | $ | 21,733 | 34 | % | 33 | %\nOther Oil & Gas(a) | 19,032 | 552 | 19,584 | 72 | 28\nTotal Oil & Gas | 39,590 | 1,727 | 41,317 | 52 | 31\nNatural Gas Pipelines(b) | 4,507 | 38 | 4,545 | 66 | 14\nTotal Oil & Gas and Natural Gas Pipelines(c) | $ | 44,097 | $ | 1,765 | $ | 45,862 | 53 | 29\nDecember 31, 2016\n(in millions, except ratios) | Loans and Lending-related Commitments | Derivative Receivables | Credit exposure | % Investment-grade | % Drawn(d)\nE&P and Oilfield Services | $ | 20,971 | $ | 1,256 | $ | 22,227 | 27 | % | 35 | %\nOther Oil & Gas(a) | 17,518 | 622 | 18,140 | 70 | 31\nTotal Oil & Gas | 38,489 | 1,878 | 40,367 | 46 | 33\nNatural Gas Pipelines(b) | 4,253 | 106 | 4,359 | 66 | 30\nTotal Oil & Gas and Natural Gas Pipelines(c) | $ | 42,742 | $ | 1,984 | $ | 44,726 | 48 | 33"
+     },
+     {
+      "heading": false,
+      "ord": 230,
+      "subheading": "Oil & Gas and Natural Gas Pipelines",
+      "text": "(a) Other Oil & Gas includes Integrated Oil & Gas companies, Midstream/Oil Pipeline companies and refineries."
+     },
+     {
+      "heading": false,
+      "ord": 231,
+      "subheading": "Oil & Gas and Natural Gas Pipelines",
+      "text": "(b) Natural Gas Pipelines is reported within the Utilities Industry."
+     },
+     {
+      "heading": false,
+      "ord": 232,
+      "subheading": "Oil & Gas and Natural Gas Pipelines",
+      "text": "(c) Secured lending is $14.0 billion and $14.3 billion at December 31, 2017 and December 31, 2016, respectively, approximately half of which is reserve-based lending to the Exploration & Production sub-sector; unsecured exposure is largely investment-grade."
+     },
+     {
+      "heading": false,
+      "ord": 233,
+      "subheading": "Oil & Gas and Natural Gas Pipelines",
+      "text": "(d) Represents drawn exposure as a percentage of credit exposure."
+     },
+     {
+      "heading": true,
+      "ord": 234,
+      "text": "Loans"
+     },
+     {
+      "heading": false,
+      "ord": 235,
+      "subheading": "Loans",
+      "text": "In the normal course of its wholesale business, the Firm provides loans to a variety of clients, ranging from large corporate and institutional clients to high-net-worth individuals. For further discussion on loans, including information on credit quality indicators and sales of loans, see Note 12."
+     },
+     {
+      "heading": false,
+      "ord": 236,
+      "subheading": "Loans",
+      "text": "The following table presents the change in the nonaccrual loan portfolio for the years ended December 31, 2017 and 2016."
+     },
+     {
+      "heading": false,
+      "ord": 237,
+      "subheading": "Loans",
+      "text": "Wholesale nonaccrual loan activity(a)\nYear ended December 31, (in millions) | 2017 | 2016\nBeginning balance | $ | 2,063 | $ | 1,016\nAdditions | 1,482 | 2,981\nReductions:\nPaydowns and other | 1,137 | 1,148\nGross charge-offs | 200 | 385\nReturned to performing status | 189 | 242\nSales | 285 | 159\nTotal reductions | 1,811 | 1,934\nNet changes | (329 | ) | 1,047\nEnding balance | $ | 1,734 | $ | 2,063"
+     },
+     {
+      "heading": false,
+      "ord": 238,
+      "subheading": "Loans",
+      "text": "(a) Loans are placed on nonaccrual status when management believes full payment of principal or interest is not expected, regardless of delinquency status, or when principal or interest have been in default for a period of 90 days or more unless the loan is both well-secured and in the process of collection."
+     },
+     {
+      "heading": false,
+      "ord": 239,
+      "subheading": "Loans",
+      "text": "The following table presents net charge-offs/recoveries, which are defined as gross charge-offs less recoveries, for the years ended December 31, 2017 and 2016. The amounts in the table below do not include gains or losses from sales of nonaccrual loans."
+     },
+     {
+      "heading": false,
+      "ord": 240,
+      "subheading": "Loans",
+      "text": "Wholesale net charge-offs/(recoveries)\nYear ended December 31, (in millions, except ratios) | 2017 | 2016\nLoans - reported\nAverage loans retained | $ | 392,263 | $ | 371,778\nGross charge-offs | 212 | 398\nGross recoveries | (93 | ) | (57 | )\nNet charge-offs | 119 | 341\nNet charge-off rate | 0.03 | % | 0.09 | %"
+     },
+     {
+      "heading": true,
+      "ord": 241,
+      "text": "Lending-related commitments"
+     },
+     {
+      "heading": false,
+      "ord": 242,
+      "subheading": "Lending-related commitments",
+      "text": "The Firm uses lending-related financial instruments, such as commitments (including revolving credit facilities) and guarantees, to meet the financing needs of its clients. The contractual amounts of these financial instruments represent the maximum possible credit risk should the counterparties draw down on these commitments or the Firm fulfill its obligations under these guarantees, and the counterparties subsequently fail to perform according to the terms of these contracts. Most of these commitments and guarantees are refinanced, extended, cancelled, or expire without being drawn upon or a default occurring. In the Firm's view, the total contractual amount of these wholesale lending-related commitments is not representative of the Firm's expected future credit exposure or funding requirements. For further information on wholesale lending-related commitments, see Note 27."
+     },
+     {
+      "heading": true,
+      "ord": 243,
+      "text": "Clearing services"
+     },
+     {
+      "heading": false,
+      "ord": 244,
+      "subheading": "Clearing services",
+      "text": "The Firm provides clearing services for clients entering into securities and derivative transactions. Through the provision of these services the Firm is exposed to the risk of non-performance by its clients and may be required to share in losses incurred by central counterparties. Where possible, the Firm seeks to mitigate its credit risk to its clients through the collection of adequate margin at inception and throughout the life of the transactions and can also cease provision of clearing services if clients do not adhere to their obligations under the clearing agreement. For further discussion of clearing services, see Note 27."
+     },
+     {
+      "heading": true,
+      "ord": 245,
+      "text": "Derivative contracts"
+     },
+     {
+      "heading": false,
+      "ord": 246,
+      "subheading": "Derivative contracts",
+      "text": "In the normal course of business, the Firm uses derivative instruments predominantly for market-making activities. Derivatives enable counterparties to manage exposures to fluctuations in interest rates, currencies and other markets. The Firm also uses derivative instruments to manage its own credit and other market risk exposure. The nature of the counterparty and the settlement mechanism of the derivative affect the credit risk to which the Firm is exposed. For OTC derivatives the Firm is exposed to the credit risk of the derivative counterparty. For exchange-traded derivatives (\"ETD\"), such as futures and options, and \"cleared\" over-the-counter (\"OTC-cleared\") derivatives, the Firm is generally exposed to the credit risk of the relevant CCP. Where possible, the Firm seeks to mitigate its credit risk exposures arising from derivative transactions through the use of legally enforceable master netting arrangements and collateral agreements. For further discussion of derivative contracts, counterparties and settlement types, see Note 5."
+     },
+     {
+      "heading": false,
+      "ord": 247,
+      "subheading": "Derivative contracts",
+      "text": "The following table summarizes the net derivative receivables for the periods presented."
+     },
+     {
+      "heading": false,
+      "ord": 248,
+      "subheading": "Derivative contracts",
+      "text": "Derivative receivables\nDecember 31, (in millions) | 2017 | 2016\nInterest rate | $ | 24,673 | $ | 28,302\nCredit derivatives | 869 | 1,294\nForeign exchange | 16,151 | 23,271\nEquity | 7,882 | 4,939\nCommodity | 6,948 | 6,272\nTotal, net of cash collateral | 56,523 | 64,078\nLiquid securities and other cash collateral held against derivative receivables(a) | (16,108 | ) | (22,705 | )\nTotal, net of all collateral | $ | 40,415 | $ | 41,373"
+     },
+     {
+      "heading": false,
+      "ord": 249,
+      "subheading": "Derivative contracts",
+      "text": "(a) | Includes collateral related to derivative instruments where an appropriate legal opinion has not been either sought or obtained."
+     },
+     {
+      "heading": false,
+      "ord": 250,
+      "subheading": "Derivative contracts",
+      "text": "Derivative receivables reported on the Consolidated balance sheets were $56.5 billion and $64.1 billion at December 31, 2017 and 2016, respectively. Derivative receivables decreased predominantly as a result of client-driven market-making activities in CIB Markets, which reduced foreign exchange and interest rate derivative receivables, and increased equity derivative receivables, driven by market movements."
+     },
+     {
+      "heading": false,
+      "ord": 251,
+      "subheading": "Derivative contracts",
+      "text": "Derivative receivables amounts represent the fair value of the derivative contracts after giving effect to legally enforceable master netting agreements and cash collateral held by the Firm. However, in management's view, the appropriate measure of current credit risk should also take into consideration additional liquid securities (primarily U.S. government and agency securities and other group of seven nations (\"G7\") government bonds) and other cash collateral held by the Firm aggregating $16.1 billion and $22.7 billion at December 31, 2017 and 2016, respectively, that may be used as security when the fair value of the client's exposure is in the Firm's favor."
+     },
+     {
+      "heading": false,
+      "ord": 252,
+      "subheading": "Derivative contracts",
+      "text": "In addition to the collateral described in the preceding paragraph, the Firm also holds additional collateral (primarily cash, G7 government securities, other liquid government-agency and guaranteed securities, and corporate debt and equity securities) delivered by clients at the initiation of transactions, as well as collateral related to contracts that have a non-daily call frequency and collateral that the Firm has agreed to return but has not yet settled as of the reporting date. Although this collateral does not reduce the balances and is not included in the table above, it is available as security against potential exposure that could arise should the fair value of the client's derivative transactions move in the Firm's favor. The derivative receivables fair value, net of all collateral, also does not include other credit enhancements, such as letters of credit. For additional information on the Firm's use of collateral agreements, see Note 5."
+     },
+     {
+      "heading": false,
+      "ord": 253,
+      "subheading": "Derivative contracts",
+      "text": "While useful as a current view of credit exposure, the net fair value of the derivative receivables does not capture the potential future variability of that credit exposure. To capture the potential future variability of credit exposure, the Firm calculates, on a client-by-client basis, three measures of potential derivatives-related credit loss: Peak, Derivative Risk Equivalent (\"DRE\"), and Average exposure (\"AVG\"). These measures all incorporate netting and collateral benefits, where applicable."
+     },
+     {
+      "heading": false,
+      "ord": 254,
+      "subheading": "Derivative contracts",
+      "text": "Peak represents a conservative measure of potential exposure to a counterparty calculated in a manner that is broadly equivalent to a 97.5% confidence level over the life of the transaction. Peak is the primary measure used by the Firm for setting of credit limits for derivative transactions, senior management reporting and derivatives exposure management. DRE exposure is a measure that expresses the risk of derivative exposure on a basis intended to be equivalent to the risk of loan exposures. DRE is a less extreme measure of potential credit loss than Peak and is used for aggregating derivative credit risk exposures with loans and other credit risk."
+     },
+     {
+      "heading": false,
+      "ord": 255,
+      "subheading": "Derivative contracts",
+      "text": "Finally, AVG is a measure of the expected fair value of the Firm's derivative receivables at future time periods, including the benefit of collateral. AVG exposure over the total life of the derivative contract is used as the primary metric for pricing purposes and is used to calculate credit risk capital and the CVA, as further described below. The three year AVG exposure was $29.0 billion and $31.1 billion at December 31, 2017 and 2016, respectively, compared with derivative receivables, net of all collateral, of $40.4 billion and $41.4 billion at December 31, 2017 and 2016, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 256,
+      "subheading": "Derivative contracts",
+      "text": "The fair value of the Firm's derivative receivables incorporates CVA to reflect the credit quality of counterparties. CVA is based on the Firm's AVG to a counterparty and the counterparty's credit spread in the credit derivatives market. The Firm believes that active risk management is essential to controlling the dynamic credit risk in the derivatives portfolio. In addition, the Firm's risk management process takes into consideration the potential impact of wrong-way risk, which is broadly defined as the potential for increased correlation between the Firm's exposure to a counterparty (AVG) and the counterparty's credit quality. Many factors may influence the nature and magnitude of these correlations over time. To the extent that these correlations are identified, the Firm may adjust the CVA associated with that counterparty's AVG. The Firm risk manages exposure to changes in CVA by entering into credit derivative transactions, as well as interest rate, foreign exchange, equity and commodity derivative transactions."
+     },
+     {
+      "heading": false,
+      "ord": 257,
+      "subheading": "Derivative contracts",
+      "text": "The accompanying graph shows exposure profiles to the Firm's current derivatives portfolio over the next 10 years as calculated by the Peak, DRE and AVG metrics. The three measures generally show that exposure will decline after the first year, if no new trades are added to the portfolio."
+     },
+     {
+      "heading": true,
+      "ord": 258,
+      "text": "Exposure profile of derivatives measures"
+     },
+     {
+      "heading": true,
+      "ord": 259,
+      "text": "December 31, 2017"
+     },
+     {
+      "heading": false,
+      "ord": 260,
+      "subheading": "December 31, 2017",
+      "text": "The following table summarizes the ratings profile by derivative counterparty of the Firm's derivative receivables, including credit derivatives, net of all collateral, at the dates indicated. The ratings scale is based on the Firm's internal ratings, which generally correspond to the ratings as assigned by S&P and Moody's."
+     },
+     {
+      "heading": false,
+      "ord": 261,
+      "subheading": "December 31, 2017",
+      "text": "Ratings profile of derivative receivables\nRating equivalent | 2017 | 2016\nDecember 31, (in millions, except ratios) | Exposure net of all collateral | % of exposure net of all collateral | Exposure net of all collateral | % of exposure net of all collateral\nAAA/Aaa to AA-/Aa3 | $ | 11,529 | 29 | % | $ | 11,449 | 28 | %\nA+/A1 to A-/A3 | 6,919 | 17 | 8,505 | 20\nBBB+/Baa1 to BBB-/Baa3 | 13,925 | 34 | 13,127 | 32\nBB+/Ba1 to B-/B3 | 7,397 | 18 | 7,308 | 18\nCCC+/Caa1 and below | 645 | 2 | 984 | 2\nTotal | $ | 40,415 | 100 | % | $ | 41,373 | 100 | %"
+     },
+     {
+      "heading": false,
+      "ord": 262,
+      "subheading": "December 31, 2017",
+      "text": "As previously noted, the Firm uses collateral agreements to mitigate counterparty credit risk. The percentage of the Firm's over-the-counter derivatives transactions subject to collateral agreements - excluding foreign exchange spot trades, which are not typically covered by collateral agreements due to their short maturity and centrally cleared trades that are settled daily - was approximately 90% as of December 31, 2017, largely unchanged compared with December 31, 2016."
+     },
+     {
+      "heading": true,
+      "ord": 263,
+      "text": "Credit derivatives"
+     },
+     {
+      "heading": false,
+      "ord": 264,
+      "subheading": "Credit derivatives",
+      "text": "The Firm uses credit derivatives for two primary purposes: first, in its capacity as a market-maker, and second, as an end-user to manage the Firm's own credit risk associated with various exposures. For a detailed description of credit derivatives, see Credit derivatives in Note 5."
+     },
+     {
+      "heading": true,
+      "ord": 265,
+      "text": "Credit portfolio management activities"
+     },
+     {
+      "heading": false,
+      "ord": 266,
+      "subheading": "Credit portfolio management activities",
+      "text": "Included in the Firm's end-user activities are credit derivatives used to mitigate the credit risk associated with traditional lending activities (loans and unfunded commitments) and derivatives counterparty exposure in the Firm's wholesale businesses (collectively, \"credit portfolio management\" activities). Information on credit portfolio management activities is provided in the table below. For further information on derivatives used in credit portfolio management activities, see Credit derivatives in Note 5."
+     },
+     {
+      "heading": false,
+      "ord": 267,
+      "subheading": "Credit portfolio management activities",
+      "text": "The Firm also uses credit derivatives as an end-user to manage other exposures, including credit risk arising from certain securities held in the Firm's market-making businesses. These credit derivatives are not included in credit portfolio management activities; for further information on these credit derivatives as well as credit derivatives used in the Firm's capacity as a market-maker in credit derivatives, see Credit derivatives in Note 5."
+     },
+     {
+      "heading": false,
+      "ord": 268,
+      "subheading": "Credit portfolio management activities",
+      "text": "Credit derivatives used in credit portfolio management activities\nNotional amount of protection purchased (a)\nDecember 31, (in millions) | 2017 | 2016\nCredit derivatives used to manage:\nLoans and lending-related commitments | $ | 1,867 | $ | 2,430\nDerivative receivables | 15,742 | 19,684\nCredit derivatives used in credit portfolio management activities | $ | 17,609 | $ | 22,114"
+     },
+     {
+      "heading": false,
+      "ord": 269,
+      "subheading": "Credit portfolio management activities",
+      "text": "(a) | Amounts are presented net, considering the Firm's net protection purchased or sold with respect to each underlying reference entity or index."
+     },
+     {
+      "heading": false,
+      "ord": 270,
+      "subheading": "Credit portfolio management activities",
+      "text": "The credit derivatives used in credit portfolio management activities do not qualify for hedge accounting under U.S. GAAP; these derivatives are reported at fair value, with gains and losses recognized in principal transactions revenue. In contrast, the loans and lending-related commitments being risk-managed are accounted for on an accrual basis. This asymmetry in accounting treatment,"
+     },
+     {
+      "heading": false,
+      "ord": 271,
+      "subheading": "Credit portfolio management activities",
+      "text": "between loans and lending-related commitments and the credit derivatives used in credit portfolio management activities, causes earnings volatility that is not representative, in the Firm's view, of the true changes in value of the Firm's overall credit exposure."
+     },
+     {
+      "heading": false,
+      "ord": 272,
+      "subheading": "Credit portfolio management activities",
+      "text": "The effectiveness of credit default swaps (\"CDS\") as a hedge against the Firm's exposures may vary depending on a number of factors, including the named reference entity (i.e., the Firm may experience losses on specific exposures that are different than the named reference entities in the purchased CDS); the contractual terms of the CDS (which may have a defined credit event that does not align with an actual loss realized by the Firm); and the maturity of the Firm's CDS protection (which in some cases may be shorter than the Firm's exposures). However, the Firm generally seeks to purchase credit protection with a maturity date that is the same or similar to the maturity date of the exposure for which the protection was purchased, and remaining differences in maturity are actively monitored and managed by the Firm."
+     },
+     {
+      "heading": true,
+      "ord": 273,
+      "text": "ALLOWANCE FOR CREDIT LOSSES"
+     },
+     {
+      "heading": false,
+      "ord": 274,
+      "subheading": "ALLOWANCE FOR CREDIT LOSSES",
+      "text": "JPMorgan Chase's allowance for credit losses covers the retained consumer and wholesale loan portfolios, as well as the Firm's wholesale and certain consumer lending-related commitments."
+     },
+     {
+      "heading": false,
+      "ord": 275,
+      "subheading": "ALLOWANCE FOR CREDIT LOSSES",
+      "text": "For a further discussion of the components of the allowance for credit losses and related management judgments, see Critical Accounting Estimates Used by the Firm on pages 138-140 and Note 13."
+     },
+     {
+      "heading": false,
+      "ord": 276,
+      "subheading": "ALLOWANCE FOR CREDIT LOSSES",
+      "text": "At least quarterly, the allowance for credit losses is reviewed by the CRO, the CFO and the Controller of the Firm, and discussed with the Board of Directors' Risk Policy Committee (\"DRPC\") and the Audit Committee. As of December 31, 2017, JPMorgan Chase deemed the allowance for credit losses to be appropriate and sufficient to absorb probable credit losses inherent in the portfolio."
+     },
+     {
+      "heading": false,
+      "ord": 277,
+      "subheading": "ALLOWANCE FOR CREDIT LOSSES",
+      "text": "The allowance for credit losses decreased as of December 31, 2017, driven by:"
+     },
+     {
+      "heading": false,
+      "ord": 278,
+      "subheading": "ALLOWANCE FOR CREDIT LOSSES",
+      "text": "* a net reduction in the wholesale allowance, reflecting credit quality improvements in the Oil & Gas, Natural Gas Pipelines, and Metals & Mining portfolios (compared with additions to the allowance in the prior year driven by downgrades in the same portfolios)"
+     },
+     {
+      "heading": true,
+      "ord": 279,
+      "text": "largely offset by"
+     },
+     {
+      "heading": false,
+      "ord": 280,
+      "subheading": "largely offset by",
+      "text": "* | a net increase in the consumer allowance, reflecting"
+     },
+     {
+      "heading": false,
+      "ord": 281,
+      "subheading": "largely offset by",
+      "text": "- | additions to the allowance for the credit card and business banking portfolios, driven by loan growth in both of these portfolios and higher loss rates in the credit card portfolio,"
+     },
+     {
+      "heading": true,
+      "ord": 282,
+      "text": "largely offset by"
+     },
+     {
+      "heading": false,
+      "ord": 283,
+      "subheading": "largely offset by",
+      "text": "- | a reduction in the allowance for the residential real estate portfolio, predominantly driven by continued improvement in home prices and delinquencies, and"
+     },
+     {
+      "heading": false,
+      "ord": 284,
+      "subheading": "largely offset by",
+      "text": "- | the utilization of the allowance in connection with the sale of the student loan portfolio."
+     },
+     {
+      "heading": false,
+      "ord": 285,
+      "subheading": "largely offset by",
+      "text": "For additional information on the consumer and wholesale credit portfolios, see Consumer Credit Portfolio on pages 102-107, Wholesale Credit Portfolio on pages 108-116 and"
+     },
+     {
+      "heading": false,
+      "ord": 286,
+      "subheading": "largely offset by",
+      "text": "Summary of changes in the allowance for credit losses\n2017 | 2016\nYear ended December 31, | Consumer, excluding credit card | Credit card | Wholesale | Total | Consumer, excluding credit card | Credit card | Wholesale | Total\n(in millions, except ratios)\nAllowance for loan losses\nBeginning balance at January 1, | $ | 5,198 | $ | 4,034 | $ | 4,544 | $ | 13,776 | $ | 5,806 | $ | 3,434 | $ | 4,315 | $ | 13,555\nGross charge-offs | 1,779 | 4,521 | 212 | 6,512 | 1,500 | 3,799 | 398 | 5,697\nGross recoveries | (634 | ) | (398 | ) | (93 | ) | (1,125 | ) | (591 | ) | (357 | ) | (57 | ) | (1,005 | )\nNet charge-offs(a) | 1,145 | 4,123 | 119 | 5,387 | 909 | 3,442 | 341 | 4,692\nWrite-offs of PCI loans(b) | 86 | - | - | 86 | 156 | - | - | 156\nProvision for loan losses | 613 | 4,973 | (286 | ) | 5,300 | 467 | 4,042 | 571 | 5,080\nOther | (1 | ) | - | 2 | 1 | (10 | ) | - | (1 | ) | (11 | )\nEnding balance at December 31, | $ | 4,579 | $ | 4,884 | $ | 4,141 | $ | 13,604 | $ | 5,198 | $ | 4,034 | $ | 4,544 | $ | 13,776\nImpairment methodology\nAsset-specific(c) | $ | 246 | $ | 383 | $ | 461 | $ | 1,090 | $ | 308 | $ | 358 | $ | 342 | $ | 1,008\nFormula-based | 2,108 | 4,501 | 3,680 | 10,289 | 2,579 | 3,676 | 4,202 | 10,457\nPCI | 2,225 | - | - | 2,225 | 2,311 | - | - | 2,311\nTotal allowance for loan losses | $ | 4,579 | $ | 4,884 | $ | 4,141 | $ | 13,604 | $ | 5,198 | $ | 4,034 | $ | 4,544 | $ | 13,776\nAllowance for lending-related commitments\nBeginning balance at January 1, | $ | 26 | $ | - | $ | 1,052 | $ | 1,078 | $ | 14 | $ | - | $ | 772 | $ | 786\nProvision for lending-related commitments | 7 | - | (17 | ) | (10 | ) | - | - | 281 | 281\nOther | - | - | - | - | 12 | - | (1 | ) | 11\nEnding balance at December 31, | $ | 33 | $ | - | $ | 1,035 | $ | 1,068 | $ | 26 | $ | - | $ | 1,052 | $ | 1,078\nImpairment methodology\nAsset-specific | $ | - | $ | - | $ | 187 | $ | 187 | $ | - | $ | - | $ | 169 | $ | 169\nFormula-based | 33 | - | 848 | 881 | 26 | - | 883 | 909\nTotal allowance for lending-related commitments(d) | $ | 33 | $ | - | $ | 1,035 | $ | 1,068 | $ | 26 | $ | - | $ | 1,052 | $ | 1,078\nTotal allowance for credit losses | $ | 4,612 | $ | 4,884 | $ | 5,176 | $ | 14,672 | $ | 5,224 | $ | 4,034 | $ | 5,596 | $ | 14,854\nMemo:\nRetained loans, end of period | $ | 372,553 | $ | 149,387 | $ | 402,898 | $ | 924,838 | $ | 364,406 | $ | 141,711 | $ | 383,790 | $ | 889,907\nRetained loans, average | 366,798 | 139,918 | 392,263 | 898,979 | 358,486 | 131,081 | 371,778 | 861,345\nPCI loans, end of period | 30,576 | - | 3 | 30,579 | 35,679 | - | 3 | 35,682\nCredit ratios\nAllowance for loan losses to retained loans | 1.23 | % | 3.27 | % | 1.03 | % | 1.47 | % | 1.43 | % | 2.85 | % | 1.18 | % | 1.55 | %\nAllowance for loan losses to retained nonaccrual loans(e) | 109 | NM | 239 | 229 | 109 | NM | 233 | 205\nAllowance for loan losses to retained nonaccrual loans excluding credit card | 109 | NM | 239 | 147 | 109 | NM | 233 | 145\nNet charge-off rate(a) | 0.31 | 2.95 | 0.03 | 0.60 | 0.25 | 2.63 | 0.09 | 0.54\nCredit ratios, excluding residential real estate PCI loans\nAllowance for loan losses to retained loans | 0.69 | 3.27 | 1.03 | 1.27 | 0.88 | 2.85 | 1.18 | 1.34\nAllowance for loan losses to retained nonaccrual loans(e) | 56 | NM | 239 | 191 | 61 | NM | 233 | 171\nAllowance for loan losses to retained nonaccrual loans excluding credit card | 56 | NM | 239 | 109 | 61 | NM | 233 | 111\nNet charge-off rate(a) | 0.34 | % | 2.95 | % | 0.03 | % | 0.62 | % | 0.28 | % | 2.63 | % | 0.09 | % | 0.57 | %"
+     },
+     {
+      "heading": false,
+      "ord": 287,
+      "subheading": "largely offset by",
+      "text": "Note: | In the table above, the financial measures which exclude the impact of PCI loans are non-GAAP financial measures."
+     },
+     {
+      "heading": false,
+      "ord": 288,
+      "subheading": "largely offset by",
+      "text": "(a) For the year ended December 31, 2017, excluding net charge-offs of $467 million related to the student loan portfolio sale, the net charge-off rate for Consumer, excluding credit card would have been 0.18%; total Firm would have been 0.55%; Consumer, excluding credit card and PCI loans would have been 0.20%; and total Firm, excluding PCI would have been 0.57%."
+     },
+     {
+      "heading": false,
+      "ord": 289,
+      "subheading": "largely offset by",
+      "text": "(b) Write-offs of PCI loans are recorded against the allowance for loan losses when actual losses for a pool exceed estimated losses that were recorded as purchase accounting adjustments at the time of acquisition. A write-off of a PCI loan is recognized when the underlying loan is removed from a pool (e.g., upon liquidation)."
+     },
+     {
+      "heading": false,
+      "ord": 290,
+      "subheading": "largely offset by",
+      "text": "(c) Includes risk-rated loans that have been placed on nonaccrual status and loans that have been modified in a TDR. The asset-specific credit card allowance for loan losses modified in a TDR is calculated based on the loans' original contractual interest rates and does not consider any incremental penalty rates."
+     },
+     {
+      "heading": false,
+      "ord": 291,
+      "subheading": "largely offset by",
+      "text": "(d) | The allowance for lending-related commitments is reported in accounts payable and other liabilities on the Consolidated balance sheets."
+     },
+     {
+      "heading": false,
+      "ord": 292,
+      "subheading": "largely offset by",
+      "text": "(e) | The Firm's policy is generally to exempt credit card loans from being placed on nonaccrual status as permitted by regulatory guidance."
+     },
+     {
+      "heading": true,
+      "ord": 293,
+      "text": "Provision for credit losses"
+     },
+     {
+      "heading": false,
+      "ord": 294,
+      "subheading": "Provision for credit losses",
+      "text": "The following table presents the components of the Firm's provision for credit losses:"
+     },
+     {
+      "heading": false,
+      "ord": 295,
+      "subheading": "Provision for credit losses",
+      "text": "Year ended December 31, (in millions) | Provision for loan losses | Provision for lending-related commitments | Total provision for credit losses\n2017 | 2016 | 2015 | 2017 | 2016 | 2015 | 2017 | 2016 | 2015\nConsumer, excluding credit card | $ | 613 | $ | 467 | $ | (82 | ) | $ | 7 | $ | - | $ | 1 | $ | 620 | $ | 467 | $ | (81 | )\nCredit card | 4,973 | 4,042 | 3,122 | - | - | - | 4,973 | 4,042 | 3,122\nTotal consumer | 5,586 | 4,509 | 3,040 | 7 | - | 1 | 5,593 | 4,509 | 3,041\nWholesale | (286 | ) | 571 | 623 | (17 | ) | 281 | 163 | (303 | ) | 852 | 786\nTotal | $ | 5,300 | $ | 5,080 | $ | 3,663 | $ | (10 | ) | $ | 281 | $ | 164 | $ | 5,290 | $ | 5,361 | $ | 3,827"
+     },
+     {
+      "heading": true,
+      "ord": 296,
+      "text": "Provision for credit losses"
+     },
+     {
+      "heading": false,
+      "ord": 297,
+      "subheading": "Provision for credit losses",
+      "text": "The provision for credit losses decreased as of December 31, 2017 as a result of:"
+     },
+     {
+      "heading": false,
+      "ord": 298,
+      "subheading": "Provision for credit losses",
+      "text": "* a net $422 million reduction in the wholesale allowance for credit losses, reflecting credit quality improvements in the Oil & Gas, Natural Gas Pipelines, and Metals & Mining portfolios, compared with an addition of $511 million in the prior year driven by downgrades in the same portfolios."
+     },
+     {
+      "heading": true,
+      "ord": 299,
+      "text": "The decrease was predominantly offset by"
+     },
+     {
+      "heading": false,
+      "ord": 300,
+      "subheading": "The decrease was predominantly offset by",
+      "text": "* | a higher consumer provision driven by"
+     },
+     {
+      "heading": false,
+      "ord": 301,
+      "subheading": "The decrease was predominantly offset by",
+      "text": "- $450 million of higher net charge-offs, primarily in the credit card portfolio due to growth in newer vintages which, as anticipated, have higher loss rates than the more seasoned portion of the portfolio, partially offset by a decrease in net charge-offs in the residential real estate portfolio reflecting continued improvement in home prices and delinquencies,"
+     },
+     {
+      "heading": true,
+      "ord": 302,
+      "text": "- | a $218 million impact in connection with the sale of the student loan portfolio, and"
+     },
+     {
+      "heading": false,
+      "ord": 303,
+      "subheading": "- | a $218 million impact in connection with the sale of the student loan portfolio, and",
+      "text": "- | a $416 million higher addition to the allowance for credit losses."
+     },
+     {
+      "heading": false,
+      "ord": 304,
+      "subheading": "- | a $218 million impact in connection with the sale of the student loan portfolio, and",
+      "text": "Current year additions to the consumer allowance included:"
+     },
+     {
+      "heading": false,
+      "ord": 305,
+      "subheading": "- | a $218 million impact in connection with the sale of the student loan portfolio, and",
+      "text": "◦ an $850 million addition to the allowance for credit losses in the credit card portfolio, compared to a $600 million addition in the prior year, due to higher loss rates and loan growth in both years, and"
+     },
+     {
+      "heading": false,
+      "ord": 306,
+      "subheading": "- | a $218 million impact in connection with the sale of the student loan portfolio, and",
+      "text": "◦ | a $50 million addition to the allowance for credit losses in the business banking portfolio, driven by loan growth"
+     },
+     {
+      "heading": true,
+      "ord": 307,
+      "text": "the additions were partially offset by"
+     },
+     {
+      "heading": false,
+      "ord": 308,
+      "subheading": "the additions were partially offset by",
+      "text": "◦ a $316 million net reduction in the allowance for credit losses in the residential real estate portfolio, compared to a $517 million net reduction in the prior year, reflecting continued improvement in home prices and delinquencies in both years."
+     },
+     {
+      "heading": true,
+      "ord": 309,
+      "text": "INVESTMENT PORTFOLIO RISK MANAGEMENT"
+     },
+     {
+      "heading": false,
+      "ord": 310,
+      "subheading": "INVESTMENT PORTFOLIO RISK MANAGEMENT",
+      "text": "Investment portfolio risk is the risk associated with the loss of principal or a reduction in expected returns on investments arising from the investment securities portfolio held by Treasury and CIO in connection with the Firm's balance sheet or asset-liability management objectives or from principal investments managed in various LOBs in predominantly privately-held financial assets and instruments. Investments are typically intended to be held over extended periods and, accordingly, the Firm has no expectation for short-term realized gains with respect to these investments."
+     },
+     {
+      "heading": true,
+      "ord": 311,
+      "text": "Investment securities risk"
+     },
+     {
+      "heading": false,
+      "ord": 312,
+      "subheading": "Investment securities risk",
+      "text": "Investment securities risk includes the exposure associated with the default of principal plus coupon payments. This risk is minimized given that Treasury and CIO generally invest in high-quality securities. At December 31, 2017, the investment securities portfolio was $248.0 billion, and the average credit rating of the securities comprising the portfolio was AA+ (based upon external ratings where available and where not available, based primarily upon internal ratings that correspond to ratings as defined by S&P and Moody's). For further information on the investment securities portfolio, see Note 10 on pages 203-208. For further information on the market risk inherent in the portfolio, see Market Risk Management on pages 121-128. For further information on related liquidity risk, see Liquidity Risk on pages 92-97."
+     },
+     {
+      "heading": true,
+      "ord": 313,
+      "text": "Governance and oversight"
+     },
+     {
+      "heading": false,
+      "ord": 314,
+      "subheading": "Governance and oversight",
+      "text": "Investment securities risks are governed by the Firm's Risk Appetite framework, and discussed at the CIO, Treasury and Corporate (CTC) Risk Committee with regular updates to the DRPC."
+     },
+     {
+      "heading": false,
+      "ord": 315,
+      "subheading": "Governance and oversight",
+      "text": "The Firm's independent control functions are responsible for reviewing the appropriateness of the carrying value of investment securities in accordance with relevant policies. Approved levels for investment securities are established for each risk category, including capital and credit risks."
+     },
+     {
+      "heading": true,
+      "ord": 316,
+      "text": "Principal investment risk"
+     },
+     {
+      "heading": false,
+      "ord": 317,
+      "subheading": "Principal investment risk",
+      "text": "Principal investments are typically private non-traded financial instruments representing ownership or other forms of junior capital. Principal investments cover multiple asset classes and are made either in stand-alone investing businesses or as part of a broader business platform. As of December 31, 2017, the carrying value of the principal investment portfolios included tax-oriented investments (e.g., affordable housing and alternative energy investments) of $14.0 billion and private equity and various debt and equity instruments of $5.5 billion. Increasingly, new principal investment activity seeks to enhance or accelerate LOB strategic business initiatives. The Firm's principal investments are managed under various LOBs and are reflected within the respective LOB financial results."
+     },
+     {
+      "heading": true,
+      "ord": 318,
+      "text": "Governance and oversight"
+     },
+     {
+      "heading": false,
+      "ord": 319,
+      "subheading": "Governance and oversight",
+      "text": "The Firm's approach to managing principal risk is consistent with the Firm's general risk governance structure. A Firmwide risk policy framework exists for all principal investing activities. All investments are approved by investment committees that include executives who are independent from the investing businesses."
+     },
+     {
+      "heading": false,
+      "ord": 320,
+      "subheading": "Governance and oversight",
+      "text": "The Firm's independent control functions are responsible for reviewing the appropriateness of the carrying value of investments in accordance with relevant policies. Approved levels for investments are established for each relevant business in order to manage the overall size of the portfolios."
+     },
+     {
+      "heading": false,
+      "ord": 321,
+      "subheading": "Governance and oversight",
+      "text": "Industry, geographic and position level concentration limits have been set and are intended to ensure diversification of the portfolios. The Firm also conducts stress testing on these portfolios using specific scenarios that estimate losses based on significant market moves and/or other risk events."
+     },
+     {
+      "heading": true,
+      "ord": 322,
+      "text": "MARKET RISK MANAGEMENT"
+     },
+     {
+      "heading": false,
+      "ord": 323,
+      "subheading": "MARKET RISK MANAGEMENT",
+      "text": "Market risk is the risk associated with the effect of changes in market factors, such as interest and foreign exchange rates, equity and commodity prices, credit spreads or implied volatilities, on the value of assets and liabilities held for both the short and long term."
+     },
+     {
+      "heading": true,
+      "ord": 324,
+      "text": "Market Risk Management"
+     },
+     {
+      "heading": false,
+      "ord": 325,
+      "subheading": "Market Risk Management",
+      "text": "Market Risk Management monitors market risks throughout the Firm and defines market risk policies and procedures. The Market Risk Management function reports to the Firm's CRO."
+     },
+     {
+      "heading": false,
+      "ord": 326,
+      "subheading": "Market Risk Management",
+      "text": "Market Risk Management seeks to manage risk, facilitate efficient risk/return decisions, reduce volatility in operating performance and provide transparency into the Firm's market risk profile for senior management, the Board of Directors and regulators. Market Risk Management is responsible for the following functions:"
+     },
+     {
+      "heading": false,
+      "ord": 327,
+      "subheading": "Market Risk Management",
+      "text": "* | Establishment of a market risk policy framework"
+     },
+     {
+      "heading": false,
+      "ord": 328,
+      "subheading": "Market Risk Management",
+      "text": "* | Independent measurement, monitoring and control of line of business and firmwide market risk"
+     },
+     {
+      "heading": false,
+      "ord": 329,
+      "subheading": "Market Risk Management",
+      "text": "* | Definition, approval and monitoring of limits"
+     },
+     {
+      "heading": false,
+      "ord": 330,
+      "subheading": "Market Risk Management",
+      "text": "* | Performance of stress testing and qualitative risk assessments"
+     },
+     {
+      "heading": true,
+      "ord": 331,
+      "text": "Risk measurement"
+     },
+     {
+      "heading": true,
+      "ord": 332,
+      "text": "Tools used to measure risk"
+     },
+     {
+      "heading": false,
+      "ord": 333,
+      "subheading": "Tools used to measure risk",
+      "text": "There is no single measure to capture market risk and therefore the Firm uses various metrics, both statistical and nonstatistical, to assess risk including:"
+     },
+     {
+      "heading": true,
+      "ord": 334,
+      "text": "* | VaR"
+     },
+     {
+      "heading": false,
+      "ord": 335,
+      "subheading": "| VaR",
+      "text": "* | Economic-value stress testing"
+     },
+     {
+      "heading": false,
+      "ord": 336,
+      "subheading": "| VaR",
+      "text": "* | Nonstatistical risk measures"
+     },
+     {
+      "heading": false,
+      "ord": 337,
+      "subheading": "| VaR",
+      "text": "* | Loss advisories"
+     },
+     {
+      "heading": false,
+      "ord": 338,
+      "subheading": "| VaR",
+      "text": "* | Profit and loss drawdowns"
+     },
+     {
+      "heading": true,
+      "ord": 339,
+      "text": "* | Earnings-at-risk"
+     },
+     {
+      "heading": false,
+      "ord": 340,
+      "subheading": "| Earnings-at-risk",
+      "text": "* | Other sensitivities"
+     },
+     {
+      "heading": true,
+      "ord": 341,
+      "text": "Risk monitoring and control"
+     },
+     {
+      "heading": false,
+      "ord": 342,
+      "subheading": "Risk monitoring and control",
+      "text": "Market risk exposure is managed primarily through a series of limits set in the context of the market environment and business strategy. In setting limits, the Firm takes into consideration factors such as market volatility, product liquidity and accommodation of client business, and management experience. The Firm maintains different levels of limits. Corporate level limits include VaR and stress limits. Similarly, line of business limits include VaR and stress limits and may be supplemented by loss advisories, nonstatistical measurements and profit and loss drawdowns. Limits may also be set within the lines of business, as well at the portfolio or legal entity level."
+     },
+     {
+      "heading": false,
+      "ord": 343,
+      "subheading": "Risk monitoring and control",
+      "text": "Market Risk Management sets limits and regularly reviews and updates them as appropriate, with any changes approved by line of business management and Market Risk Management. Senior management, including the Firm's CEO and CRO, are responsible for reviewing and approving certain of these risk limits on an ongoing basis. All limits that have not been reviewed within specified time periods by Market Risk Management are escalated to senior management. The lines of business are responsible for adhering to established limits against which exposures are monitored and reported."
+     },
+     {
+      "heading": false,
+      "ord": 344,
+      "subheading": "Risk monitoring and control",
+      "text": "Limit breaches are required to be reported in a timely manner to limit approvers, Market Risk Management and senior management. In the event of a breach, Market Risk Management consults with senior management of the Firm and the line of business senior management to determine the appropriate course of action required to return the applicable positions to compliance, which may include a reduction in risk in order to remedy the breach. Certain Firm or line of business-level limits that have been breached for three business days or longer, or by more than 30%, are escalated to senior management and the Firmwide Risk Committee."
+     },
+     {
+      "heading": false,
+      "ord": 345,
+      "subheading": "Risk monitoring and control",
+      "text": "The following table summarizes by line of business the predominant business activities that give rise to market risk, and certain market risk tools used to measure those risks."
+     },
+     {
+      "heading": false,
+      "ord": 346,
+      "subheading": "Risk monitoring and control",
+      "text": "Risk identification and classification by line of business\nLine of Business | Predominant business activities and related market risks | Positions included in Risk Management VaR | Positions included in earnings-at-risk | Positions included in other sensitivity-based measures\nCCB | * Services mortgage loans which give rise to complex, non-linear interest rate and basis risk * Non-linear risk arises primarily from prepayment options embedded in mortgages and changes in the probability of newly originated mortgage commitments actually closing * Basis risk results from differences in the relative movements of the rate indices underlying mortgage exposure and other interest rates * Originates loans and takes deposits | * Mortgage pipeline loans, classified as derivatives * Warehouse loans, classified as trading assets - debt instruments * MSRs * Hedges of pipeline loans, warehouse loans and MSRs, classified as derivatives * Interest-only securities, classified as trading assets - debt instruments, and related hedges, classified as derivatives | * Retained loan portfolio * Deposits\nCIB | * Makes markets and services clients across fixed income, foreign exchange, equities and commodities * Market risk arises from changes in market prices (e.g., rates and credit spreads) resulting in a potential decline in net income * Originates loans and takes deposits | * Trading assets/liabilities - debt and marketable equity instruments, and derivatives, including hedges of the retained loan portfolio * Certain securities purchased, loaned or sold under resale agreements and securities borrowed * Fair value option elected liabilities * Derivative CVA and associated hedges | * Retained loan portfolio * Deposits | * Private equity investments measured at fair value * Derivatives FVA and fair value option elected liabilities DVA\nCB | * Engages in traditional wholesale banking activities which include extensions of loans and credit facilities and taking deposits * Risk arises from changes in interest rates and prepayment risk with potential for adverse impact on net interest income and interest-rate sensitive fees | * Retained loan portfolio * Deposits\nAWM | * Provides initial capital investments in products such as mutual funds, which give rise to market risk arising from changes in market prices in such products * Originates loans and takes deposits | * Debt securities held in advance of distribution to clients, classified as trading assets - debt instruments | * Retained loan portfolio * Deposits | * Initial seed capital investments and related hedges, classified as derivatives * Capital invested alongside third-party investors, typically in privately distributed collective vehicles managed by AWM (i.e., co-investments)\nCorporate | * Manages the Firm's liquidity, funding, structural interest rate and foreign exchange risks arising from activities undertaken by the Firm's four major reportable business segments | * Derivative positions measured at fair value through noninterest revenue in earnings * Marketable equity investments measured at fair value through noninterest revenue in earnings | * Deposits with banks * Investment securities portfolio and related interest rate hedges * Long-term debt and related interest rate hedges | * Private equity investments measured at fair value * Foreign exchange exposure related to Firm-issued non-USD long-term debt (\"LTD\") and related hedges"
+     },
+     {
+      "heading": true,
+      "ord": 347,
+      "text": "Value-at-risk"
+     },
+     {
+      "heading": false,
+      "ord": 348,
+      "subheading": "Value-at-risk",
+      "text": "JPMorgan Chase utilizes VaR, a statistical risk measure, to estimate the potential loss from adverse market moves in a normal market environment. The Firm has a single VaR framework used as a basis for calculating Risk Management VaR and Regulatory VaR."
+     },
+     {
+      "heading": false,
+      "ord": 349,
+      "subheading": "Value-at-risk",
+      "text": "The framework is employed across the Firm using historical simulation based on data for the previous 12 months. The framework's approach assumes that historical changes in market values are representative of the distribution of potential outcomes in the immediate future. The Firm believes the use of Risk Management VaR provides a stable measure of VaR that is closely aligned to the day-to-day risk management decisions made by the lines of business, and provides the appropriate information needed to respond to risk events on a daily basis."
+     },
+     {
+      "heading": false,
+      "ord": 350,
+      "subheading": "Value-at-risk",
+      "text": "The Firm's Risk Management VaR is calculated assuming a one-day holding period and an expected tail-loss methodology which approximates a 95% confidence level. Risk Management VaR provides a consistent framework to measure risk profiles and levels of diversification across product types and is used for aggregating risks and monitoring limits across businesses. VaR results are reported to senior management, the Board of Directors and regulators."
+     },
+     {
+      "heading": false,
+      "ord": 351,
+      "subheading": "Value-at-risk",
+      "text": "Under the Firm's Risk Management VaR methodology, assuming current changes in market values are consistent with the historical changes used in the simulation, the Firm would expect to incur VaR \"back-testing exceptions,\" defined as losses greater than that predicted by VaR estimates, an average of five times every 100 trading days. The number of VaR back-testing exceptions observed can differ from the statistically expected number of back-testing exceptions if the current level of market volatility is materially different from the level of market volatility during the 12 months of historical data used in the VaR calculation."
+     },
+     {
+      "heading": false,
+      "ord": 352,
+      "subheading": "Value-at-risk",
+      "text": "Underlying the overall VaR model framework are individual VaR models that simulate historical market returns for individual products and/or risk factors. To capture material market risks as part of the Firm's risk management framework, comprehensive VaR model calculations are performed daily for businesses whose activities give rise to market risk. These VaR models are granular and incorporate numerous risk factors and inputs to simulate daily changes in market values over the historical period; inputs are selected based on the risk profile of each portfolio, as sensitivities and historical time series used to generate daily market values may be different across product types or risk management systems. The VaR model results across all portfolios are aggregated at the Firm level."
+     },
+     {
+      "heading": false,
+      "ord": 353,
+      "subheading": "Value-at-risk",
+      "text": "As VaR is based on historical data, it is an imperfect measure of market risk exposure and potential losses, and it is not used to estimate the impact of stressed market conditions or to manage any impact from potential stress events. In addition, based on their reliance on available historical data, limited time horizons, and other factors, VaR measures are inherently limited in their ability to measure certain risks and to predict losses, particularly those associated with market illiquidity and sudden or severe shifts in market conditions."
+     },
+     {
+      "heading": false,
+      "ord": 354,
+      "subheading": "Value-at-risk",
+      "text": "For certain products, specific risk parameters are not captured in VaR due to the lack of inherent liquidity and availability of appropriate historical data. The Firm uses proxies to estimate the VaR for these and other products when daily time series are not available. It is likely that using an actual price-based time series for these products, if available, would affect the VaR results presented. The Firm therefore considers other measures such as stress testing and nonstatistical measures, in addition to VaR, to capture and manage its market risk positions."
+     },
+     {
+      "heading": false,
+      "ord": 355,
+      "subheading": "Value-at-risk",
+      "text": "The daily market data used in VaR models may be different than the independent third-party data collected for VCG price testing in its monthly valuation process. For example, in cases where market prices are not observable, or where proxies are used in VaR historical time series, the data sources may differ (see Valuation process in Note 2 for further information on the Firm's valuation process). Because VaR model calculations require daily data and a consistent source for valuation, it may not be practical to use the data collected in the VCG monthly valuation process for VaR model calculations."
+     },
+     {
+      "heading": false,
+      "ord": 356,
+      "subheading": "Value-at-risk",
+      "text": "The Firm's VaR model calculations are periodically evaluated and enhanced in response to changes in the composition of the Firm's portfolios, changes in market conditions, improvements in the Firm's modeling techniques and measurements, and other factors. Such changes may affect historical comparisons of VaR results. For information regarding model reviews and approvals, see Model Risk Management on page 137."
+     },
+     {
+      "heading": false,
+      "ord": 357,
+      "subheading": "Value-at-risk",
+      "text": "The Firm calculates separately a daily aggregated VaR in accordance with regulatory rules (\"Regulatory VaR\"), which is used to derive the Firm's regulatory VaR-based capital requirements under Basel III. This Regulatory VaR model framework currently assumes a ten business-day holding period and an expected tail loss methodology which approximates a 99% confidence level. Regulatory VaR is applied to \"covered\" positions as defined by Basel III, which may be different than the positions included in the Firm's Risk Management VaR. For example, credit derivative hedges of accrual loans are included in the Firm's Risk Management VaR, while Regulatory VaR excludes these credit derivative hedges. In addition, in contrast to the Firm's Risk Management VaR, Regulatory VaR currently excludes the diversification benefit for certain VaR models."
+     },
+     {
+      "heading": false,
+      "ord": 358,
+      "subheading": "Value-at-risk",
+      "text": "For additional information on Regulatory VaR and the other components of market risk regulatory capital for the Firm (e.g., VaR-based measure, stressed VaR-based measure and the respective backtesting), see JPMorgan Chase's Basel III"
+     },
+     {
+      "heading": false,
+      "ord": 359,
+      "subheading": "Value-at-risk",
+      "text": "Pillar 3 Regulatory Capital Disclosures reports, which are available on the Firm's website at: (http://investor.shareholder.com/jpmorganchase/basel.cfm)."
+     },
+     {
+      "heading": false,
+      "ord": 360,
+      "subheading": "Value-at-risk",
+      "text": "The table below shows the results of the Firm's Risk Management VaR measure using a 95% confidence level."
+     },
+     {
+      "heading": false,
+      "ord": 361,
+      "subheading": "Value-at-risk",
+      "text": "Total VaR\nAs of or for the year ended December 31, | 2017 | 2016\n(in millions) | Avg. | Min | Max | Avg. | Min | Max\nCIB trading VaR by risk type\nFixed income | $ | 28 | $ | 20 | $ | 40 | $ | 45 | $ | 33 | $ | 65\nForeign exchange | 10 | 4 | 20 | 12 | 7 | 27\nEquities | 12 | 8 | 19 | 13 | 5 | 32\nCommodities and other | 7 | 4 | 10 | 9 | 7 | 11\nDiversification benefit to CIB trading VaR | (30 | ) | (a) | NM | (b) | NM | (b) | (36 | ) | (a) | NM | (b) | NM | (b)\nCIB trading VaR | 27 | 14 | (b) | 38 | (b) | 43 | 28 | (b) | 79 | (b)\nCredit portfolio VaR | 7 | 3 | 12 | 12 | 10 | 16\nDiversification benefit to CIB VaR | (6 | ) | (a) | NM | (b) | NM | (b) | (10 | ) | (a) | NM | (b) | NM | (b)\nCIB VaR | 28 | 17 | (b) | 39 | (b) | 45 | 32 | (b) | 81 | (b)\nCCB VaR | 2 | 1 | 4 | 3 | 1 | 6\nCorporate VaR | 4 | 1 | 16 | (c) | 6 | 3 | 13 | (c)\nAWM VaR | - | - | - | 2 | - | 4\nDiversification benefit to other VaR | (1 | ) | (a) | NM | (b) | NM | (b) | (3 | ) | (a) | NM | (b) | NM | (b)\nOther VaR | 5 | 2 | (b) | 16 | (b) | 8 | 4 | (b) | 16 | (b)\nDiversification benefit to CIB and other VaR | (4 | ) | (a) | NM | (b) | NM | (b) | (8 | ) | (a) | NM | (b) | NM | (b)\nTotal VaR | $ | 29 | $ | 17 | (b) | $ | 42 | (b) | $ | 45 | $ | 33 | (b) | $ | 78 | (b)"
+     },
+     {
+      "heading": false,
+      "ord": 362,
+      "subheading": "Value-at-risk",
+      "text": "(a) Average portfolio VaR is less than the sum of the VaR of the components described above, which is due to portfolio diversification. The diversification effect reflects that the risks are not perfectly correlated."
+     },
+     {
+      "heading": false,
+      "ord": 363,
+      "subheading": "Value-at-risk",
+      "text": "(b) Diversification benefit represents the difference between the total VaR and each reported level and the sum of its individual components. Diversification benefit reflects the non-additive nature of VaR due to imperfect correlation across lines of business and risk types. The maximum and minimum VaR for each portfolio may have occurred on different trading days than the components and consequently diversification benefit is not meaningful."
+     },
+     {
+      "heading": false,
+      "ord": 364,
+      "subheading": "Value-at-risk",
+      "text": "(c) Maximum Corporate VaR was higher than the prior year, due to a Private Equity position that became publicly traded in the fourth quarter of 2017. Previously, this position was included in other sensitivity-based measures."
+     },
+     {
+      "heading": false,
+      "ord": 365,
+      "subheading": "Value-at-risk",
+      "text": "Average Total VaR decreased $16 million for the year-ended December 31, 2017 as compared with the prior year. The reduction is a result of refinements made to VaR models for certain asset-backed products, changes made to the scope of positions included in VaR in the third quarter of 2016, and lower volatility in the one-year historical look-back period."
+     },
+     {
+      "heading": false,
+      "ord": 366,
+      "subheading": "Value-at-risk",
+      "text": "In addition, Credit Portfolio VaR declined by $5 million reflecting the sale of select positions and lower volatility in the one-year historical look-back period."
+     },
+     {
+      "heading": false,
+      "ord": 367,
+      "subheading": "Value-at-risk",
+      "text": "In the first quarter of 2017, the Firm refined the historical proxy time series inputs to certain VaR models. These refinements are intended to more appropriately reflect the risk exposure from certain asset-backed products. In the absence of this refinement, the average Total VaR, CIB fixed income VaR, CIB trading VaR and CIB VaR would have each been higher by $4 million for the year ended December 31, 2017."
+     },
+     {
+      "heading": false,
+      "ord": 368,
+      "subheading": "Value-at-risk",
+      "text": "VaR can vary significantly as positions change, market volatility fluctuates, and diversification benefits change."
+     },
+     {
+      "heading": true,
+      "ord": 369,
+      "text": "VaR back-testing"
+     },
+     {
+      "heading": false,
+      "ord": 370,
+      "subheading": "VaR back-testing",
+      "text": "The Firm evaluates the effectiveness of its VaR methodology by back-testing, which compares the daily Risk Management VaR results with the daily gains and losses actually recognized on market-risk related revenue."
+     },
+     {
+      "heading": false,
+      "ord": 371,
+      "subheading": "VaR back-testing",
+      "text": "The Firm's definition of market risk-related gains and losses is consistent with the definition used by the banking regulators under Basel III. Under this definition market risk-related gains and losses are defined as: gains and losses on the positions included in the Firm's Risk Management VaR, excluding fees, commissions, certain valuation adjustments (e.g., liquidity and FVA), net interest income, and gains and losses arising from intraday trading."
+     },
+     {
+      "heading": false,
+      "ord": 372,
+      "subheading": "VaR back-testing",
+      "text": "The following chart compares actual daily market risk-related gains and losses with the Firm's Risk Management VaR for the year ended December 31, 2017. As the chart presents market risk-related gains and losses related to those positions included in the Firm's Risk Management VaR, the results in the table below differ from the results of back-testing disclosed in the Market Risk section of the Firm's Basel III Pillar 3 Regulatory Capital Disclosures reports, which are based on Regulatory VaR applied to covered positions. The chart shows that for the year ended December 31, 2017 the Firm observed 15 VaR back-testing exceptions and posted gains on 145 of the 258 days."
+     },
+     {
+      "heading": true,
+      "ord": 373,
+      "text": "Daily Market Risk-Related Gains and Losses"
+     },
+     {
+      "heading": true,
+      "ord": 374,
+      "text": "vs. Risk Management VaR (1-day, 95% Confidence level)"
+     },
+     {
+      "heading": true,
+      "ord": 375,
+      "text": "Year ended December 31, 2017"
+     },
+     {
+      "heading": true,
+      "ord": 376,
+      "text": "Market Risk-Related Gains and Losses"
+     },
+     {
+      "heading": true,
+      "ord": 377,
+      "text": "Risk Management VaR"
+     },
+     {
+      "heading": true,
+      "ord": 378,
+      "text": "First Quarter 2017 | Second Quarter 2017 | Third Quarter 2017 | Fourth Quarter 2017"
+     },
+     {
+      "heading": true,
+      "ord": 379,
+      "text": "Other risk measures"
+     },
+     {
+      "heading": true,
+      "ord": 380,
+      "text": "Economic-value stress testing"
+     },
+     {
+      "heading": false,
+      "ord": 381,
+      "subheading": "Economic-value stress testing",
+      "text": "Along with VaR, stress testing is an important tool in measuring and controlling risk. While VaR reflects the risk of loss due to adverse changes in markets using recent historical market behavior as an indicator of losses, stress testing is intended to capture the Firm's exposure to unlikely but plausible events in abnormal markets. The Firm runs weekly stress tests on market-related risks across the lines of business using multiple scenarios that assume significant changes in risk factors such as credit spreads, equity prices, interest rates, currency rates and commodity prices."
+     },
+     {
+      "heading": false,
+      "ord": 382,
+      "subheading": "Economic-value stress testing",
+      "text": "The Firm uses a number of standard scenarios that capture different risk factors across asset classes including geographical factors, specific idiosyncratic factors and extreme tail events. The stress framework calculates multiple magnitudes of potential stress for both market rallies and market sell-offs for each risk factor and combines them in multiple ways to capture different market scenarios. For example, certain scenarios assess the potential loss arising from current exposures held by the Firm due to a broad sell-off in bond markets or an extreme widening in corporate credit spreads. The flexibility of the stress testing framework allows risk managers to construct new, specific scenarios that can be used to form decisions about future possible stress events."
+     },
+     {
+      "heading": true,
+      "ord": 383,
+      "text": "Stress testing complements VaR by allowing risk managers"
+     },
+     {
+      "heading": false,
+      "ord": 384,
+      "subheading": "Stress testing complements VaR by allowing risk managers",
+      "text": "to shock current market prices to more extreme levels relative to those historically realized, and to stress test the relationships between market prices under extreme scenarios. Stress scenarios are defined and reviewed by Market Risk Management, and significant changes are reviewed by the relevant LOB Risk Committees and may be redefined on a periodic basis to reflect current market conditions."
+     },
+     {
+      "heading": false,
+      "ord": 385,
+      "subheading": "Stress testing complements VaR by allowing risk managers",
+      "text": "Stress-test results, trends and qualitative explanations based on current market risk positions are reported to the respective LOBs and the Firm's senior management to allow them to better understand the sensitivity of positions to certain defined events and to enable them to manage their risks with more transparency. Results are also reported to the Board of Directors."
+     },
+     {
+      "heading": false,
+      "ord": 386,
+      "subheading": "Stress testing complements VaR by allowing risk managers",
+      "text": "The Firm's stress testing framework is utilized in calculating results for the Firm's CCAR and ICAAP processes. In addition, the results are incorporated into the quarterly assessment of the Firm's Risk Appetite Framework and are also presented to the DRPC."
+     },
+     {
+      "heading": true,
+      "ord": 387,
+      "text": "Nonstatistical risk measures"
+     },
+     {
+      "heading": false,
+      "ord": 388,
+      "subheading": "Nonstatistical risk measures",
+      "text": "Nonstatistical risk measures include sensitivities to variables used to value positions, such as credit spread sensitivities, interest rate basis point values and market values. These measures provide granular information on the Firm's market risk exposure. They are aggregated by line of business and by risk type, and are also used for monitoring internal market risk limits."
+     },
+     {
+      "heading": true,
+      "ord": 389,
+      "text": "Loss advisories and profit and loss drawdowns"
+     },
+     {
+      "heading": false,
+      "ord": 390,
+      "subheading": "Loss advisories and profit and loss drawdowns",
+      "text": "Loss advisories and profit and loss drawdowns are tools used to highlight trading losses above certain levels of risk tolerance. Profit and loss drawdowns are defined as the decline in net profit and loss since the year-to-date peak revenue level."
+     },
+     {
+      "heading": true,
+      "ord": 391,
+      "text": "Earnings-at-risk"
+     },
+     {
+      "heading": false,
+      "ord": 392,
+      "subheading": "Earnings-at-risk",
+      "text": "The VaR and sensitivity measures illustrate the economic sensitivity of the Firm's Consolidated balance sheets to changes in market variables."
+     },
+     {
+      "heading": false,
+      "ord": 393,
+      "subheading": "Earnings-at-risk",
+      "text": "The effect of interest rate exposure on the Firm's reported net income is also important as interest rate risk represents one of the Firm's significant market risks. Interest rate risk arises not only from trading activities but also from the Firm's traditional banking activities, which include extension of loans and credit facilities, taking deposits and issuing debt. The Firm evaluates its structural interest rate risk exposure through earnings-at-risk, which measures the extent to which changes in interest rates will affect the Firm's net interest income and interest rate-sensitive fees. For a summary by line of business, identifying positions included in earnings-at-risk, see the table on page 122."
+     },
+     {
+      "heading": false,
+      "ord": 394,
+      "subheading": "Earnings-at-risk",
+      "text": "The CTC Risk Committee establishes the Firm's structural interest rate risk policies and market risk limits, which are subject to approval by the DRPC. Treasury and CIO, working in partnership with the lines of business, calculates the Firm's structural interest rate risk profile and reviews it with senior management including the CTC Risk Committee and the Firm's ALCO. In addition, oversight of structural interest rate risk is managed through a dedicated risk function reporting to the CTC CRO. This risk function is responsible for providing independent oversight and governance around assumptions and establishing and monitoring limits for structural interest rate risk. The Firm manages structural interest rate risk generally through its investment securities portfolio and interest rate derivatives."
+     },
+     {
+      "heading": false,
+      "ord": 395,
+      "subheading": "Earnings-at-risk",
+      "text": "Structural interest rate risk can occur due to a variety of factors, including:"
+     },
+     {
+      "heading": false,
+      "ord": 396,
+      "subheading": "Earnings-at-risk",
+      "text": "* | Differences in the timing among the maturity or repricing of assets, liabilities and off-balance sheet instruments"
+     },
+     {
+      "heading": false,
+      "ord": 397,
+      "subheading": "Earnings-at-risk",
+      "text": "* | Differences in the amounts of assets, liabilities and off-balance sheet instruments that are repricing at the same time"
+     },
+     {
+      "heading": false,
+      "ord": 398,
+      "subheading": "Earnings-at-risk",
+      "text": "* | Differences in the amounts by which short-term and long-term market interest rates change (for example, changes in the slope of the yield curve)"
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Contingency funding plan",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961718000057/corp10k2017.htm"
+ },
+ "terms_not_found": [
+  "conducted",
+  "criminal",
+  "division",
+  "enforcement",
+  "informal",
+  "mbs-related",
+  "offerings",
+  "offices"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "DOJ",
+  "filings_with_mention": 8,
+  "first_mention": {
+   "accession": "0000019617-16-000902",
+   "filed_date": "2016-02-23",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "Government Enforcement Investigations and Litigation. The Firm is responding to an ongoing investigation being conducted by the DOJ's Criminal Division and two United States Attorney's Offices relating to MBS offerings securitized and sold by the Firm and its subsidiaries. The Firm has also received subpoenas and informal requests for information from state authorities concerning the issuance and underwriting of MBS-related matters. The Firm continues to respond to these MBS-related regulatory inquiries.",
+   "paragraph_id": "par_d2df93409a68c0da",
+   "paragraph_text": "Government Enforcement Investigations and Litigation. The Firm is responding to an ongoing investigation being conducted by the DOJ's Criminal Division and two United States Attorney's Offices relating to MBS offerings securitized and sold by the Firm and its subsidiaries. The Firm has also received subpoenas and informal requests for information from state authorities concerning the issuance and underwriting of MBS-related matters. The Firm continues to respond to these MBS-related regulatory inquiries.",
+   "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961716000902/corp10k2015.htm"
+  },
+  "id": "inq_19040265b2f167f4",
+  "last_mention": [
+   {
+    "accession": "0000019617-17-000552",
+    "filed_date": "2017-11-01",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "Government Enforcement Investigations and Litigation. The Firm is responding to an ongoing investigation being conducted by the DOJ's Criminal Division and two United States Attorney's Offices relating to MBS offerings securitized and sold by the Firm and its subsidiaries.",
+    "paragraph_id": "par_630e8036c5e4d120",
+    "paragraph_text": "Government Enforcement Investigations and Litigation. The Firm is responding to an ongoing investigation being conducted by the DOJ's Criminal Division and two United States Attorney's Offices relating to MBS offerings securitized and sold by the Firm and its subsidiaries.",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961717000552/corpq32017.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 8,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "DOJ and US Attorneys: MBS offerings investigation"
+ },
+ "ticker": "JPM",
+ "truncated": false,
+ "verify_version": "1"
+}

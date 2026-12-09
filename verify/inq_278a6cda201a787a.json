@@ -1,0 +1,358 @@
+{
+ "cik": "0000093410",
+ "company_name": "CHEVRON CORP",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$100000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "100"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "As previously disclosed, the California Department of Fish and Game, Office of Spill Prevention and Response issued a Complaint - Notice of Violation (NOV) to Chevron for alleged violations related to oil spills and impacted habitat and species occurring between January 2018 and May 2022 at different Chevron fields within Kern County, California."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Subsequent to that date, CalGEM issued NOVs and two orders to Chevron related to seeps that occurred in the Cymric Oil Field in Kern County, California."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Chevron has filed an appeal of this order."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Chevron is currently in discussions with CalGEM to explore a global settlement to resolve the order and all past and present seeps in the Cymric Field, which would increase the amount of penalty paid."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "In 2003, Chevron was sued in Ecuador for environmental harm allegedly caused by an oil consortium formerly operated by a Texaco subsidiary."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Nonetheless, in February 2011, the Ecuadorian trial court entered judgment against Chevron for approximately $9.5 billion, plus punitive damages."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Ecuador's highest Constitutional Court rejected Chevron's final appeal in July 2018."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "In 2011, Chevron sued the Ecuadorian plaintiffs and several of their lawyers and cohorts in the U.S. District Court for the Southern District of New York (SDNY) for violations of the Racketeer Influenced and Corrupt Organizations (RICO) Act and state law."
+    }
+   ],
+   "sentences_with_term": 16,
+   "term": "chevron"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "In 2003, Chevron was sued in Ecuador for environmental harm allegedly caused by an oil consortium formerly operated by a Texaco subsidiary."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "The subsidiary previously had been released from environmental claims by Ecuador after it completed a three-year remediation program, which Ecuador certified."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "In 2018, the Tribunal ruled that the Ecuadorian judgment was procured through fraud, bribery, and corruption, and was based on environmental claims that Ecuador had already settled and released."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "environmental"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Subsequent to that date, CalGEM issued NOVs and two orders to Chevron related to seeps that occurred in the Cymric Oil Field in Kern County, California."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "novs"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "pasadena"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "prsi"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "quality"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "refining"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "system"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "texas"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "trading"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "As previously disclosed, the California Department of Fish and Game, Office of Spill Prevention and Response issued a Complaint - Notice of Violation (NOV) to Chevron for alleged violations related to oil spills and impacted habitat and species occurring between January 2018 and May 2022 at different Chevron fields within Kern County, California."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "violation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$1.1m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "travis"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000093410-23-000009",
+  "filed_date": "2023-02-23",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 1742,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 4,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The following is a description of legal proceedings that involve governmental authorities as a party and the company reasonably believes would result in $1.0 million or more of monetary sanctions, exclusive of interest and costs, under federal, state and local laws that have been enacted or adopted regulating the discharge of materials into the environment or primarily for the purpose of protecting the environment."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "As previously disclosed, the California Department of Fish and Game, Office of Spill Prevention and Response issued a Complaint - Notice of Violation (NOV) to Chevron for alleged violations related to oil spills and impacted habitat and species occurring between January 2018 and May 2022 at different Chevron fields within Kern County, California. Resolution of the alleged violations may result in the payment of a civil penalty of $1.0 million or more."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "As previously disclosed, the California Department of Conservation, California Geologic Energy Management Division (CalGEM) (previously known as the Division of Oil, Gas and Geothermal Resources) promulgated revised rules pursuant to the Underground Injection Control program that took effect April 1, 2019. Subsequent to that date, CalGEM issued NOVs and two orders to Chevron related to seeps that occurred in the Cymric Oil Field in Kern County, California. An October 2, 2019 CalGEM order seeks a civil penalty of approximately $2.7 million. Chevron has filed an appeal of this order. Chevron is currently in discussions with CalGEM to explore a global settlement to resolve the order and all past and present seeps in the Cymric Field, which would increase the amount of penalty paid."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "Please see information related to other legal proceedings in Note 16 Litigation."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   },
+   {
+    "characters": 6046,
+    "kind": "contingencies",
+    "method": "ixbrl:LegalMattersAndContingenciesTextBlock",
+    "paragraph_count": 11,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Ecuador"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Ecuador",
+      "text": "In 2003, Chevron was sued in Ecuador for environmental harm allegedly caused by an oil consortium formerly operated by a Texaco subsidiary. The subsidiary previously had been released from environmental claims by Ecuador after it completed a three-year remediation program, which Ecuador certified. Nonetheless, in February 2011, the Ecuadorian trial court entered judgment against Chevron for approximately $9.5 billion, plus punitive damages. An appellate panel affirmed, and Ecuador's National Court of Justice ratified the judgment but nullified the punitive damages. Ecuador's highest Constitutional Court rejected Chevron's final appeal in July 2018."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Ecuador",
+      "text": "In 2011, Chevron sued the Ecuadorian plaintiffs and several of their lawyers and cohorts in the U.S. District Court for the Southern District of New York (SDNY) for violations of the Racketeer Influenced and Corrupt Organizations (RICO) Act and state law. The SDNY ruled that the Ecuadorian judgment had been procured through fraud, bribery, and corruption, and prohibited the defendants from seeking to enforce the judgment in the United States or profiting from their illegal acts. The Second Circuit affirmed, and the U.S. Supreme Court denied certiorari in 2017. The Ecuadorian plaintiffs sought to have the Ecuadorian judgment recognized and enforced in Canada, Brazil, and Argentina, but all of those actions were dismissed in Chevron's favor."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Ecuador",
+      "text": "In 2009, Chevron filed an arbitration claim against Ecuador before an arbitral tribunal administered by the Permanent Court of Arbitration in The Hague, under the United States-Ecuador Bilateral Investment Treaty. In 2018, the Tribunal ruled that the Ecuadorian judgment was procured through fraud, bribery, and corruption, and was based on environmental claims that Ecuador had already settled and released. According to the Tribunal, the Ecuadorian judgment \"violates international public policy\" and \"should not be recognized or enforced by the courts of other States.\" The Tribunal ordered Ecuador to remove the judgment's status of enforceability and to compensate Chevron for its injuries. The arbitration's final phases, to determine the amount of compensation owed to Chevron and to allocate the arbitration's costs, remain pending. In 2020, the District Court of The Hague denied Ecuador's request to set aside the Tribunal's award. Based on Ecuador's admissions during the litigation, the Court stated that it now is \"common ground\" between Ecuador and Chevron that the Ecuadorian judgment is fraudulent. In June 2022, The Hague Court of Appeals dismissed Ecuador's appeal. In September"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Ecuador",
+      "text": "Notes to the Consolidated Financial Statements | Financial Table of Contents\nMillions of dollars, except per-share amounts"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Ecuador",
+      "text": "2022, Ecuador appealed to the Dutch Supreme Court. In a separate proceeding before the Office of the United States Trade Representative, Ecuador also admitted in July 2020 that the Ecuadorian judgment is fraudulent."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Ecuador",
+      "text": "Management continues to believe that the Ecuadorian judgment is illegitimate and unenforceable and will vigorously defend against any further attempts to have it recognized or enforced."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Climate Change"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Climate Change",
+      "text": "Governmental and other entities in various jurisdictions across the United States have filed legal proceedings against fossil fuel producing companies, including Chevron entities, purporting to seek legal and equitable relief to address alleged impacts of climate change. Chevron entities are or were among the codefendants in 23 separate lawsuits brought by 17 U.S. cities and counties, three U.S. states, the District of Columbia, a group of municipalities in Puerto Rico and a trade group. One of the city lawsuits was dismissed on the merits, and one of the county lawsuits was voluntarily dismissed by the plaintiff. The lawsuits assert various causes of action, including public nuisance, private nuisance, failure to warn, fraud, conspiracy to commit fraud, design defect, product defect, trespass, negligence, impairment of public trust, violations of consumer protection statutes, violations of a federal antitrust statute, and violations of the RICO Act, based upon, among other things, the company's production of oil and gas products and alleged misrepresentations or omissions relating to climate change risks associated with those products. The unprecedented legal theories set forth in these proceedings entail the possibility of damages liability (both compensatory and punitive), injunctive and other forms of equitable relief, including without limitation abatement and disgorgement of profits, civil penalties and liability for fees and costs of suits, that, while we believe remote, could have a material adverse effect on the company's results of operations and financial condition. Further such proceedings are likely to be filed by other parties. Management believes that these proceedings are legally and factually meritless and detract from constructive efforts to address the important policy issues presented by climate change, and will vigorously defend against such proceedings."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Louisiana"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Louisiana",
+      "text": "Seven coastal parishes and the State of Louisiana have filed lawsuits in Louisiana against numerous oil and gas companies seeking damages for coastal erosion in or near oil fields located within Louisiana's coastal zone under Louisiana's State and Local Coastal Resources Management Act (SLCRMA). Chevron entities are defendants in 39 of these cases. The lawsuits allege that the defendants' historical operations were conducted without necessary permits or failed to comply with permits obtained and seek damages and other relief, including the costs of restoring coastal wetlands allegedly impacted by oil field operations. Plaintiffs' SLCRMA theories are unprecedented; thus, there remains significant uncertainty about the scope of the claims and alleged damages and any potential effects on the company's results of operations and financial condition. Management believes that the claims lack legal and factual merit and will continue to vigorously defend against such proceedings."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341023000009/cvx-20221231.htm"
+ },
+ "terms_not_found": [
+  "$100000",
+  "000",
+  "100",
+  "pasadena",
+  "prsi",
+  "quality",
+  "refining",
+  "system",
+  "texas",
+  "trading",
+  "$1.1m",
+  "travis"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "Texas Attorney General; TCEQ",
+  "filings_with_mention": 6,
+  "first_mention": {
+   "accession": "0000093410-20-000010",
+   "filed_date": "2020-02-21",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "As previously disclosed, the refinery in Pasadena, Texas acquired by Chevron on May 1, 2019 (Pasadena Refining System, Inc. and PRSI Trading LLC) has multiple outstanding Notices of Violation (NOVs) that were issued by the Texas Commission on Environmental Quality related to air emissions at the refinery. The Pasadena refinery is currently negotiating a resolution of the NOVs with the Texas Attorney General. Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more.",
+   "paragraph_id": "par_d1718f46168ed37c",
+   "paragraph_text": "As previously disclosed, the refinery in Pasadena, Texas acquired by Chevron on May 1, 2019 (Pasadena Refining System, Inc. and PRSI Trading LLC) has multiple outstanding Notices of Violation (NOVs) that were issued by the Texas Commission on Environmental Quality related to air emissions at the refinery. The Pasadena refinery is currently negotiating a resolution of the NOVs with the Texas Attorney General. Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more.",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341020000010/cvx12312019-10kdoc.htm"
+  },
+  "id": "inq_278a6cda201a787a",
+  "last_mention": [
+   {
+    "accession": "0000093410-22-000075",
+    "filed_date": "2022-11-03",
+    "form": "10-Q",
+    "kind": "legal_proceedings",
+    "matter_text": "As previously disclosed, the refinery in Pasadena, Texas acquired by Chevron on May 1, 2019 (Pasadena Refining System, Inc. and PRSI Trading LLC) had multiple outstanding Notices of Violation (NOVs) that were issued by the Texas Commission on Environmental Quality related to air emissions at the refinery. The Pasadena refinery negotiated a resolution of the NOVs with the Texas Attorney General, which was approved by the District Court of Travis County, Texas, 53rd Judicial District on July 1, 2022. Resolution of these alleged violations resulted in the payment of a civil penalty of $1.1 million on July 27, 2022.",
+    "paragraph_id": "par_a8347f60bebb2ceb",
+    "paragraph_text": "As previously disclosed, the refinery in Pasadena, Texas acquired by Chevron on May 1, 2019 (Pasadena Refining System, Inc. and PRSI Trading LLC) had multiple outstanding Notices of Violation (NOVs) that were issued by the Texas Commission on Environmental Quality related to air emissions at the refinery. The Pasadena refinery negotiated a resolution of the NOVs with the Texas Attorney General, which was approved by the District Court of Travis County, Texas, 53rd Judicial District on July 1, 2022. Resolution of these alleged violations resulted in the payment of a civil penalty of $1.1 million on July 27, 2022.",
+    "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341022000075/cvx-20220930.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 6,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Texas AG: Pasadena refinery air emissions violations"
+ },
+ "ticker": "CVX",
+ "truncated": false,
+ "verify_version": "1"
+}

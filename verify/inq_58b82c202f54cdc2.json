@@ -1,0 +1,534 @@
+{
+ "cik": "0001048286",
+ "company_name": "MARRIOTT INTERNATIONAL INC /MD/",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "korea"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "On May 10, 2016, the owners of the Sheraton Grand Chicago and the Westin Times Square, New York, filed suit in the Supreme Court of New York against Starwood and Marriott seeking to enjoin the merger of the two companies."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "The complaint alleges violations of the territorial restrictions contained in the management agreements for those two hotels arising as a result of the merger of Marriott and Starwood."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "marriott"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "seoul"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "closed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "collected"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "The plaintiff filed an amended complaint in December 2016, and we are evaluating how to respond."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "The complaint alleges violations of the territorial restrictions contained in the management agreements for those two hotels arising as a result of the merger of Marriott and Starwood."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "complaint"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "conducted"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "disclosed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "fact-gathering"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "focused"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "franchise"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "We issue guarantees to certain lenders and hotel owners, chiefly to obtain long-term management contracts."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "The terms of guarantees to lenders generally require us to fund if cash flows from hotel operations are inadequate to cover annual debt service or to repay the loan at maturity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "The terms of the guarantees to hotel owners generally require us to fund if the hotels do not attain specified levels of operating profit."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Guarantee fundings to lenders and hotel owners are generally recoverable out of future hotel cash flows and/or proceeds from the sale of hotels."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "We entered into that agreement in conjunction with signing a management agreement for The Times Square EDITION hotel in New York City (currently projected to open in 2017), and the hotel's ownership group obtaining acquisition financing and entering into agreements concerning future construction financing for the mixed use project (which includes both the hotel and adjacent retail space)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Under the agreement, we granted the lenders the right, upon an uncured event of default by the hotel owner under, and an acceleration of, the mortgage loan, to require us to purchase the hotel component of the property for $315 million during the first two years after opening (the \"put option\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "We do not currently expect that the lenders will require us to purchase the hotel component."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "We have no ownership interest in this hotel."
+    }
+   ],
+   "sentences_with_term": 8,
+   "term": "hotel"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "The terms of the guarantees to hotel owners generally require us to fund if the hotels do not attain specified levels of operating profit."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Guarantee fundings to lenders and hotel owners are generally recoverable out of future hotel cash flows and/or proceeds from the sale of hotels."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "We also enter into project completion guarantees with certain lenders in conjunction with hotels that we or our joint venture partners are building."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "In November 2015, Starwood announced a malware intrusion had affected point of sale systems at various outlets within certain Legacy-Starwood branded hotels."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "The complaint alleges violations of the territorial restrictions contained in the management agreements for those two hotels arising as a result of the merger of Marriott and Starwood."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "hotels"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "informed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "located"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "managed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "numerous"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In conjunction with financing obtained for specific projects or properties owned by us or joint ventures in which we are a party, we may provide industry standard indemnifications to the lender for loss, liability, or damage occurring as a result of the actions of the other joint venture owner or our own actions."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "obtained"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Our guarantees listed in the preceding table include $14 million of debt service guarantees and $51 million of operating profit guarantees that will not be in effect until the underlying properties open and we begin to operate the properties or certain other events occur."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "operate"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "parts"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "practices"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "previously"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "pricing"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "process"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "recently"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "region"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "* Various commitments to purchase information technology hardware, software, accounting, finance, and maintenance services in the normal course of business, primarily for programs and services for which we are reimbursed by third-party owners, totaling $470 million."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "We expect to purchase goods and services subject to these commitments as follows: $186 million in 2017, $136 million in 2018, $106 million in 2019, and $42 million thereafter."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "services"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "understand"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001628280-17-001506",
+  "filed_date": "2017-02-21",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 763,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 2,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "See the information under \"Legal Proceedings\" in Footnote 8 \"Commitments and Contingencies\" which we incorporate here by reference."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "From time to time, we are also subject to other legal proceedings and claims in the ordinary course of business, including adjustments proposed during governmental examinations of the various tax returns we file. While management presently believes that the ultimate outcome of these proceedings, individually and in the aggregate, will not materially harm our financial position, cash flows, or overall trends in results of operations, legal proceedings are inherently uncertain, and unfavorable rulings could, individually or in aggregate, have a material adverse effect on our business, financial condition, or operating results."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": "Legal Proceedings"
+   },
+   {
+    "characters": 7190,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 22,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Guarantees",
+      "text": "We issue guarantees to certain lenders and hotel owners, chiefly to obtain long-term management contracts. The guarantees generally have a stated maximum funding amount and a term of three to ten years. The terms of guarantees to lenders generally require us to fund if cash flows from hotel operations are inadequate to cover annual debt service or to repay the loan at maturity. The terms of the guarantees to hotel owners generally require us to fund if the hotels do not attain specified levels of operating profit. Guarantee fundings to lenders and hotel owners are generally recoverable out of future hotel cash flows and/or proceeds from the sale of hotels. We also enter into project completion guarantees with certain lenders in conjunction with hotels that we or our joint venture partners are building."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Guarantees",
+      "text": "We present the maximum potential amount of our future guarantee fundings and the carrying amount of our liability for guarantees for which we are the primary obligor at year-end 2016 in the following table:"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Guarantees",
+      "text": "($ in millions) Guarantee Type | Maximum Potential Amount of Future Fundings | Recorded Liability for Guarantees\nDebt service | $ | 155 | $ | 24\nOperating profit | 119 | 40\nOther | 8 | 2\nTotal guarantees where we are the primary obligor | $ | 282 | $ | 66"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Guarantees",
+      "text": "Our liability at year-end 2016 for guarantees for which we are the primary obligor is reflected in our Balance Sheets as $12 million of \"Accrued expenses and other\" and $54 million of \"Other noncurrent liabilities.\""
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Guarantees",
+      "text": "Our guarantees listed in the preceding table include $14 million of debt service guarantees and $51 million of operating profit guarantees that will not be in effect until the underlying properties open and we begin to operate the properties or certain other events occur."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Guarantees",
+      "text": "The table above does not include a \"contingent purchase obligation,\" which is not currently in effect, that we entered into in the 2014 first quarter to provide credit support to lenders for a construction loan. We entered into that agreement in conjunction with signing a management agreement for The Times Square EDITION hotel in New York City (currently projected to open in 2017), and the hotel's ownership group obtaining acquisition financing and entering into agreements concerning future construction financing for the mixed use project (which includes both the hotel and adjacent retail space). Under the agreement, we granted the lenders the right, upon an uncured event of default by the hotel owner under, and an acceleration of, the mortgage loan, to require us to purchase the hotel component of the property for $315 million during the first two years after opening (the \"put option\"). Because we would acquire the building upon exercise of the put option, we have not included the amount in the table above. The lenders may extend the period during which the put option is exercisable for up to three years to complete foreclosure if the loan has been accelerated and certain other conditions are met. We do not currently expect that the lenders will require us to purchase the hotel component. We have no ownership interest in this hotel."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Guarantees",
+      "text": "In conjunction with financing obtained for specific projects or properties owned by us or joint ventures in which we are a party, we may provide industry standard indemnifications to the lender for loss, liability, or damage occurring as a result of the actions of the other joint venture owner or our own actions."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Commitments",
+      "text": "At year-end 2016, we had the following commitments outstanding, which are not recorded on our Balance Sheets:"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Commitments",
+      "text": "* We have a right and, under certain circumstances, an obligation to acquire our joint venture partner's remaining interests in two joint ventures over the next five years at a price based on the performance of the ventures. In conjunction with this contingent obligation, we advanced $20 million (€15 million) in deposits, $12 million (€11 million) of which are remaining. The amounts on deposit are refundable to the extent that we do not acquire our joint venture partner's remaining interests."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Commitments",
+      "text": "* Various loan commitments totaling $126 million, of which we expect to fund $86 million in 2017, $7 million in 2018, and $9 million thereafter. We do not expect to fund the remaining $24 million of these commitments."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Commitments",
+      "text": "* Various commitments to purchase information technology hardware, software, accounting, finance, and maintenance services in the normal course of business, primarily for programs and services for which we are reimbursed by third-party owners, totaling $470 million. We expect to purchase goods and services subject to these commitments as follows: $186 million in 2017, $136 million in 2018, $106 million in 2019, and $42 million thereafter. These purchase commitments include $302 million of Legacy-Starwood commitments. We are evaluating the contractual nature of such commitments, and the amounts shown above could change as a result of that evaluation."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Commitments",
+      "text": "* | Several commitments aggregating $46 million, which we do not expect to fund."
+     },
+     {
+      "heading": true,
+      "ord": 14,
+      "text": "Letters of Credit"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Letters of Credit",
+      "text": "At year-end 2016, we had $157 million of letters of credit outstanding (all outside the Credit Facility, as defined in Footnote 11 \"Long-Term Debt\"), the majority of which were for our self-insurance programs. Surety bonds issued as of year-end 2016, totaled $149 million, the majority of which state governments requested in connection with our self-insurance programs."
+     },
+     {
+      "heading": true,
+      "ord": 16,
+      "text": "Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Legal Proceedings",
+      "text": "In November 2015, Starwood announced a malware intrusion had affected point of sale systems at various outlets within certain Legacy-Starwood branded hotels. This resulted in the potential compromise of credit card data and associated personal information. The affected credit card companies are evaluating whether and to what extent financial penalties should be imposed. In addition, a putative class action arising from the malware intrusion was filed against Starwood on January 5, 2016 in the United States District Court for the Southern District of California. The named plaintiff, Paul Dugas, does not specify any damages sought. Starwood initially filed a motion to dismiss that was granted in part and denied in part in November 2016. The plaintiff filed an amended complaint in December 2016, and we are evaluating how to respond."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Legal Proceedings",
+      "text": "On May 10, 2016, the owners of the Sheraton Grand Chicago and the Westin Times Square, New York, filed suit in the Supreme Court of New York against Starwood and Marriott seeking to enjoin the merger of the two companies. The complaint alleges violations of the territorial restrictions contained in the management agreements for those two hotels arising as a result of the merger of Marriott and Starwood. While the attempt to enjoin the merger ultimately failed, the underlying suit continues as a breach of contract claim, and plaintiffs seek, among other remedies, monetary damages relating to the alleged violations."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Legal Proceedings",
+      "text": "We do not expect either proceeding to have a significant impact on our consolidated results of operations as they both relate to matters existing as of the Merger Date."
+     },
+     {
+      "heading": true,
+      "ord": 20,
+      "text": "Other Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Other Contingencies",
+      "text": "See a description of certain contingencies relating to the Starwood Combination in Footnote 3 \"Acquisitions and Dispositions.\""
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "8. COMMITMENTS AND CONTINGENCIES",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1048286/000162828017001506/mar-q42016x10k.htm"
+ },
+ "terms_not_found": [
+  "korea",
+  "seoul",
+  "closed",
+  "collected",
+  "conducted",
+  "disclosed",
+  "fact-gathering",
+  "focused",
+  "franchise",
+  "informed",
+  "located",
+  "managed",
+  "numerous",
+  "parts",
+  "practices",
+  "previously",
+  "pricing",
+  "process",
+  "recently",
+  "region",
+  "understand"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "KFTC",
+  "filings_with_mention": 4,
+  "first_mention": {
+   "accession": "0001628280-16-011346",
+   "filed_date": "2016-02-18",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "In March 2012, the Korea Fair Trade Commission (\"KFTC\") obtained documents from two of our managed hotels in Seoul, Korea in connection with an investigation which we believe is focused on pricing of hotel services within the Seoul region. Since then, the KFTC has conducted additional fact-gathering at those two hotels and also has collected information from another Marriott managed hotel located in Seoul. We understand that the KFTC also has sought documents from numerous other hotels in Seoul and other parts of Korea that we do not operate, own, or franchise. We have not received a complaint or other legal process. We are cooperating with this investigation.",
+   "paragraph_id": "par_cf75dee15b38c168",
+   "paragraph_text": "In March 2012, the Korea Fair Trade Commission (\"KFTC\") obtained documents from two of our managed hotels in Seoul, Korea in connection with an investigation which we believe is focused on pricing of hotel services within the Seoul region. Since then, the KFTC has conducted additional fact-gathering at those two hotels and also has collected information from another Marriott managed hotel located in Seoul. We understand that the KFTC also has sought documents from numerous other hotels in Seoul and other parts of Korea that we do not operate, own, or franchise. We have not received a complaint or other legal process. We are cooperating with this investigation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048286/000162828016011346/mar-q42015x10k.htm"
+  },
+  "id": "inq_58b82c202f54cdc2",
+  "last_mention": [
+   {
+    "accession": "0001628280-16-021074",
+    "filed_date": "2016-11-09",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "The Korea Fair Trade Commission recently informed us that the previously disclosed investigation of pricing practices at several of our hotels in Seoul, Korea is now closed.",
+    "paragraph_id": "par_065f633a7409b3c6",
+    "paragraph_text": "The Korea Fair Trade Commission recently informed us that the previously disclosed investigation of pricing practices at several of our hotels in Seoul, Korea is now closed.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1048286/000162828016021074/mar-q32016x10q.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 4,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "KFTC: Seoul hotel services pricing investigation"
+ },
+ "ticker": "MAR",
+ "truncated": false,
+ "verify_version": "1"
+}

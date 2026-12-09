@@ -1,0 +1,546 @@
+{
+ "cik": "0000936340",
+ "company_name": "DTE ENERGY CO",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "As a result of a multimedia inspection by the EPA, EES Coke, the Michigan coke battery facility, a wholly-owned subsidiary of DTE Energy, received two FOVs related to: 1) failing to repeat benzene sampling of waste streams due to a process change and use of calibration gas that is inconsistent with the applicable regulation; and 2) alleged deficiencies in its oil pollution prevention measures and spill prevention, control and countermeasures plan."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "At this time, DTE Energy cannot predict the impact of the final settlement."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "DTE Electric"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Air - DTE Electric is subject to the EPA ozone and fine particulate transport and acid rain regulations that limit power plant emissions of sulfur dioxide and nitrogen oxides."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "Beginning in May 2017, this rule is expected to reduce summertime (May - September) NOx emissions from power plants in 22 states in the eastern half of the U.S., including DTE Energy facilities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "DTE Electric expects to meet its obligations under CSAPR."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "DTE Electric does not expect this rule to have a material effect on its compliance program."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "DTE Electric requested and was granted compliance date extensions for all relevant units to April 2016."
+    }
+   ],
+   "sentences_with_term": 66,
+   "term": "dte"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "As a result of a multimedia inspection by the EPA, EES Coke, the Michigan coke battery facility, a wholly-owned subsidiary of DTE Energy, received two FOVs related to: 1) failing to repeat benzene sampling of waste streams due to a process change and use of calibration gas that is inconsistent with the applicable regulation; and 2) alleged deficiencies in its oil pollution prevention measures and spill prevention, control and countermeasures plan."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "At this time, DTE Energy cannot predict the impact of the final settlement."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "Beginning in May 2017, this rule is expected to reduce summertime (May - September) NOx emissions from power plants in 22 states in the eastern half of the U.S., including DTE Energy facilities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "In July 2009, DTE Energy received a NOV/FOV from the EPA alleging, among other things, that five DTE Electric power plants violated New Source Performance standards, Prevention of Significant Deterioration requirements, and operating permit requirements under the Clean Air Act."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "In March 2013, DTE Energy received a supplemental NOV from the EPA relating to the July 2009 NOV/FOV."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In August 2010, the U.S. Department of Justice, at the request of the EPA, brought a civil suit in the U.S. District Court for the Eastern District of Michigan against DTE Energy and DTE Electric, related to the June 2010 NOV/FOV and the outage work performed at Unit 2 of the Monroe Power Plant."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In August 2011, the U.S. District Court judge granted DTE Energy's motion for summary judgment in the civil case, dismissing the case and entering judgment in favor of DTE Energy and DTE Electric."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In March 2014, the U.S. District Court judge granted again DTE Energy's motion for summary judgment dismissing the civil case related to Monroe Unit 2."
+    }
+   ],
+   "sentences_with_term": 34,
+   "term": "energy"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "Modeling runs by the MDEQ suggest that emission reductions may be required by significant sources of sulfur dioxide emissions in these areas, including DTE Electric power plants and DTE Energy's Michigan coke battery facility."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "As part of the state implementation plan process, DTE Energy has worked with MDEQ to develop air permits reflecting significant SO2 emission reductions that, in combination with other non-DTE Energy sources emission reduction strategies, will help the state attain the standard and sustain its attainment."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "mdeq"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "As a result of a multimedia inspection by the EPA, EES Coke, the Michigan coke battery facility, a wholly-owned subsidiary of DTE Energy, received two FOVs related to: 1) failing to repeat benzene sampling of waste streams due to a process change and use of calibration gas that is inconsistent with the applicable regulation; and 2) alleged deficiencies in its oil pollution prevention measures and spill prevention, control and countermeasures plan."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "The EPA and the State of Michigan have also issued emission reduction regulations relating to ozone, fine particulate, regional haze, mercury, and other air pollution."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "The State of Michigan recommended designations to the EPA in October 2016 and the EPA will finalize designations by October 2017."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In August 2010, the U.S. Department of Justice, at the request of the EPA, brought a civil suit in the U.S. District Court for the Eastern District of Michigan against DTE Energy and DTE Electric, related to the June 2010 NOV/FOV and the outage work performed at Unit 2 of the Monroe Power Plant."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "DTE Electric is currently evaluating the compliance options and working with the State of Michigan on evaluating whether any controls are needed."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "Compliance schedules for individual facilities and individual waste streams are determined through issuance of new wastewater permits by the State of Michigan."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "Michigan's non-attainment area includes DTE Energy facilities in southwest Detroit and areas of Wayne County."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "Modeling runs by the MDEQ suggest that emission reductions may be required by significant sources of sulfur dioxide emissions in these areas, including DTE Electric power plants and DTE Energy's Michigan coke battery facility."
+    }
+   ],
+   "sentences_with_term": 8,
+   "term": "michigan"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "In July 2009, DTE Energy received a NOV/FOV from the EPA alleging, among other things, that five DTE Electric power plants violated New Source Performance standards, Prevention of Significant Deterioration requirements, and operating permit requirements under the Clean Air Act."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "In June 2010, the EPA issued a NOV/FOV making similar allegations related to a project and outage at Unit 2 of the Monroe Power Plant."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "In March 2013, DTE Energy received a supplemental NOV from the EPA relating to the July 2009 NOV/FOV."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "The supplemental NOV alleged additional violations relating to the New Source Review provisions under the Clean Air Act, among other things."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In August 2010, the U.S. Department of Justice, at the request of the EPA, brought a civil suit in the U.S. District Court for the Eastern District of Michigan against DTE Energy and DTE Electric, related to the June 2010 NOV/FOV and the outage work performed at Unit 2 of the Monroe Power Plant."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In September 2013, the EPA caused to be filed a motion seeking leave to amend their complaint regarding the June 2010 NOV/FOV adding additional claims related to outage work performed at the Trenton Channel and Belle River Power Plants as well as additional claims related to work performed at the Monroe Power Plant."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "nov"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000936340-17-000064",
+  "filed_date": "2017-02-09",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 1366,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 4,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "As a result of a multimedia inspection by the EPA, EES Coke, the Michigan coke battery facility, a wholly-owned subsidiary of DTE Energy, received two FOVs related to: 1) failing to repeat benzene sampling of waste streams due to a process change and use of calibration gas that is inconsistent with the applicable regulation; and 2) alleged deficiencies in its oil pollution prevention measures and spill prevention, control and countermeasures plan. EES Coke is currently working with the EPA to address the alleged violations. At this time, DTE Energy cannot predict the impact of the final settlement."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "After closure of the Shenango coke battery plant, the Allegheny County, PA Health Department issued a demand for $482,000 to resolve the facility's certain alleged clean air act violations. Shenango filed an appeal of such demand on August 19, 2016. In November 2016, the parties reached a settlement and Shenango agreed to pay $231,000."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "For more information on the closure of the Shenango coke battery plant, see Note 4 to the Consolidated Financial Statements in Item 8 of this Report, \"Acquisitions and Exit Activities.\""
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "For more information on legal proceedings and matters related to the Registrants, see Notes 9 and 18 to the Consolidated Financial Statements in Item 8 of this Report, \"Regulatory Matters\" and \"Commitments and Contingencies,\" respectively."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 4"
+   },
+   {
+    "characters": 22232,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 41,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Environmental"
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "DTE Electric"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "DTE Electric",
+      "text": "Air - DTE Electric is subject to the EPA ozone and fine particulate transport and acid rain regulations that limit power plant emissions of sulfur dioxide and nitrogen oxides. The EPA and the State of Michigan have also issued emission reduction regulations relating to ozone, fine particulate, regional haze, mercury, and other air pollution. These rules have led to controls on fossil-fueled power plants to reduce nitrogen oxides, sulfur dioxide, mercury and other emissions. Additional rulemakings may occur over the next few years which could require additional controls for sulfur dioxide, nitrogen oxides, and other hazardous air pollutants."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "DTE Electric",
+      "text": "The Cross State Air Pollution Rule (CSAPR), required further reductions of sulfur dioxide and nitrogen oxides (NOx) emissions beginning in January 2015. On September 7, 2016, the EPA finalized an update to the CSAPR ozone season program by issuing the CSAPR Update Rule. Beginning in May 2017, this rule is expected to reduce summertime (May - September) NOx emissions from power plants in 22 states in the eastern half of the U.S., including DTE Energy facilities. The CSAPR Update Rule is intended to reduce air quality impacts of the interstate transport of air pollution on downwind areas' ability to meet the 2008 ozone National Ambient Air Quality Standards implementing power sector emission budgets and NOx allowance trading programs. DTE Electric expects to meet its obligations under CSAPR. DTE Electric does not expect this rule to have a material effect on its compliance program."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "DTE Electric",
+      "text": "The Mercury and Air Toxics Standards (MATS) rule, formerly known as the Electric Generating Unit Maximum Achievable Control Technology Rule was finalized in December 2011. The MATS rule required reductions of mercury and other hazardous air pollutants beginning in April 2015. DTE Electric requested and was granted compliance date extensions for all relevant units to April 2016. In November 2014, the U.S. Supreme Court agreed to review a challenge to the MATS rule based on a narrowly focused question of how the EPA considered costs in regulating air pollutants emitted by electric utilities. In June 2015, the U.S. Supreme Court reversed the decision of the Court of Appeals for the D.C. District and remanded the MATS rule to the Court of Appeals for further consideration based on their decision that the EPA must consider costs prior to deciding to regulate under the provisions of the Clean Air Act. Subsequently, in December 2015, the Court of Appeals ordered a remand of the MATS rule back to the EPA without staying the rule. A petition to the U.S. Supreme Court for review of the D.C. Circuit's remand of the rule was denied in April 2016, leaving the MATS rule in place. DTE Electric is currently substantially in compliance with the rule at all regulated units. Although various issues surrounding the MATS rule remain subject to litigation in the D.C. Circuit, at this time DTE Electric does not expect future decisions to have a material effect on its compliance program."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "DTE Electric",
+      "text": "The EPA proposed revised air quality standards for ground level ozone in November 2014 and specifically requested comments on the form and level of the ozone standards. The standards were finalized in October 2015. The State of Michigan recommended designations to the EPA in October 2016 and the EPA will finalize designations by October 2017. DTE Electric cannot predict the financial impact of the revised ozone standards at this time."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "DTE Electric",
+      "text": "In July 2009, DTE Energy received a NOV/FOV from the EPA alleging, among other things, that five DTE Electric power plants violated New Source Performance standards, Prevention of Significant Deterioration requirements, and operating permit requirements under the Clean Air Act. In June 2010, the EPA issued a NOV/FOV making similar allegations related to a project and outage at Unit 2 of the Monroe Power Plant. In March 2013, DTE Energy received a supplemental NOV from the EPA relating to the July 2009 NOV/FOV. The supplemental NOV alleged additional violations relating to the New Source Review provisions under the Clean Air Act, among other things."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "DTE Electric",
+      "text": "In August 2010, the U.S. Department of Justice, at the request of the EPA, brought a civil suit in the U.S. District Court for the Eastern District of Michigan against DTE Energy and DTE Electric, related to the June 2010 NOV/FOV and the outage work performed at Unit 2 of the Monroe Power Plant. In August 2011, the U.S. District Court judge granted DTE Energy's motion for summary judgment in the civil case, dismissing the case and entering judgment in favor of DTE Energy and DTE Electric. In October 2011, the EPA caused to be filed a Notice of Appeal to the Court of Appeals for the Sixth Circuit. In March 2013, the Court of Appeals remanded the case to the U.S. District Court for review of the procedural component of the New Source Review notification requirements. In September 2013, the EPA caused to be filed a motion seeking leave to amend their complaint regarding the June 2010 NOV/FOV adding additional claims related to outage work performed at the Trenton Channel and Belle River Power Plants as well as additional claims related to work performed at the Monroe Power Plant. In March 2014, the U.S. District Court judge granted again DTE Energy's motion for summary judgment dismissing the civil case related to Monroe Unit 2. In April 2014, the U.S. District Court judge granted motions filed by the EPA and the Sierra Club to amend their New Source Review complaint adding additional claims for Monroe Units 1, 2, and 3, Belle River Units 1 and 2, and Trenton Channel Unit 9. In October 2014, the EPA and the U.S. Department of Justice filed a notice of appeal of the U.S. District Court judge's dismissal of the Monroe Unit 2 case. The amended New Source Review claims were all stayed until the appeal is resolved by the Court of Appeals for the Sixth Circuit. Oral arguments for the appeal occurred in December 2015. On January 10, 2017, a divided panel of the Court reversed the decision of the U.S. District Court. DTE Energy and DTE Electric have 45 days from the date of the Sixth Circuit Court judgment to petition the Court for rehearing or for a hearing en banc."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "DTE Electric",
+      "text": "The Registrants believe that the plants and generating units identified by the EPA and the Sierra Club have complied with all applicable federal environmental regulations. Depending upon the outcome of the litigation and further discussions with the EPA regarding the two NOVs/FOVs, DTE Electric could be required to install additional pollution control equipment at some or all of the power plants in question, implement early retirement of facilities where control equipment is not economical, engage in supplemental environmental programs, and/or pay fines. The Registrants cannot predict the financial impact or outcome of this matter, or the timing of its resolution."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "DTE Electric",
+      "text": "The EPA has implemented regulatory actions under the Clean Air Act to address emissions of GHGs from the utility sector and other sectors of the economy. Among these actions, the EPA finalized performance standards for emissions of carbon dioxide from new and existing EGUs. The carbon standards for new sources are not expected to have a material impact on DTE Electric, since DTE Electric has no plans to build new coal-fired generation and any potential new gas generation will be able to comply with the standards. In February 2016, the U.S. Supreme Court granted petitioners' requests for a stay of the carbon rules for existing EGUs (also known as the EPA Clean Power Plan) pending final review by the courts. The Clean Power Plan has no legal effect while the stay is in place. It is not possible to determine the potential impact of the EPA Clean Power Plan on existing sources at this time."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "DTE Electric",
+      "text": "Pending or future legislation or other regulatory actions could have a material impact on DTE Electric's operations and financial position and the rates charged to its customers. Impacts include expenditures for environmental equipment beyond what is currently planned, financing costs related to additional capital expenditures, the purchase of emission credits from market sources, higher costs of purchased power, and the retirement of facilities where control equipment is not economical. DTE Electric would seek to recover these incremental costs through increased rates charged to its utility customers, as authorized by the MPSC."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "DTE Electric",
+      "text": "To comply with air pollution requirements, DTE Electric spent approximately $2.4 billion through 2016. DTE Electric does not anticipate additional capital expenditures through 2023."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "DTE Electric",
+      "text": "Water - In response to an EPA regulation, DTE Electric was required to examine alternatives for reducing the environmental impacts of the cooling water intake structures at several of its facilities. Based on the results of completed studies and expected future studies, DTE Electric may be required to install technologies to reduce the impacts of the water intake structures. A final rule became effective in October 2015. The final rule requires studies to be completed by April 2018 to determine the type of technology needed to reduce impacts to fish. DTE Electric has initiated the process of completing the required studies. Final compliance for the installation of any required technology will be determined by each state on a case by case, site specific basis. DTE Electric is currently evaluating the compliance options and working with the State of Michigan on evaluating whether any controls are needed. These evaluations/studies may require modifications to some existing intake structures. It is not possible to quantify the impact of this rulemaking at this time."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "DTE Electric",
+      "text": "Contaminated and Other Sites - Prior to the construction of major interstate natural gas pipelines, gas for heating and other uses was manufactured locally from processes involving coal, coke, or oil. The facilities, which produced gas, have been designated as MGP sites. DTE Electric conducted remedial investigations at contaminated sites, including three former MGP sites. The investigations have revealed contamination related to the by-products of gas manufacturing at each MGP site. In addition to the MGP sites, DTE Electric is also in the process of cleaning up other contaminated sites, including the area surrounding an ash landfill, electrical distribution substations, electric generating power plants, and underground and aboveground storage tank locations. The findings of these investigations indicated that the estimated cost to remediate these sites is expected to be incurred over the next several years. At December 31, 2016 and 2015, DTE Electric had $8 million accrued for remediation. Any change in assumptions, such as remediation techniques, nature and extent of contamination, and regulatory requirements, could impact the estimate of remedial action costs for the sites and affect DTE Electric's financial position and cash flows. DTE Electric believes the likelihood of a material change to the accrued amount is remote based on current knowledge of the conditions at each site."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "DTE Electric",
+      "text": "Coal Combustion Residuals and Effluent Limitations Guidelines - A final EPA rule for the disposal of coal combustion residuals, commonly known as coal ash, became effective in October 2015. DTE Electric owns and operates three permitted engineered coal ash storage facilities to dispose of coal ash from coal-fired power plants and operates a number of smaller impoundments at its power plants. At certain facilities, the rule requires the installation of monitoring wells, compliance with groundwater standards, and the closure of basins at the end of the useful life of the associated power plant or as a basin becomes inactive. At other facilities, the rule requires ash laden waters be moved from earthen basins to steel and concrete tanks."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "DTE Electric",
+      "text": "In November 2015, the EPA finalized effluent limitations guidelines for the steam electric power generating industry which may require additional controls to be installed between 2018 and 2023. Compliance schedules for individual facilities and individual waste streams are determined through issuance of new wastewater permits by the State of Michigan. No new permits have been issued, consequently no compliance timelines have been established. Certain effluent limitations guidelines requirements will be required to be performed in conjunction with the coal combustion residuals requirements. Costs associated with the building of new facilities or installation of controls over the next 6 years to comply with coal combustion residuals requirements and effluent limitations guidelines are estimated to be approximately $296 million."
+     },
+     {
+      "heading": true,
+      "ord": 16,
+      "text": "DTE Gas"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "DTE Gas",
+      "text": "Contaminated and Other Sites - DTE Gas owns or previously owned, 14 former MGP sites. Investigations have revealed contamination related to the by-products of gas manufacturing at each site. Cleanup of six of the MGP sites is complete and the sites are closed. DTE Gas has also completed partial closure of two additional sites. Cleanup activities associated with the remaining sites will continue over the next several years. The MPSC has established a cost deferral and rate recovery mechanism for investigation and remediation costs incurred at former MGP sites. In addition to the MGP sites, DTE Gas is also in the process of cleaning up other contaminated sites, including gate stations, gas pipeline releases, and underground storage tank locations. As of December 31, 2016 and 2015, DTE Gas had $43 million and $22 million accrued for remediation, respectively. The increase in the accrual was primarily due to additional cleanup efforts identified in 2016 at an MGP site. Any change in assumptions, such as remediation techniques, nature and extent of contamination, and regulatory requirements, could impact the estimate of remedial action costs for the sites and affect DTE Gas' financial position and cash flows. DTE Gas anticipates the cost amortization methodology approved by the MPSC, which allows for amortization of the MGP costs over a ten-year period beginning with the year subsequent to the year the MGP costs were incurred, will prevent environmental costs from having a material adverse impact on DTE Gas' results of operations."
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "Non-utility"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Non-utility",
+      "text": "DTE Energy's non-utility businesses are subject to a number of environmental laws and regulations dealing with the protection of the environment from various pollutants."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Non-utility",
+      "text": "The District Attorney's office of Yolo County, California is investigating the ash management and disposition practices of Woodland Biomass Power, Ltd., and DTE Woodland, LLC, wholly-owned subsidiaries of DTE Energy (the Woodland Companies), a renewable wood-fired power generation facility. The District Attorney has alleged that some of the ash generated at the Woodland Companies' generating facility should have been characterized and handled as hazardous waste under California regulation. Woodland is cooperating with the investigation, and has committed to remove or remediate any ash that was improperly characterized. The investigation will likely result in a negotiated settlement, including reimbursement of the District Attorney's investigation costs. As of December 31, 2016, DTE Energy had approximately $4 million accrued for this matter. Changes in estimated remediation and settlement costs, if any, that occur upon completion of the investigation are not expected to have a material impact on DTE Energy's Consolidated Financial Statements."
+     },
+     {
+      "heading": true,
+      "ord": 21,
+      "text": "Other"
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Other",
+      "text": "In 2010, the EPA finalized a new one-hour sulfur dioxide ambient air quality standard that requires states to submit plans for non-attainment areas to be in compliance by 2018. Michigan's non-attainment area includes DTE Energy facilities in southwest Detroit and areas of Wayne County. Modeling runs by the MDEQ suggest that emission reductions may be required by significant sources of sulfur dioxide emissions in these areas, including DTE Electric power plants and DTE Energy's Michigan coke battery facility. As part of the state implementation plan process, DTE Energy has worked with MDEQ to develop air permits reflecting significant SO2 emission reductions that, in combination with other non-DTE Energy sources emission reduction strategies, will help the state attain the standard and sustain its attainment. Since several non-DTE Energy sources are also part of the proposed compliance plan, DTE Energy is unable to determine the full impact of the final required emissions reductions at this time."
+     },
+     {
+      "heading": true,
+      "ord": 23,
+      "text": "Synthetic Fuel Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Synthetic Fuel Guarantees",
+      "text": "DTE Energy discontinued the operations of its synthetic fuel production facilities throughout the United States as of December 31, 2007. DTE Energy provided certain guarantees and indemnities in conjunction with the sales of interests in its synfuel facilities. The guarantees cover potential commercial, environmental, oil price, and tax-related obligations that will survive until 90 days after expiration of all applicable statutes of limitations. DTE Energy estimates that its maximum potential liability under these guarantees at December 31, 2016 is approximately $620 million. Payments under these guarantees are considered remote."
+     },
+     {
+      "heading": true,
+      "ord": 25,
+      "text": "REF Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "REF Guarantees",
+      "text": "DTE Energy has provided certain guarantees and indemnities in conjunction with the sales of interests in or lease of its REF facilities. The guarantees cover potential commercial, environmental, and tax-related obligations that will survive until 90 days after expiration of all applicable statutes of limitations. DTE Energy estimates that its maximum potential liability under these guarantees at December 31, 2016 is approximately $279 million. Payments under these guarantees are considered remote."
+     },
+     {
+      "heading": true,
+      "ord": 27,
+      "text": "NEXUS Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "NEXUS Guarantees",
+      "text": "NEXUS entered into certain 15-year capacity lease agreements for the transportation of natural gas with DTE Gas and Texas Eastern Transmission, LP, an unrelated third party. Pursuant to the terms of those agreements, in December 2016, DTE Energy executed separate guarantee agreements with DTE Gas and Texas Eastern Transmission, LP, with maximum potential payments totaling $44 million and $6 million, respectively; each representing 50% of all payment obligations due and payable by NEXUS. Should NEXUS fail to perform under the terms of those agreements, DTE Energy is required to perform on its behalf. Each guarantee terminates at the earlier of (i) such time as all of the guaranteed obligations have been fully performed, or (ii) two months following the end of the primary term of the capacity lease agreements. The amount of each guarantee decreases annually as payments are made by NEXUS to each of the aforementioned counterparties. Payments under these guarantees are considered remote."
+     },
+     {
+      "heading": true,
+      "ord": 29,
+      "text": "Other Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Other Guarantees",
+      "text": "In certain limited circumstances, the Registrants enter into contractual guarantees. The Registrants may guarantee another entity's obligation in the event it fails to perform and may provide guarantees in certain indemnification agreements. Finally, the Registrants may provide indirect guarantees for the indebtedness of others. DTE Energy's guarantees are not individually material with maximum potential payments totaling $55 million at December 31, 2016. Payments under these guarantees are considered remote."
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Other Guarantees",
+      "text": "DTE Energy is periodically required to obtain performance surety bonds in support of obligations to various governmental entities and other companies in connection with its operations. As of December 31, 2016, DTE Energy had approximately $56 million of performance bonds outstanding. In the event that such bonds are called for nonperformance, DTE Energy would be obligated to reimburse the issuer of the performance bond. DTE Energy is released from the performance bonds as the contractual performance is completed and does not believe that a material amount of any currently outstanding performance bonds will be called."
+     },
+     {
+      "heading": true,
+      "ord": 32,
+      "text": "Labor Contracts"
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Labor Contracts",
+      "text": "There are several bargaining units for DTE Energy's approximately 4,800 represented employees, including DTE Electric's approximately 2,600 represented employees. The majority of the represented employees are under contracts that expire in 2017 and 2020."
+     },
+     {
+      "heading": true,
+      "ord": 34,
+      "text": "Purchase Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Purchase Commitments",
+      "text": "As of December 31, 2016, the Registrants were party to numerous long-term purchase commitments relating to a variety of goods and services required for their businesses. These agreements primarily consist of fuel supply commitments and renewable energy contracts for the Registrants, as well as energy trading contracts for DTE Energy. The Registrants estimate the following commitments from 2017 through 2051 for DTE Energy, and 2017 through 2033 for DTE Electric, as detailed in the following table:"
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "Purchase Commitments",
+      "text": "DTE Energy | DTE Electric\n(In millions)\n2017 | $ | 2,394 | $ | 515\n2018 | 1,226 | 520\n2019 | 570 | 165\n2020 | 412 | 104\n2021 | 373 | 104\n2022 and thereafter | 2,745 | 904\n$ | 7,720 | $ | 2,312"
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "Purchase Commitments",
+      "text": "Annual capital expenditures and contributions to equity method investees in 2017 for DTE Energy and DTE Electric are expected to be approximately $3.0 billion and $1.4 billion, respectively. The Registrants have made certain commitments in connection with the estimated 2017 annual capital expenditures and contributions to equity method investees."
+     },
+     {
+      "heading": true,
+      "ord": 38,
+      "text": "Other Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Other Contingencies",
+      "text": "The Registrants are involved in certain other legal, regulatory, administrative, and environmental proceedings before various courts, arbitration panels, and governmental agencies concerning claims arising in the ordinary course of business. These proceedings include certain contract disputes, additional environmental reviews and investigations, audits, inquiries from various regulators, and pending judicial matters. The Registrants cannot predict the final disposition of such proceedings. The Registrants regularly review legal matters and record provisions for claims that they can estimate and are considered probable of loss. The resolution of these pending proceedings is not expected to have a material effect on the Registrants' Consolidated Financial Statements in the periods they are resolved."
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "Other Contingencies",
+      "text": "For a discussion of contingencies related to regulatory matters and derivatives, see Notes 9 and 13 to the Consolidated Financial Statements, \"Regulatory Matters\" and \"Financial and Other Derivative Instruments,\" respectively."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "NOTE 18 - COMMITMENTS AND CONTINGENCIES",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634017000064/dteenergy2016123110k.htm"
+ },
+ "terms_not_found": [],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA; MDEQ",
+  "filings_with_mention": 1,
+  "first_mention": {
+   "accession": "0000936340-16-000243",
+   "filed_date": "2016-02-10",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "The Michigan coke battery facility received and responded to information requests from the EPA that resulted in the issuance of a NOV in June 2007 alleging potential maximum achievable control technologies and new source review violations. The EPA is in the process of reviewing DTE Energy's position of demonstrated compliance and has not initiated escalated enforcement. At this time, DTE Energy cannot predict the impact of this issue but expects no further action. Furthermore, the Michigan coke battery facility is the subject of an investigation by the MDEQ concerning visible emissions readings that resulted from DTE Energy self reporting to MDEQ questionable activities by an employee of a contractor hired by DTE Energy to perform the visible emissions readings. At this time, DTE Energy cannot predict the impact of this investigation.",
+   "paragraph_id": "par_1e16af15c6147564",
+   "paragraph_text": "The Michigan coke battery facility received and responded to information requests from the EPA that resulted in the issuance of a NOV in June 2007 alleging potential maximum achievable control technologies and new source review violations. The EPA is in the process of reviewing DTE Energy's position of demonstrated compliance and has not initiated escalated enforcement. At this time, DTE Energy cannot predict the impact of this issue but expects no further action. Furthermore, the Michigan coke battery facility is the subject of an investigation by the MDEQ concerning visible emissions readings that resulted from DTE Energy self reporting to MDEQ questionable activities by an employee of a contractor hired by DTE Energy to perform the visible emissions readings. At this time, DTE Energy cannot predict the impact of this investigation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634016000243/dteenergy2015123110k.htm"
+  },
+  "id": "inq_ed58fbee91e6da29",
+  "last_mention": [
+   {
+    "accession": "0000936340-16-000243",
+    "filed_date": "2016-02-10",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "The Michigan coke battery facility received and responded to information requests from the EPA that resulted in the issuance of a NOV in June 2007 alleging potential maximum achievable control technologies and new source review violations. The EPA is in the process of reviewing DTE Energy's position of demonstrated compliance and has not initiated escalated enforcement. At this time, DTE Energy cannot predict the impact of this issue but expects no further action. Furthermore, the Michigan coke battery facility is the subject of an investigation by the MDEQ concerning visible emissions readings that resulted from DTE Energy self reporting to MDEQ questionable activities by an employee of a contractor hired by DTE Energy to perform the visible emissions readings. At this time, DTE Energy cannot predict the impact of this investigation.",
+    "paragraph_id": "par_1e16af15c6147564",
+    "paragraph_text": "The Michigan coke battery facility received and responded to information requests from the EPA that resulted in the issuance of a NOV in June 2007 alleging potential maximum achievable control technologies and new source review violations. The EPA is in the process of reviewing DTE Energy's position of demonstrated compliance and has not initiated escalated enforcement. At this time, DTE Energy cannot predict the impact of this issue but expects no further action. Furthermore, the Michigan coke battery facility is the subject of an investigation by the MDEQ concerning visible emissions readings that resulted from DTE Energy self reporting to MDEQ questionable activities by an employee of a contractor hired by DTE Energy to perform the visible emissions readings. At this time, DTE Energy cannot predict the impact of this investigation.",
+    "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634016000243/dteenergy2015123110k.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 1,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA and MDEQ: Michigan coke battery NOV and emissions investigation"
+ },
+ "ticker": "DTE",
+ "truncated": false,
+ "verify_version": "1"
+}

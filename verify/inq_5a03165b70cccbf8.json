@@ -1,0 +1,286 @@
+{
+ "cik": "0001701605",
+ "company_name": "Baker Hughes Co",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "iraq"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "limited"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "unaoil"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "While the Company's review remains ongoing, in September 2021, the Company voluntarily informed the Office of Foreign Assets Control (\"OFAC\") that non-U.S. Baker Hughes affiliates in two foreign countries appear to have received payments, involving U.S. touchpoints, that are subject to debt restrictions pursuant to applicable U.S. sanctions laws."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "affiliates"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "closed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cooperated"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "dealings"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "enforcement"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "While the Company's review remains ongoing, in September 2021, the Company voluntarily informed the Office of Foreign Assets Control (\"OFAC\") that non-U.S. Baker Hughes affiliates in two foreign countries appear to have received payments, involving U.S. touchpoints, that are subject to debt restrictions pursuant to applicable U.S. sanctions laws."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "informed"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "We sometimes enter into consortium or similar arrangements for certain projects primarily in our Oilfield Equipment segment."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "similar"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Although the value of the payments in connection with the identified transactions is immaterial, the Company is unable to determine at this time if any remedial or other actions may be taken by OFAC."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "taken"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001701605-22-000050",
+  "filed_date": "2022-02-11",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 182,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The information with respect to Item 3. Legal Proceedings is contained in \"Note 19. Commitments and Contingencies\" of the Notes to Consolidated Financial Statements in Item 8 herein."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 19"
+   },
+   {
+    "characters": 16279,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 15,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "LITIGATION"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "LITIGATION",
+      "text": "We are subject to legal proceedings arising in the ordinary course of our business. Because legal proceedings are inherently uncertain, we are unable to predict the ultimate outcome of such matters. We record a liability for those contingencies where the incurrence of a loss is probable and the amount can be reasonably estimated. Based on the opinion of management, we do not expect the ultimate outcome of currently pending legal proceedings to have a material adverse effect on our results of operations, financial position or cash flows. However, there can be no assurance as to the ultimate outcome of these matters."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "LITIGATION",
+      "text": "In January 2013, INEOS and Naphtachimie initiated expertise proceedings in Aix-en-Provence, France arising out of a fire at a chemical plant owned by INEOS in Lavera, France, which resulted in a 15-day plant shutdown and destruction of a steam turbine, which was part of a compressor train owned by Naphtachimie. The most recent quantification of the alleged damages is €250 million. Two of the Company's subsidiaries (and 17 other companies) were notified to participate in the proceedings. The proceedings are ongoing, and at this time, there is no indication that the Company's subsidiaries were involved in the incident. Although the outcome of the claims remains uncertain, our insurer has accepted coverage and is defending the Company in the expertise proceeding."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "LITIGATION",
+      "text": "On July 31, 2018, International Engineering & Construction S.A. (\"IEC\") initiated arbitration proceedings in New York administered by the International Center for Dispute Resolution (\"ICDR\") against the Company and its subsidiaries arising out of a series of sales and service contracts entered between IEC and the Company's subsidiaries for the sale and installation of LNG plants and related power generation equipment in Nigeria (\"Contracts\"). Prior to the filing of the IEC Arbitration, the Company's subsidiaries made demands for payment due under the Contracts. On August 15, 2018, the Company's subsidiaries initiated a separate demand for ICDR arbitration against IEC for claims of additional costs and amounts due under the Contracts. On October 10, 2018, IEC filed a Petition to Compel Arbitration in the United States District Court for the Southern District of New York against the Company seeking to compel non-signatory Baker Hughes entities to participate in the arbitration filed by IEC. The complaint is captioned International Engineering & Construction S.A. et al. v. Baker Hughes, a GE company, LLC, et al. No. 18-cv-09241 (\"S.D.N.Y 2018\"); this action was dismissed by the Court on August 13, 2019. In the arbitration, IEC alleges breach of contract and other claims against the Company and its subsidiaries and seeks recovery of alleged compensatory damages, in addition to reasonable attorneys' fees, expenses and arbitration costs. On March 15, 2019, IEC amended its request for arbitration to alleged damages of $591 million of lost profits plus unspecified additional costs based on alleged non-performance of the contracts in dispute. The arbitration hearing was held from December 9, 2019 to December 20, 2019. On March 3, 2020, IEC amended their damages claim to $700 million of alleged loss cash flow or, in the alternative, $244.9 million of lost profits and various costs based on alleged non-performance of the contracts in dispute, and in addition $4.8 million of liquidated damages, $58.6 million in take-or-pay costs of feed gas, and unspecified additional costs of rectification and take-or-pay future obligations, plus unspecified interest and attorneys' fees. On May 3, 2020, the arbitration panel dismissed IEC's request for take-or-pay damages. On May 29, 2020, IEC quantified their claim for legal fees at $14.2 million and reduced their alternative claim from $244.9 million to approximately $235 million. The Company and its subsidiaries have contested IEC's claims and are pursuing claims for compensation under the contracts. On October 31, 2020, the ICDR notified the arbitration panel's final award, which dismissed the majority of IEC's claims and awarded a portion of the Company's claims. On January 27, 2021, IEC filed a petition to vacate the arbitral award in the Supreme Court of New York, County of New York. On March 5, 2021, the Company filed a petition to confirm the arbitral award, and on March 8, 2021, the Company removed the matter to the United States District Court for the Southern District of New York. On November 16, 2021, the court granted the Company's petition to confirm the award and denied IEC's petition to vacate. On February 3, 2022, IEC initiated another arbitration proceeding in New York administered by the ICDR against certain of the Company's subsidiaries arising out of the same project which formed the basis of the first arbitration. At this time, we are not able to predict the outcome of this proceeding."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "LITIGATION",
+      "text": "On March 15, 2019 and March 18, 2019, the City of Riviera Beach Pension Fund and Richard Schippnick, respectively, filed in the Delaware Court of Chancery shareholder derivative lawsuits for and on the Company's behalf against GE, the then-current members of the Board of Directors of the Company and the Company as a nominal defendant, related to the decision to (i) terminate the contractual prohibition barring GE from selling any of the Company's shares before July 3, 2019; (ii) repurchase $1.5 billion in the Company's stock from GE; (iii) permit GE to sell approximately $2.5 billion in the Company's stock through a secondary offering; and (iv) enter into a series of other agreements and amendments that will govern the ongoing relationship between the Company and GE (collectively, the \"2018 Transactions\"). The complaints in both lawsuits allege, among other things, that GE, as the Company's controlling stockholder, and the members of the Company's Board of Directors breached their fiduciary duties by entering into the 2018 Transactions. The relief sought in the complaints includes a request for a declaration that the defendants breached their fiduciary duties, that GE was unjustly enriched, disgorgement of profits, an award of damages sustained by the Company, pre- and post-judgment interest, and attorneys' fees and costs. On March 21, 2019, the Chancery Court entered an order consolidating the Schippnick and City of Riviera Beach complaints under consolidated C.A. No. 2019-0201-AGB, styled in re Baker Hughes, a GE company derivative litigation. On May 10, 2019, Plaintiffs voluntarily dismissed their claims against the members of the Company's Conflicts Committee, and on May 15, 2019, Plaintiffs voluntarily dismissed their claims against former Baker Hughes director Martin Craighead. On June 7, 2019, the defendants and nominal defendant filed a motion to dismiss the lawsuit on the ground that the derivative plaintiffs failed to make a demand on the Company's Board of Directors to pursue the claims itself, and GE and the Company's Board of Directors filed a motion to dismiss the lawsuit on the ground that the complaint failed to state a claim on which relief can be granted. The Chancery Court denied the motions on October 8, 2019, except granted GE's motion to dismiss the unjust enrichment claim against it. On October 31, 2019, the Company's Board of Directors designated a Special Litigation Committee and empowered it with full authority to investigate and evaluate the allegations and issues raised in the derivative litigation. The Special Litigation Committee filed a motion to stay the derivative litigation during its investigation. On December 3, 2019, the Chancery Court granted the motion and stayed the derivative litigation until June 1, 2020. On May 20, 2020, the Chancery Court granted an extension of the stay to October 1, 2020, and on September 29, 2020, the Court granted a further extension of the stay to October 15, 2020. On October 13, 2020, the Special Litigation Committee filed its report with the Court. At this time, we are not able to predict the outcome of these claims."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "LITIGATION",
+      "text": "On August 13, 2019, Tri-State Joint Fund filed in the Delaware Court of Chancery, a shareholder class action lawsuit for and on the behalf of itself and all similarly situated public stockholders of Baker Hughes Incorporated (\"BHI\") against the General Electric Company (\"GE\"), the former members of the Board of Directors of BHI, and certain former BHI Officers alleging breaches of fiduciary duty, aiding and abetting, and other claims in connection with the combination of BHI and the oil and gas business (\"GE O&G\") of GE (\"the Transactions\"). On October 28, 2019, City of Providence filed in the Delaware Court of Chancery a shareholder class action lawsuit for and on behalf of itself and all similarly situated public shareholders of BHI against GE, the former members of the Board of Directors of BHI, and certain former BHI Officers alleging substantially the same claims in connection with the Transactions. The relief sought in these complaints include a request for a declaration that Defendants breached their fiduciary duties, an award of damages, pre- and post-judgment interest, and attorneys' fees and costs. The lawsuits have been consolidated, and plaintiffs filed a consolidated class action complaint on December 17, 2019 against certain former BHI officers alleging breaches of fiduciary duty and against GE for aiding and abetting those breaches. The December 2019 complaint omitted the former members of the Board of Directors of BHI, except for Mr. Craighead who also served as President and CEO of BHI. Mr. Craighead and Ms. Ross, who served as Senior Vice President and Chief Financial Officer of BHI, remain named in the December 2019 complaint along with GE. The relief sought in the consolidated complaint includes a declaration that the former BHI officers breached their fiduciary duties and that GE aided and abetted those breaches, an award of damages, pre- and post-judgment interest, and attorneys' fees and costs. On or around February 12, 2020, the defendants filed motions to dismiss the lawsuit on the grounds that the complaint failed to state a claim on which relief could be granted. On or around October 27, 2020, the Chancery Court granted GE's motion to dismiss, and granted in part the motion to dismiss filed by Mr. Craighead and Ms. Ross, thereby dismissing all of the claims against GE and Ms. Ross, and all but one of the claims against Mr. Craighead. At this time, we are not able to predict the outcome of the remaining claim."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "LITIGATION",
+      "text": "On December 11, 2019, BMC Software, Inc. (\"BMC\") filed a lawsuit in federal court in the Southern District of Texas against Baker Hughes, a GE company, LLC alleging trademark infringement, unfair competition, and unjust enrichment, arising out of the Company's use of its new logo and affiliated branding. On January 1, 2020, BMC amended its complaint to add Baker Hughes Company. The relief sought in the complaint includes a request for injunctive relief, an award of damages (including punitive damages), pre- and post-judgment interest, and attorneys' fees and costs. At this time, we are not able to predict the outcome of these claims."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "LITIGATION",
+      "text": "In December 2020, the Company received notice that the SEC is conducting a formal investigation that the Company understands is related to its books and records and internal controls regarding sales of its products and services in projects impacted by U.S. sanctions. The Company is cooperating with the SEC and providing requested information. The Company has also initiated an internal review with the assistance of external legal counsel regarding internal controls and compliance related to U.S. sanctions requirements. While the Company's review remains ongoing, in September 2021, the Company voluntarily informed the Office of Foreign Assets Control (\"OFAC\") that non-U.S. Baker Hughes affiliates in two foreign countries appear to have received payments, involving U.S. touchpoints, that are subject to debt restrictions pursuant to applicable U.S. sanctions laws. Although the value of the payments in connection with the identified transactions is immaterial, the Company is unable to determine at this time if any remedial or other actions may be taken by OFAC. The Company provided a copy of the letter to the SEC, and, as the SEC investigation is ongoing, the Company cannot anticipate the timing, outcome or possible impact of the investigation or review, financial or otherwise."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "LITIGATION",
+      "text": "We insure against risks arising from our business to the extent deemed prudent by our management and to the extent insurance is available, but no assurance can be given that the nature and amount of that insurance will be sufficient to fully indemnify us against liabilities arising out of pending or future legal proceedings or other claims. Most of our insurance policies contain deductibles or self-insured retentions in amounts we deem prudent and for which we are responsible for payment. In determining the amount of self-insurance, it is our policy to self-insure those losses that are predictable, measurable and recurring in nature, such as claims for automobile liability, general liability and workers compensation."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "ENVIRONMENTAL MATTERS"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "ENVIRONMENTAL MATTERS",
+      "text": "Item 103 of SEC Regulation S-K requires disclosure of certain environmental matters when a governmental authority is a party to the proceedings and such proceedings involve potential monetary sanctions that the Company reasonably believes will exceed a specified threshold. The Company uses a threshold of $1 million for such proceedings. Applying this threshold, there are no environmental matters to disclose for this period."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "ENVIRONMENTAL MATTERS",
+      "text": "Estimated remediation costs are accrued using currently available facts, existing environmental permits, technology and enacted laws and regulations. Our cost estimates are developed based on internal evaluations and are not discounted. Accruals are recorded when it is probable that we will be obligated to pay for environmental site evaluation, remediation or related activities, and such costs can be reasonably estimated. As additional information becomes available, accruals are adjusted to reflect current cost estimates. Ongoing environmental compliance costs, such as obtaining or renewing environmental permits, installation of pollution control equipment and waste disposal are expensed as incurred. Where we have been identified as a potentially responsible party in a U.S. federal or state Comprehensive Environmental Response, Compensation and Liability Act (\"Superfund\") site, we accrue our share, if known, of the estimated remediation costs of the site. This share is based on the ratio of the estimated volume of waste we contributed to the site to the total volume of waste disposed at the site."
+     },
+     {
+      "heading": true,
+      "ord": 12,
+      "text": "OTHER"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "OTHER",
+      "text": "In the normal course of business with customers, vendors and others, we have entered into off-balance sheet arrangements, such as surety bonds for performance, letters of credit and other bank issued guarantees. We also provide guarantees to GE Capital on behalf of a customer who has entered into financing arrangements with GE Capital. Total off-balance sheet arrangements were approximately $4.5 billion at December 31, 2021. It is not practicable to estimate the fair value of these financial instruments. None of the off-balance sheet arrangements either has, or is likely to have, a material effect on our financial position, results of operations or cash flows. We also had commitments outstanding for purchase obligations for each of the five years in the period ending December 31, 2026 of $1,304 million, $119 million, $127 million, $46 million and $40 million, respectively, and $65 million in the aggregate thereafter."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "OTHER",
+      "text": "We sometimes enter into consortium or similar arrangements for certain projects primarily in our Oilfield Equipment segment. Under such arrangements, each party is responsible for performing a certain scope of work within the total scope of the contracted work, and the obligations expire when all contractual obligations are completed. The failure or inability, financially or otherwise, of any of the parties to perform their obligations could impose additional costs and obligations on us. These factors could result in unanticipated costs to complete the project, liquidated damages or contract disputes."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160522000050/bkr-20211231.htm"
+ },
+ "terms_not_found": [
+  "iraq",
+  "limited",
+  "unaoil",
+  "closed",
+  "cooperated",
+  "dealings",
+  "enforcement"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "DOJ; SEC",
+  "filings_with_mention": 11,
+  "first_mention": {
+   "accession": "0001701605-19-000038",
+   "filed_date": "2019-04-30",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "In March 2019, the Company received a document request from the United States Department of Justice (the \"DOJ\") related to certain of the Company's operations in Iraq and its dealings with Unaoil Limited and its affiliates. The Company is cooperating with the DOJ in connection with this request and any related matters.",
+   "paragraph_id": "par_545e45ef7e79a962",
+   "paragraph_text": "In March 2019, the Company received a document request from the United States Department of Justice (the \"DOJ\") related to certain of the Company's operations in Iraq and its dealings with Unaoil Limited and its affiliates. The Company is cooperating with the DOJ in connection with this request and any related matters. In addition, the Company has agreed to toll any statute of limitations in connection with the matters subject to the DOJ's document request until December 2019.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160519000038/bhge-2019033110xq.htm"
+  },
+  "id": "inq_5a03165b70cccbf8",
+  "last_mention": [
+   {
+    "accession": "0001701605-21-000113",
+    "filed_date": "2021-10-22",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In March 2019, the Company received a document request from the United States Department of Justice (the \"DOJ\") related to certain of the Company's operations in Iraq and its dealings with Unaoil Limited and its affiliates. In December 2019, the Company received a similar document request from the SEC. The Company has cooperated with the DOJ and the SEC in connection with their requests and any related matters. On September 30, 2021, the Company was informed that the matter has been closed and no enforcement action has been taken.",
+    "paragraph_id": "par_f8300269ad958e0d",
+    "paragraph_text": "In March 2019, the Company received a document request from the United States Department of Justice (the \"DOJ\") related to certain of the Company's operations in Iraq and its dealings with Unaoil Limited and its affiliates. In December 2019, the Company received a similar document request from the SEC. The Company has cooperated with the DOJ and the SEC in connection with their requests and any related matters. On September 30, 2021, the Company was informed that the matter has been closed and no enforcement action has been taken.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160521000113/bkr-20210930.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 11,
+  "merged_from": [
+   "inq_a043635f42f61d44"
+  ],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "DOJ and SEC: Iraq operations and Unaoil document requests"
+ },
+ "ticker": "BKR",
+ "truncated": false,
+ "verify_version": "1"
+}

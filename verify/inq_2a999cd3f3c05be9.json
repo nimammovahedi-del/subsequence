@@ -1,0 +1,896 @@
+{
+ "cik": "0001276187",
+ "company_name": "Energy Transfer LP",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$200000"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 18,
+     "sentence": "While we believe that even if any one or more of the environmental proceedings listed above were decided against us, it would not be material to our financial position, results of operations or cash flows, we are required to report environmental governmental proceedings if we reasonably believe that such proceedings will result in monetary sanctions in excess of $100,000."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "000"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "On November 8, 2019, PHMSA issued a Final Order that withdrew three alleged violations and reduced the civil penalty from $1,539,800 to $1,019,200."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "200"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 64,
+     "sentence": "Our operations are subject to extensive federal, tribal, state and local environmental and safety laws and regulations that require expenditures to ensure compliance, including related to air emissions and wastewater discharges, at operating facilities and for remediation at current and former facilities as well as waste disposal sites."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "air"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 14,
+     "sentence": "In January 2019, we received notice from the DOJ on behalf of the EPA that a civil penalty enforcement action was being pursued under the Clean Water Act for an estimated 450 barrel crude oil release from the Mid-Valley Pipeline operated by SPLP and owned by Mid-Valley Pipeline Corporation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 43,
+     "sentence": "On January 11, 2018, environmental groups and a trade association filed suit against the U.S. Army Corps of Engineers (\"USACE\") in the United States District Court for the Middle District of Louisiana alleging violations of the National Environmental Policy Act, the Clean Water Act, and the Rivers and Harbors Act."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "clean"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "finding"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "fov"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "Energy Transfer Company Field Services received NOV REG-0569-1701 on June 6, 2017 for emission events that occurred January 1, 2017 through April 16, 2017 at the Jal 3 gas plant."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "On September 11, 2017, the New Mexico Environmental Department sent ETO a settlement offer to resolve the NOV for a penalty of $596,278."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "Energy Transfer Company Field Services received NOV REG-0569-1702 on December 8, 2017 for emission events that occurred April 17, 2017 through September 23, 2017 at the Jal 3 gas plant."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "On January 31, 2018, ETO received a settlement offer to resolve the NOV for a penalty of $602,138."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 10,
+     "sentence": "Energy Transfer Company Field Services received NOV REG-0569-1801 on February 13, 2018 for emission events that occurred September 25, 2017 through December 29, 2017 at the Jal 3 gas plant."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 10,
+     "sentence": "On June, 11, 2018, the New Mexico Environmental Department sent ETO a settlement offer to resolve the NOV for a penalty of $268,213."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 12,
+     "sentence": "Energy Transfer Company Field Services received NOV REG-0569-1802 from the New Mexico Environmental Department on July 25, 2018 for emission events that occurred January 1, 2018 through April 30, 2018 at the Jal 3 gas plant."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 12,
+     "sentence": "On September 25, 2018, ETO received a settlement offer to resolve the NOV for a penalty of $1,151,499."
+    }
+   ],
+   "sentences_with_term": 10,
+   "term": "nov"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "ETC Sunoco Holdings LLC and Sunoco (R&M), LLC (collectively, \"Sunoco\") are defendants in lawsuits alleging MTBE contamination of groundwater."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "As of December 31, 2019, Sunoco is a defendant in five cases, including one case each initiated by the States of Maryland and Rhode Island, one by the Commonwealth of Pennsylvania and two by the Commonwealth of Puerto Rico."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "The actions brought by the State of Maryland and Commonwealth of Pennsylvania have also named as defendants ETO, ETP Holdco Corporation, and Sunoco Partners Marketing & Terminals L.P. (\"SPMT\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "In addition, the Partnership provides logistics services to PES under commercial contracts and Sunoco LP has historically purchased refined products from PES."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "In addition, Sunoco LP has been successful at acquiring alternative supplies to replace fuel volume lost from PES and does not anticipate any material impact to its business going forward."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "ETC Sunoco Holdings LLC and Sunoco (R&M), LLC (collectively, \"Sunoco\") are defendants in lawsuits alleging MTBE contamination of groundwater."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "As of December 31, 2019, Sunoco is a defendant in five cases, including one case each initiated by the States of Maryland and Rhode Island, one by the Commonwealth of Pennsylvania and two by the Commonwealth of Puerto Rico."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "The actions brought by the State of Maryland and Commonwealth of Pennsylvania have also named as defendants ETO, ETP Holdco Corporation, and Sunoco Partners Marketing & Terminals L.P. (\"SPMT\")."
+    }
+   ],
+   "sentences_with_term": 13,
+   "term": "sunoco"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "trc"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "usepa"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "The plaintiffs, state-level governmental entities, assert product liability, nuisance, trespass, negligence, violation of environmental laws, and/or deceptive business practices claims."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "In October 2016, PHMSA issued a Notice of Probable Violation (\"NOPVs\") and a Proposed Compliance Order (\"PCO\") related to ETO's West Texas Gulf pipeline in connection with repairs being carried out on the pipeline and other administrative and procedural findings."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "The plaintiffs, state-level governmental entities, assert product liability, nuisance, trespass, negligence, violation of environmental laws, and/or deceptive business practices claims."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "violation"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001276187-20-000011",
+  "filed_date": "2020-02-21",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 11203,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 20,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "ETC Sunoco Holdings LLC and Sunoco (R&M), LLC (collectively, \"Sunoco\") are defendants in lawsuits alleging MTBE contamination of groundwater. The plaintiffs, state-level governmental entities, assert product liability, nuisance, trespass, negligence, violation of environmental laws, and/or deceptive business practices claims. The plaintiffs seek to recover compensatory damages, and in some cases also seek natural resource damages, injunctive relief, punitive damages, and attorneys' fees."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "As of December 31, 2019, Sunoco is a defendant in five cases, including one case each initiated by the States of Maryland and Rhode Island, one by the Commonwealth of Pennsylvania and two by the Commonwealth of Puerto Rico. The more recent Puerto Rico action is a companion case alleging damages for additional sites beyond those at issue in the initial Puerto Rico action. The actions brought by the State of Maryland and Commonwealth of Pennsylvania have also named as defendants ETO, ETP Holdco Corporation, and Sunoco Partners Marketing & Terminals L.P. (\"SPMT\")."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "It is reasonably possible that a loss may be realized in the remaining cases; however, we are unable to estimate the possible loss or range of loss in excess of amounts accrued. An adverse determination with respect to one or more of the MTBE cases could have a significant impact on results of operations during the period in which any such adverse determination occurs, but such an adverse determination likely would not have a material adverse effect on the Partnership's consolidated financial position."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "In October 2016, PHMSA issued a Notice of Probable Violation (\"NOPVs\") and a Proposed Compliance Order (\"PCO\") related to ETO's West Texas Gulf pipeline in connection with repairs being carried out on the pipeline and other administrative and procedural findings. The case went to hearing in March 2017. On November 14, 2019, PHMSA issued a Final Order that upheld the two alleged violations and resultant civil penalty in the amount of $251,800. The full payment was made on November 27, 2019, and the case is now closed."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "In April 2016, PHMSA issued a NOPV, PCO and Proposed Civil Penalty related to certain welding practices and procedures followed during construction of ETO's Permian Express 2 pipeline system in Texas. The case went to hearing before an Administrative Hearing Officer in November 2016. Recently, PHMSA issued a Final Order withdrawing two of the five alleged violations and resulting in a reduction of the civil penalty from $1,278,100 to $882,600 along with ordering compliance actions."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "In July 2016, PHMSA issued a NOPV, PCO and proposed civil penalty to our West Texas Gulf pipeline in connection with inspection and maintenance activities related to a 2013 incident on our crude oil pipeline near Wortham, Texas. The case went to hearing in March 2017. The Proposed Compliance Order was fully withdrawn. On November 8, 2019, PHMSA issued a Final Order that withdrew three alleged violations and reduced the civil penalty from $1,539,800 to $1,019,200. The full payment was made on December 9, 2019 and the case is now closed."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "In late 2016, FERC Enforcement Staff began a non-public investigation of Rover's removal of the Stoneman House, a potential historic structure, in connection with Rover's application for permission to construct a new interstate natural gas pipeline and related facilities. In mid-2017, FERC Enforcement Staff began a non-public investigation regarding allegations that diesel fuel may have been included in the drilling mud at the Tuscarawas River horizontal directional drilling (\"HDD\") operations. Rover and the Partnership are cooperating with the investigations. Enforcement Staff has provided Rover its non-public preliminary findings regarding those investigations. The company disagrees with those findings and intends to vigorously defend against any potential penalty. Given the stage of the proceedings, and the non-public nature of the investigation, the Partnership is unable at this time to provide an assessment of the potential outcome or range of potential liability, if any."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "On November 3, 2017, the State of Ohio and the Ohio Environmental Protection Agency (\"Ohio EPA\") filed suit against Rover and other defendants (collectively, the \"Defendants\") seeking to recover approximately $2.6 million in civil penalties allegedly owed and certain injunctive relief related to permit compliance. The Defendants filed several motions to dismiss, which were granted on all counts. The Ohio EPA appealed, and on December 9, 2019, the Fifth District court of appeals entered a unanimous judgment affirming the trial court. The Ohio EPA sought review from the Ohio Supreme Court, which Defendants intend to oppose."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "",
+      "text": "Energy Transfer Company Field Services received NOV REG-0569-1701 on June 6, 2017 for emission events that occurred January 1, 2017 through April 16, 2017 at the Jal 3 gas plant. On September 11, 2017, the New Mexico Environmental Department sent ETO a settlement offer to resolve the NOV for a penalty of $596,278. Negotiations for this settlement offer are ongoing."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "",
+      "text": "Energy Transfer Company Field Services received NOV REG-0569-1702 on December 8, 2017 for emission events that occurred April 17, 2017 through September 23, 2017 at the Jal 3 gas plant. On January 31, 2018, ETO received a settlement offer to resolve the NOV for a penalty of $602,138. Negotiations for this settlement offer are ongoing."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "",
+      "text": "Energy Transfer Company Field Services received NOV REG-0569-1801 on February 13, 2018 for emission events that occurred September 25, 2017 through December 29, 2017 at the Jal 3 gas plant. On June, 11, 2018, the New Mexico Environmental Department sent ETO a settlement offer to resolve the NOV for a penalty of $268,213. Negotiations for this settlement offer are ongoing."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "",
+      "text": "In June 2018, ETC Northeast Pipeline LLC (\"ETC Northeast\") entered into a Consent Order and Agreement with the PADEP, pursuant to which ETC Northeast agreed to pay $150,242 to the PADEP to settle various statutory and common law claims relating to soil discharge into, and erosion of the stream bed of, Raccoon Creek in Center Township, Pennsylvania during construction of the Revolution Pipeline. ETC Northeast has paid the settlement amount and continues to monitor the construction site and work with the landowner to resolve any remaining issues related to the restoration of the construction site."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "",
+      "text": "Energy Transfer Company Field Services received NOV REG-0569-1802 from the New Mexico Environmental Department on July 25, 2018 for emission events that occurred January 1, 2018 through April 30, 2018 at the Jal 3 gas plant. On September 25, 2018, ETO received a settlement offer to resolve the NOV for a penalty of $1,151,499. Negotiations for this settlement offer are ongoing."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "",
+      "text": "Energy Transfer Field Company Services received NOV REG-0569-1803 from the New Mexico Environmental Department on November 8, 2018 for emission events that occurred May 1, 2018 through August 31, 2018 at the Jal 3 gas plant. On December 28, 2018, ETO received a settlement offer to resolve the NOV for a penalty of $1,405,652. Negotiations for this settlement offer are ongoing."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "",
+      "text": "In January 2019, we received notice from the DOJ on behalf of the EPA that a civil penalty enforcement action was being pursued under the Clean Water Act for an estimated 450 barrel crude oil release from the Mid-Valley Pipeline operated by SPLP and owned by Mid-Valley Pipeline Corporation. The release purportedly occurred in October 2014 on a nature preserve located in Hamilton County, Ohio, near Cincinnati, Ohio. After discovery and notification of the release, SPLP conducted substantial emergency response, remedial work and primary restoration in three phases and the primary restoration has been acknowledged to be complete. Operation and maintenance (O&M) activities will continue for several years. In December of 2019, SPLP reached an agreement in principal with the EPA regarding payment of a civil penalty which will be subject to public comment. The DOJ, on behalf of United States Department of Interior Fish and Wildlife, and the Ohio Attorney General, on behalf of the Ohio EPA, along with technical representatives from those agencies have been discussing natural resource damage assessment claims related to state endangered species and compensatory restoration. The timing and outcome of these matters cannot be reasonably determined at this time; however, we do not expect there to be a material impact to our results of operations, cash flows or financial position."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "",
+      "text": "On September 10, 2018, a pipeline release and fire (the \"Incident\") occurred on the Revolution pipeline, a natural gas gathering line located in Center Township, Beaver County, Pennsylvania. There were no injuries. On February 8, 2019, the Pennsylvania Department of Environmental Protection (\"PADEP\") issued a Permit Hold on any requests for approvals/permits or permit amendments for any project in Pennsylvania pursuant to the state's water laws. The Partnership filed an appeal of the Permit Hold with the Pennsylvania Environmental Hearing Board. On January 3, 2020, the Partnership entered into a Consent Order and Agreement with the Department in which, among other things, the Permit Hold was lifted, the Partnership agreed to pay a $28.6 million civil penalty and fund a $2 million community environmental project, and all related appeals were withdrawn."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "",
+      "text": "The Pennsylvania Office of Attorney General has commenced an investigation regarding the Incident, and the United States Attorney for the Western District of Pennsylvania has issued a federal grand jury subpoena for documents relevant to the Incident. The scope of these investigations is not further known at this time."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "",
+      "text": "On June 4, 2019, the Oklahoma Corporation Commission's (\"OCC\") Transportation Division filed a complaint against SPLP seeking a penalty of up to $1 million related to a May 2018 rupture near Edmond, Oklahoma. The rupture occurred on the Noble to Douglas 8\" pipeline in an area of external corrosion and caused the release of approximately fifteen barrels of crude oil. SPLP responded immediately to the release and remediated the surrounding environment and pipeline in cooperation with the OCC. The OCC filed the complaint alleging that SPLP failed to provide adequate cathodic protection to the pipeline causing the failure. SPLP is negotiating a settlement agreement with the OCC for a lesser penalty."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "",
+      "text": "Additionally, we have received notices of violations and potential fines under various federal, state and local provisions relating to the discharge of materials into the environment or protection of the environment. While we believe that even if any one or more of the environmental proceedings listed above were decided against us, it would not be material to our financial position, results of operations or cash flows, we are required to report environmental governmental proceedings if we reasonably believe that such proceedings will result in monetary sanctions in excess of $100,000."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "",
+      "text": "For a description of other legal proceedings, see Note 11 to our consolidated financial statements included in \"Item 8. Financial Statements and Supplementary Data.\""
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 35858,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 83,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "FERC Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "FERC Proceedings",
+      "text": "By Order issued January 16, 2019, the FERC initiated a review of Panhandle's existing rates pursuant to Section 5 of the Natural Gas Act to determine whether the rates currently charged by Panhandle are just and reasonable and set the matter for hearing. On August 30, 2019, Panhandle filed a general rate proceeding under Section 4 of the Natural Gas Act. The Natural Gas Act Section 5 and Section 4 proceedings were consolidated by the Order dated October 1, 2019. A hearing in the combined proceedings is scheduled for August 2020, with an initial decision expected in early 2021."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "FERC Proceedings",
+      "text": "By Order issued February 19, 2019, the FERC initiated a review of Southwest Gas' existing rates pursuant to Section 5 of the Natural Gas Act to determine whether the rates currently charged by Southwest Gas are just and reasonable and set the matter for hearing. Southwest Gas filed a cost and revenue study on May 6, 2019. On July 10, 2019, Southwest Gas filed an Offer of Settlement in this Section 5 proceeding, which settlement was supported or not opposed by Commission Trial Staff and all active parties. By order dated October 29, 2019, the FERC approved the settlement as filed, and there is not a material impact on revenue."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "FERC Proceedings",
+      "text": "In addition, on November 30, 2018, Sea Robin filed a rate case pursuant to Section 4 of the Natural Gas Act. On July 22, 2019, Sea Robin filed an Offer of Settlement in this Section 4 proceeding, which settlement was supported or not opposed by Commission Trial Staff and all active parties. By order dated October 17, 2019, the FERC approved the settlement as filed, and there is not a material impact on revenue."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Commitments",
+      "text": "In the normal course of business, ETO purchases, processes and sells natural gas pursuant to long-term contracts and enters into long-term transportation and storage agreements. Such contracts contain terms that are customary in the industry. ETO believes that the terms of these agreements are commercially reasonable and will not have a material adverse effect on its financial position or results of operations."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Commitments",
+      "text": "Our joint venture agreements require that we funds our proportionate share of capital contributions to its unconsolidated affiliates. Such contributions will depend upon our unconsolidated affiliates' capital requirements, such as for funding capital projects or repayment of long-term obligations."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Commitments",
+      "text": "We have certain non-cancelable rights-of-way (\"ROW\") commitments, which require fixed payments and either expire upon our chosen abandonment or at various dates in the future. The table below reflects ROW expense included in operating expenses in the accompanying statements of operations:"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Commitments",
+      "text": "Years Ended December 31,\n2019 | 2018 | 2017\nROW expense | $ | 45 | $ | 46 | $ | 46"
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "PES Refinery Fire and Bankruptcy"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "PES Refinery Fire and Bankruptcy",
+      "text": "We own an approximately 7.4% non-operating interest in PES, which owns a refinery in Philadelphia. In addition, the Partnership provides logistics services to PES under commercial contracts and Sunoco LP has historically purchased refined products from PES. In June 2019, an explosion and fire occurred at the refinery complex."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "PES Refinery Fire and Bankruptcy",
+      "text": "On July 21, 2019, PES Holdings, LLC and seven of its subsidiaries (collectively, the \"Debtors\") filed voluntary petitions in the United States Bankruptcy Court for the District of Delaware seeking relief under the provisions of Chapter 11 of the United States Bankruptcy Code, as a result of the explosion and fire at the Philadelphia refinery complex. The Debtors have also defaulted on a $75 million note payable to a subsidiary of the Partnership. The Partnership has not recorded a valuation allowance related to the note receivable as of December 31, 2019, because management is not yet able to determine the collectability of the note in bankruptcy."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "PES Refinery Fire and Bankruptcy",
+      "text": "In addition, the Partnership's subsidiaries retained certain environmental remediation liabilities when the refinery was sold to PES. As of December 31, 2019, the Partnership has funded these environmental remediation liabilities through its wholly-owned captive insurance company, based upon actuarially determined estimates for such costs, and these liabilities are included in the total environmental liabilities discussed below under \"Environmental Remediation.\" In the event that the PES property is sold in connection with the bankruptcy proceeding, it may be necessary for the Partnership to record additional environmental remediation liabilities in the future depending upon the proposed use of such property by the buyer of the property; however, management is not currently able to estimate such additional liabilities."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "PES Refinery Fire and Bankruptcy",
+      "text": "PES has rejected certain of the Partnership's commercial contracts pursuant to Section 365 of the Bankruptcy Code; however, the impact of the bankruptcy on the Partnership's commercial contracts and related revenue loss (temporary or permanent) is unknown at this time. In addition, Sunoco LP has been successful at acquiring alternative supplies to replace fuel volume lost from PES and does not anticipate any material impact to its business going forward."
+     },
+     {
+      "heading": true,
+      "ord": 14,
+      "text": "Litigation and Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Litigation and Contingencies",
+      "text": "We may, from time to time, be involved in litigation and claims arising out of our operations in the normal course of business. Natural gas and crude oil are flammable and combustible. Serious personal injury and significant property damage can arise in connection with their transportation, storage or use. In the ordinary course of business, we are sometimes threatened with or named as a defendant in various lawsuits seeking actual and punitive damages for product liability, personal injury and property damage. We maintain liability insurance with insurers in amounts and with coverage and deductibles management believes are reasonable and prudent, and which are generally accepted in the industry. However, there can be no assurance that the levels of insurance protection currently in effect will continue to be available at reasonable prices or that such levels will remain adequate to protect us from material expenses related to product liability, personal injury or property damage in the future."
+     },
+     {
+      "heading": true,
+      "ord": 16,
+      "text": "Dakota Access Pipeline"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Dakota Access Pipeline",
+      "text": "On July 27, 2016, the Standing Rock Sioux Tribe (\"SRST\") filed a lawsuit in the United States District Court for the District of Columbia challenging permits issued by the United States Army Corps of Engineers (\"USACE\") permitting Dakota Access, LLC (\"Dakota Access\") to cross the Missouri River at Lake Oahe in North Dakota. The case was subsequently amended to challenge an easement issued by the USACE allowing the pipeline to cross land owned by the USACE adjacent to the Missouri River. Dakota Access and the Cheyenne River Sioux Tribe (\"CRST\") intervened. Separate lawsuits filed by the Oglala Sioux Tribe (\"OST\") and the Yankton Sioux Tribe (\"YST\") were consolidated with this action and several individual tribal members intervened (collectively with SRST and CRST, the \"Tribes\"). Plaintiffs and Defendants filed cross motions for summary judgment, and the parties await a ruling."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Dakota Access Pipeline",
+      "text": "While we believe that the pending lawsuits are unlikely to halt or suspend operation of the pipeline, we cannot assure this outcome. Energy Transfer cannot determine when or how these lawsuits will be resolved or the impact they may have on the Dakota Access project."
+     },
+     {
+      "heading": true,
+      "ord": 19,
+      "text": "Mont Belvieu Incident"
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Mont Belvieu Incident",
+      "text": "On June 26, 2016, a hydrocarbon storage well located on another operator's facility adjacent to Lone Star NGL Mont Belvieu's (\"Lone Star\") facilities in Mont Belvieu, Texas, experienced an over-pressurization resulting in a subsurface release. The subsurface release caused a fire at Lone Star's South Terminal and damage to Lone Star's storage well operations at its South and North Terminals. Normal operations have resumed at the facilities with the exception of one of Lone Star's storage wells, however, Lone Star is still quantifying the extent of its incurred and ongoing damages and has obtained, and will continue to seek, reimbursement for these losses."
+     },
+     {
+      "heading": true,
+      "ord": 21,
+      "text": "MTBE Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "MTBE Litigation",
+      "text": "ETC Sunoco Holdings LLC and Sunoco (R&M), LLC (collectively, \"Sunoco\") are defendants in lawsuits alleging MTBE contamination of groundwater. The plaintiffs, state-level governmental entities, assert product liability, nuisance, trespass, negligence, violation of environmental laws, and/or deceptive business practices claims. The plaintiffs seek to recover compensatory damages, and in some cases also seek natural resource damages, injunctive relief, punitive damages, and attorneys' fees."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "MTBE Litigation",
+      "text": "As of December 31, 2019, Sunoco is a defendant in five cases, including one case each initiated by the States of Maryland and Rhode Island, one by the Commonwealth of Pennsylvania and two by the Commonwealth of Puerto Rico. The more recent Puerto Rico action is a companion case alleging damages for additional sites beyond those at issue in the initial Puerto Rico action. The actions brought by the State of Maryland and Commonwealth of Pennsylvania have also named as defendants ETO, ETP Holdco Corporation, and Sunoco Partners Marketing & Terminals L.P. (\"SPMT\")."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "MTBE Litigation",
+      "text": "It is reasonably possible that a loss may be realized in the remaining cases; however, we are unable to estimate the possible loss or range of loss in excess of amounts accrued. An adverse determination with respect to one or more of the MTBE cases could have a significant impact on results of operations during the period in which any such adverse determination occurs, but such an adverse determination likely would not have a material adverse effect on the Partnership's consolidated financial position."
+     },
+     {
+      "heading": true,
+      "ord": 25,
+      "text": "Regency Merger Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Regency Merger Litigation",
+      "text": "On June 10, 2015, Adrian Dieckman (\"Dieckman\"), a purported Regency unitholder, filed a class action complaint related to the Regency-ETO merger (the \"Regency Merger\") in the Court of Chancery of the State of Delaware (the \"Regency Merger Litigation\"), on behalf of Regency's common unitholders against Regency GP LP, Regency GP LLC, ET, ETO, ETP GP, and the members of Regency's board of directors."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Regency Merger Litigation",
+      "text": "The Regency Merger Litigation alleges that the Regency Merger breached the Regency partnership agreement. On March 29, 2016, the Delaware Court of Chancery granted the defendants' motion to dismiss the lawsuit in its entirety. Plaintiff appealed, and the Delaware Supreme Court reversed the judgment of the Court of Chancery. Plaintiff then filed an Amended Verified Class Action Complaint, which defendants moved to dismiss. The Court of Chancery granted in part and denied in part the motions to dismiss, dismissing the claims against all defendants other than Regency GP, LP and Regency GP LLC (the \"Regency Defendants\"). The Court of Chancery later granted Plaintiff's unopposed motion for class certification. Trial was held on December 10-16, 2019, and the parties await a ruling from the court."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Regency Merger Litigation",
+      "text": "The Regency Defendants cannot predict the outcome of the Regency Merger Litigation or any lawsuits that might be filed subsequent to the date of this filing; nor can the Regency Defendants predict the amount of time and expense that will be required to resolve the Regency Merger Litigation. The Regency Defendants believe the Regency Merger Litigation is without merit and intend to vigorously defend against it."
+     },
+     {
+      "heading": true,
+      "ord": 29,
+      "text": "Enterprise Products Partners, L.P. and Enterprise Products Operating LLC Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Enterprise Products Partners, L.P. and Enterprise Products Operating LLC Litigation",
+      "text": "On January 27, 2014, a trial commenced between ETO against Enterprise Products Partners, L.P. and Enterprise Products Operating LLC (collectively, \"Enterprise\") and Enbridge (US) Inc. Trial resulted in a verdict in favor of ETO against Enterprise that consisted of $319 million in compensatory damages and $595 million in disgorgement to ETO. The jury also found that ETO owed Enterprise $1 million under a reimbursement agreement. On July 29, 2014, the trial court entered a final judgment in favor of ETO and awarded ETO $536 million, consisting of compensatory damages, disgorgement, and pre-judgment interest. The trial court also ordered that ETO shall be entitled to recover post-judgment interest and costs of court and that Enterprise is not entitled to any net recovery on its counterclaims. Enterprise filed a notice of appeal with the Court of Appeals. On July 18, 2017, the Court of Appeals issued its opinion and reversed the trial court's judgment. ETO's motion for rehearing to the Court of Appeals was denied. On November 27, 2017, ETO filed a Petition for Review with the Texas Supreme Court. On June 8, 2018, the Texas Supreme Court ordered briefing on the merits. On June 28, 2019, the Texas Supreme Court granted ETO's petition for review and oral argument was heard on October 8, 2019. On January 31, 2020, the Texas Supreme Court affirmed the judgment of the Court of Appeals."
+     },
+     {
+      "heading": true,
+      "ord": 31,
+      "text": "Litigation Filed By or Against Williams"
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Litigation Filed By or Against Williams",
+      "text": "In April and May, 2016, the Williams Companies, Inc. (\"Williams\") filed two lawsuits (the \"Williams Litigation\") against ET, LE GP, and, in one of the lawsuits, Energy Transfer Corp LP, ETE Corp GP, LLC, and Energy Transfer Equity GP, LLC (collectively, \"Defendants\"), alleging that Defendants breached their obligations under the ET-Williams merger agreement (the \"Merger Agreement\"). In general, Williams alleges that Defendants breached the Merger Agreement by (a) failing to use commercially reasonable efforts to obtain from Latham & Watkins LLP (\"Latham\") the delivery of a tax opinion concerning Section 721 of the Internal Revenue Code (\"721 Opinion\"), (b) issuing the Partnership's Series A Convertible Preferred Units (the \"Issuance\"), and (c) making allegedly untrue representations and warranties in the Merger Agreement."
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Litigation Filed By or Against Williams",
+      "text": "After a two-day trial on June 20 and 21, 2016, the Court ruled in favor of Defendants and issued a declaratory judgment that ET could terminate the merger after June 28, 2016 because of Latham's inability to provide the required 721 Opinion. The Court did not reach a decision regarding Williams' claims related to the Issuance nor the alleged untrue representations and warranties. On March 23, 2017, the Delaware Supreme Court affirmed the Court's ruling on the June 2016 trial."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Litigation Filed By or Against Williams",
+      "text": "In September 2016, the parties filed amended pleadings. Williams filed an amended complaint seeking a $410 million termination fee based on the alleged breaches of the Merger Agreement listed above. Defendants filed amended counterclaims and affirmative defenses, asserting that Williams materially breached the Merger Agreement by, among other things, (a) failing to use its reasonable best efforts to consummate the merger, (b) failing to provide material information to ET for inclusion in the Form S-4 related to the merger, (c) failing to facilitate the financing of the merger, and (d) breaching the Merger Agreement's forum-selection clause."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Litigation Filed By or Against Williams",
+      "text": "Trial is currently set for June 2020. Defendants cannot predict the outcome of the Williams Litigation or any lawsuits that might be filed subsequent to the date of this filing; nor can Defendants predict the amount of time and expense that will be required to resolve these lawsuits. Defendants believe that Williams' claims are without merit and intend to defend vigorously against them."
+     },
+     {
+      "heading": true,
+      "ord": 36,
+      "text": "Unitholder Litigation Relating to the Issuance"
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "Unitholder Litigation Relating to the Issuance",
+      "text": "ET unitholders filed a putative class action lawsuits against ET, LE GP, Kelcy Warren, John McReynolds, Marshall McCrea, Matthew Ramsey, Ted Collins, K. Rick Turner, William Williams, Ray Davis, and Richard Brannon in the Delaware Court of Chancery (the \"Issuance Litigation\"). Plaintiffs alleged that the issuance of ET Series A Convertible Preferred Units (\"Issuance\") breached various provisions of ET's partnership agreement. Plaintiffs sought, among other things, preliminary and permanent injunctive relief and class-wide damages allegedly resulting from the Issuance."
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "Unitholder Litigation Relating to the Issuance",
+      "text": "The matter was tried on February 19-21, 2018. In a May 17, 2018 opinion, the court found that one provision of the Issuance breached ET's partnership agreement, but that this breach caused no damages. The court denied Plaintiffs' requests for injunctive relief and declined to award damages or any other form of relief. Plaintiffs subsequently filed a motion seeking $8.5 million in attorneys' fees and expenses, which the defendants opposed. On May 6, 2019, the Court entered an Order and Final Judgment, consistent with its May 2018 post-trial opinion, in which it ordered Energy Transfer to pay $4.5 million in attorneys' fees and expenses and granted Plaintiffs' Motion for Class Certification."
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Unitholder Litigation Relating to the Issuance",
+      "text": "On June 5, 2019, Plaintiffs filed a notice of appeal to the Supreme Court of Delaware from, among other things, the May 17, 2018 Memorandum Opinion and the May 6, 2019 Order and Final Judgment. The Delaware Supreme Court summarily affirmed the Court's rulings. The case was closed on December 12, 2019, ending the litigation."
+     },
+     {
+      "heading": true,
+      "ord": 40,
+      "text": "Rover"
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "Rover",
+      "text": "On November 3, 2017, the State of Ohio and the Ohio Environmental Protection Agency (\"Ohio EPA\") filed suit against Rover and other defendants (collectively, the Defendants\") seeking to recover approximately $2.6 million in civil penalties allegedly owed and certain injunctive relief related to permit compliance. The Defendants filed several motions to dismiss, which were granted on all counts. The Ohio EPA appealed, and on December 9, 2019, the Fifth District Court of Appeals entered a unanimous judgment affirming the trial court. The Ohio EPA sought review from the Ohio Supreme Court, which Defendants intend to oppose."
+     },
+     {
+      "heading": true,
+      "ord": 42,
+      "text": "Bayou Bridge"
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "Bayou Bridge",
+      "text": "On January 11, 2018, environmental groups and a trade association filed suit against the U.S. Army Corps of Engineers (\"USACE\") in the United States District Court for the Middle District of Louisiana alleging violations of the National Environmental Policy Act, the Clean Water Act, and the Rivers and Harbors Act. ETO, through its subsidiary Bayou Bridge Pipeline, LLC (\"Bayou Bridge\"), intervened."
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "Bayou Bridge",
+      "text": "In February 2018, the District Court initially granted Plaintiffs' motion for a preliminary injunction, but the Fifth Circuit Court of Appeals subsequently vacated that decision. The Fifth Circuit's ruling allowed construction to continue and be completed during the pendency of the case. Plaintiffs filed a second motion for preliminary injunction in January 2019, which was denied. Plaintiffs and Defendants filed cross motions for summary judgment, and the parties await a ruling."
+     },
+     {
+      "heading": true,
+      "ord": 45,
+      "text": "Revolution"
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "Revolution",
+      "text": "On September 10, 2018, a pipeline release and fire (the \"Incident\") occurred on the Revolution pipeline, a natural gas gathering line located in Center Township, Beaver County, Pennsylvania. There were no injuries. On February 8, 2019, the Pennsylvania Department of Environmental Protection (\"PADEP\") issued a Permit Hold on any requests for approvals/permits or permit amendments for any project in Pennsylvania pursuant to the state's water laws. The Partnership filed an appeal of the Permit Hold with the Pennsylvania Environmental Hearing Board. On January 3, 2020, the Partnership entered into a Consent Order and Agreement with the Department in which, among other things, the Permit Hold was lifted, the Partnership agreed to pay a $28.6 million civil penalty and fund a $2 million community environmental project, and all related appeals were withdrawn."
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "Revolution",
+      "text": "The Pennsylvania Office of Attorney General has commenced an investigation regarding the Incident, and the United States Attorney for the Western District of Pennsylvania has issued a federal grand jury subpoena for documents relevant to the Incident. The scope of these investigations is not further known at this time."
+     },
+     {
+      "heading": true,
+      "ord": 48,
+      "text": "Chester County, Pennsylvania Investigation"
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "Chester County, Pennsylvania Investigation",
+      "text": "In December 2018, the former Chester County District Attorney (\"DA\") sent a letter to the Partnership stating that his office was investigating the Partnership and related entities for \"potential crimes\" related to the Mariner East pipelines."
+     },
+     {
+      "heading": false,
+      "ord": 50,
+      "subheading": "Chester County, Pennsylvania Investigation",
+      "text": "Subsequently, the matter was submitted to an Investigating Grand Jury in Chester County, Pennsylvania, which has issued subpoenas seeking documents and testimony. On September 24, 2019, the former DA sent a Notice of Intent to the Partnership of its intent to pursue an abatement action if certain conditions were not remediated. The Partnership responded to the Notice of Intent within the proscribed time period. To date, the Partnership is not aware of any further action with regard to this Notice."
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "Chester County, Pennsylvania Investigation",
+      "text": "In December 2019, the former DA announced charges against a current employee related to the provision of security services. The Partnership has secured independent counsel for the employee. While the Partnership will continue to cooperate with the investigation, it intends to vigorously defend itself."
+     },
+     {
+      "heading": true,
+      "ord": 52,
+      "text": "Delaware County, Pennsylvania Investigation"
+     },
+     {
+      "heading": false,
+      "ord": 53,
+      "subheading": "Delaware County, Pennsylvania Investigation",
+      "text": "On March 11, 2019, the Delaware County District Attorney's Office (\"DA\") announced that the DA and the Pennsylvania Attorney General's Office, at the request of the DA, are conducting an investigation of alleged criminal misconduct involving the construction and related activities of the Mariner East pipelines in Delaware County. The Partnership has not been appraised of the specific conduct under investigation. While the Partnership will cooperate with the investigation, it intends to vigorously defend itself."
+     },
+     {
+      "heading": true,
+      "ord": 54,
+      "text": "Recently Filed Litigation Involving Energy Transfer LP"
+     },
+     {
+      "heading": false,
+      "ord": 55,
+      "subheading": "Recently Filed Litigation Involving Energy Transfer LP",
+      "text": "Two purported unitholders of ET filed securities class actions against ET's Board of Directors and ET as a nominal defendant. See Bettiol v. LP GP, Case No. 3:19-cv-02890-X and Donel Davidson v. Kelcy L. Warren, Cause No. DC-20-02322. The complaints assert claims for breach of fiduciary duties, unjust enrichment, waste of corporate assets, abuse of control, and gross mismanagement and seek damages on behalf of ET related to an alleged decline in ET's unit value and also seek changes to ET's corporate governance structure, attorney's fees, and litigation costs."
+     },
+     {
+      "heading": false,
+      "ord": 56,
+      "subheading": "Recently Filed Litigation Involving Energy Transfer LP",
+      "text": "Another purported unitholder of ET, Allegheny County Employees' Retirement System (\"ACERS\"), individually and on behalf of all other similarly situated, filed a federal securities class action suit against ET and three of ET's directors: Kelcy L. Warren, John W. McReynolds, and Thomas E. Long. The complaint asserts claims for violations of Sections 10(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated thereunder. ACERS seeks damages allegedly sustained by it and the class in connection with an alleged decline in ET's unit value, as well as attorney's fees, litigation costs, and any other relief the court deems proper."
+     },
+     {
+      "heading": false,
+      "ord": 57,
+      "subheading": "Recently Filed Litigation Involving Energy Transfer LP",
+      "text": "The lawsuits allege, among other things, the existence of wrongdoing by ET during permitting and construction of its Mariner East pipeline project, including that ET made materially false and misleading statements regarding its business, operations, and compliance policies related to the project."
+     },
+     {
+      "heading": false,
+      "ord": 58,
+      "subheading": "Recently Filed Litigation Involving Energy Transfer LP",
+      "text": "The defendants cannot predict the outcome of these lawsuits or any lawsuits that might be filed subsequent to the date of this filing; nor can the defendants predict the amount of time and expense that will be required to resolve these lawsuits. However, the defendants believe that the claims are without merit and intend to vigorously contest them."
+     },
+     {
+      "heading": true,
+      "ord": 59,
+      "text": "Other Litigation and Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 60,
+      "subheading": "Other Litigation and Contingencies",
+      "text": "We or our subsidiaries are a party to various legal proceedings and/or regulatory proceedings incidental to our businesses. For each of these matters, we evaluate the merits of the case, our exposure to the matter, possible legal or settlement strategies, the likelihood of an unfavorable outcome and the availability of insurance coverage. If we determine that an unfavorable outcome of a particular matter is probable and can be estimated, we accrue the contingent obligation, as well as any expected insurance recoverable amounts related to the contingency. As of December 31, 2019 and 2018, accruals of approximately $120 million and $56 million, respectively, were reflected on our consolidated balance sheets related to these contingent obligations. As new information becomes available, our estimates may change. The impact of these changes may have a significant effect on our results of operations in a single period."
+     },
+     {
+      "heading": false,
+      "ord": 61,
+      "subheading": "Other Litigation and Contingencies",
+      "text": "The outcome of these matters cannot be predicted with certainty and there can be no assurance that the outcome of a particular matter will not result in the payment of amounts that have not been accrued for the matter. Furthermore, we may revise accrual amounts prior to resolution of a particular contingency based on changes in facts and circumstances or changes in the expected outcome. Currently, we are not able to estimate possible losses or a range of possible losses in excess of amounts accrued."
+     },
+     {
+      "heading": false,
+      "ord": 62,
+      "subheading": "Other Litigation and Contingencies",
+      "text": "In addition, other legal proceedings exist that are considered reasonably possible to result in unfavorable outcomes. For those where possible losses can be estimated, the range of possible losses related to these contingent obligations is estimated to be up to $80 million; however, no accruals have been recorded as of December 31, 2019."
+     },
+     {
+      "heading": true,
+      "ord": 63,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 64,
+      "subheading": "Environmental Matters",
+      "text": "Our operations are subject to extensive federal, tribal, state and local environmental and safety laws and regulations that require expenditures to ensure compliance, including related to air emissions and wastewater discharges, at operating facilities and for remediation at current and former facilities as well as waste disposal sites. Historically, our environmental compliance costs have not had a material adverse effect on our results of operations but there can be no assurance that such costs will not be material in the future or that such future compliance with existing, amended or new legal requirements will not have a material adverse effect on our business and operating results. Costs of planning, designing, constructing and operating pipelines, plants and other facilities must incorporate compliance with environmental laws and regulations and safety standards. Failure to comply with these laws and regulations may result in the assessment of administrative, civil and criminal penalties, the imposition of investigatory, remedial and corrective action obligations, natural resource damages, the issuance of injunctions in affected areas and the filing of federally authorized citizen suits. Contingent losses related to all significant known environmental matters have been accrued and/or separately disclosed. However, we may revise accrual amounts prior to resolution of a particular contingency based on changes in facts and circumstances or changes in the expected outcome."
+     },
+     {
+      "heading": false,
+      "ord": 65,
+      "subheading": "Environmental Matters",
+      "text": "Environmental exposures and liabilities are difficult to assess and estimate due to unknown factors such as the magnitude of possible contamination, the timing and extent of remediation, the determination of our liability in proportion to other parties, improvements in cleanup technologies and the extent to which environmental laws and regulations may change in the future. Although environmental costs may have a significant impact on the results of operations for any single period, we believe that such costs will not have a material adverse effect on our financial position."
+     },
+     {
+      "heading": false,
+      "ord": 66,
+      "subheading": "Environmental Matters",
+      "text": "Based on information available at this time and reviews undertaken to identify potential exposure, we believe the amount reserved for environmental matters is adequate to cover the potential exposure for cleanup costs."
+     },
+     {
+      "heading": false,
+      "ord": 67,
+      "subheading": "Environmental Matters",
+      "text": "In February 2017, we received letters from the DOJ on behalf of EPA and Louisiana Department of Environmental Quality (\"LDEQ\") notifying SPLP and Mid-Valley that enforcement actions were being pursued for three separate crude oil releases: (a) an estimated 550 barrels released from the Colmesneil-to-Chester pipeline in Tyler County, Texas (\"Colmesneil\") which allegedly occurred in February 2013; (b) an estimated 4,509 barrels released from the Longview-to-Mayersville pipeline in Caddo Parish, Louisiana (a/k/a Milepost 51.5) which allegedly occurred in October 2014; and (c) an estimated 40 barrels released from the Wakita 4-inch gathering line in Oklahoma which allegedly occurred in January 2015. In January 2019, a Consent Decree approved by all parties as well as an accompanying Complaint was filed in the United States District Court for the Western District of Louisiana seeking public comment and final court approval to resolve all penalties with DOJ and LDEQ for the three releases. Subsequently, the court approved the Consent Decree and the penalty payment of $5.4 million was satisfied. The Consent Decree requires certain injunctive relief to be completed on the Longview-to-Mayersville pipeline within three years but the injunctive relief is not expected to have any material impact on operations. In addition to resolution of the civil penalty and injunctive relief, we continue to discuss natural resource damages with the Louisiana trustees related to the Caddo Parish, Louisiana release."
+     },
+     {
+      "heading": false,
+      "ord": 68,
+      "subheading": "Environmental Matters",
+      "text": "In October 2018, Pipeline Hazardous Materials Safety Administration (\"PHMSA\") issued a notice of proposed safety order (the \"Notice\") to SPMT, a wholly owned subsidiary of ETO. The Notice alleged that conditions exist on certain pipeline facilities owned and operated by SPMT in Nederland, Texas that pose a pipeline integrity risk to public safety, property or the environment. The Notice also made preliminary findings of fact and proposed corrective measures. SPMT responded to the Notice by submitting a timely written response on November 2, 2018, attended an informal consultation held on January 30, 2019 and entered into a consent agreement with PHMSA resolving the issues in the Notice as of March 2019. SPMT is currently awaiting response from PHMSA regarding the approval status of the submitted Remedial Work Plan."
+     },
+     {
+      "heading": false,
+      "ord": 69,
+      "subheading": "Environmental Matters",
+      "text": "On June 4, 2019, the Oklahoma Corporation Commission's (\"OCC\") Transportation Division filed a complaint against SPLP seeking a penalty of up to $1 million related to a May 2018 rupture near Edmond, Oklahoma. The release occurred on the Noble to Douglas 8\" pipeline in an area of external corrosion and caused the release of approximately fifteen barrels of crude oil. SPLP responded immediately to the release and remediated the surrounding environment and pipeline in cooperation with the OCC. The OCC filed the complaint alleging that SPLP failed to provide adequate cathodic protection to the pipeline causing the failure. SPLP is negotiating a settlement agreement with the OCC for a lesser penalty. The OCC has accepted our counter offer in conjunction with a proposed consent order. The Consent Order will be presented to the OCC at a final hearing the date of which is to be determined."
+     },
+     {
+      "heading": true,
+      "ord": 70,
+      "text": "Environmental Remediation"
+     },
+     {
+      "heading": false,
+      "ord": 71,
+      "subheading": "Environmental Remediation",
+      "text": "Our subsidiaries are responsible for environmental remediation at certain sites, including the following:"
+     },
+     {
+      "heading": false,
+      "ord": 72,
+      "subheading": "Environmental Remediation",
+      "text": "* certain of our interstate pipelines conduct soil and groundwater remediation related to contamination from past uses of PCBs. PCB assessments are ongoing and, in some cases, our subsidiaries could be contractually responsible for contamination caused by other parties."
+     },
+     {
+      "heading": false,
+      "ord": 73,
+      "subheading": "Environmental Remediation",
+      "text": "* | certain gathering and processing systems are responsible for soil and groundwater remediation related to releases of hydrocarbons."
+     },
+     {
+      "heading": false,
+      "ord": 74,
+      "subheading": "Environmental Remediation",
+      "text": "* legacy sites related to Sunoco that are subject to environmental assessments, including formerly owned terminals and other logistics assets, retail sites that Sunoco no longer operates, closed and/or sold refineries and other formerly owned sites."
+     },
+     {
+      "heading": false,
+      "ord": 75,
+      "subheading": "Environmental Remediation",
+      "text": "* Sunoco is potentially subject to joint and several liability for the costs of remediation at sites at which it has been identified as a potentially responsible party (\"PRP\"). As of December 31, 2019, Sunoco had been named as a PRP at approximately 40 identified or potentially identifiable \"Superfund\" sites under federal and/or comparable state law. Sunoco is usually one of a number of companies identified as a PRP at a site. Sunoco has reviewed the nature and extent of its involvement at each site and other relevant circumstances and, based upon Sunoco's purported nexus to the sites, believes that its potential liability associated with such sites will not be significant."
+     },
+     {
+      "heading": false,
+      "ord": 76,
+      "subheading": "Environmental Remediation",
+      "text": "To the extent estimable, expected remediation costs are included in the amounts recorded for environmental matters in our consolidated balance sheets. In some circumstances, future costs cannot be reasonably estimated because remediation activities are undertaken as claims are made by customers and former customers. To the extent that an environmental remediation obligation is recorded by a subsidiary that applies regulatory accounting policies, amounts that are expected to be recoverable through tariffs or rates are recorded as regulatory assets on our consolidated balance sheets."
+     },
+     {
+      "heading": false,
+      "ord": 77,
+      "subheading": "Environmental Remediation",
+      "text": "The table below reflects the amounts of accrued liabilities recorded in our consolidated balance sheets related to environmental matters that are considered to be probable and reasonably estimable. Currently, we are not able to estimate possible losses or a range of possible losses in excess of amounts accrued. Except for matters discussed above, we do not have any material environmental matters assessed as reasonably possible that would require disclosure in our consolidated financial statements."
+     },
+     {
+      "heading": false,
+      "ord": 78,
+      "subheading": "Environmental Remediation",
+      "text": "December 31,\n2019 | 2018\nCurrent | $ | 46 | $ | 42\nNon-current | 274 | 295\nTotal environmental liabilities | $ | 320 | $ | 337"
+     },
+     {
+      "heading": false,
+      "ord": 79,
+      "subheading": "Environmental Remediation",
+      "text": "We have established a wholly-owned captive insurance company to bear certain risks associated with environmental obligations related to certain sites that are no longer operating. The premiums paid to the captive insurance company include estimates for environmental claims that have been incurred but not reported, based on an actuarially determined fully developed claims expense estimate. In such cases, we accrue losses attributable to unasserted claims based on the discounted estimates that are used to develop the premiums paid to the captive insurance company."
+     },
+     {
+      "heading": false,
+      "ord": 80,
+      "subheading": "Environmental Remediation",
+      "text": "During the years ended December 31, 2019 and 2018, the Partnership recorded $39 million and $48 million, respectively, of expenditures related to environmental cleanup programs."
+     },
+     {
+      "heading": false,
+      "ord": 81,
+      "subheading": "Environmental Remediation",
+      "text": "Our pipeline operations are subject to regulation by the United States Department of Transportation under PHMSA, pursuant to which PHMSA has established requirements relating to the design, installation, testing, construction, operation, replacement and management of pipeline facilities. Moreover, PHMSA, through the Office of Pipeline Safety, has promulgated a rule requiring pipeline operators to develop integrity management programs to comprehensively evaluate their pipelines, and take measures to protect pipeline segments located in what the rule refers to as \"high consequence areas.\" Activities under these integrity management programs involve the performance of internal pipeline inspections, pressure testing or other effective means to assess the integrity of these regulated pipeline segments, and the regulations require prompt action to address integrity issues raised by the assessment and analysis. Integrity testing and assessment of all of these assets will continue, and the potential exists that results of such testing and assessment could cause us to incur future capital and operating expenditures for repairs or upgrades deemed necessary to ensure the continued safe and reliable operation of our pipelines; however, no estimate can be made at this time of the likely range of such expenditures."
+     },
+     {
+      "heading": false,
+      "ord": 82,
+      "subheading": "Environmental Remediation",
+      "text": "Our operations are also subject to the requirements of OSHA, and comparable state laws that regulate the protection of the health and safety of employees. In addition, the Occupational Safety and Health Administration's hazardous communication standard requires that information be maintained about hazardous materials used or produced in our operations and that this information be provided to employees, state and local government authorities and citizens. We believe that our past costs for OSHA required activities, including general industry standards, record keeping requirements, and monitoring of occupational exposure to regulated substances have not had a material adverse effect on our results of operations but there is no assurance that such costs will not be material in the future."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618720000011/et12-31x201910k.htm"
+ },
+ "terms_not_found": [
+  "$200000",
+  "finding",
+  "fov",
+  "trc",
+  "usepa"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA",
+  "filings_with_mention": 12,
+  "first_mention": {
+   "accession": "0001276187-16-000132",
+   "filed_date": "2016-02-29",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "On January 2, 2013, USEPA issued a Finding of Violation (FOV) to TRC and, on September 30, 2013, EPA issued an NOV/FOV to TRC alleging Clean Air Act violations. To date, EPA has not issued an FOV or NOV/FOV to Sunoco, Inc. directly but some of EPA's claims relate to the time period that Sunoco, Inc. operated the refinery. Specifically, EPA has claimed that the refinery flares were not operated in a manner consistent with good air pollution control practice for minimizing emissions and/or in conformance with their design, and that Sunoco, Inc. submitted semi-annual compliance reports in 2010 and 2011 and EPA that failed to include all of the information required by the regulations. EPA has proposed penalties in excess of $200,000 to resolve the allegations and discussions continue between the parties. The timing or outcome of this matter cannot be reasonably determined at this time, however, we do not expect there to be a material impact to its results of operations, cash flows or financial position.",
+   "paragraph_id": "par_ef8cfc7aa10e3f42",
+   "paragraph_text": "On December 2, 2010, Sunoco, Inc. entered an Asset Sale and Purchase Agreement to sell the Toledo Refinery to Toledo Refining Company LLC (TRC) wherein Sunoco, Inc. retained certain liabilities associated with the pre-Closing time period. On January 2, 2013, USEPA issued a Finding of Violation (FOV) to TRC and, on September 30, 2013, EPA issued an NOV/FOV to TRC alleging Clean Air Act violations. To date, EPA has not issued an FOV or NOV/FOV to Sunoco, Inc. directly but some of EPA's claims relate to the time period that Sunoco, Inc. operated the refinery. Specifically, EPA has claimed that the refinery flares were not operated in a manner consistent with good air pollution control practice for minimizing emissions and/or in conformance with their design, and that Sunoco, Inc. submitted semi-annual compliance reports in 2010 and 2011 and EPA that failed to include all of the information required by the regulations. EPA has proposed penalties in excess of $200,000 to resolve the allegations and discussions continue between the parties. The timing or outcome of this matter cannot be reasonably determined at this time, however, we do not expect there to be a material impact to its results of operations, cash flows or financial position.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618716000132/ete12-31x201510k.htm"
+  },
+  "id": "inq_2a999cd3f3c05be9",
+  "last_mention": [
+   {
+    "accession": "0001276187-19-000011",
+    "filed_date": "2019-02-22",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "On January 2, 2013, EPA issued a Finding of Violation (\"FOV\") to TRC and, on September 30, 2013, EPA issued a Notice of Violation (\"NOV\")/ FOV to TRC alleging Clean Air Act violations. To date, EPA has not issued an FOV or NOV/FOV to Sunoco, Inc. directly but some of EPA's claims relate to the time period that Sunoco, Inc. operated the refinery. Specifically, EPA has claimed that the refinery flares were not operated in a manner consistent with good air pollution control practice for minimizing emissions and/or in conformance with their design, and that Sunoco, Inc. submitted semi-annual compliance reports in 2010 and 2011 to the EPA that failed to include all of the information required by the regulations. EPA has proposed penalties in excess of $200,000 to resolve the allegations and discussions continue between the parties. The timing or outcome of this matter cannot be reasonably determined at this time, however, we do not expect there to be a material impact to our results of operations, cash flows or financial position.",
+    "paragraph_id": "par_ebe7f7d09daab18c",
+    "paragraph_text": "On December 2, 2010, Sunoco, Inc. entered an Asset Sale and Purchase Agreement to sell the Toledo Refinery to Toledo Refining Company LLC (\"TRC\") wherein Sunoco, Inc. retained certain liabilities associated with the pre-closing time period. On January 2, 2013, EPA issued a Finding of Violation (\"FOV\") to TRC and, on September 30, 2013, EPA issued a Notice of Violation (\"NOV\")/ FOV to TRC alleging Clean Air Act violations. To date, EPA has not issued an FOV or NOV/FOV to Sunoco, Inc. directly but some of EPA's claims relate to the time period that Sunoco, Inc. operated the refinery. Specifically, EPA has claimed that the refinery flares were not operated in a manner consistent with good air pollution control practice for minimizing emissions and/or in conformance with their design, and that Sunoco, Inc. submitted semi-annual compliance reports in 2010 and 2011 to the EPA that failed to include all of the information required by the regulations. EPA has proposed penalties in excess of $200,000 to resolve the allegations and discussions continue between the parties. The timing or outcome of this matter cannot be reasonably determined at this time, however, we do not expect there to be a material impact to our results of operations, cash flows or financial position.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618719000011/et12-31x201810k.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 12,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA: Toledo refinery Clean Air Act violations"
+ },
+ "ticker": "ET",
+ "truncated": false,
+ "verify_version": "1"
+}

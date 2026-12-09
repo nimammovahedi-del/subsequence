@@ -1,0 +1,410 @@
+{
+ "cik": "0000037996",
+ "company_name": "FORD MOTOR CO",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "assembly"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "chicago"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "dearborn"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "plant"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "truck"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "Along with other vehicle manufacturers, we have been the target of asbestos litigation and, as a result, are a defendant in various actions for injuries claimed to have resulted from alleged exposure to Ford parts and other products containing asbestos."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 16,
+     "sentence": "One Brazilian state (São Paulo) and the Brazilian federal tax authority currently have outstanding substantial tax assessments against Ford Motor Company Brasil Ltda."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 16,
+     "sentence": "(\"Ford Brazil\") related to state and federal tax incentives Ford Brazil received for its operations in the Brazilian state of Bahia."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 16,
+     "sentence": "Ford Brazil continues to pursue a resolution under the framework and expects the amount of any remaining assessments by the states to be resolved under that framework."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "Should NHTSA determine that the inflators contain a safety defect, Ford and other manufacturers could potentially face significant incremental recall costs."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "ford"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 18,
+     "sentence": "On October 5, 2018, FCE Bank plc (\"FCE\") received a notice from the Italian Competition Authority (the \"ICA\") concerning an alleged violation of Article 101 of the Treaty on the Functioning of the European Union."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "violation"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000037996-21-000012",
+  "filed_date": "2021-02-05",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 9850,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 20,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The litigation process is subject to many uncertainties, and the outcome of individual matters is not predictable with assurance. See Note 25 of the Notes to the Financial Statements for a discussion of loss contingencies. Following is a discussion of our significant pending legal proceedings:"
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "PRODUCT LIABILITY MATTERS"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "PRODUCT LIABILITY MATTERS",
+      "text": "We are a defendant in numerous actions in state and federal courts within and outside of the United States alleging damages from injuries resulting from (or aggravated by) alleged defects in our vehicles. In many actions, no monetary amount of damages is specified or the specific amount alleged is the jurisdictional minimum. Our experience with litigation alleging a specific amount of damages suggests that such amounts, on average, bear little relation to the actual amount of damages, if any, that we will pay in resolving such matters."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "PRODUCT LIABILITY MATTERS",
+      "text": "In addition to pending actions, we assess the likelihood of incidents that likely have occurred but not yet been reported to us. We also take into consideration specific matters that have been raised as claims but have not yet proceeded to litigation. Individual product liability matters which, if resolved unfavorably to the Company, likely would involve a significant cost would be described herein. Currently there are no such matters to report."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "ASBESTOS MATTERS"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "ASBESTOS MATTERS",
+      "text": "Asbestos was used in some brakes, clutches, and other automotive components from the early 1900s. Along with other vehicle manufacturers, we have been the target of asbestos litigation and, as a result, are a defendant in various actions for injuries claimed to have resulted from alleged exposure to Ford parts and other products containing asbestos. Plaintiffs in these personal injury cases allege various health problems as a result of asbestos exposure, either from component parts found in older vehicles, insulation or other asbestos products in our facilities, or asbestos aboard our former maritime fleet. We believe that we are targeted more aggressively in asbestos suits because many previously targeted companies have filed for bankruptcy or emerged from bankruptcy relieved of liability for such claims."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "ASBESTOS MATTERS",
+      "text": "Most of the asbestos litigation we face involves individuals who claim to have worked on the brakes of our vehicles. We are prepared to defend these cases and believe that the scientific evidence confirms our long-standing position that there is no increased risk of asbestos-related disease as a result of exposure to the type of asbestos formerly used in the brakes on our vehicles. The extent of our financial exposure to asbestos litigation remains very difficult to estimate and could include both compensatory and punitive damage awards. The majority of our asbestos cases do not specify a dollar amount for damages; in many of the other cases the dollar amount specified is the jurisdictional minimum, and the vast majority of these cases involve multiple defendants, sometimes more than one hundred. Many of these cases also involve multiple plaintiffs, and often we are unable to tell from the pleadings which plaintiffs are making claims against us (as opposed to other defendants). Annual payout and defense costs may become significant in the future. Our accrual for asbestos matters includes probable losses for both asserted and unasserted claims."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "CONSUMER MATTERS"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "CONSUMER MATTERS",
+      "text": "We provide warranties on the vehicles we sell. Warranties are offered for specific periods of time and/or mileage and vary depending upon the type of product and the geographic location of its sale. Pursuant to these warranties, we will repair, replace, or adjust all parts on a vehicle that are defective in factory-supplied materials or workmanship during the specified warranty period. We are a defendant in numerous actions in state and federal courts alleging damages based on state and federal consumer protection laws and breach of warranty obligations. Remedies under these statutes may include vehicle repurchase, civil penalties, and plaintiff's attorney fees. In some cases, plaintiffs also include an allegation of fraud. Remedies for a fraud claim may include contract rescission, vehicle repurchase, and punitive damages."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "CONSUMER MATTERS",
+      "text": "The cost of these matters is included in our warranty costs. We accrue obligations for warranty costs at the time of sale using a patterned estimation model that includes historical information regarding the nature, frequency, and average cost of claims for each vehicle line by model year. We reevaluate the adequacy of our accruals on a regular basis."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "CONSUMER MATTERS",
+      "text": "We are currently a defendant in a significant number of litigation matters relating to the performance of vehicles, including those equipped with DPS6 transmissions."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "ENVIRONMENTAL MATTERS"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "ENVIRONMENTAL MATTERS",
+      "text": "We have received notices under various federal and state environmental laws that we (along with others) are or may be a potentially responsible party for the costs associated with remediating numerous hazardous substance storage, recycling, or disposal sites in many states and, in some instances, for natural resource damages. We also may have been a generator of hazardous substances at a number of other sites. The amount of any such costs or damages for which we may be held responsible could be significant. At this time, we have no legal proceedings arising under any federal, state, or local provisions that have been enacted or adopted regulating the discharge of materials into the environment or primarily for the purpose of protecting the environment, in which (i) a governmental authority is a party, and (ii) we believe there is the possibility of monetary sanctions (exclusive of interest and costs) in excess of $1,000,000."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "CLASS ACTIONS"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "CLASS ACTIONS",
+      "text": "In light of the fact that very few of the purported class actions filed against us in the past have ever been certified by the courts as class actions, in general we list those actions that (i) have been certified as a class action by a court of competent jurisdiction (and any additional purported class actions that raise allegations substantially similar to an existing and certified class), and (ii) likely would involve a significant cost if resolved unfavorably to the Company. At this time, we have no such class actions filed against us."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "OTHER MATTERS"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "OTHER MATTERS",
+      "text": "Brazilian Tax Matters. One Brazilian state (São Paulo) and the Brazilian federal tax authority currently have outstanding substantial tax assessments against Ford Motor Company Brasil Ltda. (\"Ford Brazil\") related to state and federal tax incentives Ford Brazil received for its operations in the Brazilian state of Bahia. The state assessments are part of a broader conflict among various states in Brazil. The federal legislature enacted laws designed to encourage the states to end that conflict, and in 2017 the states reached an agreement on a framework for resolution. Ford Brazil continues to pursue a resolution under the framework and expects the amount of any remaining assessments by the states to be resolved under that framework. The federal assessments are outside the scope of the legislation."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "OTHER MATTERS",
+      "text": "All of the assessments have been appealed to the relevant administrative court of each jurisdiction. In the State of Minas Gerais, one case that had been pending at the administrative level was dismissed on April 1, 2020, and on July 13, 2020, the other two cases that were on appeal to the judicial court were dismissed. Our appeals with the State of São Paulo and the federal tax authority remain at the administrative level. To proceed with an appeal within the judicial court system, an appellant may be required to post collateral. To date, we have not been required to post any collateral. If we are required to post collateral, which could be in excess of $1 billion, we expect it to be in the form of fixed assets, surety bonds, and/or letters of credit, but we may be required to post cash collateral. Although the ultimate resolution of these matters may take many years, we consider our overall risk of loss to be remote."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "OTHER MATTERS",
+      "text": "European Competition Law Matter. On October 5, 2018, FCE Bank plc (\"FCE\") received a notice from the Italian Competition Authority (the \"ICA\") concerning an alleged violation of Article 101 of the Treaty on the Functioning of the European Union. The ICA alleged that FCE and other parties engaged in anti-competitive practices in relation to the automotive finance market in Italy. On January 9, 2019, FCE received a decision from the ICA, which included an assessment of a fine against FCE in the amount of €42 million. On March 8, 2019, FCE appealed the decision and the fine to the Italian administrative court, and on November 24, 2020, the Italian administrative court ruled in favor of FCE. On December 23, 2020, the ICA filed an appeal of the Italian administrative court's decision to the Italian Council of State."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "OTHER MATTERS",
+      "text": "Emissions Certification. Beginning in 2018 and continuing into 2020, the Company investigated a potential concern involving its U.S. emissions certification process. The matter focused on issues related to road load estimations, including analytical modeling and coastdown testing. The potential concern did not involve the use of defeat devices (see Item 1, Governmental Standards for a definition of defeat devices). We voluntarily disclosed this matter to the U.S. Environmental Protection Agency (\"EPA\") and the California Air Resources Board (\"CARB\") on February 18, 2019 and February 21, 2019, respectively. Subsequently, the U.S. Department of Justice (\"DOJ\") opened a criminal investigation into the matter. In addition, we notified a number of other state and federal agencies. We cooperated fully with these government agencies. We received notifications from CARB and DOJ that these agencies have closed their inquiries into the matter referenced above and do not intend to take any further action. Reviews opened by EPA and Environment and Climate Change Canada remain open."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": null
+   },
+   {
+    "characters": 9115,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 21,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Commitments and contingencies primarily consist of guarantees and indemnifications, litigation and claims, and warranty and field service actions."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Guarantees and Indemnifications"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Guarantees and Indemnifications",
+      "text": "Financial Guarantees. Financial guarantees and indemnifications are recorded at fair value at their inception. Subsequent to initial recognition, the guarantee liability is adjusted at each reporting period to reflect the current estimate of expected payments resulting from possible default events over the remaining life of the guarantee. The maximum potential payments for financial guarantees were $162 million and $346 million at December 31, 2019 and 2020, respectively. The carrying value of recorded liabilities related to financial guarantees was $33 million and $46 million at December 31, 2019 and 2020, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Guarantees and Indemnifications",
+      "text": "Our financial guarantees consist of debt and lease obligations of certain joint ventures, as well as certain financial obligations of outside third parties, including suppliers, to support our business and economic growth. Expiration dates vary through 2033, and guarantees will terminate on payment and/or cancellation of the underlying obligation. A payment by us would be triggered by failure of the joint venture or other third party to fulfill its obligation covered by the guarantee. In some circumstances, we are entitled to recover from a third party amounts paid by us under the guarantee."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Guarantees and Indemnifications",
+      "text": "Non-Financial Guarantees. Non-financial guarantees and indemnifications are recorded at fair value at their inception. We regularly review our performance risk under these arrangements, and in the event it becomes probable we will be required to perform under a guarantee or indemnity, the amount of probable payment is recorded. The maximum potential payments for non-financial guarantees were $587 million and $245 million at December 31, 2019 and 2020, respectively. The carrying value of recorded liabilities related to non-financial guarantees was $200 million and $48 million at December 31, 2019 and 2020, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Guarantees and Indemnifications",
+      "text": "We guarantee the resale value of vehicles sold in certain arrangements to daily rental companies. The maximum potential payment of $240 million as of December 31, 2020 represents the total proceeds we guarantee the rental company will receive on resale. Reflecting our present estimate of proceeds the rental companies will receive on resale from third parties, we have recorded $47 million as our best estimate of the amount we will have to pay under the guarantee."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Guarantees and Indemnifications",
+      "text": "In the ordinary course of business, we execute contracts involving indemnifications standard in the industry and indemnifications specific to a transaction, such as the sale of a business. These indemnifications might include and are not limited to claims relating to any of the following: environmental, tax, and shareholder matters; intellectual property rights; power generation contracts; governmental regulations and employment-related matters; dealer, supplier, and other commercial contractual relationships; and financial matters, such as securitizations. Performance under these indemnities generally would be triggered by a breach of contract claim brought by a counterparty, including a joint venture or alliance partner, or a third-party claim. While some of these indemnifications are limited in nature, many of them do not limit potential payment. Therefore, we are unable to estimate a maximum amount of future payments that could result from claims made under these unlimited indemnities."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Litigation and Claims"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Litigation and Claims",
+      "text": "Various legal actions, proceedings, and claims (generally, \"matters\") are pending or may be instituted or asserted against us. These include, but are not limited to, matters arising out of alleged defects in our products; product warranties; governmental regulations relating to safety, emissions, and fuel economy or other matters; government incentives; tax matters; alleged illegal acts resulting in fines or penalties; financial services; employment-related matters; dealer, supplier, and other contractual relationships; intellectual property rights; environmental matters; shareholder or investor matters; and financial reporting matters. Certain of the pending legal actions are, or purport to be, class actions. Some of the matters involve or may involve claims for compensatory, punitive, or antitrust or other treble damages in very large amounts, or demands for field service actions, environmental remediation programs, sanctions, loss of government incentives, assessments, or other relief, which, if granted, would require very large expenditures."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Litigation and Claims",
+      "text": "The extent of our financial exposure to these matters is difficult to estimate. Many matters do not specify a dollar amount for damages, and many others specify only a jurisdictional minimum. To the extent an amount is asserted, our historical experience suggests that in most instances the amount asserted is not a reliable indicator of the ultimate outcome."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Litigation and Claims",
+      "text": "We accrue for matters when losses are deemed probable and reasonably estimable. In evaluating matters for accrual and disclosure purposes, we take into consideration factors such as our historical experience with matters of a similar"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Litigation and Claims",
+      "text": "nature, the specific facts and circumstances asserted, the likelihood that we will prevail, and the severity of any potential loss. We reevaluate and update our accruals as matters progress over time."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Litigation and Claims",
+      "text": "For the majority of matters, which generally arise out of alleged defects in our products, we establish an accrual based on our extensive historical experience with similar matters. We do not believe there is a reasonably possible outcome materially in excess of our accrual for these matters."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Litigation and Claims",
+      "text": "For the remaining matters, where our historical experience with similar matters is of more limited value (i.e., \"non-pattern matters\"), we evaluate the matters primarily based on the individual facts and circumstances. For non-pattern matters, we evaluate whether there is a reasonable possibility of a material loss in excess of any accrual that can be estimated. Our estimate of reasonably possible loss in excess of our accruals for all material matters currently reflects indirect tax and customs matters, for which we estimate the aggregate risk to be a range of up to about $400 million, a decrease of about $500 million from September 30, 2020, primarily reflecting an accrual in the fourth quarter of 2020 for indirect tax matters."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Litigation and Claims",
+      "text": "As noted, the litigation process is subject to many uncertainties, and the outcome of individual matters is not predictable with assurance. Our assessments are based on our knowledge and experience, but the ultimate outcome of any matter could require payment substantially in excess of the amount that we have accrued and/or disclosed."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "Warranty and Field Service Actions"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Warranty and Field Service Actions",
+      "text": "We accrue the estimated cost of both base warranty coverages and field service actions at the time of sale. We establish our estimate of base warranty obligations using a patterned estimation model, using historical information regarding the nature, frequency, and average cost of claims for each vehicle line by model year. We establish our estimates of field service action obligations using a patterned estimation model, using historical information regarding the nature, frequency, severity, and average cost of claims for each model year. In addition, from time to time, we issue extended warranties at our expense, the estimated cost of which is accrued at the time of issuance. Warranty and field service action obligations are reported in Other liabilities and deferred revenue. We reevaluate the adequacy of our accruals on a regular basis."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Warranty and Field Service Actions",
+      "text": "We recognize the benefit from a recovery of the costs associated with our warranty and field service actions when specifics of the recovery have been agreed with our supplier and the amount of recovery is virtually certain. Recoveries are reported in Trade and other receivables, net and Other assets."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Warranty and Field Service Actions",
+      "text": "The estimate of our future warranty and field service action costs, net of estimated supplier recoveries, for the years ended December 31 was as follows (in millions):"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Warranty and Field Service Actions",
+      "text": "2019 | 2020\nBeginning balance | $ | 5,137 | $ | 5,702\nPayments made during the period | (4,561) | (3,923)\nChanges in accrual related to warranties issued during the period | 3,182 | 3,934\nChanges in accrual related to pre-existing warranties | 1,941 | 2,403\nForeign currency translation and other | 3 | 56\nEnding balance | $ | 5,702 | $ | 8,172"
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Warranty and Field Service Actions",
+      "text": "Changes in accrual related to pre-existing warranties in the table above includes changes to our estimated costs as well as a $610 million charge in our fourth quarter 2020 results for a field service action related to three million Takata airbag inflators. Separately, NHTSA and the automotive industry are currently engaged in a study of the safety of approximately 56 million Takata desiccated airbag inflators in the United States. Of these, approximately three and a half million of the inflators are in our vehicles. Should NHTSA determine that the inflators contain a safety defect, Ford and other manufacturers could potentially face significant incremental recall costs."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799621000012/f-20201231.htm"
+ },
+ "terms_not_found": [
+  "assembly",
+  "chicago",
+  "dearborn",
+  "plant",
+  "truck"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA",
+  "filings_with_mention": 6,
+  "first_mention": {
+   "accession": "0000037996-16-000092",
+   "filed_date": "2016-02-11",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "On August 17, 2015, the U.S. Environmental Protection Agency (the \"EPA\") issued a notice of violation to our Chicago Assembly Plant and on December 26, 2015 the EPA issued a notice of violation to our Dearborn Truck Plant. The EPA alleges that the plants violated several requirements related to their air permits. Monetary sanctions, if any, have not yet been determined.",
+   "paragraph_id": "par_03d4a8cb765fa5d4",
+   "paragraph_text": "Notices of Violation to Ford Chicago Assembly Plant and Dearborn Truck Plant. On August 17, 2015, the U.S. Environmental Protection Agency (the \"EPA\") issued a notice of violation to our Chicago Assembly Plant and on December 26, 2015 the EPA issued a notice of violation to our Dearborn Truck Plant. The EPA alleges that the plants violated several requirements related to their air permits. Monetary sanctions, if any, have not yet been determined.",
+   "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799616000092/f1231201510-k.htm"
+  },
+  "id": "inq_f4c9d58533a197d7",
+  "last_mention": [
+   {
+    "accession": "0000037996-20-000010",
+    "filed_date": "2020-02-05",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "Notice of Violation to Ford Chicago Assembly Plant. On August 17, 2015, U.S. EPA issued a notice of violation to our Chicago Assembly Plant. EPA alleges that the plant violated several requirements related to its air permit. Monetary sanctions, if any, have not yet been determined.",
+    "paragraph_id": "par_1dbfa61471a719d0",
+    "paragraph_text": "Notice of Violation to Ford Chicago Assembly Plant. On August 17, 2015, U.S. EPA issued a notice of violation to our Chicago Assembly Plant. EPA alleges that the plant violated several requirements related to its air permit. Monetary sanctions, if any, have not yet been determined.",
+    "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799620000010/f1231201910-k.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 6,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA: air permit notices of violation at assembly plants"
+ },
+ "ticker": "F",
+ "truncated": false,
+ "verify_version": "1"
+}

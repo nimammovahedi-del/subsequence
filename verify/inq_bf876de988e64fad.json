@@ -1,0 +1,385 @@
+{
+ "cik": "0000031462",
+ "company_name": "ECOLAB INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$425000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$850000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "425"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "850"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "agreed"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Approximately one week following the incident, subsidiaries of BP plc, under the authorization of the responding federal agencies, formally requested Nalco Company, now an indirect subsidiary of Ecolab, to supply large quantities of COREXIT® 9500, a Nalco oil dispersant product listed on the U.S. EPA National Contingency Plan Product Schedule."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "ecolab"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Discussion of other environmental-related legal proceedings is incorporated by reference from Part I, Item 1 above, under the heading \"Environmental and Regulatory Considerations\"."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "The Company is subject to various claims and contingencies related to, among other things, workers' compensation, general liability (including product liability), automobile claims, health care claims, environmental matters and lawsuits."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Litigation and Environmental Matters"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "The Company and certain subsidiaries are party to various lawsuits, claims and environmental actions that have arisen in the ordinary course of business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "The Company has established accruals for certain lawsuits, claims and environmental matters."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Environmental Matters"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "The Company is currently participating in environmental assessments and remediation at approximately 45 locations, the majority of which are in the U.S., and environmental liabilities have been accrued reflecting management's best estimate of future costs."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Potential insurance reimbursements are not anticipated in the Company's accruals for environmental liabilities."
+    }
+   ],
+   "sentences_with_term": 8,
+   "term": "environmental"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "fresno"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "quality"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "tceq"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "texas"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "violation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$1.06m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$210000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "210"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001558370-18-000999",
+  "filed_date": "2018-02-23",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 404,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 2,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Discussion of legal proceedings is incorporated by reference from Part II, Item 8, Note 15, \"Commitments and Contingencies,\" of this Form 10-K and should be considered an integral part of Part I, Item 3, \"Legal Proceedings.\""
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Discussion of other environmental-related legal proceedings is incorporated by reference from Part I, Item 1 above, under the heading \"Environmental and Regulatory Considerations\"."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": "Note 15"
+   },
+   {
+    "characters": 11614,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 21,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The Company is subject to various claims and contingencies related to, among other things, workers' compensation, general liability (including product liability), automobile claims, health care claims, environmental matters and lawsuits. The Company is also subject to various claims and contingencies related to income taxes, which are discussed in Note 12. The Company also has contractual obligations including lease commitments, which are discussed in Note 13."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "The Company records liabilities where a contingent loss is probable and can be reasonably estimated. If the reasonable estimate of a probable loss is a range, the Company records the most probable estimate of the loss or the minimum amount when no amount within the range is a better estimate than any other amount. The Company discloses a contingent liability even if the liability is not probable or the amount is not estimable, or both, if there is a reasonable possibility that a material loss may have been incurred."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Insurance"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Insurance",
+      "text": "Globally, the Company has insurance policies with varying deductibility levels for property and casualty losses. The Company is insured for losses in excess of these deductibles, subject to policy terms and conditions and has recorded both a liability and an offsetting receivable for amounts in excess of these deductibles. The Company is self-insured for health care claims for eligible participating employees, subject to certain deductibles and limitations. The Company determines its liabilities for claims on an actuarial basis."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "Litigation and Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Litigation and Environmental Matters",
+      "text": "The Company and certain subsidiaries are party to various lawsuits, claims and environmental actions that have arisen in the ordinary course of business. These include from time to time antitrust, commercial, patent infringement, product liability and wage hour lawsuits, as well as possible obligations to investigate and mitigate the effects on the environment of the disposal or release of certain chemical substances at various sites, such as Superfund sites and other operating or closed facilities. The Company has established accruals for certain lawsuits, claims and environmental matters. The Company currently believes that there is not a reasonably possible risk of material loss in excess of the amounts accrued related to these legal matters. Because litigation is inherently uncertain, and unfavorable rulings or developments could occur, there can be no certainty that the Company may not ultimately incur charges in excess of recorded liabilities. A future adverse ruling, settlement or unfavorable development could result in future charges that could have a material adverse effect on the Company's results of operations or cash flows in the period in which they are recorded. The Company currently believes that such future charges related to suits and legal claims, if any, would not have a material adverse effect on the Company's consolidated financial position."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Environmental Matters",
+      "text": "The Company is currently participating in environmental assessments and remediation at approximately 45 locations, the majority of which are in the U.S., and environmental liabilities have been accrued reflecting management's best estimate of future costs. Potential insurance reimbursements are not anticipated in the Company's accruals for environmental liabilities."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Matters Related to Deepwater Horizon Incident Response"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Matters Related to Deepwater Horizon Incident Response",
+      "text": "On April 22, 2010, the deepwater drilling platform, the Deepwater Horizon, operated by a subsidiary of BP plc, sank in the Gulf of Mexico after a catastrophic explosion and fire that began on April 20, 2010. A massive oil spill resulted. Approximately one week following the incident, subsidiaries of BP plc, under the authorization of the responding federal agencies, formally requested Nalco Company, now an indirect subsidiary of Ecolab, to supply large quantities of COREXIT® 9500, a Nalco oil dispersant product listed on the U.S. EPA National Contingency Plan Product Schedule. Nalco Company responded immediately by providing available COREXIT and increasing production to supply the product to BP's subsidiaries for use, as authorized and directed by agencies of the federal government throughout the incident. Prior to the incident, Nalco and its subsidiaries had not provided products or services or otherwise had any involvement with the Deepwater Horizon platform. On July 15, 2010, BP announced that it had capped the leaking well, and the application of dispersants by the responding parties ceased shortly thereafter."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Matters Related to Deepwater Horizon Incident Response",
+      "text": "On May 1, 2010, the President appointed retired U.S. Coast Guard Commandant Admiral Thad Allen to serve as the National Incident Commander in charge of the coordination of the response to the incident at the national level. The EPA directed numerous tests of all the dispersants on the National Contingency Plan Product Schedule, including those provided by Nalco Company, \"to ensure decisions about ongoing dispersant use in the Gulf of Mexico are grounded in the best available science.\" Nalco Company cooperated with this testing process and continued to supply COREXIT, as requested by BP and government authorities. The use of dispersants by the responding parties was one tool used by the government and BP to avoid and reduce damage to the Gulf area from the spill."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Matters Related to Deepwater Horizon Incident Response",
+      "text": "In connection with its provision of COREXIT, Nalco Company has been named in several lawsuits as described below."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Matters Related to Deepwater Horizon Incident Response",
+      "text": "Cases arising out of the Deepwater Horizon accident were administratively transferred for pre-trial purposes to a judge in the United States District Court for the Eastern District of Louisiana with other related cases under In Re: Oil Spill by the Oil Rig \"Deepwater Horizon\" in the Gulf of Mexico, on April 20, 2010, Case No. 10-md-02179 (E.D. La.) (\"MDL 2179\"). Nalco Company was named, along with other unaffiliated defendants, in six putative class action complaints related to the Deepwater Horizon oil spill and 21 complaints filed by individuals. Those complaints were consolidated in MDL 2179. The complaints generally allege, among other things, strict liability and negligence relating to the use of our Corexit dispersant in connection with the Deepwater Horizon oil spill."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Matters Related to Deepwater Horizon Incident Response",
+      "text": "Pursuant to orders issued by the Court in MDL 2179, the claims were consolidated in several master complaints, including one naming Nalco Company and others who responded to the Gulf Oil Spill (known as the \"B3 Master Complaint\"). On May 18, 2012, Nalco filed a motion for summary judgment against the claims in the \"B3\" Master Complaint, on the grounds that: (i) Plaintiffs' claims are preempted by the comprehensive oil spill response scheme set forth in the Clean Water Act and National Contingency Plan; and (ii) Nalco is entitled to derivative immunity from suit. On November 28, 2012, the Court granted Nalco's motion and dismissed with prejudice the claims in the \"B3\" Master Complaint asserted against Nalco. The Court held that such claims were preempted by the Clean Water Act and National Contingency Plan. Because claims in the \"B3\" Master Complaint remained pending against other defendants, the Court's decision was not a \"final judgment\" for purposes of appeal. Under Federal Rule of Appellate Procedure 4(a), plaintiffs will have 30 days after entry of final judgment to appeal the Court's decision."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Matters Related to Deepwater Horizon Incident Response",
+      "text": "In December 2012 and January 2013, the MDL 2179 court issued final orders approving two settlements between BP and Plaintiffs' Class Counsel: (1) a proposed Medical Benefits Class Action Settlement; and (2) a proposed Economic and Property Damages Class Action Settlement. Pursuant to the proposed settlements, class members agree to release claims against BP and other released parties, including Nalco Company and its related entities."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Matters Related to Deepwater Horizon Incident Response",
+      "text": "Nalco Company, the incident defendants and the other responder defendants have been named as first party defendants by Transocean Deepwater Drilling, Inc. and its affiliates (the \"Transocean Entities\") (In re the Complaint and Petition of Triton Asset Leasing GmbH, et al, MDL No. 2179, Civil Action 10-2771). In April and May 2011, the Transocean Entities, Cameron International Corporation, Halliburton Energy Services, Inc., M-I L.L.C., Weatherford U.S., L.P. and Weatherford International, Inc. (collectively, the \"Cross Claimants\") filed cross claims in MDL 2179 against Nalco Company and other unaffiliated cross defendants. The Cross Claimants generally allege, among other things, that if they are found liable for damages resulting from the Deepwater Horizon explosion, oil spill and/or spill response, they are entitled to indemnity or contribution from the cross defendants."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Matters Related to Deepwater Horizon Incident Response",
+      "text": "In April and June 2011, in support of its defense of the claims against it, Nalco Company filed counterclaims against the Cross Claimants. In its counterclaims, Nalco Company generally alleges that if it is found liable for damages resulting from the Deepwater Horizon explosion, oil spill and/or spill response, it is entitled to contribution or indemnity from the Cross Claimants."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Matters Related to Deepwater Horizon Incident Response",
+      "text": "In May 2016, Nalco was named in nine additional complaints filed by individuals alleging, among other things, business and economic loss resulting from the Deepwater Horizon oil spill (\"B1\" claims). In April 2017, Nalco was named in two additional complaints filed by individuals seeking, among other things, business and economic loss resulting from the Deepwater Horizon oil spill. The plaintiffs in these lawsuits are generally seeking awards of unspecified compensatory and punitive damages, and attorneys' fees and costs. These actions have been consolidated in the MDL and the Company expects they will be dismissed pursuant to the Court's November 28, 2012 order granting Nalco's motion for summary judgment."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Matters Related to Deepwater Horizon Incident Response",
+      "text": "On February 22, 2017, the Court dismissed the \"B3\" Master Complaint and ordered that Plaintiffs who had previously filed a claim that fell within the scope of the \"B3\" Master Complaint and who had \"opted out\" of and not released their claims under the Medical Benefits Class Action Settlement either: (1) complete a sworn statement indicating, among other things, that they opted out of the Medical Benefits Class Action Settlement (to be completed by Plaintiffs who previously filed an individual complaint); or (2) file an individual lawsuit attaching the sworn statement as an exhibit, by a deadline date set by the Court."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Matters Related to Deepwater Horizon Incident Response",
+      "text": "On July 18, 2017, the Court dismissed with prejudice certain \"B3\" claims not complying with the February 22, 2017 order. On July 19, 2017, the Court dismissed with prejudice certain \"B1\" claims not complying with three prior orders pertaining to \"B1\" claims and requiring, among other things, \"B1\" Plaintiffs to file sworn statements detailing their claim. On January 11, 2018, the Court entered an order requiring the remaining \"B1\" Plaintiffs to file sworn statements of causation and damages by no later than April 11, 2018, pursuant to which the Court will determine which \"B1\" Plaintiffs are entitled to pursue their claims. There currently remain nine cases pending against Nalco, all of which are expected to ultimately be dismissed pursuant to the Court's November 28, 2012 order granting Nalco's motion for summary judgment."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Matters Related to Deepwater Horizon Incident Response",
+      "text": "The Company believes the claims asserted against Nalco Company are without merit and intends to defend these lawsuits vigorously. The Company also believes that it has rights to contribution and/or indemnification (including legal expenses) from third parties. However, the Company cannot predict the outcome of these lawsuits, the involvement it might have in these matters in the future, or the potential for future litigation."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "15. COMMITMENTS AND CONTINGENCIES",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837018000999/ecl-20171231x10k.htm"
+ },
+ "terms_not_found": [
+  "$425000",
+  "$850000",
+  "000",
+  "425",
+  "850",
+  "agreed",
+  "fresno",
+  "quality",
+  "tceq",
+  "texas",
+  "violation",
+  "$1.06m",
+  "$210000",
+  "210"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "TCEQ",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0001558370-16-007312",
+   "filed_date": "2016-08-04",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "As previously reported, the Texas Commission on Environmental Quality (\"TCEQ\") issued a Notice of Enforcement and Notice of Violation related to Ecolab's facility in Fresno, TX on August 29, 2014, alleging violations of the facility's air permits and various state and federal air laws. On June 24, 2015, the TCEQ issued a draft consent decree to Ecolab for certain violations, with the TCEQ ultimately seeking an administrative penalty of approximately $850,000. The company signed an Agreed Order with the TCEQ on May 2, 2016 to pay this penalty, which is subject to approval by the TCEQ, and simultaneously paid the first installment of approximately $425,000. The final installment will be paid upon approval of the Agreed Order by the TCEQ.",
+   "paragraph_id": "par_4eee6d5862ac5f4f",
+   "paragraph_text": "As previously reported, the Texas Commission on Environmental Quality (\"TCEQ\") issued a Notice of Enforcement and Notice of Violation related to Ecolab's facility in Fresno, TX on August 29, 2014, alleging violations of the facility's air permits and various state and federal air laws. On June 24, 2015, the TCEQ issued a draft consent decree to Ecolab for certain violations, with the TCEQ ultimately seeking an administrative penalty of approximately $850,000. The company signed an Agreed Order with the TCEQ on May 2, 2016 to pay this penalty, which is subject to approval by the TCEQ, and simultaneously paid the first installment of approximately $425,000. The final installment will be paid upon approval of the Agreed Order by the TCEQ.",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837016007312/ecl-20160630x10q.htm"
+  },
+  "id": "inq_bf876de988e64fad",
+  "last_mention": [
+   {
+    "accession": "0001558370-17-005778",
+    "filed_date": "2017-08-03",
+    "form": "10-Q",
+    "kind": "legal_proceedings",
+    "matter_text": "As previously reported, the Texas Commission on Environmental Quality (\"TCEQ\") issued a Notice of Enforcement and Notice of Violation related to Ecolab's facility in Fresno, TX on August 29, 2014, alleging violations of the facility's air permits and various state and federal air laws, which was followed by the issuance of a draft consent decree to Ecolab on June 24, 2015. The Company subsequently signed an Agreed Order on May 2, 2016, which became effective upon approval by the TCEQ on May 4, 2017. The total administrative penalty imposed by the TCEQ under the Agreed Order was approximately $1.06 million. Of that amount, approximately $425,000 was paid by the company simultaneously with its execution of the Agreed Order in May 2016, approximately $425,000 was conditionally offset by the company's completion of three supplemental environmental projects, which it completed in May 2017, and approximately $210,000 was deferred and will be waived contingent upon the company's compliance with the terms of the Agreed Order, which requires the company's completion of a number of technical requirements, including revisions to two permits.",
+    "paragraph_id": "par_b46532211493dbf7",
+    "paragraph_text": "As previously reported, the Texas Commission on Environmental Quality (\"TCEQ\") issued a Notice of Enforcement and Notice of Violation related to Ecolab's facility in Fresno, TX on August 29, 2014, alleging violations of the facility's air permits and various state and federal air laws, which was followed by the issuance of a draft consent decree to Ecolab on June 24, 2015. The Company subsequently signed an Agreed Order on May 2, 2016, which became effective upon approval by the TCEQ on May 4, 2017. The total administrative penalty imposed by the TCEQ under the Agreed Order was approximately $1.06 million. Of that amount, approximately $425,000 was paid by the company simultaneously with its execution of the Agreed Order in May 2016, approximately $425,000 was conditionally offset by the company's completion of three supplemental environmental projects, which it completed in May 2017, and approximately $210,000 was deferred and will be waived contingent upon the company's compliance with the terms of the Agreed Order, which requires the company's completion of a number of technical requirements, including revisions to two permits.",
+    "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837017005778/ecl-20170630x10q.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "TCEQ: Fresno, TX facility air permit enforcement"
+ },
+ "ticker": "ECL",
+ "truncated": false,
+ "verify_version": "1"
+}

@@ -1,0 +1,458 @@
+{
+ "cik": "0001534701",
+ "company_name": "Phillips 66",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$2696575"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "575"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "696"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Further, our U.S. refineries are implementing two separate consent decrees, regarding alleged violations of the Federal Clean Air Act, with the EPA, five states and one local air pollution agency."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "We received such a request in the first quarter of 2023, and we expect to receive a final demand for, alleged stipulated penalties arising from self-reported Clean Air Act violations at our Alliance, Borger, Sweeny and Wood River refineries."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "On December 1, 2023, the South Coast Air Quality Management District (SCAQMD) issued a demand for penalties that exceeds the $300,000 reporting threshold."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "The penalty demand proposes to resolve seven Notices of Violation (NOVs) issued between 2020 and 2022 for alleged violations of air permit and air pollution regulatory requirements at the Los Angeles Refinery."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "In 2018, the Colorado Department of Public Health and Environment (CDPHE) issued a Compliance Advisory in relation to an improperly permitted facility flare and related air emissions from flare operations at one of DCP Operating Company LP's (DCP Operating LP) gas processing plants, which DCP Operating LP self-disclosed to CDPHE in December 2017."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "Following information exchanges and discussions with CDPHE, a resolution was proposed pursuant to which the plant's air permit would be revised, and DCP Operating LP would be assessed an administrative penalty and economic benefit payment."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "A revised air permit was issued in May 2019, but the parties had not yet entered into a final settlement agreement to complete the matter."
+    }
+   ],
+   "sentences_with_term": 7,
+   "term": "air"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "The penalty demand proposes to resolve seven Notices of Violation (NOVs) issued between 2020 and 2022 for alleged violations of air permit and air pollution regulatory requirements at the Los Angeles Refinery."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "angeles"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "On December 1, 2023, the South Coast Air Quality Management District (SCAQMD) issued a demand for penalties that exceeds the $300,000 reporting threshold."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "coast"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "The penalty demand proposes to resolve seven Notices of Violation (NOVs) issued between 2020 and 2022 for alleged violations of air permit and air pollution regulatory requirements at the Los Angeles Refinery."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "los"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "On December 1, 2023, the South Coast Air Quality Management District (SCAQMD) issued a demand for penalties that exceeds the $300,000 reporting threshold."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "As part of the settlement, DCP Operating LP will install emissions management equipment that will address the alleged violations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "When we prepare our consolidated financial statements, we record accruals for environmental liabilities based on management's best estimates, using information available at the time."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Our legal organization applies its knowledge, experience and professional judgment to the specific characteristics of our cases, employing a litigation management process to manage and monitor the legal proceedings against us."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Based on professional judgment and experience in using these litigation management tools and available information about current developments in all our cases, our legal organization regularly assesses the adequacy of current accruals and determines if adjustment of existing accruals, or establishment of new accruals, is required."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "management"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "The penalty demand proposes to resolve seven Notices of Violation (NOVs) issued between 2020 and 2022 for alleged violations of air permit and air pollution regulatory requirements at the Los Angeles Refinery."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "We are working with SCAQMD to negotiate and resolve these NOVs."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "Two additional and related NOVs were then issued in 2021 and 2023."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "novs"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "On December 1, 2023, the South Coast Air Quality Management District (SCAQMD) issued a demand for penalties that exceeds the $300,000 reporting threshold."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "quality"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "The proposed penalties exceed $500,000 and would be pursued pursuant to the consent decree referenced above and a related Wood River Refinery consent decree."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "The penalty demand proposes to resolve seven Notices of Violation (NOVs) issued between 2020 and 2022 for alleged violations of air permit and air pollution regulatory requirements at the Los Angeles Refinery."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "refinery"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "On December 1, 2023, the South Coast Air Quality Management District (SCAQMD) issued a demand for penalties that exceeds the $300,000 reporting threshold."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "We are working with SCAQMD to negotiate and resolve these NOVs."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "scaqmd"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "On December 1, 2023, the South Coast Air Quality Management District (SCAQMD) issued a demand for penalties that exceeds the $300,000 reporting threshold."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "south"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "The penalty demand proposes to resolve seven Notices of Violation (NOVs) issued between 2020 and 2022 for alleged violations of air permit and air pollution regulatory requirements at the Los Angeles Refinery."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "violation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$2697575"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "697"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001534701-24-000078",
+  "filed_date": "2024-02-21",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 5251,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 9,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "From time to time, we may be involved in litigation and claims arising out of our operations in the normal course of business. Additionally, we have elected a $300,000 threshold to disclose certain proceedings arising under federal, state or local environmental laws when a governmental authority is a party to the proceedings. The below matters are disclosed in accordance with that requirement. We do not currently believe that the eventual outcome of any matters previously reported, but still unresolved, individually or in the aggregate, could have a material adverse effect on our business, financial condition, results of operations or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Further, our U.S. refineries are implementing two separate consent decrees, regarding alleged violations of the Federal Clean Air Act, with the EPA, five states and one local air pollution agency. Some of the requirements and limitations contained in the decrees provide for stipulated penalties for violations. Stipulated penalties under the decrees are not automatic, but must be requested by one of the agency signatories. As part of periodic reports under the decrees or other reports required by permits or regulations, we occasionally report matters that could be subject to a request for stipulated penalties. If a specific request for stipulated penalties meeting the reporting threshold set forth in SEC rules is made pursuant to these decrees based on a given reported exceedance, we will separately report that matter and the amount of the proposed penalty."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "We received such a request in the first quarter of 2023, and we expect to receive a final demand for, alleged stipulated penalties arising from self-reported Clean Air Act violations at our Alliance, Borger, Sweeny and Wood River refineries. The proposed penalties exceed $500,000 and would be pursued pursuant to the consent decree referenced above and a related Wood River Refinery consent decree. There have been no further developments with respect to this matter."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "New Matters"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "New Matters",
+      "text": "The California Department of Toxic Substances Control (DTSC), served Phillips 66 Company (as successor to Tosco) and approximately 50 other potentially responsible parties with Imminent and Substantial Endangerment Determinations and Orders and Remedial Action Orders in November 2016 related to historic waste sent to certain California landfill sites that were operated by a now bankrupt party. Since that time, we have been coordinating with other potentially responsible parties to negotiate a proposed settlement with DTSC regarding funding future operations, maintenance, and financial assurance for post-closure activities at the sites. As part of the settlement process and Consent Decree in the matter, in December 2023 we agreed to pay approximately $4 million in full satisfaction of our potential liability at the Vine Hill landfill complex located in Martinez, California. The company does not expect any future financial liabilities related to the Vine Hill landfill complex to be material."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "New Matters",
+      "text": "On December 1, 2023, the South Coast Air Quality Management District (SCAQMD) issued a demand for penalties that exceeds the $300,000 reporting threshold. The penalty demand proposes to resolve seven Notices of Violation (NOVs) issued between 2020 and 2022 for alleged violations of air permit and air pollution regulatory requirements at the Los Angeles Refinery. We are working with SCAQMD to negotiate and resolve these NOVs."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "New Matters",
+      "text": "Matters Previously Reported (unresolved or resolved since the quarterly report on Form 10-Q for the quarterly period ended September 30, 2023)"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "New Matters",
+      "text": "In 2018, the Colorado Department of Public Health and Environment (CDPHE) issued a Compliance Advisory in relation to an improperly permitted facility flare and related air emissions from flare operations at one of DCP Operating Company LP's (DCP Operating LP) gas processing plants, which DCP Operating LP self-disclosed to CDPHE in December 2017. Following information exchanges and discussions with CDPHE, a resolution was proposed pursuant to which the plant's air permit would be revised, and DCP Operating LP would be assessed an administrative penalty and economic benefit payment. A revised air permit was issued in May 2019, but the parties had not yet entered into a final settlement agreement to complete the matter. Subsequently, in July 2020, CDPHE issued a NOV in relation to amine treater emissions at this plant, which DCP Operating LP self-disclosed to CDPHE in April 2020. Two additional and related NOVs were then issued in 2021 and 2023. DCP Operating LP and the CDPHE have reached a tentative agreement to resolve these matters for aggregate monetary civil penalties of approximately $4 million. As part of the settlement, DCP Operating LP will install emissions management equipment that will address the alleged violations. A final order to resolve these matters is expected to be issued during the first quarter of 2024."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "New Matters",
+      "text": "See \"Dakota Access, LLC (Dakota Access) and Energy Transfer Crude Oil Company, LLC (ETCO)\" section of Note 8-Investments, Loans and Long-Term Receivables and Note 16-Contingencies and Commitments, in the Notes to Consolidated Financial Statements, for additional information regarding Legal Proceedings and other regulatory actions."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 7406,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 13,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "A number of lawsuits involving a variety of claims that arose in the ordinary course of business have been filed against us or are subject to indemnifications provided by us. We also may be required to remove or mitigate the effects on the environment of the placement, storage, disposal or release of certain chemical, mineral and petroleum substances at various active and inactive sites. We regularly assess the need for financial recognition or disclosure of these contingencies. In the case of all known contingencies (other than those related to income taxes), we accrue a liability when the loss is probable and the amount is reasonably estimable. If a range of amounts can be reasonably estimated and no amount within the range is a better estimate than any other amount, then the minimum of the range is accrued. We do not reduce these liabilities for potential insurance or third-party recoveries. If applicable, we accrue receivables for probable insurance or other third-party recoveries. In the case of income tax-related contingencies, we use a cumulative probability-weighted loss accrual in cases where sustaining a tax position is uncertain. See Note 23-Income Taxes, for additional information about income-tax-related contingencies."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Based on currently available information, we believe it is remote that future costs related to known contingent liability exposures will exceed current accruals by an amount that would have a material adverse impact on our consolidated financial statements. As we learn new facts concerning contingencies, we reassess our position both with respect to accrued liabilities and other potential exposures. Estimates particularly sensitive to future changes include contingent liabilities recorded for environmental remediation, tax and legal matters. Estimated future environmental remediation costs are subject to change due to such factors as the uncertain magnitude of cleanup costs, the unknown time and extent of such remedial actions that may be required, and the determination of our liability in proportion to that of other potentially responsible parties. Estimated future costs related to tax and legal matters are subject to change as events evolve and as additional information becomes available during the administrative and litigation processes."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Environmental"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Environmental",
+      "text": "We are subject to international, federal, state and local environmental laws and regulations. When we prepare our consolidated financial statements, we record accruals for environmental liabilities based on management's best estimates, using information available at the time. We measure estimates and base contingent liabilities on currently available facts, existing technology and presently enacted laws and regulations, taking into account stakeholder and business considerations. When measuring contingent environmental liabilities, we also consider our prior experience in remediation of contaminated sites, other companies' cleanup experience, and data released by the Environmental Protection Agency (EPA) or other organizations. We consider unasserted claims in our determination of environmental liabilities, and we accrue them in the period they are both probable and reasonably estimable."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Environmental",
+      "text": "Although liability for environmental remediation costs is generally joint and several for federal sites and frequently so for state sites, we are usually only one of many companies alleged to have liability at a particular site. Due to such joint and several liabilities, we could be responsible for all cleanup costs related to any site at which we have been designated as a potentially responsible party. We have been successful to date in sharing cleanup costs with other financially sound companies. Many of the sites for which we are potentially responsible are still under investigation by the EPA or the state agencies concerned. Prior to actual cleanup, those potentially responsible normally assess the site conditions, apportion responsibility and determine the appropriate remediation. In some instances, we may have no liability or may attain a settlement of liability. Where it appears that other potentially responsible parties may be financially unable to bear their proportional share, we consider this inability in estimating our potential liability, and we adjust our accruals accordingly. As a result of various acquisitions in the past, we assumed certain environmental obligations. Some of these environmental obligations are mitigated by indemnifications made by others for our benefit, although some of the indemnifications are subject to dollar and time limits."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Environmental",
+      "text": "We are currently participating in environmental assessments and cleanups at numerous federal Superfund and comparable state sites. After an assessment of environmental exposures for cleanup and other costs, we make accruals on an undiscounted basis (except those pertaining to sites acquired in a business combination, which we record on a discounted basis) for planned investigation and remediation activities for sites where it is probable future costs will be incurred and these costs can be reasonably estimated. We have not reduced these accruals for possible insurance recoveries. In the future, we may be involved in additional environmental assessments, cleanups and proceedings. See Note 12-Asset Retirement Obligations and Accrued Environmental Costs, for a summary of our accrued environmental liabilities."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Legal Proceedings",
+      "text": "Our legal organization applies its knowledge, experience and professional judgment to the specific characteristics of our cases, employing a litigation management process to manage and monitor the legal proceedings against us. Our process facilitates the early evaluation and quantification of potential exposures in individual cases and enables the tracking of those cases that have been scheduled for trial and/or mediation. Based on professional judgment and experience in using these litigation management tools and available information about current developments in all our cases, our legal organization regularly assesses the adequacy of current accruals and determines if adjustment of existing accruals, or establishment of new accruals, is required."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Other Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Other Contingencies",
+      "text": "We have contingent liabilities resulting from throughput agreements with pipeline and processing companies not associated with financing arrangements. Under these agreements, we may be required to provide any such company with additional funds through advances and penalties for fees related to throughput capacity not utilized."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Other Contingencies",
+      "text": "At December 31, 2023, we had performance obligations secured by letters of credit and bank guarantees of $1,124 million related to various purchase and other commitments incident to the ordinary conduct of business."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "Long-Term Throughput Agreements and Take-or-Pay Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Long-Term Throughput Agreements and Take-or-Pay Agreements",
+      "text": "We have certain throughput agreements and take-or-pay agreements in support of third-party financing arrangements. The agreements typically provide for crude oil transportation to be used in the ordinary course of our business. At December 31, 2023, the estimated aggregate future payments under these agreements were $319 million per year for each year from 2024 through 2028 and $692 million in aggregate for all years after 2028. For the years ended December 31, 2023, 2022 and 2021, total payments under these agreements were $319 million, $323 million and $327 million, respectively."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470124000078/psx-20231231.htm"
+ },
+ "terms_not_found": [
+  "$2696575",
+  "575",
+  "696",
+  "$2697575",
+  "697"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "SCAQMD",
+  "filings_with_mention": 4,
+  "first_mention": {
+   "accession": "0001534701-20-000120",
+   "filed_date": "2020-07-31",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "On July 2, 2020, the South Coast Air Quality Management District (SCAQMD) issued a demand for penalties totaling $2,696,575. The penalty demand proposes to resolve 26 Notices of Violation (NOVs) issued between 2017 and 2020 for alleged violations of air permit and air pollution regulatory requirements at the Los Angeles Refinery. The company is working with SCAQMD to resolve these NOVs.",
+   "paragraph_id": "par_c1253c5ba3583e67",
+   "paragraph_text": "On July 2, 2020, the South Coast Air Quality Management District (SCAQMD) issued a demand for penalties totaling $2,696,575. The penalty demand proposes to resolve 26 Notices of Violation (NOVs) issued between 2017 and 2020 for alleged violations of air permit and air pollution regulatory requirements at the Los Angeles Refinery. The company is working with SCAQMD to resolve these NOVs.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470120000120/psx-20200630.htm"
+  },
+  "id": "inq_507417638b2a645c",
+  "last_mention": [
+   {
+    "accession": "0001534701-23-000053",
+    "filed_date": "2023-02-22",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "On July 2, 2020, the South Coast Air Quality Management District (SCAQMD) issued a demand for penalties totaling $2,697,575. The penalty demand proposes to resolve 26 Notices of Violation (NOVs) issued between 2017 and 2020 for alleged violations of air permit and air pollution regulatory requirements at the Los Angeles Refinery. We are working with SCAQMD to resolve these NOVs.",
+    "paragraph_id": "par_693ab5b9ebed521d",
+    "paragraph_text": "On July 2, 2020, the South Coast Air Quality Management District (SCAQMD) issued a demand for penalties totaling $2,697,575. The penalty demand proposes to resolve 26 Notices of Violation (NOVs) issued between 2017 and 2020 for alleged violations of air permit and air pollution regulatory requirements at the Los Angeles Refinery. We are working with SCAQMD to resolve these NOVs.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470123000053/psx-20221231.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 4,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "SCAQMD: Los Angeles refinery notices of violation"
+ },
+ "ticker": "PSX",
+ "truncated": false,
+ "verify_version": "1"
+}

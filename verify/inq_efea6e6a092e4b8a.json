@@ -1,0 +1,274 @@
+{
+ "cik": "0001489393",
+ "company_name": "LyondellBasell Industries N.V.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 6,
+     "sentence": "In March 2017, the TCEQ issued a proposed Agreed Order to Houston Refining LP."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "houston"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 6,
+     "sentence": "In March 2017, the TCEQ issued a proposed Agreed Order to Houston Refining LP."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "refining"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "In September 2013, the EPA Region V issued a Notice and Finding of Violation alleging violations at our Morris, Illinois facility related to flaring activity."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "In June 2014, EPA Region V issued a Notice and Finding of Violation alleging violations at our Tuscola, Illinois facility related to flaring activity."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "violation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$434500"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "434"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "500"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001193125-18-054181",
+  "filed_date": "2018-02-22",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 3221,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 9,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Environmental Matters",
+      "text": "From time to time we and our joint ventures receive notices or inquiries from government entities regarding alleged violations of environmental laws and regulations pertaining to, among other things, the disposal, emission and storage of chemical and petroleum substances, including hazardous wastes. Item 103 of the SEC's Regulation S-K requires disclosure of certain environmental matters when a governmental authority is a party to the proceedings and the proceedings involve potential monetary sanctions that we reasonably believe could exceed $100,000. The matters below are disclosed solely pursuant to that requirement."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Environmental Matters",
+      "text": "In September 2013, the Louisiana Department of Environmental Quality (the \"LDEQ\") issued a Compliance Order and Notice of Potential Penalty to Equistar Chemicals, LP pertaining to self-reported deviations arising from our Lake Charles, Louisiana polyolefins plant and relating to certain Clean Air Act Title V permit conditions, limits and other requirements. The matter involves deviations reported by us to the LDEQ in semi-annual reports covering 2007 through June 2011. We reasonably believe that LDEQ may assert an administrative penalty demand in this matter in excess of $100,000."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Environmental Matters",
+      "text": "In September 2013, the EPA Region V issued a Notice and Finding of Violation alleging violations at our Morris, Illinois facility related to flaring activity. The Notice generally alleges failures to monitor steam usage and improper flare operations. Region V indicated at a December 2017 meeting that it intends to issue an administrative enforcement order in 2018. We reasonably believe that EPA Region V may assert a penalty demand in excess of $100,000."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Environmental Matters",
+      "text": "In June 2014, EPA Region V issued a Notice and Finding of Violation alleging violations at our Tuscola, Illinois facility related to flaring activity. The Notice generally alleges failure to conduct a valid performance test and improper flare operations. Region V indicated at a December 2017 meeting that it intends to issue an administrative enforcement order in 2018. We reasonably believe that EPA Region V may assert a penalty demand in excess of $100,000."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Environmental Matters",
+      "text": "In August 2015 the Victoria plant experienced a hexane leak into the cooling water system which resulted in estimated emissions of 154,000 pounds of hexane over a 12-day period from the cooling water pond operated by the site host, Invista. In November 2017, the Texas Commission on Environmental Quality (the \"TCEQ\") issued a proposed agreed order to both Invista and Equistar assessing a proposed penalty of $300,000. We are currently in discussions with TCEQ."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Environmental Matters",
+      "text": "In March 2017, the TCEQ issued a proposed Agreed Order to Houston Refining LP. The proposed Agreed Order stems from agency record reviews conducted from May to July 2016 and September to October 2016 and an agency investigation conducted in April 2016. In June 2017, TCEQ issued a revised Agreed Order that carries a total administrative penalty of $77,626. The Agreed Order is currently awaiting final TCEQ approval."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Litigation and Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Litigation and Other Matters",
+      "text": "Information regarding our litigation and other legal proceedings can be found in Note 18, Commitments and Contingencies, to the Consolidated Financial Statements."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": null
+   },
+   {
+    "characters": 6830,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 11,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Commitments-We have various purchase commitments for materials, supplies and services incident to the ordinary conduct of business, generally for quantities required for our businesses and at prevailing market prices. These commitments are designed to assure sources of supply and are not expected to be in excess of normal requirements. At December 31, 2017, we had commitments of approximately $820 million primarily related to building our new Hyperzone high-density polyethylene plant in La Porte, Texas and a world-scale PO/TBA plant on the Texas Gulf Coast. Our other capital expenditure commitments at December 31, 2017 were in the normal course of business."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Financial Assurance Instruments-We have obtained letters of credit, performance and surety bonds and have issued financial and performance guarantees to support trade payables, potential liabilities and other obligations. Considering the frequency of claims made against the financial instruments we use to support our obligations, and the magnitude of those financial instruments in light of our current financial position, management does not expect that any claims against or draws on these instruments would have a material adverse effect on our Consolidated Financial Statements. We have not experienced any unmanageable difficulty in obtaining the required financial assurance instruments for our current operations."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Environmental Remediation-Our accrued liability for future environmental remediation costs at current and former plant sites and other remediation sites totaled $102 million and $95 million as of December 31, 2017 and 2016, respectively. At December 31, 2017, the accrued liabilities for individual sites range from less than $1 million to $19 million. The remediation expenditures are expected to occur over a number of years, and not to be concentrated in any single year. In our opinion, it is reasonably possible that losses in excess of the liabilities recorded may have been incurred. However, we cannot estimate any amount or range of such possible additional losses. New information about sites, new technology or future developments such as involvement in investigations by regulatory agencies, could require us to reassess our potential exposure related to environmental matters."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "The following table summarizes the activity in our accrued environmental liability included in \"Accrued liabilities\" and \"Other liabilities:\""
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "Year Ended December 31,\nMillions of dollars | 2017 | 2016\nBeginning balance | $ | 95 | $ | 106\nAdditional provisions | - | 5\nChanges in estimates | 11 | 15\nAmounts paid | (13 | ) | (29 | )\nForeign exchange effects | 9 | (2 | )\nEnding balance | $ | 102 | $ | 95"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "Access Indemnity Demand-In December 2010, one of our subsidiaries received demand letters from affiliates of Access Industries (collectively, \"Access Entities\"), a more than five percent shareholder of the Company, demanding indemnity for losses, including attorney's fees and expenses, arising out of a pending lawsuit styled Edward S. Weisfelner, as Litigation Trustee of the LB Litigation Trust v. Leonard Blavatnik, et al., Adversary Proceeding No. 09-1375 (REG), in the United States Bankruptcy Court, Southern District of New York. In the Weisfelner lawsuit, the plaintiffs seek to recover from Access the return of all amounts earned by the Access Entities related to their purchase of shares of Lyondell Chemical Company (\"Lyondell Chemical\") prior to its acquisition by Basell AF S.C.A.; distributions by Basell AF S.C.A. to its shareholders before it acquired Lyondell Chemical; and management and transaction fees and expenses. Trial of the lawsuit was held in October 2016. In April 2017, the court awarded $7.2 million to the plaintiffs and denied all other relief, and in May 2017 the court issued its Final Judgment reflecting this ruling. With prejudgment interest included, the total Final Judgment is $12.6 million. The plaintiffs filed an appeal to the Federal District Court for the Southern District of New York, which largely affirmed the Final Judgement on January 24, 2018."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "The Access Entities have also demanded $100 million in management fees under a 2007 management agreement between an Access affiliate and the predecessor of LyondellBasell AF, as well as other unspecified amounts relating to advice purportedly given in connection with financing and other strategic transactions. In June 2009, an Access affiliate filed a proof of claim in Bankruptcy Court against LyondellBasell AF seeking \"no less than\" $723 thousand for amounts allegedly owed under the 2007 management agreement. In April 2011, Lyondell Chemical filed an objection to the claim and brought a declaratory judgment action for a determination that the demands are not valid. The declaratory judgment action is stayed pending the outcome of the Weisfelner lawsuit."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "We do not believe that the 2007 management agreement is in effect or that the Company or any Company-affiliated entity owes any obligations under the management agreement, including for management fees or for indemnification. We intend to vigorously defend our position in any proceedings and against any claims or demands that may be asserted."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "",
+      "text": "Although the court issued its Final Judgment in Weisfelner in May 2017 as noted above, it remains subject to further potential appeal by the parties. Accordingly, we cannot at this time estimate whether there is a reasonably possible loss or range of loss that may be incurred."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "",
+      "text": "Indemnification-We are parties to various indemnification arrangements, including arrangements entered into in connection with acquisitions, divestitures and the formation and dissolution of joint ventures. Pursuant to these arrangements, we provide indemnification to and/or receive indemnification from other parties in connection with liabilities that may arise in connection with the transactions and in connection with activities prior to completion of the transactions. These indemnification arrangements typically include provisions pertaining to third party claims relating to environmental and tax matters and various types of litigation. As of December 31, 2017, we had not accrued any significant amounts for our indemnification obligations, and we are not aware of other circumstances that would likely lead to significant future indemnification obligations. We cannot determine with certainty the potential amount of future payments under the indemnification arrangements until events arise that would trigger a liability under the arrangements."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "",
+      "text": "As part of our technology licensing contracts, we give indemnifications to our licensees for liabilities arising from possible patent infringement claims with respect to certain proprietary licensed technologies. Such indemnifications have a stated maximum amount and generally cover a period of five to ten years."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "18. Commitments and Contingencies",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1489393/000119312518054181/d533271d10k.htm"
+ },
+ "terms_not_found": [
+  "$434500",
+  "434",
+  "500"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0001193125-16-754839",
+   "filed_date": "2016-11-01",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "In April 2016, the EPA issued a Notice of Violation to Houston Refining LP arising from a 2014 inspection. The EPA alleged the production of fuel with excess sulfur and the failure to retire sufficient sulfur credits. We have reached a tentative settlement and expect to complete the documentation of the settlement in the fourth quarter of 2016.",
+   "paragraph_id": "par_799213dbc3d6e742",
+   "paragraph_text": "In April 2016, the EPA issued a Notice of Violation to Houston Refining LP arising from a 2014 inspection. The EPA alleged the production of fuel with excess sulfur and the failure to retire sufficient sulfur credits. We have reached a tentative settlement and expect to complete the documentation of the settlement in the fourth quarter of 2016.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1489393/000119312516754839/d270270d10q.htm"
+  },
+  "id": "inq_efea6e6a092e4b8a",
+  "last_mention": [
+   {
+    "accession": "0001193125-17-047661",
+    "filed_date": "2017-02-17",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "In April 2016, the EPA issued a Notice of Violation to Houston Refining LP arising from a 2014 inspection. The EPA alleged the production of fuel with excess sulfur and the failure to retire sufficient sulfur credits. We have reached a final settlement which requires Houston Refining to pay a penalty of $434,500 with no additional requirements. This penalty was paid in January 2017.",
+    "paragraph_id": "par_35d5b21310921aa1",
+    "paragraph_text": "In April 2016, the EPA issued a Notice of Violation to Houston Refining LP arising from a 2014 inspection. The EPA alleged the production of fuel with excess sulfur and the failure to retire sufficient sulfur credits. We have reached a final settlement which requires Houston Refining to pay a penalty of $434,500 with no additional requirements. This penalty was paid in January 2017.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1489393/000119312517047661/d341907d10k.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA: Houston Refining fuel sulfur notice of violation"
+ },
+ "ticker": "LYB",
+ "truncated": false,
+ "verify_version": "1"
+}

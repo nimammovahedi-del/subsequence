@@ -1,0 +1,537 @@
+{
+ "cik": "0000310158",
+ "company_name": "Merck & Co., Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "anti"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "As previously disclosed, in June 2020, Merck received a Civil Investigative Demand (CID) from the U.S. Department of Justice."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "The CID requests answers to interrogatories, as well as various documents, regarding temperature excursions at a third-party storage facility containing certain Merck products."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "Merck is cooperating with the government's investigation and intends to produce information and/or documents as necessary in response to the CID."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "cid"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "ehr"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "kickback"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "As previously disclosed, Merck is a defendant in product liability lawsuits in the U.S. involving Gardasil (Human Papillomavirus Quadrivalent [Types 6, 11, 16 and 18] Vaccine, Recombinant) and Gardasil 9 (Human Papillomavirus 9-valent Vaccine, Recombinant)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "As of December 31, 2023, approximately 140 cases were filed and pending against Merck in either federal or state court."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "As previously disclosed, in June 2023, Merck filed a complaint in the U.S. District Court for the District of Columbia against the U.S. government regarding the Inflation Reduction Act's \"Drug Price Negotiation Program\" for Medicare (the Program)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "As previously disclosed, in April 2019, Merck received a set of investigative interrogatories from the California Attorney General's Office pursuant to its investigation of conduct and agreements that allegedly affected or delayed competition to Lantus in the insulin market."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "The interrogatories seek information concerning Merck's development of an insulin glargine product, and its subsequent termination, as well as Merck's patent litigation against Sanofi S.A. concerning Lantus and the resolution of that litigation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "Merck is cooperating with the California Attorney General's investigation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "As previously disclosed, in June 2020, Merck received a Civil Investigative Demand (CID) from the U.S. Department of Justice."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "The CID requests answers to interrogatories, as well as various documents, regarding temperature excursions at a third-party storage facility containing certain Merck products."
+    }
+   ],
+   "sentences_with_term": 33,
+   "term": "merck"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "pfi"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 26,
+     "sentence": "HRSA's letter to Merck asserts that Merck is in violation of the 340B statute."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 26,
+     "sentence": "Merck's 340B Program integrity initiative is consistent with the requirements of the 340B statute and is intended to ensure the integrity and sustainability of the 340B statute by reducing prohibited duplicate discounts and diversion and putting patients back at the center of the program."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "statute"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "usao"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001628280-24-006850",
+  "filed_date": "2024-02-26",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 189,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The information called for by this Item is incorporated herein by reference to Item 8. \"Financial Statements and Supplementary Data,\" Note 11. \"Contingencies and Environmental Liabilities\"."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": "Note 11"
+   },
+   {
+    "characters": 32580,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 55,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The Company is involved in various claims and legal proceedings of a nature considered normal to its business, including product liability, intellectual property, and commercial litigation, as well as certain additional matters including governmental and environmental matters. In the opinion of the Company, it is unlikely that the resolution of these matters will be material to the Company's financial condition, results of operations or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Given the nature of the litigation discussed below and the complexities involved in these matters, the Company is unable to reasonably estimate a possible loss or range of possible loss for such matters until the Company knows, among other factors, (i) what claims, if any, will survive dispositive motion practice, (ii) the extent of the claims, including the size of any potential class, particularly when damages are not specified or are indeterminate, (iii) how the discovery process will affect the litigation, (iv) the settlement posture of the other parties to the litigation and (v) any other factors that may have a material effect on the litigation."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "The Company records accruals for contingencies when it is probable that a liability has been incurred and the amount can be reasonably estimated. These accruals are adjusted periodically as assessments change or additional information becomes available. For product liability claims, a portion of the overall accrual is actuarially determined and considers such factors as past experience, number of claims reported and estimates of claims incurred but not yet reported. Individually significant contingent losses are accrued when probable and reasonably estimable. Legal defense costs expected to be incurred in connection with a loss contingency are accrued when probable and reasonably estimable."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "The Company's decision to obtain insurance coverage is dependent on market conditions, including cost and availability, existing at the time such decisions are made. The Company has evaluated its risks and has determined that the cost of obtaining product liability insurance outweighs the likely benefits of the coverage that is available and, as such, has no insurance for most product liabilities."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "Product Liability Litigation"
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Gardasil/Gardasil 9"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Gardasil/Gardasil 9",
+      "text": "As previously disclosed, Merck is a defendant in product liability lawsuits in the U.S. involving Gardasil (Human Papillomavirus Quadrivalent [Types 6, 11, 16 and 18] Vaccine, Recombinant) and Gardasil 9 (Human Papillomavirus 9-valent Vaccine, Recombinant). As of December 31, 2023, approximately 140 cases were filed and pending against Merck in either federal or state court. In these actions, plaintiffs allege, among other things, that they suffered various personal injuries after vaccination with Gardasil or Gardasil 9, with postural orthostatic tachycardia syndrome as a predominate alleged injury. In August 2022, the Judicial Panel on Multidistrict Litigation ordered that Gardasil/Gardasil 9 product liability cases pending in federal courts nationwide be transferred to Judge Robert J. Conrad in the Western District of North Carolina for coordinated pre-trial proceedings. There are fewer than 15 product liability cases pending outside the U.S."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Governmental Proceedings"
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Inflation Reduction Act"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Inflation Reduction Act",
+      "text": "As previously disclosed, in June 2023, Merck filed a complaint in the U.S. District Court for the District of Columbia against the U.S. government regarding the Inflation Reduction Act's \"Drug Price Negotiation Program\" for Medicare (the Program). This litigation seeks relief from the Program by challenging its constitutionality as violative of the First and Fifth Amendments to the U.S. Constitution."
+     },
+     {
+      "heading": true,
+      "ord": 10,
+      "text": "Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Other Matters",
+      "text": "As previously disclosed, in April 2019, Merck received a set of investigative interrogatories from the California Attorney General's Office pursuant to its investigation of conduct and agreements that allegedly affected or delayed competition to Lantus in the insulin market. The interrogatories seek information concerning Merck's development of an insulin glargine product, and its subsequent termination, as well as Merck's patent litigation against Sanofi S.A. concerning Lantus and the resolution of that litigation. Merck is cooperating with the California Attorney General's investigation."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Other Matters",
+      "text": "As previously disclosed, in June 2020, Merck received a Civil Investigative Demand (CID) from the U.S. Department of Justice. The CID requests answers to interrogatories, as well as various documents, regarding temperature excursions at a third-party storage facility containing certain Merck products. Merck is cooperating with the government's investigation and intends to produce information and/or documents as necessary in response to the CID."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Other Matters",
+      "text": "As previously disclosed, from time to time, the Company's subsidiaries in China receive inquiries regarding their operations from various Chinese governmental agencies. Some of these inquiries may be related to matters involving other multinational pharmaceutical companies, as well as Chinese entities doing business with such companies. The Company's policy is to cooperate with these authorities and to provide responses as appropriate."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Other Matters",
+      "text": "As previously disclosed, from time to time, the Company receives inquiries and is the subject of preliminary investigation activities from competition and other governmental authorities in markets outside the U.S. These authorities may include regulators, administrative authorities, and law enforcement and other similar officials, and these preliminary investigation activities may include site visits, formal or informal requests or demands for documents or materials, inquiries or interviews and similar matters. Certain of these preliminary inquiries or activities may lead to the commencement of formal proceedings. Should those proceedings be determined adversely to the Company, monetary fines and/or remedial undertakings may be required."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "Commercial and Other Litigation"
+     },
+     {
+      "heading": true,
+      "ord": 16,
+      "text": "Zetia Antitrust Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Zetia Antitrust Litigation",
+      "text": "As previously disclosed, Merck, MSD, Schering Corporation, Schering-Plough Corporation, and MSP Singapore Company LLC (collectively, the Merck Defendants) were defendants in a number of lawsuits filed in 2018 on behalf of direct and indirect purchasers of Zetia (ezetimibe) alleging violations of federal and state antitrust laws, as well as other state statutory and common law causes of action. The cases were consolidated in a federal multidistrict litigation (the Zetia MDL) before Judge Rebecca Beach Smith in the Eastern District of Virginia."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Zetia Antitrust Litigation",
+      "text": "As previously disclosed, in April 2023, the Merck Defendants reached settlements with the direct purchaser and retailer plaintiffs and a proposed settlement, subject to court approval, with the indirect purchaser class. Under these agreements, Merck agreed to pay $572.5 million to resolve the direct purchaser, retailer, and indirect purchaser plaintiffs' claims, which was recorded as an expense in the Company's financial results for 2023. On October 18, 2023, the court granted final approval of the indirect purchaser class settlement."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Zetia Antitrust Litigation",
+      "text": "In 2020 and 2021, United Healthcare Services, Inc. (United Healthcare), Humana Inc. (Humana), Centene Corporation and others (Centene), and Kaiser Foundation Health Plan, Inc. (Kaiser) (collectively, the Insurer Plaintiffs), each filed a lawsuit in a jurisdiction outside of the Eastern District of Virginia against the Merck Defendants and others, making similar allegations as those made in the Zetia MDL, as well as additional allegations about Vytorin. These cases were transferred to the Eastern District of Virginia to proceed with the Zetia MDL."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Zetia Antitrust Litigation",
+      "text": "In February 2022, the Insurer Plaintiffs filed amended complaints. In March 2022, the Merck Defendants, jointly with other defendants, moved to dismiss certain aspects of the Insurer Plaintiffs' complaints, including any claims for Vytorin damages. On December 4, 2023, prior to a decision on the motion to dismiss, the U.S. Judicial Panel on Multidistrict Litigation remanded the four Insurer Plaintiff cases to the transferor courts in the Northern District of California (Kaiser), the District of Minnesota (United Healthcare), and the District of New Jersey (Humana and Centene)."
+     },
+     {
+      "heading": true,
+      "ord": 21,
+      "text": "RotaTeq Antitrust Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "RotaTeq Antitrust Litigation",
+      "text": "As previously disclosed, in March 2023, the Mayor and City Council of Baltimore filed a putative class action against MSD in the Eastern District of Pennsylvania on behalf of all third-party payors in 35 states that indirectly purchased, paid, and/or provided reimbursement for some or all of the purchase price of RotaTeq (Rotavirus Vaccine, Live Oral, Pentavalent), other than for resale, from March 3, 2019 to the present. Plaintiff alleges that MSD violated federal and state antitrust laws and state consumer protection laws. Plaintiff alleges that MSD has implemented an anticompetitive vaccine bundling scheme whereby MSD leverages its alleged monopoly power in certain pediatric vaccine markets to maintain its alleged monopoly power in the U.S. market for rotavirus vaccines in order to charge supracompetitive prices for RotaTeq. Plaintiff seeks permanent injunctive relief and unspecified monetary damages on purchases of RotaTeq, trebled, and fees and costs. In May 2023, MSD moved to dismiss the complaint. On November 20, 2023, the court granted in part and denied in part the motion to dismiss, dismissing plaintiff's Idaho and Utah consumer law claims and allowing all other claims to proceed."
+     },
+     {
+      "heading": true,
+      "ord": 23,
+      "text": "Bravecto Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Bravecto Litigation",
+      "text": "As previously disclosed, in January 2020, the Company was served with a complaint in the U.S. District Court for the District of New Jersey. Following motion practice, the plaintiffs filed a second amended complaint on July 1, 2021, seeking to certify a nationwide class action of purchasers or users of Bravecto (fluralaner) products in the U.S. or its territories between May 1, 2014 and July 1, 2021. Plaintiffs contend Bravecto causes neurological events in dogs and cats and alleges violations of the New Jersey Consumer Fraud Act, Breach of Warranty, Product Liability, and related theories. The Company moved to dismiss or, alternatively, to strike the class allegations from the second amended complaint, and that motion is pending. A similar case was filed in Quebec, Canada in May 2019. The Superior Court certified a class of dog owners in Quebec who gave Bravecto Chew to their dogs between February 16, 2017 and November 2, 2018 whose dogs experienced one of the conditions in the post-marketing adverse reactions section of the labeling approved on November 2, 2018. The Company and plaintiffs each appealed the class certification decision. The Court of Appeal of Quebec heard the appeal in February 2022 and issued a decision in April 2022 allowing both parties' appeals in part. The Court of Appeal amended the class period to start July 2, 2014, allowed the second plaintiff to serve as a class representative, and modified the list of conditions in the class definition. The Company sought leave to appeal to the Supreme Court of Canada, which was denied. The case is proceeding in the Superior Court."
+     },
+     {
+      "heading": true,
+      "ord": 25,
+      "text": "340B Program Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "340B Program Litigation",
+      "text": "As previously disclosed, Merck has filed a complaint in the U.S. District Court for the District of Columbia to challenge the letter Merck received from the Health Resources and Services Administration (HRSA) in May 2022 regarding Merck's 340B Program integrity initiative. HRSA's letter to Merck asserts that Merck is in violation of the 340B statute. HRSA further claims that continued failure to provide the 340B price to covered entities using contract pharmacies may result in civil monetary penalties for each instance of alleged overcharging, in addition to repayment for any instance of overcharging. The letter is very similar to letters HRSA has sent to other manufacturers, which letters have been held to be unlawful by multiple federal courts. Merck disagrees with HRSA's assertion. Merck remains committed to the 340B Program and to providing 340B discounts to eligible covered entities. Merck's 340B Program integrity initiative is consistent with the requirements of the 340B statute and is intended to ensure the integrity and sustainability of the 340B statute by reducing prohibited duplicate discounts and diversion and putting patients back at the center of the program. Merck continues to offer all of the Company's covered outpatient drugs to all 340B covered entities for purchase at or below the 340B ceiling price. In September 2022, the court stayed the case pending the D.C. Circuit's ruling in Novartis Pharmaceuticals Corp. v. Johnson and United Therapeutics Corp. v. Johnson."
+     },
+     {
+      "heading": true,
+      "ord": 27,
+      "text": "Qui Tam Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Qui Tam Litigation",
+      "text": "As previously disclosed, in June 2012, the U.S. District Court for the Eastern District of Pennsylvania unsealed a complaint that had been filed against the Company under the federal False Claims Act by two former employees alleging, among other things, that the Company defrauded the U.S. government by falsifying data in connection with a clinical study conducted on the mumps component of the Company's M-M-R II vaccine. The complaint alleges the fraud took place between 1999 and 2001. The U.S. government had the right to participate in and take over the prosecution of this lawsuit but notified the court that it declined to exercise that right. The two former employees are pursuing the lawsuit without the involvement of the U.S. government. In addition, as previously disclosed, two putative class action lawsuits on behalf of direct purchasers of the M-M-R II vaccine, which charge that the Company misrepresented the efficacy of the M-M-R II vaccine in violation of federal antitrust laws and various state consumer protection laws, are pending in the Eastern District of Pennsylvania. In September 2014, the court denied Merck's motion to dismiss the False Claims Act suit and granted in part and denied in part its motion to dismiss the then-pending antitrust suit. As a result, both the False Claims Act suit and the antitrust suits proceeded into discovery, which is now complete, and the parties have filed and briefed cross-motions for summary judgment. On July 27, 2023, in the False Claims Act case, the court denied relators' motion for summary judgment, granted two of the Company's motions for summary judgment, and denied the Company's remaining motions for summary judgment as moot. The court entered judgment in favor of the Company and dismissed relators' amended complaint in full with prejudice. Relators have appealed that decision. In the antitrust case, the court granted the Company's motion for summary judgment as to plaintiffs' state law claims and denied the motion as to plaintiffs' antitrust claim. On November 17, 2023, the Third Circuit granted the Company's petition for permission to appeal the antitrust decision."
+     },
+     {
+      "heading": true,
+      "ord": 29,
+      "text": "Merck KGaA Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Merck KGaA Litigation",
+      "text": "As previously disclosed, in January 2016, to protect its long-established brand rights in the U.S., the Company filed a lawsuit against Merck KGaA, Darmstadt, Germany (KGaA), historically operating as the EMD Group in the U.S., alleging it improperly uses the name \"Merck\" in the U.S. KGaA has filed suit against the Company in a number of jurisdictions outside of the U.S. alleging, among other things, unfair competition, trademark infringement and/or corporate name infringement. In certain of those jurisdictions, KGaA also alleges breach of the parties' coexistence agreement. The litigation is ongoing in the U.S. with no trial date set, and also ongoing in jurisdictions outside of the U.S."
+     },
+     {
+      "heading": true,
+      "ord": 31,
+      "text": "Patent Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Patent Litigation",
+      "text": "From time to time, generic manufacturers of pharmaceutical products file abbreviated New Drug Applications (ANDAs) with the FDA seeking to market generic forms of the Company's products prior to the expiration of relevant patents owned by the Company. To protect its patent rights, the Company may file patent infringement lawsuits against such generic companies. Similar lawsuits defending the Company's patent rights may exist in other countries. The Company intends to vigorously defend its patents, which it believes are valid, against infringement by companies attempting to market products prior to the expiration of such patents. As with any litigation, there can be no assurance of the outcomes, which, if adverse, could result in significantly shortened periods of exclusivity for these products and, with respect to products acquired through acquisitions accounted for as business combinations, potentially significant intangible asset impairment charges."
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Patent Litigation",
+      "text": "Bridion - As previously disclosed, between January and November 2020, the Company received multiple Paragraph IV Certification Letters under the Hatch-Waxman Act notifying the Company that generic drug companies have filed applications to the FDA seeking pre-patent expiry approval to sell generic versions of Bridion (sugammadex) Injection. In March, April and December 2020, the Company filed patent infringement lawsuits in the U.S. District Courts for the District of New Jersey and the Northern District of West Virginia against those generic companies. All actions in the District of New Jersey have been consolidated. The West Virginia case was jointly dismissed with prejudice in August 2022 in favor of proceeding in New Jersey. The remaining defendants in the New Jersey action have stipulated to infringement of the asserted claims and withdrew all remaining claims and defenses other than a defense seeking to shorten the patent term extension (PTE) of the sugammadex patent to December 2022. The U.S. District Court for the District of New Jersey held a one-day trial in December 2022 on this remaining PTE calculation defense. The court ordered a post-trial briefing on this defense and held closing arguments in February 2023."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Patent Litigation",
+      "text": "While the New Jersey action was pending, the Company settled with five generic companies providing that these generic companies can bring their generic versions of Bridion to the market in January 2026 (which may be delayed by any applicable pediatric exclusivity) or earlier under certain circumstances. The Company agreed to stay the lawsuit filed against two generic companies, which in exchange agreed to be bound by a judgment on the merits of the consolidated action in the District of New Jersey. One of the generic companies in the consolidated action requested dismissal of the action against it and the Company did not oppose this request, which was subsequently granted by the court. The Company does not expect this company to bring its generic version of Bridion to the market before January 2026 or later, depending on any applicable pediatric exclusivity."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Patent Litigation",
+      "text": "As previously disclosed, in June 2023, the U.S. District Court for the District of New Jersey ruled in Merck's favor. The court held that Merck's calculation of PTE for the sugammadex patent covering the compound is not invalid and that the U.S. Patent & Trademark Office correctly granted a full five-year extension. This ruling affirms and validates Merck's U.S. patent protection for Bridion through at least January 2026. On June 29, 2023, the U.S. District Court for the District of New Jersey issued a final judgment prohibiting the FDA from approving any of the pending or tentatively approved generic applications until January 27, 2026, except for any subsequent agreements between defendants and Merck or further order by the court."
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "Patent Litigation",
+      "text": "In July 2023, defendants filed a notice of appeal with the United States Court of Appeals for the Federal Circuit. The appeal is currently pending."
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "Patent Litigation",
+      "text": "On February 5, 2024, the Company received another Paragraph IV Certification Letter under the Hatch-Waxman Act notifying the Company that Hikma Pharmaceuticals USA Inc. has filed an application to the FDA seeking pre-patent expiry approval to sell a generic version of Bridion Injection. The Company is currently considering its options."
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "Patent Litigation",
+      "text": "Januvia, Janumet, Janumet XR - As previously disclosed, the FDA granted pediatric exclusivity with respect to Januvia (sitagliptin), Janumet (sitagliptin/metformin HCl), and Janumet XR (sitagliptin and metformin HCl extended-release), which provides a further six months of exclusivity in the U.S. beyond the expiration of all patents listed in the FDA's Orange Book. Adding this exclusivity to the term of the key patent protection extended exclusivity on these products to January 2023. However, Januvia, Janumet, and Janumet XR contain sitagliptin phosphate monohydrate and the Company has another patent covering certain phosphate salt and polymorphic forms of sitagliptin that expires in May 2027, including pediatric exclusivity (2027 salt/polymorph patent)."
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Patent Litigation",
+      "text": "As previously disclosed, beginning in 2019, a number of generic drug companies filed ANDAs seeking approval of generic forms of Januvia and Janumet along with paragraph IV certifications challenging the validity of the 2027 salt/polymorph patent. The Company responded by filing infringement suits which have all been settled. The Company has settled with a total 26 generic companies providing that these generic companies can bring their generic versions of Januvia and Janumet to the market in the U.S. in May 2026 or earlier under certain circumstances, and their generic versions of Janumet XR to the market in July 2026 or earlier under certain circumstances."
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "Patent Litigation",
+      "text": "In March 2021, the Company filed a patent infringement lawsuit in the U.S. District Court for the District of Delaware against Zydus Worldwide DMCC, Zydus Pharmaceuticals (USA) Inc., and Cadila Healthcare Ltd. (collectively, Zydus). In that lawsuit, the Company alleged infringement of the 2027 salt/polymorph patent based on the filing of Zydus's NDA seeking approval of a form of sitagliptin that is a different from than that used in Januvia. In December 2022, the parties reached settlement that included dismissal of the case without prejudice enabling Zydus to seek final approval of a non-automatically substitutable product."
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "Patent Litigation",
+      "text": "In January 2023, the Company received a Paragraph IV Certification Letter under the Hatch-Waxman Act notifying the Company that Zydus filed an ANDA seeking approval of sitagliptin/metformin HCl tablets and certifying that no valid or enforceable claim of any of the patents listed in FDA's Orange Book for Janumet will be infringed by the proposed Zydus product. In March 2023, the parties reached settlement enabling Zydus to seek final approval of a non-automatically substitutable product containing a different form of sitagliptin than that used in Janumet. In November 2023, the Company received a Paragraph IV Certification Letter under the Hatch-Waxman Act notifying the Company that Zydus filed an ANDA seeking approval of sitagliptin/metformin HCl Extended Release tablets. In January 2024, the parties reached settlement enabling Zydus to seek final approval of a non-automatically substitutable version containing a different form of sitagliptin than that used in Janumet XR."
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "Patent Litigation",
+      "text": "As a result of these settlement agreements related to the later expiring 2027 salt/polymorph patent directed to the specific sitagliptin salt form of the products, the Company expects that Januvia and Janumet will not lose market exclusivity in the U.S. until May 2026 and Janumet XR will not lose market exclusivity in the U.S. until July 2026, although Zydus has received FDA approval for a non-automatically substitutable form of sitagliptin that differs from the form in the Company's sitagliptin products."
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "Patent Litigation",
+      "text": "Supplementary Protection Certificates (SPCs) for Janumet expired in April 2023 for the majority of European countries. Prior to expiration, generic companies sought revocation of the Janumet SPCs in a number of European countries. In February 2022, a Finnish court referred certain questions to the Court of Justice of the European Union (CJEU) that could determine the validity of the Janumet SPCs in Europe, for which an oral hearing was held on March 8, 2023, and an Advocate General Opinion is expected on April 15, 2024 with a decision later in 2024. If the CJEU renders a decision that negatively impacts the validity of the Janumet SPCs throughout Europe, generic companies that were prevented from launching products during the SPC period in certain European countries may have an action for damages. Those countries include Belgium, Czech Republic, Ireland, Finland, France, Slovakia and Switzerland. If the Janumet SPCs are ultimately upheld, the Company has reserved its rights related to the pursuit of damages for those countries where a generic launched prior to expiry of the Janumet SPC."
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "Patent Litigation",
+      "text": "On October 6, 2023, the Company filed a patent infringement lawsuit against Sawai Pharmaceuticals Co., Ltd. and Medisa Shinyaku Co., Ltd (collectively, Defendants) in the Tokyo District Court seeking an injunction to stop the manufacture, sale and offer for sale of the Defendants' sitagliptin dihydrogen phosphate product, while the Company's patents and patent term extensions are in force. The lawsuit is in response to the Defendants' application for marketing authorization to sell a generic sitagliptin dihydrogen phosphate product, in the anhydrate form, which was approved on August 15, 2023. Merck asserts that the Defendants' activity infringes a patent term extension associated with Merck's patent directed to the sitagliptin compound patent."
+     },
+     {
+      "heading": false,
+      "ord": 45,
+      "subheading": "Patent Litigation",
+      "text": "Keytruda - As previously disclosed, the Company filed a complaint against The Johns Hopkins University (JHU) in November 2022, in the U.S. District Court of Maryland. This action concerns patents emerging from a joint research collaboration between Merck and JHU regarding the use of pembrolizumab, which Merck sells under the trade name Keytruda. Merck and JHU partnered to design and conduct a clinical study administering Keytruda to cancer patients having tumors that had the genetic biomarker known as microsatellite instability-high (MSI-H). After the conclusion of the study, JHU secured U.S. patents citing the joint research study. Merck alleges that JHU has breached the collaboration agreement by filing and obtaining these patents without informing or involving Merck and then licensing the patents to others. Merck therefore brought this action for breach of contract, declaratory judgment of noninfringement, and promissory estoppel. JHU answered the complaint in April and May 2023, denying Merck's claims, and counterclaiming for willful infringement of nine issued U.S. patents, including a demand for damages. On November 30, 2023, the Company filed an inter partes review with the United States Patent & Trademark Office Patent Trial and Appeal Board, challenging the validity of the patent claims of one of the asserted patents in the case."
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "Patent Litigation",
+      "text": "Lynparza - In December 2022, AstraZeneca Pharmaceuticals LP received a Paragraph IV Certification Letter under the Hatch-Waxman Act notifying AstraZeneca that Natco Pharma Limited (Natco) has filed an application to the FDA seeking pre-patent expiry approval to sell generic versions of Lynparza (olaparib) tablet. In February 2023, AstraZeneca and the Company filed a patent infringement lawsuit in the U.S. District Court for the District of New Jersey/Delaware against Natco. This lawsuit, which asserts one or more patents covering olaparib, automatically stays FDA approval of the generic application until June 2025 or until an adverse court decision, if any, whichever may occur earlier."
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "Patent Litigation",
+      "text": "In December 2023, AstraZeneca Pharmaceuticals LP received a second Paragraph IV Certification Letter under the Hatch-Waxman Act notifying AstraZeneca that Sandoz Inc. has filed an application to the FDA seeking pre-patent expiry approval to sell generic versions of Lynparza (olaparib) tablet. In February 2024, AstraZeneca and the Company filed a patent infringement lawsuit in the U.S. District Court for the District of New Jersey against Sandoz. This lawsuit, which asserts one or more patents covering olaparib, automatically stays FDA approval of the generic application until June 2026 or until an adverse court decision, if any, whichever may occur earlier."
+     },
+     {
+      "heading": true,
+      "ord": 48,
+      "text": "Other Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "Other Litigation",
+      "text": "There are various other pending legal proceedings involving the Company, principally product liability and intellectual property lawsuits. While it is not feasible to predict the outcome of such proceedings, in the opinion of the Company, either the likelihood of loss is remote or any reasonably possible loss associated with the resolution of such proceedings is not expected to be material to the Company's financial condition, results of operations or cash flows either individually or in the aggregate."
+     },
+     {
+      "heading": true,
+      "ord": 50,
+      "text": "Legal Defense Reserves"
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "Legal Defense Reserves",
+      "text": "Legal defense costs expected to be incurred in connection with a loss contingency are accrued when probable and reasonably estimable. Some of the significant factors considered in the review of these legal defense reserves are as follows: the actual costs incurred by the Company; the development of the Company's legal defense strategy and structure in light of the scope of its litigation; the number of cases being brought against the Company; the costs and outcomes of completed trials and the most current information regarding anticipated timing, progression, and related costs of pre-trial activities and trials in the associated litigation. The amount of legal defense reserves as of December 31, 2023 and 2022 of approximately $210 million and $230 million, respectively, represents the Company's best estimate of the minimum amount of defense costs to be incurred in connection with its outstanding litigation; however, events such as additional trials and other events that could arise in the course of its litigation could affect the ultimate amount of legal defense costs to be incurred by the Company. The Company will continue to monitor its legal defense costs and review the adequacy of the associated reserves and may determine to increase the reserves at any time in the future if, based upon the factors set forth, it believes it would be appropriate to do so."
+     },
+     {
+      "heading": true,
+      "ord": 52,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 53,
+      "subheading": "Environmental Matters",
+      "text": "The Company and its subsidiaries are parties to a number of proceedings brought under the Comprehensive Environmental Response, Compensation and Liability Act, commonly known as Superfund, and other federal and state equivalents. These proceedings seek to require the operators of hazardous waste disposal facilities, transporters of waste to the sites and generators of hazardous waste disposed of at the sites to clean up the sites or to reimburse the government for cleanup costs. The Company has been made a party to these proceedings as an alleged generator of waste disposed of at the sites. In each case, the government alleges that the defendants are jointly and severally liable for the cleanup costs. Although joint and several liability is alleged, these proceedings are frequently resolved so that the allocation of cleanup costs among the parties more nearly reflects the relative contributions of the parties to the site situation. The Company's potential liability varies greatly from site to site. For some sites the potential liability is de minimis and for others the final costs of cleanup have not yet been determined. While it is not feasible to predict the outcome of many of these proceedings brought by federal or state agencies or private litigants, in the opinion of the Company, such proceedings should not ultimately result in any liability which would have a material adverse effect on the financial condition, results of operations or liquidity of the Company. The Company has taken an active role in identifying and accruing for these costs and such amounts do not include any reduction for anticipated recoveries of cleanup costs from former site owners or operators or other recalcitrant potentially responsible parties."
+     },
+     {
+      "heading": false,
+      "ord": 54,
+      "subheading": "Environmental Matters",
+      "text": "In management's opinion, the liabilities for all environmental matters that are probable and reasonably estimable have been accrued and totaled $42 million and $39 million at December 31, 2023 and 2022, respectively. These liabilities are undiscounted, do not consider potential recoveries from other parties and will be paid out over the periods of remediation for the applicable sites, which are expected to occur primarily over the next 15 years. Although it is not possible to predict with certainty the outcome of these matters, or the ultimate costs of remediation, management does not believe that any reasonably possible expenditures that may be incurred in excess of the liabilities accrued should exceed approximately $40 million in the aggregate. Management also does not believe that these expenditures should result in a material adverse effect on the Company's financial condition, results of operations or liquidity for any year."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm"
+ },
+ "terms_not_found": [
+  "anti",
+  "ehr",
+  "kickback",
+  "pfi",
+  "usao"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "DOJ; US Attorney D. Vt.",
+  "filings_with_mention": 5,
+  "first_mention": {
+   "accession": "0000310158-19-000037",
+   "filed_date": "2019-08-06",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "Subsequently, on May 21, 2019, Merck received a second records subpoena from the VT USAO that broadened the government's information request by seeking information relating to Merck's relationship with any EHR company. Shortly thereafter, the VT USAO served a Civil Investigation Demand (CID) upon Merck similarly seeking information on the Company's relationships with EHR vendors. The CID explains that the government is conducting a False Claims Act investigation concerning whether Merck and/or PFI submitted claims to federal healthcare programs that violate the Federal Anti-Kickback Statute. Merck is cooperating with the government's investigation.",
+   "paragraph_id": "par_c38f780e181ea3f8",
+   "paragraph_text": "In the fall of 2018, the Company received a records subpoena from the U.S. Attorney's Office for the District of Vermont (VT USAO) pursuant to Section 248 of the Health Insurance Portability and Accountability Act of 1996 (HIPAA) relating to an investigation of potential health care offenses. The subpoena sought information relating to any actual or potential business relationship or arrangement Merck has had with Practice Fusion, Inc. (PFI), a cloud-based, electronic health records (EHR) company that was acquired by Allscripts in January 2018. The Company cooperated with the government and responded to that subpoena. Subsequently, on May 21, 2019, Merck received a second records subpoena from the VT USAO that broadened the government's information request by seeking information relating to Merck's relationship with any EHR company. Shortly thereafter, the VT USAO served a Civil Investigation Demand (CID) upon Merck similarly seeking information on the Company's relationships with EHR vendors. The CID explains that the government is conducting a False Claims Act investigation concerning whether Merck and/or PFI submitted claims to federal healthcare programs that violate the Federal Anti-Kickback Statute. Merck is cooperating with the government's investigation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015819000037/mrk0630201910q.htm"
+  },
+  "id": "inq_268a9cc13a71da99",
+  "last_mention": [
+   {
+    "accession": "0001628280-23-005061",
+    "filed_date": "2023-02-24",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "Subsequently, in May 2019, Merck received a second records subpoena from the VT USAO that broadened the government's information request by seeking information relating to Merck's relationship with any EHR company. Shortly thereafter, the VT USAO served a Civil Investigation Demand (CID) upon Merck similarly seeking information on the Company's relationships with EHR vendors. The CID explains that the government is conducting a False Claims Act investigation concerning whether Merck and/or PFI submitted claims to federal health care programs that violate the Federal Anti-Kickback Statute. Merck is cooperating with the government's investigation.",
+    "paragraph_id": "par_e4ada6fa0f1045a5",
+    "paragraph_text": "As previously disclosed, in the fall of 2018, the Company received a records subpoena from the U.S. Attorney's Office for the District of Vermont (VT USAO) pursuant to Section 248 of the Health Insurance Portability and Accountability Act of 1996 (HIPAA) relating to an investigation of potential health care offenses. The subpoena sought information relating to any actual or potential business relationship or arrangement Merck has had with Practice Fusion, Inc. (PFI), a cloud-based, electronic health records (EHR) company that was acquired by Allscripts in January 2018. The Company cooperated with the government and responded to that subpoena. Subsequently, in May 2019, Merck received a second records subpoena from the VT USAO that broadened the government's information request by seeking information relating to Merck's relationship with any EHR company. Shortly thereafter, the VT USAO served a Civil Investigation Demand (CID) upon Merck similarly seeking information on the Company's relationships with EHR vendors. The CID explains that the government is conducting a False Claims Act investigation concerning whether Merck and/or PFI submitted claims to federal health care programs that violate the Federal Anti-Kickback Statute. Merck is cooperating with the government's investigation.",
+    "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828023005061/mrk-20221231.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 5,
+  "merged_from": [
+   "inq_18647e8fd401d967"
+  ],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "DOJ: Vermont USAO HIPAA subpoena, Practice Fusion"
+ },
+ "ticker": "MRK",
+ "truncated": false,
+ "verify_version": "1"
+}

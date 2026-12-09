@@ -1,0 +1,374 @@
+{
+ "cik": "0000079879",
+ "company_name": "PPG INDUSTRIES INC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$100000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$137500"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "PPG's share of this settlement is $3,600,000."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "In 2016, PPG and the EPA reached an agreement in principle to settle this matter with a total civil penalty of $225,000 and certain enhancements to the facility's LDAR program."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "100"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "137"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "500"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "In December 2011, the United States Environmental Protection Agency (\"EPA\") issued a Finding of Violation alleging that PPG's Delaware, Ohio facility violated certain leak detection and repair (\"LDAR\") requirements of the federal Clean Air Act."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "air"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "barberton"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "In December 2011, the United States Environmental Protection Agency (\"EPA\") issued a Finding of Violation alleging that PPG's Delaware, Ohio facility violated certain leak detection and repair (\"LDAR\") requirements of the federal Clean Air Act."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "clean"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "nov"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "In December 2011, the United States Environmental Protection Agency (\"EPA\") issued a Finding of Violation alleging that PPG's Delaware, Ohio facility violated certain leak detection and repair (\"LDAR\") requirements of the federal Clean Air Act."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "ohio"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "PPG is involved in a number of lawsuits and claims, both actual and potential, including some that it has asserted against others, in which substantial monetary damages are sought."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "These lawsuits and claims may relate to contract, patent, environmental, product liability, asbestos exposure, antitrust, employment and other matters arising out of the conduct of PPG's current and past business activities."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "To the extent that these lawsuits and claims involve personal injury and property damage, PPG believes it has adequate insurance; however, certain of PPG's insurers are contesting coverage with respect to some of these claims, and other insurers may contest coverage."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "PPG's lawsuits and claims against others include claims against insurers and other third parties with respect to actual and contingent losses related to environmental, asbestos and other matters."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "However, management believes that, in the aggregate, the outcome of all lawsuits and claims involving PPG, including asbestos-related claims, will not have a material effect on PPG's consolidated financial position or liquidity; however, such outcome may be material to the results of operations of any particular period in which costs, if any, are recognized."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "For many years, PPG has been a defendant in lawsuits involving claims alleging personal injury from exposure to asbestos."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "PPG has been dismissed as a defendant from most of these lawsuits and has never been found liable in any of these cases."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "In March 2016, the Natural Resource Trustees for the Calcasieu River Estuary (the United States Department of the Interior, acting through the United States Fish and Wildlife Service, the National Oceanic and Atmospheric Administration of the United States Department of Commerce, the Louisiana Department of Environmental Quality and the Louisiana Department of Wildlife and Fisheries) reached an agreement in principle with PPG and two other potentially responsible parties to resolve the Trustees' claims for natural resource damages alleged to have been caused by the release of hazardous substances into the Estuary."
+    }
+   ],
+   "sentences_with_term": 16,
+   "term": "ppg"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "In December 2011, the United States Environmental Protection Agency (\"EPA\") issued a Finding of Violation alleging that PPG's Delaware, Ohio facility violated certain leak detection and repair (\"LDAR\") requirements of the federal Clean Air Act."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "violation"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "In March 2016, the Natural Resource Trustees for the Calcasieu River Estuary (the United States Department of the Interior, acting through the United States Fish and Wildlife Service, the National Oceanic and Atmospheric Administration of the United States Department of Commerce, the Louisiana Department of Environmental Quality and the Louisiana Department of Wildlife and Fisheries) reached an agreement in principle with PPG and two other potentially responsible parties to resolve the Trustees' claims for natural resource damages alleged to have been caused by the release of hazardous substances into the Estuary."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "In 2016, PPG and the EPA reached an agreement in principle to settle this matter with a total civil penalty of $225,000 and certain enhancements to the facility's LDAR program."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "agreement"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "PPG and the EPA are in the process of finalizing the terms of a Consent Decree for this matter which will memorialize the terms of this settlement."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "consent"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000079879-17-000009",
+  "filed_date": "2017-02-16",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 6506,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 17,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "PPG is involved in a number of lawsuits and claims, both actual and potential, including some that it has asserted against others, in which substantial monetary damages are sought. These lawsuits and claims may relate to contract, patent, environmental, product liability, asbestos exposure, antitrust, employment and other matters arising out of the conduct of PPG's current and past business activities. To the extent that these lawsuits and claims involve personal injury and property damage, PPG believes it has adequate insurance; however, certain of PPG's insurers are contesting coverage with respect to some of these claims, and other insurers may contest coverage. PPG's lawsuits and claims against others include claims against insurers and other third parties with respect to actual and contingent losses related to environmental, asbestos and other matters."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "The results of any future litigation and claims are inherently unpredictable. However, management believes that, in the aggregate, the outcome of all lawsuits and claims involving PPG, including asbestos-related claims, will not have a material effect on PPG's consolidated financial position or liquidity; however, such outcome may be material to the results of operations of any particular period in which costs, if any, are recognized."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "For many years, PPG has been a defendant in lawsuits involving claims alleging personal injury from exposure to asbestos. For a description of asbestos litigation affecting the Company, see Note 13, \"Commitments and Contingent Liabilities\" under Item 8 of this Form 10-K."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "In the past, the Company and others have been named as defendants in several cases in various jurisdictions claiming damages related to exposure to lead and remediation of lead-based coatings applications. PPG has been dismissed as a defendant from most of these lawsuits and has never been found liable in any of these cases."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "In March 2016, the Natural Resource Trustees for the Calcasieu River Estuary (the United States Department of the Interior, acting through the United States Fish and Wildlife Service, the National Oceanic and Atmospheric Administration of the United States Department of Commerce, the Louisiana Department of Environmental Quality and the Louisiana Department of Wildlife and Fisheries) reached an agreement in principle with PPG and two other potentially responsible parties to resolve the Trustees' claims for natural resource damages alleged to have been caused by the release of hazardous substances into the Estuary. PPG's share of this settlement is $3,600,000."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "In December 2011, the United States Environmental Protection Agency (\"EPA\") issued a Finding of Violation alleging that PPG's Delaware, Ohio facility violated certain leak detection and repair (\"LDAR\") requirements of the federal Clean Air Act. In 2016, PPG and the EPA reached an agreement in principle to settle this matter with a total civil penalty of $225,000 and certain enhancements to the facility's LDAR program. PPG and the EPA are in the process of finalizing the terms of a Consent Decree for this matter which will memorialize the terms of this settlement."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Executive Officers of the Company"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Executive Officers of the Company",
+      "text": "Set forth below is information related to the Company's executive officers as of February 16, 2017."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Executive Officers of the Company",
+      "text": "Name | Age | Title\nMichael H. McGarry (a) | 58 | Chairman and Chief Executive Officer since September 2016\nViktoras R. Sekmakas (b) | 56 | Executive Vice President since September 2012\nFrank S. Sklarsky (c) | 60 | Executive Vice President and Chief Financial Officer since August 2013\nGlenn E. Bost II (d) | 64 | Senior Vice President and General Counsel since July 2010\nJean-Marie Greindl (e) | 54 | Senior Vice President, Architectural Coatings and President PPG EMEA since March 2016\nTimothy M. Knavish (f) | 51 | Senior Vice President, Automotive Coatings since March 2016\nRamaparasad Vadlamannati (g) | 54 | Senior Vice President, Protective and Marine Coatings since March 2016\nVincent J. Morales (h) | 51 | Senior Vice President and Chief Financial Officer effective March 1, 2017"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Executive Officers of the Company",
+      "text": "(a) Mr. McGarry served as President and Chief Executive Officer from September 2015 through August 2016, President and Chief Operating Officer from March 2015 through August 2015; Chief Operating Officer from August 2014 through February 2015; Executive Vice President from September 2012 through July 2014; and Senior Vice President, Commodity Chemicals from July 2008 through August 2012."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Executive Officers of the Company",
+      "text": "(b) Mr. Sekmakas served as Senior Vice President, Industrial Coatings and President, Europe from September 2011 through August 2012; Senior Vice President, Industrial Coatings and President, Asia Pacific Coatings from August 2010 through August 2011; and Vice President Industrial Coatings and President, Asia Pacific Coatings from March 2010 through July 2010."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Executive Officers of the Company",
+      "text": "(c) Mr. Sklarsky was appointed Executive Vice President, Finance, in April 2013 when he joined PPG. Prior to joining PPG, Mr. Sklarsky was Executive Vice President and Chief Financial Officer of Tyco International, Ltd. from December 2010 through September 2012. Mr. Sklarsky has announced his intention to retire effective March 1, 2017."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Executive Officers of the Company",
+      "text": "(d) | Mr. Bost served as Vice President and Associate General Counsel from July 2006 through June 2010."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Executive Officers of the Company",
+      "text": "(e) Mr. Greindl served as Vice President, Automotive Coatings, EMEA and President, PPG EMEA from February 2013 through February 2016, Vice President, Automotive Coatings, EMEA from January 2011 through January 2013 and Vice President, Automotive Coatings, Europe from October 2010 through December 2010."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Executive Officers of the Company",
+      "text": "(f) | Mr. Knavish served as Vice President, Protective and Marine Coatings from August 2012 through February 2016 and Vice President, Automotive Coatings, Americas from March 2010 through July 2012."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Executive Officers of the Company",
+      "text": "(g) Mr. Vadlamannati served as Vice President, Architectural Coatings, EMEA and Asia/Pacific from August 2014 through February 2016, Vice President, Architectural Coatings, EMEA from February 2012 through July 2014, Vice President, Architectural Coatings, EMEA for Region Western Europe from March 2011 through January 2012 and Vice President, Automotive Refinish, EMEA from September 2010 through February 2011."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Executive Officers of the Company",
+      "text": "(h) Mr. Morales will become Senior Vice President and Chief Financial Officer on March 1, 2017 upon Mr. Sklarsky's retirement. Since June 2016, he served as Vice President, Finance. From June 2015 to June 2016, he served as Vice President Investor Relations and Treasurer and Vice President, Investor Relations from October 2007 to June 2015."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987917000009/ppg201610k.htm"
+ },
+ "terms_not_found": [
+  "$100000",
+  "$137500",
+  "100",
+  "137",
+  "500",
+  "barberton",
+  "nov"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA",
+  "filings_with_mention": 3,
+  "first_mention": {
+   "accession": "0000079879-16-000065",
+   "filed_date": "2016-02-18",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "In July 2013, the EPA issued to PPG a Notice of Violation (\"NOV\") alleging that the Company's Barberton, Ohio facility violated certain air emission regulatory requirements of the federal Clean Air Act. In February 2015, the EPA issued a second NOV to the Company alleging that the Company's Barberton facility had failed to submit certain information requested by the EPA and that the facility exceeded certain air emission limits contained in the facility's air emission permit. PPG and the EPA are engaged in discussions in an effort to try to resolve this matter with a negotiated consent decree. As part of these settlement discussions, the EPA is currently seeking a civil penalty from PPG of approximately $137,500. Final resolution of these matters is subject to further negotiation between PPG and the EPA. However, it is likely that the final penalty will exceed $100,000.",
+   "paragraph_id": "par_121648c21adfcbb2",
+   "paragraph_text": "In July 2013, the EPA issued to PPG a Notice of Violation (\"NOV\") alleging that the Company's Barberton, Ohio facility violated certain air emission regulatory requirements of the federal Clean Air Act. In February 2015, the EPA issued a second NOV to the Company alleging that the Company's Barberton facility had failed to submit certain information requested by the EPA and that the facility exceeded certain air emission limits contained in the facility's air emission permit. PPG and the EPA are engaged in discussions in an effort to try to resolve this matter with a negotiated consent decree. As part of these settlement discussions, the EPA is currently seeking a civil penalty from PPG of approximately $137,500. Final resolution of these matters is subject to further negotiation between PPG and the EPA. However, it is likely that the final penalty will exceed $100,000.",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987916000065/ppg-20151231x10k.htm"
+  },
+  "id": "inq_877ae9595c7abd74",
+  "last_mention": [
+   {
+    "accession": "0000079879-16-000095",
+    "filed_date": "2016-07-22",
+    "form": "10-Q",
+    "kind": "legal_proceedings",
+    "matter_text": "In July 2013, the EPA issued to PPG a Notice of Violation (\"NOV\") alleging that the Company's Barberton, Ohio facility violated certain air emission regulatory requirements of the federal Clean Air Act. In February 2015, the EPA issued a second NOV to the Company alleging that the Company's Barberton facility had failed to submit certain information requested by the EPA and that the facility exceeded certain air emission limits contained in the facility's air emission permit. In June 2016, PPG and the EPA entered into a Consent Agreement and Final Order for the resolution of this matter which included a stipulated civil penalty of $137,500.",
+    "paragraph_id": "par_05bdce89b5334309",
+    "paragraph_text": "In July 2013, the EPA issued to PPG a Notice of Violation (\"NOV\") alleging that the Company's Barberton, Ohio facility violated certain air emission regulatory requirements of the federal Clean Air Act. In February 2015, the EPA issued a second NOV to the Company alleging that the Company's Barberton facility had failed to submit certain information requested by the EPA and that the facility exceeded certain air emission limits contained in the facility's air emission permit. In June 2016, PPG and the EPA entered into a Consent Agreement and Final Order for the resolution of this matter which included a stipulated civil penalty of $137,500.",
+    "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987916000095/ppgq2201610q.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 3,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA: Barberton facility Clean Air Act violations"
+ },
+ "ticker": "PPG",
+ "truncated": false,
+ "verify_version": "1"
+}

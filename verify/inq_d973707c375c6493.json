@@ -1,0 +1,395 @@
+{
+ "cik": "0000014272",
+ "company_name": "BRISTOL MYERS SQUIBB CO",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "Abilify*"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "The Company and Otsuka are co-defendants in product liability litigation related to Abilify*."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "Plaintiffs allege Abilify* caused them to engage in compulsive gambling and other impulse control disorders."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "abilify"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "In April 2017, the Company, along with its partner Pfizer, initiated patent lawsuits under the Hatch-Waxman Act against all generic filers in federal district courts in Delaware and West Virginia."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "Over 5,000 claims involving injury plaintiffs as well as claims by spouses and/or other beneficiaries, have been filed in state and federal courts in various states including California, New Jersey, Delaware and New York."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "The majority of these claims are pending in an MDL in the United States District Court for the Southern District of New York and in state court in Delaware."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "delaware"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "coalition"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "In February 2018, the Company became aware of a putative class action complaint, Joseph Giugno v. Bristol-Myers Squibb Co., et al. that was filed in the U.S. District for the Northern District of California against the Company, the Company's Chief Executive Officer, Giovanni Caforio, the Company's Chief Financial Officer, Charles A. Bancroft and certain former and current executives of the Company."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "executive"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "mexico"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "The resolution of these matters often develops over a long period of time and expectations can change as a result of new findings, rulings, appeals or settlement arrangements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "In 2017, twenty-five generic companies sent the Company Paragraph-IV certification letters informing the Company that they had filed abbreviated new drug applications (aNDAs) seeking approval of generic versions of Eliquis."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "Over 5,000 claims involving injury plaintiffs as well as claims by spouses and/or other beneficiaries, have been filed in state and federal courts in various states including California, New Jersey, Delaware and New York."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "In February 2013, the Judicial Panel on Multidistrict Litigation granted the Company and Sanofi's motion to establish a multi-district litigation (MDL) to coordinate Federal pretrial proceedings in Plavix* product liability and related cases in New Jersey Federal Court."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "The majority of these claims are pending in an MDL in the United States District Court for the Southern District of New York and in state court in Delaware."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 25,
+     "sentence": "Since December 2015, three shareholder derivative lawsuits were filed in New York state court against certain officers and directors of the Company."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "new"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000014272-18-000055",
+  "filed_date": "2018-02-13",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 176,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Information pertaining to legal proceedings can be found in \"Item 8. Financial Statements-Note 18. Legal Proceedings and Contingencies\" and is incorporated by reference herein."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS.",
+    "xref": "Note 18"
+   },
+   {
+    "characters": 16196,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 34,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The Company and certain of its subsidiaries are involved in various lawsuits, claims, government investigations and other legal proceedings that arise in the ordinary course of business. These claims or proceedings can involve various types of parties, including governments, competitors, customers, suppliers, service providers, licensees, employees, or shareholders, among others. The resolution of these matters often develops over a long period of time and expectations can change as a result of new findings, rulings, appeals or settlement arrangements. The Company recognizes accruals for such contingencies when it is probable that a liability will be incurred and the amount of loss can be reasonably estimated. These matters involve patent infringement, antitrust, securities, pricing, sales and marketing practices, environmental, commercial, contractual rights, licensing obligations, health and safety matters, consumer fraud, employment matters, product liability and insurance coverage. Legal proceedings that are material or that the Company believes could become material are described below."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Although the Company believes it has substantial defenses in these matters, there can be no assurance that there will not be an increase in the scope of pending matters or that any future lawsuits, claims, government investigations or other legal proceedings will not be material. Unless otherwise noted, the Company is unable to assess the outcome of the respective litigation nor is it able to provide an estimated range of potential loss. Furthermore, failure to enforce our patent rights would likely result in substantial decreases in the respective product revenues from generic competition."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "INTELLECTUAL PROPERTY"
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Plavix* - Australia"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Plavix* - Australia",
+      "text": "As previously disclosed, Sanofi was notified that, in August 2007, GenRx Proprietary Limited (GenRx) obtained regulatory approval of an application for clopidogrel bisulfate 75mg tablets in Australia. GenRx, formerly a subsidiary of Apotex Inc. (Apotex), has since changed its name to Apotex. In August 2007, Apotex filed an application in the Federal Court of Australia (the Federal Court) seeking revocation of Sanofi's Australian Patent No. 597784 (Case No. NSD 1639 of 2007). Sanofi filed counterclaims of infringement and sought an injunction. On September 21, 2007, the Federal Court granted Sanofi's injunction. A subsidiary of the Company was subsequently added as a party to the proceedings. In February 2008, a second company, Spirit Pharmaceuticals Pty. Ltd., also filed a revocation suit against the same patent. This case was consolidated with the Apotex case, and a trial occurred in April 2008. On August 12, 2008, the Federal Court of Australia held that claims of Patent No. 597784 covering clopidogrel bisulfate, hydrochloride, hydrobromide, and taurocholate salts were valid. The Federal Court also held that the process claims, pharmaceutical composition claims, and claim directed to clopidogrel and its pharmaceutically acceptable salts were invalid. The Company and Sanofi filed notices of appeal in the Full Court of the Federal Court of Australia (Full Court) appealing the holding of invalidity of the claim covering clopidogrel and its pharmaceutically acceptable salts, process claims, and pharmaceutical composition claims which have stayed the Federal Court's ruling. Apotex filed a notice of appeal appealing the holding of validity of the clopidogrel bisulfate, hydrochloride, hydrobromide, and taurocholate claims. A hearing on the appeals occurred in February 2009. On September 29, 2009, the Full Court held all of the claims of Patent No. 597784 invalid. In November 2009, the Company and Sanofi applied to the High Court of Australia (High Court) for special leave to appeal the judgment of the Full Court. In March 2010, the High Court denied the Company and Sanofi's request to hear the appeal of the Full Court decision. The case was remanded to the Federal Court for further proceedings related to damages sought by Apotex. The Company and Apotex have settled the Apotex case, and the case was dismissed. The Australian government has intervened in this matter and is seeking maximum damages up to 449 million AUD ($346 million), plus interest, which would be split between the Company and Sanofi, for alleged losses experienced for paying a higher price for branded Plavix during the period when the injunction was in place. The Company and Sanofi have disputed that the Australian government is entitled to any damages and the Australian government's claim is still pending and a trial was concluded in September 2017. The Company is expecting a decision in 2018."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Sprycel - European Union"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Sprycel - European Union",
+      "text": "In May 2013, Apotex, Actavis Group PTC ehf, Generics [UK] Limited (Mylan) and an unnamed company filed oppositions in the EPO seeking revocation of European Patent No. 1169038 (the '038 patent) covering dasatinib, the active ingredient in Sprycel. The '038 patent is scheduled to expire in April 2020 (excluding potential term extensions). On January 20, 2016, the Opposition Division of the EPO revoked the '038 patent. In May 2016, the Company appealed the EPO's decision to the EPO Board of Appeal. In February 2017, the EPO Board of Appeal upheld the Opposition Division's decision, and revoked the '038 patent. Orphan drug exclusivity and data exclusivity for Sprycel in the EU expired in November 2016. The EPO Board of Appeal's decision does not affect the validity of our other Sprycel patents within and outside Europe, including different patents that cover the monohydrate form of dasatinib and the use of dasatinib to treat CML. Additionally, in February 2017, the EPO Board of Appeal reversed and remanded an invalidity decision on European Patent No. 1610780 and its claim to the use of dasatinib to treat CML, which the EPO's Opposition Division had revoked in October 2012. The Company intends to take appropriate legal actions to protect Sprycel. We may experience a decline in European revenues in the event that generic dasatinib product enters the market."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Anti-PD-1 Antibody Patent Oppositions and Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Anti-PD-1 Antibody Patent Oppositions and Litigation",
+      "text": "In September 2015, Dana-Farber Cancer Institute (Dana-Farber) filed a complaint in Massachusetts federal court seeking to correct the inventorship on up to five related U.S. patents directed to methods of treating cancer using PD-1 and PD-L1 antibodies. Specifically, Dana-Farber is seeking to add two scientists as inventors to these patents. In October 2017, Pfizer was allowed to intervene in this case alleging that one of the scientists identified by Dana-Farber was employed by a company eventually acquired by Pfizer during the relevant period. While an adverse decision in this litigation would not result in monetary liability for the Company, it could decrease potential future licensing revenue from these patents."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Anti-PD-1 Antibody Patent Oppositions and Litigation",
+      "text": "Eliquis Patent Litigation - U.S."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Anti-PD-1 Antibody Patent Oppositions and Litigation",
+      "text": "In 2017, twenty-five generic companies sent the Company Paragraph-IV certification letters informing the Company that they had filed abbreviated new drug applications (aNDAs) seeking approval of generic versions of Eliquis. As a result, two Eliquis patents listed in the FDA Orange Book are being challenged: the composition of matter patent claiming apixaban specifically and a formulation patent. In April 2017, the Company, along with its partner Pfizer, initiated patent lawsuits under the Hatch-Waxman Act against all generic filers in federal district courts in Delaware and West Virginia. In August 2017, the United States Patent and Trademark Office granted patent term restoration to the composition of matter patent, thereby restoring the term of the Eliquis composition of matter patent, which is the Company's basis for projected LOE, from February 2023 to November 2026. The Company has settled lawsuits with several aNDA filers through February 2018. The settlements do not affect the Company's projected LOE for Eliquis."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "PRICING, SALES AND PROMOTIONAL PRACTICES LITIGATION"
+     },
+     {
+      "heading": true,
+      "ord": 12,
+      "text": "Plavix* State Attorneys General Lawsuits"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Plavix* State Attorneys General Lawsuits",
+      "text": "The Company and certain affiliates of Sanofi are defendants in consumer protection and/or false advertising actions brought by several states relating to the sales and promotion of Plavix*."
+     },
+     {
+      "heading": true,
+      "ord": 14,
+      "text": "PRODUCT LIABILITY LITIGATION"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "PRODUCT LIABILITY LITIGATION",
+      "text": "The Company is a party to various product liability lawsuits. Plaintiffs in these cases seek damages and other relief on various grounds for alleged personal injury and economic loss. As previously disclosed, in addition to lawsuits, the Company also faces unfiled claims involving its products."
+     },
+     {
+      "heading": true,
+      "ord": 16,
+      "text": "Plavix*"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Plavix*",
+      "text": "As previously disclosed, the Company and certain affiliates of Sanofi are defendants in a number of individual lawsuits in various state and federal courts claiming personal injury damage allegedly sustained after using Plavix*. Over 5,000 claims involving injury plaintiffs as well as claims by spouses and/or other beneficiaries, have been filed in state and federal courts in various states including California, New Jersey, Delaware and New York. In February 2013, the Judicial Panel on Multidistrict Litigation granted the Company and Sanofi's motion to establish a multi-district litigation (MDL) to coordinate Federal pretrial proceedings in Plavix* product liability and related cases in New Jersey Federal Court. Following the United States Supreme Court's June 2017 reversal of a California Supreme Court decision that had held that the California state courts can exercise personal jurisdiction over the claims of non-California residents, over 3,300 out-of-state resident plaintiffs' claims (including spouses and beneficiaries) previously pending in the California state court have been dismissed. Some number of these California non-resident plaintiffs' claims may be re-filed in federal court. After the Company filed summary judgment motions in all of the remaining cases, law firms representing a majority of the remaining cases represented to the various courts that they will withdraw from or discontinue all or most of their cases. The resolution of these remaining lawsuits is not expected to have a material impact on the Company."
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "Byetta*"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Byetta*",
+      "text": "Amylin, a former subsidiary of the Company, and Lilly are co-defendants in product liability litigation related to Byetta*. To date, there are over 500 separate lawsuits pending on behalf of approximately 2,000 active plaintiffs (including pending settlements), which include injury plaintiffs as well as claims by spouses and/or other beneficiaries, in various courts in the U.S. As previously reported, the Company has agreed to resolve certain of these claims. Most of those claims have been, or are in the process of being, dismissed. The majority of these cases have been brought by individuals who allege personal injury sustained after using Byetta*, primarily pancreatic cancer and pancreatitis, and, in some cases, claiming alleged wrongful death. The majority of cases were pending in Federal Court in San Diego in an MDL or in a coordinated proceeding in California Superior Court in Los Angeles (JCCP). In November 2015, the defendants' motion for summary judgment based on federal preemption was granted in both the MDL and the JCCP. The plaintiffs in the MDL appealed to the U.S. Court of Appeals for the Ninth Circuit. In November 2017, the Ninth Circuit reversed the MDL summary judgment order and remanded the case for further proceedings. The JCCP plaintiffs have appealed to the California Court of Appeal and their appeal remains pending. Amylin has product liability insurance covering a substantial number of claims involving Byetta* and any additional liability to Amylin with respect to Byetta* is expected to be shared between the Company and AstraZeneca."
+     },
+     {
+      "heading": true,
+      "ord": 20,
+      "text": "Abilify*"
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Abilify*",
+      "text": "The Company and Otsuka are co-defendants in product liability litigation related to Abilify*. Plaintiffs allege Abilify* caused them to engage in compulsive gambling and other impulse control disorders. There have been over 500 cases filed in state and federal courts and several additional cases are pending in Canada. The Judicial Panel on Multidistrict Litigation has consolidated the federal court cases for pretrial purposes in the United States District Court for the Northern District of Florida. The first MDL trial is currently scheduled to take place in June 2018."
+     },
+     {
+      "heading": true,
+      "ord": 22,
+      "text": "Eliquis"
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Eliquis",
+      "text": "The Company and Pfizer are co-defendants in product liability litigation related to Eliquis. Plaintiffs assert claims, including claims for wrongful death, as a result of bleeding they allege was caused by their use of Eliquis. The majority of these claims are pending in an MDL in the United States District Court for the Southern District of New York and in state court in Delaware. As of January 2018, there are over 160 cases pending in courts in the United States and one pending in Canada. Over 150 cases have been dismissed with prejudice by the MDL. Plaintiffs have appealed some of the dismissed cases to the Second Circuit Court of Appeals."
+     },
+     {
+      "heading": true,
+      "ord": 24,
+      "text": "SHAREHOLDER DERIVATIVE LITIGATION"
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "SHAREHOLDER DERIVATIVE LITIGATION",
+      "text": "Since December 2015, three shareholder derivative lawsuits were filed in New York state court against certain officers and directors of the Company. The plaintiffs allege, among other things, breaches of fiduciary duty surrounding the Company's previously disclosed October 2015 civil settlement with the Securities and Exchange Commission of alleged Foreign Corrupt Practices Act violations in China in which the Company agreed to a payment of approximately $14.7 million in disgorgement, penalties and interest. As of October 2017, all three of the lawsuits have been dismissed. The Company received a notice of appeal as to one of the dismissed lawsuits."
+     },
+     {
+      "heading": true,
+      "ord": 26,
+      "text": "SECURITIES LITIGATION"
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "SECURITIES LITIGATION",
+      "text": "In February 2018, the Company became aware of a putative class action complaint, Joseph Giugno v. Bristol-Myers Squibb Co., et al. that was filed in the U.S. District for the Northern District of California against the Company, the Company's Chief Executive Officer, Giovanni Caforio, the Company's Chief Financial Officer, Charles A. Bancroft and certain former and current executives of the Company. The complaint alleges violations of securities laws for the Company's disclosures related to the CheckMate -026 clinical trial in lung cancer. The Company intends to defend itself vigorously in this litigation."
+     },
+     {
+      "heading": true,
+      "ord": 28,
+      "text": "GOVERNMENT INVESTIGATIONS"
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "GOVERNMENT INVESTIGATIONS",
+      "text": "Like other pharmaceutical companies, the Company and certain of its subsidiaries are subject to extensive regulation by national, state and local government agencies in the U.S. and other countries in which BMS operates. As a result, the Company, from time to time, is subject to various governmental inquiries and investigations. It is possible that criminal charges, substantial fines and/or civil penalties, could result from government investigations."
+     },
+     {
+      "heading": true,
+      "ord": 30,
+      "text": "ENVIRONMENTAL PROCEEDINGS"
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "ENVIRONMENTAL PROCEEDINGS",
+      "text": "As previously reported, the Company is a party to several environmental proceedings and other matters, and is responsible under various state, federal and foreign laws, including CERCLA, for certain costs of investigating and/or remediating contamination resulting from past industrial activity at the Company's current or former sites or at waste disposal or reprocessing facilities operated by third parties."
+     },
+     {
+      "heading": true,
+      "ord": 32,
+      "text": "CERCLA Matters"
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "CERCLA Matters",
+      "text": "With respect to CERCLA matters for which the Company is responsible under various state, federal and foreign laws, the Company typically estimates potential costs based on information obtained from the U.S. Environmental Protection Agency, or counterpart state or foreign agency and/or studies prepared by independent consultants, including the total estimated costs for the site and the expected cost-sharing, if any, with other \"potentially responsible parties,\" and the Company accrues liabilities when they are probable and reasonably estimable. The Company estimated its share of future costs for these sites to be $62.8 million at December 31, 2017, which represents the sum of best estimates or, where no best estimate can reasonably be made, estimates of the minimal probable amount among a range of such costs (without taking into account any potential recoveries from other parties). The amount includes the estimated costs for any additional probable loss associated with the previously disclosed North Brunswick Township High School Remediation Site."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Note 18. LEGAL PROCEEDINGS AND CONTINGENCIES",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427218000055/bmy-20171231x10xk.htm"
+ },
+ "terms_not_found": [
+  "coalition",
+  "mexico"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "State AGs",
+  "filings_with_mention": 6,
+  "first_mention": {
+   "accession": "0000014272-16-000288",
+   "filed_date": "2016-02-12",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "In March 2009, the Company received a letter from the Delaware Attorney General's Office advising of a multi-state coalition investigating whether certain Abilify* marketing practices violated those respective states' consumer protection statutes. It is not possible at this time to reasonably assess the outcome of this investigation.",
+   "paragraph_id": "par_e7281384b92fb09a",
+   "paragraph_text": "In March 2009, the Company received a letter from the Delaware Attorney General's Office advising of a multi-state coalition investigating whether certain Abilify* marketing practices violated those respective states' consumer protection statutes. It is not possible at this time to reasonably assess the outcome of this investigation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427216000288/bmy-20151231x10xk.htm"
+  },
+  "id": "inq_d973707c375c6493",
+  "last_mention": [
+   {
+    "accession": "0000014272-17-000132",
+    "filed_date": "2017-04-27",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In March 2009, the Company received a letter from the Delaware Attorney General's Office advising of a multi-state coalition (Coalition) investigating whether certain Abilify* marketing practices violated those respective states' consumer protection statutes. The Company and the Executive Committee of the Coalition have reached a settlement in this matter, and all but one of the states (New Mexico) that are members of the Coalition are participating in the settlement. Consent decrees were entered into with all participating states in December 2016 and settlement payments have been issued to all participating states.",
+    "paragraph_id": "par_145c76facc230a46",
+    "paragraph_text": "In March 2009, the Company received a letter from the Delaware Attorney General's Office advising of a multi-state coalition (Coalition) investigating whether certain Abilify* marketing practices violated those respective states' consumer protection statutes. The Company and the Executive Committee of the Coalition have reached a settlement in this matter, and all but one of the states (New Mexico) that are members of the Coalition are participating in the settlement. Consent decrees were entered into with all participating states in December 2016 and settlement payments have been issued to all participating states.",
+    "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427217000132/bmy-20170331x10q.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 6,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "State AGs: Abilify marketing practices investigation"
+ },
+ "ticker": "BMY",
+ "truncated": false,
+ "verify_version": "1"
+}

@@ -1,0 +1,324 @@
+{
+ "cik": "0001617640",
+ "company_name": "ZILLOW GROUP, INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "1036"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "advise"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "consumer"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "estate"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "For information regarding legal proceedings in which we are involved, see Note 19 under the subsection titled \"Legal Proceedings\" in our Notes to Consolidated Financial Statements in Part II, Item 8 of this Annual Report on Form 10-K."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "In the course of business, we are required to provide financial commitments in the form of surety bonds to third parties as a guarantee of our performance on and our compliance with certain obligations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "For these cases, however, management does not believe, based on currently available information, that the outcomes of these proceedings will have a material effect on our financial position, results of operations or cash flow."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "Although we cannot be certain of the outcome of any such litigation or claims, nor the amount of damages and exposure that we could incur, we currently believe that the final disposition of such matters will not have a material effect on our business, financial position, results of operations or cash flow."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "financial"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "nora"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "opportunity"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "For our indemnification arrangements, payment may be conditional on the other party making a claim pursuant to the procedures specified in the particular contract."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "procedures"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "protection"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "real"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "respa"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "Regardless of the outcome, litigation can have an adverse impact on us because of defense and settlement costs, diversion of management resources and other factors."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "settlement"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cfpa"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001617640-19-000005",
+  "filed_date": "2019-02-21",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 234,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "For information regarding legal proceedings in which we are involved, see Note 19 under the subsection titled \"Legal Proceedings\" in our Notes to Consolidated Financial Statements in Part II, Item 8 of this Annual Report on Form 10-K."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": "Note 19"
+   },
+   {
+    "characters": 11019,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 18,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Lease Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Lease Commitments",
+      "text": "We have contractual obligations in the form of operating leases for office space and office equipment. The largest of these leases relates to our headquarters in Seattle, Washington, as well as our other offices in San Francisco, California, Denver, Colorado, Overland Park, Kansas, Irvine, California and New York, New York. Each of these leases contain periodic rent escalation adjustments and renewal options. Rent expense related to these leases is recorded on a straight-line basis. Our operating lease obligations expire at various dates with the latest maturity in 2024."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Lease Commitments",
+      "text": "Future minimum payments for all operating leases as of December 31, 2018 are as follows (in thousands):"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Lease Commitments",
+      "text": "2019 | $ | 29,085\n2020 | 38,060\n2021 | 40,099\n2022 | 37,721\n2023 | 36,458\nAll future years | 85,462\nTotal future minimum lease payments | $ | 266,885"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Lease Commitments",
+      "text": "Rent expense for the years ended December 31, 2018, 2017 and 2016, was $23.7 million, $21.4 million and $16.6 million, respectively."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Purchase Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Purchase Commitments",
+      "text": "Purchase commitments primarily included non-cancelable agreements to purchase content related to our mobile applications and websites as well as homes that the Company is under contract to purchase through Zillow Offers but that have not closed as of the respective date. The amounts due for these non-cancelable purchase commitments and homes under contract as of December 31, 2018 are as follows (in thousands):"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Purchase Commitments",
+      "text": "Purchase Obligations | Homes Under Contract\n2019 | $ | 64,124 | $ | 88,943\n2020 | 64,007 | -\n2021 | 32,735 | -\nTotal future purchase commitments | $ | 160,866 | $ | 88,943"
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Surety Bonds"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Surety Bonds",
+      "text": "In the course of business, we are required to provide financial commitments in the form of surety bonds to third parties as a guarantee of our performance on and our compliance with certain obligations. If we were to fail to perform or comply with these obligations, any draws upon surety bonds issued on our behalf would then trigger our payment obligation to the surety bond issuer. We have outstanding surety bonds issued for our benefit of approximately $8.9 million and $3.7 million as of December 31, 2018 and 2017, respectively."
+     },
+     {
+      "heading": true,
+      "ord": 10,
+      "text": "Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Legal Proceedings",
+      "text": "We are involved in a number of legal proceedings concerning matters arising in connection with the conduct of our business activities, some of which are at preliminary stages and some of which seek an indeterminate amount of damages. We regularly evaluate the status of legal proceedings in which we are involved to assess whether a loss is probable or there is a reasonable possibility that a loss or additional loss may have been incurred to determine if accruals are appropriate. We further evaluate each legal proceeding to assess whether an estimate of possible loss or range of loss can be made if accruals are not appropriate. For certain cases described below, management is unable to provide a meaningful estimate of the possible loss or range of possible loss because, among other reasons, (i) the proceedings are in preliminary stages; (ii) specific damages have not been sought; (iii) damages sought are, in our view, unsupported and/or exaggerated; (iv) there is uncertainty as to the outcome of pending appeals or motions; (v) there are significant factual issues to be resolved; and/or (vi) there are novel legal issues or unsettled legal theories presented. For these cases, however, management does not believe, based on currently available information, that the outcomes of these proceedings will have a material effect on our financial position, results of operations or cash flow."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Legal Proceedings",
+      "text": "In July 2015, VHT, Inc. (\"VHT\") filed a complaint against us in the U.S. District Court for the Western District of Washington alleging copyright infringement of VHT's images on the Zillow Digs site. In January 2016, VHT filed an amended complaint alleging copyright infringement of VHT's images on the Zillow Digs site as well as the Zillow listing site. In December 2016, the court granted a motion for partial summary judgment that dismissed VHT's claims with respect to the Zillow listing site. A federal jury trial began on January 23, 2017, and on February 9, 2017, the jury returned a verdict finding that the Company had infringed VHT's copyrights in images displayed or saved to the Digs site. The jury awarded VHT $79,875 in actual damages and approximately $8.2 million in statutory damages. In March 2017, the Company filed motions in the district court seeking judgment for the Company on certain claims that are the subject of the verdict, and for a new trial on others. On June 20, 2017, the judge ruled and granted in part our motions, finding that VHT failed to present sufficient evidence to prove direct copyright infringement for a portion of the images, reducing the total damages to approximately $4.1 million. On October 26, 2017, the Company filed an appeal with the Ninth Circuit Court of Appeals seeking review of the final judgment and certain prior rulings entered by the district court. The oral hearing for the appeal took place on August 28, 2018. We have recorded an estimated liability for approximately $4.1 million as of December 31, 2018 and December 31, 2017. We do not believe there is a reasonable possibility that a material loss in excess of amounts accrued may be incurred."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Legal Proceedings",
+      "text": "In August and September 2017, two purported class action lawsuits were filed against us and certain of our executive officers, alleging, among other things, violations of federal securities laws on behalf of a class of those who purchased our common stock between February 12, 2016 and August 8, 2017. One of those purported class actions, captioned Vargosko v. Zillow Group, Inc. et al, was brought in the U.S. District Court for the Central District of California. The other purported class action lawsuit, captioned Shotwell v. Zillow Group, Inc. et al, was brought in the U.S. District Court for the Western District of Washington. The complaints allege, among other things, that during the period between February 12, 2016 and August 8, 2017, we issued materially false and misleading statements regarding our business practices. The complaints seek to recover, among other things, alleged damages sustained by the purported class members as a result of the alleged misconduct. In November 2017, an amended complaint was filed against us and certain of our executive officers in the Shotwell v. Zillow Group class action lawsuit, extending the beginning of the class period to November 17, 2014. In January 2018, the Vargosko v. Zillow Group class action lawsuit was transferred to the U.S. District Court for the Western District of Washington and consolidated with the Shotwell v. Zillow Group class action lawsuit, and the court appointed lead plaintiffs in the consolidated lawsuit. In February 2018, lead plaintiffs filed a consolidated amended complaint, and in April 2018, we filed our motion to dismiss the consolidated amended complaint. Our motion to dismiss the consolidated amended complaint was fully briefed in June 2018. On October 2, 2018, the court granted our motion to dismiss, although the court gave lead plaintiffs 45 days, or until November 16, 2018, to file a second consolidated amended complaint and attempt to cure the defects in their consolidated amended complaint. On November 16, 2018, lead plaintiffs filed a second consolidated amended complaint, which we moved to dismiss on December 17, 2018. We anticipate that briefing on our motion to dismiss the second consolidated amended complaint will be complete by February 6, 2019. We have denied the allegations of wrongdoing and intend to vigorously defend the claims in this lawsuit. We have not recorded an accrual related to this lawsuit as of December 31, 2018 and December 31, 2017, as we do not believe a loss is probable."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Legal Proceedings",
+      "text": "In October and November 2017 and January and February 2018, four shareholder derivative lawsuits were filed in the U.S. District Court for the Western District of Washington and the Superior Court of the State of Washington, against certain of our executive officers and directors seeking unspecified damages on behalf of the Company and certain other relief, such as reform to corporate governance practices. The plaintiffs in the derivative lawsuits (in which the Company is a nominal defendant) allege, among other things, that the defendants breached their fiduciary duties in connection with oversight of public statements and legal compliance, and as a result of the breach of such fiduciary duties, the Company was damaged, and defendants were unjustly enriched. Certain of the plaintiffs also allege, among other things, violations of Section 14(a) of the Securities Exchange Act of 1934 and waste of corporate assets. All four of the shareholder derivative lawsuits have been stayed until after final resolution of the pending motion to dismiss and related appeals, if any, in the consolidated securities class action lawsuit discussed above. The defendants intend to deny the allegations of wrongdoing and vigorously defend the claims in these lawsuits. We have not recorded an accrual related to these lawsuits as of December 31, 2018 and December 31, 2017, as we do not believe a loss is probable."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Legal Proceedings",
+      "text": "In addition to the matters discussed above, from time to time, we are involved in litigation and claims that arise in the ordinary course of business. Although we cannot be certain of the outcome of any such litigation or claims, nor the amount of damages and exposure that we could incur, we currently believe that the final disposition of such matters will not have a material effect on our business, financial position, results of operations or cash flow. Regardless of the outcome, litigation can have an adverse impact on us because of defense and settlement costs, diversion of management resources and other factors."
+     },
+     {
+      "heading": true,
+      "ord": 16,
+      "text": "Indemnifications"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Indemnifications",
+      "text": "In the ordinary course of business, we enter into contractual arrangements under which we agree to provide indemnification of varying scope and terms to business partners and other parties with respect to certain matters, including, but not limited to, losses arising out of the breach of such agreements and out of intellectual property infringement claims made by third parties. In addition, we have agreements that indemnify certain issuers of surety bonds against losses that they may incur as a result of executing surety bonds on our behalf. For our indemnification arrangements, payment may be conditional on the other party making a claim pursuant to the procedures specified in the particular contract. Further, our obligations under these agreements may be limited in terms of time and/or amount, and in some instances, we may have recourse against third parties for certain payments. In addition, we have indemnification agreements with certain of our directors and executive officers that require us, among other things, to indemnify them against certain liabilities that may arise by reason of their status or service as directors or officers. The terms of such obligations may vary."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1617640/000161764019000005/q42018form10-kdoc.htm"
+ },
+ "terms_not_found": [
+  "1036",
+  "advise",
+  "consumer",
+  "estate",
+  "nora",
+  "opportunity",
+  "protection",
+  "real",
+  "respa",
+  "cfpa"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "CFPB",
+  "filings_with_mention": 6,
+  "first_mention": {
+   "accession": "0001193125-17-158865",
+   "filed_date": "2017-05-04",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "In April 2017, we received a Civil Investigative Demand from the Consumer Financial Protection Bureau (\"CFPB\") requesting information related to our March 2017 response to the CFPB's February 2017 Notice and Opportunity to Respond and Advise (\"NORA\") letter. The NORA letter notified us that the CFPB's Office of Enforcement is considering whether to recommend that the CFPB take legal action against us, alleging that we violated Section 8 of the Real Estate Settlement Procedures Act (\"RESPA\") and Section 1036 of the Consumer Financial Protection Act. The purpose of a NORA letter is to provide a party being investigated an opportunity to present its position to the CFPB before an enforcement action may be recommended or commenced. This notice stems from an inquiry that commenced in 2015 when we received and responded to an initial Civil Investigative Demand from the CFPB containing a broad request for information. We believe our response to the NORA letter addresses the CFPB's concerns related to our co-marketing program under which a lender pays us to appear in advertising alongside a real estate agent. We are continuing to cooperate with the CFPB in connection with their most recent request for information. We continue to believe that our acts and practices are lawful and that our co-marketing program allows lenders and agents to comply with RESPA. Should the CFPB commence an action against us, it may seek restitution, civil monetary penalties, injunctive relief or other corrective action. We cannot provide assurance that the CFPB will not ultimately commence a legal action against us in this matter, nor are we able to predict the likely outcome of the investigation into this matter. We have not recorded an accrual related to this matter as of March 31, 2017 or December 31, 2016, as we do not believe a loss is probable. There is a reasonable possibility that a loss may be incurred; however, the possible loss or range of loss is not estimable.",
+   "paragraph_id": "par_454df3ffaa7b19ce",
+   "paragraph_text": "In April 2017, we received a Civil Investigative Demand from the Consumer Financial Protection Bureau (\"CFPB\") requesting information related to our March 2017 response to the CFPB's February 2017 Notice and Opportunity to Respond and Advise (\"NORA\") letter. The NORA letter notified us that the CFPB's Office of Enforcement is considering whether to recommend that the CFPB take legal action against us, alleging that we violated Section 8 of the Real Estate Settlement Procedures Act (\"RESPA\") and Section 1036 of the Consumer Financial Protection Act. The purpose of a NORA letter is to provide a party being investigated an opportunity to present its position to the CFPB before an enforcement action may be recommended or commenced. This notice stems from an inquiry that commenced in 2015 when we received and responded to an initial Civil Investigative Demand from the CFPB containing a broad request for information. We believe our response to the NORA letter addresses the CFPB's concerns related to our co-marketing program under which a lender pays us to appear in advertising alongside a real estate agent. We are continuing to cooperate with the CFPB in connection with their most recent request for information. We continue to believe that our acts and practices are lawful and that our co-marketing program allows lenders and agents to comply with RESPA. Should the CFPB commence an action against us, it may seek restitution, civil monetary penalties, injunctive relief or other corrective action. We cannot provide assurance that the CFPB will not ultimately commence a legal action against us in this matter, nor are we able to predict the likely outcome of the investigation into this matter. We have not recorded an accrual related to this matter as of March 31, 2017 or December 31, 2016, as we do not believe a loss is probable. There is a reasonable possibility that a loss may be incurred; however, the possible loss or range of loss is not estimable.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1617640/000119312517158865/d338580d10q.htm"
+  },
+  "id": "inq_11f36be27c30b5ac",
+  "last_mention": [
+   {
+    "accession": "0001617640-18-000017",
+    "filed_date": "2018-08-06",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In April 2017, we received a Civil Investigative Demand from the Consumer Financial Protection Bureau (\"CFPB\") requesting information related to our March 2017 response to the CFPB's February 2017 Notice and Opportunity to Respond and Advise (\"NORA\") letter. The NORA letter notified us that the CFPB's Office of Enforcement was considering whether to recommend that the CFPB take legal action against us, alleging that we violated Section 8 of the Real Estate Settlement Procedures Act (\"RESPA\") and Section 1036 of the Consumer Financial Protection Act (\"CFPA\"). This notice stemmed from an inquiry that commenced in 2015 when we received and responded to an initial Civil Investigative Demand from the CFPB. On June 22, 2018, we received a letter from the CFPB stating that it had completed its investigation, that it did not intend to take enforcement action, and that we were relieved from the document-retention obligations required by the CFPB's investigation. As of June 30, 2018, we did not record an accrual in connection with this matter given the investigation has been completed. As of December 31, 2017, we recorded an accrual for an immaterial amount in connection with this matter.",
+    "paragraph_id": "par_1af784a7c82adb67",
+    "paragraph_text": "In April 2017, we received a Civil Investigative Demand from the Consumer Financial Protection Bureau (\"CFPB\") requesting information related to our March 2017 response to the CFPB's February 2017 Notice and Opportunity to Respond and Advise (\"NORA\") letter. The NORA letter notified us that the CFPB's Office of Enforcement was considering whether to recommend that the CFPB take legal action against us, alleging that we violated Section 8 of the Real Estate Settlement Procedures Act (\"RESPA\") and Section 1036 of the Consumer Financial Protection Act (\"CFPA\"). This notice stemmed from an inquiry that commenced in 2015 when we received and responded to an initial Civil Investigative Demand from the CFPB. On June 22, 2018, we received a letter from the CFPB stating that it had completed its investigation, that it did not intend to take enforcement action, and that we were relieved from the document-retention obligations required by the CFPB's investigation. As of June 30, 2018, we did not record an accrual in connection with this matter given the investigation has been completed. As of December 31, 2017, we recorded an accrual for an immaterial amount in connection with this matter.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1617640/000161764018000017/q22018form10-qdoc.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 6,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "CFPB: RESPA Section 8 investigation"
+ },
+ "ticker": "ZG",
+ "truncated": false,
+ "verify_version": "1"
+}

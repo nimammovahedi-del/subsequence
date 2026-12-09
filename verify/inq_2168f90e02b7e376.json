@@ -1,0 +1,527 @@
+{
+ "cik": "0000107263",
+ "company_name": "WILLIAMS COMPANIES, INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "114"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "On January 19, 2016, we received a Notice of Noncompliance with certain Leak Detection and Repair (LDAR) regulations under the Clean Air Act at our Moundsville Fractionator Facility from the EPA, Region 3."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "These rulemakings include, but are not limited to, rules for reciprocating internal combustion engine and combustion turbine maximum achievable control technology, air quality standards for one-hour nitrogen dioxide emissions, and volatile organic compound and methane new source performance standards impacting design and operation of storage vessels, pressure valves, and compressors."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "The EPA previously issued its rule regarding National Ambient Air Quality Standards for ground-level ozone."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "air"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "On January 19, 2016, we received a Notice of Noncompliance with certain Leak Detection and Repair (LDAR) regulations under the Clean Air Act at our Moundsville Fractionator Facility from the EPA, Region 3."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "clean"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "SABIC Petrochemicals, the other interest owner in our former Geismar, Louisiana, olefins facility we sold in July 2017, sought recovery from us for losses it allegedly suffered, including its share of personal injury settlements in which it was a co-defendant, as well as amounts related to lost income, defense costs, and property damage associated with an explosion and fire at the plant in June 2013."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "geismar"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "incident"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "On March 19, 2018, we received a Notice of Violation of certain LDAR regulations at our former Ignacio Gas Plant from the EPA, Region 8, following an on-site inspection of the facility."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "inspection"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "management"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Other environmental matters called for by this Item are described under the caption \"Environmental Matters\" in Note 19 - Contingent Liabilities and Commitments of Notes to Consolidated Financial Statements included under Part II, Item 8 Financial Statements of this report, which information is incorporated by reference into this Item."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "The additional information called for by this Item is provided in Note 16 - Stockholders' Equity and Note 19 - Contingent Liabilities and Commitments of Notes to Consolidated Financial Statements included under Part II, Item 8 Financial Statements of this report, which information is incorporated by reference into this Item."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "report"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "risk"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$750000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "750"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "The final fairness hearing on the settlement occurred August 5, 2019, and a final judgment of dismissal with prejudice was entered the same day."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "Chesapeake has reached a tentative settlement to resolve substantially all Pennsylvania royalty cases pending, which settlement would apply to both Chesapeake and us."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "The settlement as reported would not require any contribution from us."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Part of the settlement is covered by our general liability policy and any uninsured losses are immaterial."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "settlement"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "stipulation"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000107263-21-000006",
+  "filed_date": "2021-02-24",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 2434,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 6,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Environmental"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Environmental",
+      "text": "Certain reportable legal proceedings involving governmental authorities under federal, state, and local laws regulating the discharge of materials into the environment are described below. While it is not possible for us to predict the final outcome of the proceedings that are still pending, we do not anticipate a material effect on our consolidated financial position if we receive an unfavorable outcome in any one or more of such proceedings. Our threshold for disclosing material environmental legal proceedings involving a governmental authority where potential monetary sanctions are involved is $1 million."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Environmental",
+      "text": "On January 19, 2016, we received a Notice of Noncompliance with certain Leak Detection and Repair (LDAR) regulations under the Clean Air Act at our Moundsville Fractionator Facility from the EPA, Region 3. Subsequently, the EPA alleged similar violations of certain LDAR regulations at our Oak Grove Gas Plant. On March 19, 2018, we received a Notice of Violation of certain LDAR regulations at our former Ignacio Gas Plant from the EPA, Region 8, following an on-site inspection of the facility. On March 20, 2018, we also received a Notice of Violation of certain LDAR regulations at our Parachute Creek Gas Plant from the EPA, Region 8. All such notices were subsequently referred to a common attorney at the Department of Justice (DOJ). We are exploring global resolution of the claims at these facilities, as well as alleged violations at certain other facilities, with the DOJ. Global resolution would include both payment of a civil penalty and an injunctive relief component. We continue to work with the DOJ and the other agencies to resolve these claims, whether individually or globally, and negotiations are ongoing."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Environmental",
+      "text": "Other environmental matters called for by this Item are described under the caption \"Environmental Matters\" in Note 19 - Contingent Liabilities and Commitments of Notes to Consolidated Financial Statements included under Part II, Item 8 Financial Statements of this report, which information is incorporated by reference into this Item."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "Other litigation"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Other litigation",
+      "text": "The additional information called for by this Item is provided in Note 16 - Stockholders' Equity and Note 19 - Contingent Liabilities and Commitments of Notes to Consolidated Financial Statements included under Part II, Item 8 Financial Statements of this report, which information is incorporated by reference into this Item."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   },
+   {
+    "characters": 18809,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 42,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Reporting of Natural Gas-Related Information to Trade Publications"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Reporting of Natural Gas-Related Information to Trade Publications",
+      "text": "Direct and indirect purchasers of natural gas in various states filed individual and class actions against us, our former affiliate WPX Energy, Inc. (WPX) and its subsidiaries, and others alleging the manipulation of published gas price indices and seeking unspecified amounts of damages. Such actions were transferred to the Nevada federal district court for consolidation of discovery and pre-trial issues. We have agreed to indemnify WPX and its subsidiaries related to this matter."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Reporting of Natural Gas-Related Information to Trade Publications",
+      "text": "In the individual action, filed by Farmland Industries Inc. (Farmland), the court issued an order on May 24, 2016, granting one of our co-defendant's motion for summary judgment as to Farmland's claims. On January 5, 2017, the court extended such ruling to us, entering final judgment in our favor. Farmland appealed. On March 27, 2018, the appellate court reversed the district court's grant of summary judgment, and on April 10, 2018, the defendants filed a petition for rehearing with the appellate court, which was denied on May 9, 2018. The case was remanded to the Nevada federal district court and subsequently remanded to its originally filed court, the Kansas federal district court where we re-urged our motion for summary judgment. The district court denied the motion but granted our request to seek permission for an immediate appeal to the appellate court. Oral argument occurred before the appellate court on January 19, 2021."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Reporting of Natural Gas-Related Information to Trade Publications",
+      "text": "In the putative class actions, on March 30, 2017, the court issued an order denying the plaintiffs' motions for class certification. On June 13, 2017, the United States Court of Appeals for the Ninth Circuit granted the plaintiffs' petition for permission to appeal the order. On August 6, 2018, the Ninth Circuit reversed the order denying class certification and remanded the case to the Nevada federal district court."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Reporting of Natural Gas-Related Information to Trade Publications",
+      "text": "We reached an agreement to settle two of the actions, and on April 22, 2019, the Nevada federal district court preliminarily approved the settlements, which are on behalf of Kansas and Missouri class members. The final fairness hearing on the settlement occurred August 5, 2019, and a final judgment of dismissal with prejudice was entered the same day."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Reporting of Natural Gas-Related Information to Trade Publications",
+      "text": "Two putative class actions remain unresolved, and they have been remanded to their originally filed court, the Wisconsin federal district court. Trial is scheduled to begin June 14, 2021."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Reporting of Natural Gas-Related Information to Trade Publications",
+      "text": "Because of the uncertainty around the remaining unresolved issues, we cannot reasonably estimate a range of potential exposure at this time. However, it is reasonably possible that the ultimate resolution of these actions and our related indemnification obligation could result in a potential loss that may be material to our results of operations. In connection with this indemnification, we have an accrued liability balance associated with this matter and, as a result, have exposure to future developments."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Alaska Refinery Contamination Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Alaska Refinery Contamination Litigation",
+      "text": "We are involved in litigation arising from our ownership and operation of the North Pole Refinery in North Pole, Alaska, from 1980 until 2004, through our wholly owned subsidiaries Williams Alaska Petroleum Inc. (WAPI) and MAPCO Inc. We sold the refinery to Flint Hills Resources Alaska, LLC (FHRA), a subsidiary of Koch Industries, Inc., in 2004. The litigation involves three cases, with filing dates ranging from 2010 to 2014. The actions primarily arise from sulfolane contamination allegedly emanating from the refinery. A putative class action lawsuit was filed by James West in 2010 naming us, WAPI, and FHRA as defendants. We and FHRA filed claims against each other seeking, among other things, contractual indemnification alleging that the other party caused the sulfolane contamination. In 2011, we and FHRA settled the claim with James West. Certain claims by FHRA against us were resolved by the Alaska Supreme Court in our favor. FHRA's claims against us for contractual indemnification and statutory claims for damages related to off-site sulfolane were remanded to the Alaska Superior Court. The State of Alaska filed its action in March 2014, seeking damages. The City of North Pole (North Pole) filed its lawsuit in November 2014, seeking past and future damages, as well as punitive damages. Both we and WAPI asserted counterclaims against the State of Alaska and North Pole, and cross-claims against FHRA. FHRA has also filed cross-claims against us."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Alaska Refinery Contamination Litigation",
+      "text": "The underlying factual basis and claims in the cases are similar and may duplicate exposure. As such, in February 2017, the three cases were consolidated into one action in state court containing the remaining claims from the James West case and those of the State of Alaska and North Pole. The State of Alaska later announced the discovery of additional contaminants per- and polyfluoralkyl (PFOS and PFOA) offsite of the refinery, and the court permitted the State of Alaska to amend its complaint to add a claim for offsite PFOS/PFOA contamination. The court subsequently remanded the offsite PFOS/PFOA claims to the Alaska Department of Environmental Conservation for investigation and stayed the claims pending their potential resolution at the administrative agency. Several trial dates encompassing all three cases have been scheduled and stricken. In the summer of 2019, the court deconsolidated the cases for purposes of trial. A bench trial on all claims except North Pole's claims began in October 2019."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Alaska Refinery Contamination Litigation",
+      "text": "In January 2020, the Alaska Superior Court issued its Memorandum of Decision finding in favor of the State of Alaska and FHRA, with the total incurred and potential future damages estimated to be $86 million. The court found that FHRA is not entitled to contractual indemnification from us because FHRA contributed to the sulfolane contamination. On March 23, 2020, the court entered final judgment in the case. Filing deadlines were stayed until May 1, 2020. However, on April 21, 2020, we filed a Notice of Appeal. We also filed post-judgment motions including a Motion for New Trial and a Motion to Alter or Amend the Judgment. These post-trial motions were resolved with the court's denial of the last motion on June 11, 2020. Our Statement of Points on Appeal was filed on July 13, 2020. On June 22, 2020, the court stayed the North Pole's case pending resolution of the appeal in the State of Alaska and FHRA case. On December 23, 2020, we filed our opening brief on appeal. We have recorded an accrued liability in the amount of our estimate of the probable loss. It is reasonably possible that we may not be successful on appeal and could ultimately pay up to the amount of judgment."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "Royalty Matters"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Royalty Matters",
+      "text": "Certain of our customers, including Chesapeake, have been named in various lawsuits alleging underpayment of royalties and claiming, among other things, violations of anti-trust laws and the Racketeer Influenced and Corrupt Organizations Act. We have also been named as a defendant in certain of these cases filed in Pennsylvania based on allegations that we improperly participated with Chesapeake in causing the alleged royalty underpayments. We believe that the claims asserted are subject to indemnity obligations owed to us by Chesapeake. Chesapeake has reached a tentative settlement to resolve substantially all Pennsylvania royalty cases pending, which settlement would apply to both Chesapeake and us. The settlement as reported would not require any contribution from us."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Litigation Against Energy Transfer and Related Parties"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Litigation Against Energy Transfer and Related Parties",
+      "text": "On April 6, 2016, we filed suit in Delaware Chancery Court against Energy Transfer Equity, L.P. (Energy Transfer) and LE GP, LLC (the general partner for Energy Transfer) alleging willful and material breaches of the Agreement and Plan of Merger (ETE Merger Agreement) with Energy Transfer resulting from the private offering by Energy Transfer on March 8, 2016, of Series A Convertible Preferred Units (Special Offering) to certain Energy Transfer insiders and other accredited investors. The suit seeks, among other things, an injunction ordering the defendants to unwind the Special Offering and to specifically perform their obligations under the ETE Merger Agreement. On April 19, 2016, we filed an amended complaint seeking the same relief. On May 3, 2016, Energy Transfer and LE GP, LLC filed an answer and counterclaims."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Litigation Against Energy Transfer and Related Parties",
+      "text": "On May 13, 2016, we filed a separate complaint in Delaware Chancery Court against Energy Transfer, LE GP, LLC and the other Energy Transfer affiliates that are parties to the ETE Merger Agreement, alleging material breaches of the ETE Merger Agreement for failing to cooperate and use necessary efforts to obtain a tax opinion required under the ETE Merger Agreement (Tax Opinion) and for otherwise failing to use necessary efforts to consummate the merger under the ETE Merger Agreement wherein we would be merged with and into the newly formed Energy Transfer Corp LP (ETC) (ETC Merger). The suit sought, among other things, a declaratory judgment and injunction preventing Energy Transfer from terminating or otherwise avoiding its obligations under the ETE Merger Agreement due to any failure to obtain the Tax Opinion."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Litigation Against Energy Transfer and Related Parties",
+      "text": "The Court of Chancery coordinated the Special Offering and Tax Opinion suits. On May 20, 2016, the Energy Transfer defendants filed amended affirmative defenses and verified counterclaims in the Special Offering and Tax Opinion suits, alleging certain breaches of the ETE Merger Agreement by us and seeking, among other things, a declaration that we were not entitled to specific performance, that Energy Transfer could terminate the ETC Merger, and that Energy Transfer is entitled to a $1.48 billion termination fee. On June 24, 2016, following a two-day trial, the court issued a Memorandum Opinion and Order denying our requested relief in the Tax Opinion suit. The court did not rule on the substance of our claims related to the Special Offering or on the substance of Energy Transfer's counterclaims. On June 27, 2016, we filed an appeal of the court's decision with the Supreme Court of Delaware, seeking reversal and remand to pursue damages. On March 23, 2017, the Supreme Court of Delaware affirmed the Court of Chancery's ruling. On March 30, 2017, we filed a motion for reargument with the Supreme Court of Delaware, which was denied on April 5, 2017."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Litigation Against Energy Transfer and Related Parties",
+      "text": "On September 16, 2016, we filed an amended complaint with the Court of Chancery seeking damages for breaches of the ETE Merger Agreement by defendants. On September 23, 2016, Energy Transfer filed a second amended and supplemental affirmative defenses and verified counterclaim with the Court of Chancery seeking, among other things, payment of the $1.48 billion termination fee due to our alleged breaches of the ETE Merger Agreement. On December 1, 2017, the court granted our motion to dismiss certain of Energy Transfer's counterclaims, including its claim seeking payment of the $1.48 billion termination fee. On December 8, 2017, Energy Transfer filed a motion for reargument, which the Court of Chancery denied on April 16, 2018. The Court of Chancery had scheduled trial for May 20 through May 24, 2019; the court struck this setting and reset the trial for June 8 through June 11, and June 15, 2020. Due to COVID-19, the court struck the June 2020 setting and re-scheduled the trial for August 31 through September 4, 2020; this setting was also struck as a result of COVID-19. The court reset trial for December 14 through December 18, 2020, but also struck this setting as a result of COVID-19. Trial has been reset for May 10 through May 17, 2021."
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "Former Olefins Business"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Former Olefins Business",
+      "text": "SABIC Petrochemicals, the other interest owner in our former Geismar, Louisiana, olefins facility we sold in July 2017, sought recovery from us for losses it allegedly suffered, including its share of personal injury settlements in which it was a co-defendant, as well as amounts related to lost income, defense costs, and property damage associated with an explosion and fire at the plant in June 2013. We settled this claim with SABIC Petrochemicals in the fourth quarter 2020. Part of the settlement is covered by our general liability policy and any uninsured losses are immaterial."
+     },
+     {
+      "heading": true,
+      "ord": 20,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Environmental Matters",
+      "text": "We are a participant in certain environmental activities in various stages including assessment studies, cleanup operations, and/or remedial processes at certain sites, some of which we currently do not own. We are monitoring these sites in a coordinated effort with other potentially responsible parties, the U.S. Environmental Protection Agency (EPA), or other governmental authorities. We are jointly and severally liable along with unrelated third parties in some of these activities and solely responsible in others. Certain of our subsidiaries have been identified as potentially responsible parties at various Superfund and state waste disposal sites. In addition, these subsidiaries have incurred, or are alleged to have incurred, various other hazardous materials removal or remediation obligations under environmental laws. As of December 31, 2020, we have accrued liabilities totaling $33 million for these matters, as discussed below. Estimates of the most likely costs of cleanup are generally based on completed assessment studies, preliminary results of studies, or our experience with other similar cleanup operations. At December 31, 2020, certain assessment studies were still in process for which the ultimate outcome may yield different estimates of most likely costs. Therefore, the actual costs incurred will depend on the final amount, type, and extent of contamination discovered at these sites, the final cleanup standards mandated by the EPA or other governmental authorities, and other factors."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Environmental Matters",
+      "text": "The EPA and various state regulatory agencies routinely promulgate and propose new rules and issue updated guidance to existing rules. These rulemakings include, but are not limited to, rules for reciprocating internal combustion engine and combustion turbine maximum achievable control technology, air quality standards for one-hour nitrogen dioxide emissions, and volatile organic compound and methane new source performance standards impacting design and operation of storage vessels, pressure valves, and compressors. The EPA previously issued its rule regarding National Ambient Air Quality Standards for ground-level ozone. We are monitoring the rule's implementation as it will trigger additional federal and state regulatory actions that may impact our operations. Implementation of the regulations is expected to result in impacts to our operations and increase the cost of additions to Property, plant, and equipment - net in the Consolidated Balance Sheet for both new and existing facilities in affected areas. We are unable to reasonably estimate the cost of additions that may be required to meet the regulations at this time due to uncertainty created by various legal challenges to these regulations and the need for further specific regulatory guidance."
+     },
+     {
+      "heading": true,
+      "ord": 23,
+      "text": "Continuing operations"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Continuing operations",
+      "text": "Our interstate gas pipelines are involved in remediation activities related to certain facilities and locations for polychlorinated biphenyls, mercury, and other hazardous substances. These activities have involved the EPA and various state environmental authorities, resulting in our identification as a potentially responsible party at various Superfund waste sites. At December 31, 2020, we have accrued liabilities of $4 million for these costs. We expect that these costs will be recoverable through rates."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Continuing operations",
+      "text": "We also accrue environmental remediation costs for natural gas underground storage facilities, primarily related to soil and groundwater contamination. At December 31, 2020, we have accrued liabilities totaling $8 million for these costs."
+     },
+     {
+      "heading": true,
+      "ord": 26,
+      "text": "Former operations"
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Former operations",
+      "text": "We have potential obligations in connection with assets and businesses we no longer operate. These potential obligations include remediation activities at the direction of federal and state environmental authorities and the indemnification of the purchasers of certain of these assets and businesses for environmental and other liabilities existing at the time the sale was consummated. Our responsibilities relate to the operations of the assets and businesses described below."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Former operations",
+      "text": "*Former agricultural fertilizer and chemical operations and former retail petroleum and refining operations;"
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Former operations",
+      "text": "*Former petroleum products and natural gas pipelines;"
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Former operations",
+      "text": "*Former petroleum refining facilities;"
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Former operations",
+      "text": "*Former exploration and production and mining operations;"
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Former operations",
+      "text": "*Former electricity and natural gas marketing and trading operations."
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Former operations",
+      "text": "At December 31, 2020, we have accrued environmental liabilities of $21 million related to these matters."
+     },
+     {
+      "heading": true,
+      "ord": 34,
+      "text": "Other Divestiture Indemnifications"
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Other Divestiture Indemnifications",
+      "text": "Pursuant to various purchase and sale agreements relating to divested businesses and assets, we have indemnified certain purchasers against liabilities that they may incur with respect to the businesses and assets acquired from us. The indemnities provided to the purchasers are customary in sale transactions and are contingent upon the purchasers incurring liabilities that are not otherwise recoverable from third parties. The indemnities generally relate to breach of warranties, tax, historic litigation, personal injury, property damage, environmental matters, right of way, and other representations that we have provided."
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "Other Divestiture Indemnifications",
+      "text": "At December 31, 2020, other than as previously disclosed, we are not aware of any material claims against us involving the above-described indemnities; thus, we do not expect any of the indemnities provided pursuant to the sales agreements to have a material impact on our future financial position. Any claim for indemnity brought against us in the future may have a material adverse effect on our results of operations in the period in which the claim is made."
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "Other Divestiture Indemnifications",
+      "text": "In addition to the foregoing, various other proceedings are pending against us that are incidental to our operations, none of which are expected to be material to our expected future annual results of operations, liquidity, and financial position."
+     },
+     {
+      "heading": true,
+      "ord": 38,
+      "text": "Summary"
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Summary",
+      "text": "We have disclosed our estimated range of reasonably possible losses for certain matters above, as well as all significant matters for which we are unable to reasonably estimate a range of possible loss. We estimate that for all other matters for which we are able to reasonably estimate a range of loss, our aggregate reasonably possible losses beyond amounts accrued are immaterial to our expected future annual results of operations, liquidity, and financial position. These calculations have been made without consideration of any potential recovery from third parties."
+     },
+     {
+      "heading": true,
+      "ord": 40,
+      "text": "Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "Commitments",
+      "text": "Commitments for construction and acquisition of property, plant, and equipment are approximately $262 million at December 31, 2020."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726321000006/wmb-20201231.htm"
+ },
+ "terms_not_found": [
+  "114",
+  "incident",
+  "management",
+  "risk",
+  "$750000",
+  "000",
+  "750",
+  "stipulation"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA",
+  "filings_with_mention": 12,
+  "first_mention": {
+   "accession": "0000107263-18-000006",
+   "filed_date": "2018-02-22",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "On June 13, 2013, an explosion and fire occurred at our formerly owned Geismar olefins plant and rendered the facility temporarily inoperable (Geismar Incident). On October 21, 2013, the EPA issued an Inspection Report pursuant to the Clean Air Act's Risk Management Program following its inspection of the facility on June 24 through June 28, 2013. The report notes the EPA's preliminary determinations about the facility's documentation regarding process safety, process hazard analysis, as well as operating procedures, employee training, and other matters. On June 16, 2014, we received a request for information related to the Geismar Incident from the EPA under Section 114 of the Clean Air Act to which we responded on August 13, 2014. The EPA could issue penalties pertaining to final determinations.",
+   "paragraph_id": "par_cc1e6d4ed5dd4a0e",
+   "paragraph_text": "On June 13, 2013, an explosion and fire occurred at our formerly owned Geismar olefins plant and rendered the facility temporarily inoperable (Geismar Incident). On October 21, 2013, the EPA issued an Inspection Report pursuant to the Clean Air Act's Risk Management Program following its inspection of the facility on June 24 through June 28, 2013. The report notes the EPA's preliminary determinations about the facility's documentation regarding process safety, process hazard analysis, as well as operating procedures, employee training, and other matters. On June 16, 2014, we received a request for information related to the Geismar Incident from the EPA under Section 114 of the Clean Air Act to which we responded on August 13, 2014. The EPA could issue penalties pertaining to final determinations.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726318000006/wmb_20171231x10k.htm"
+  },
+  "id": "inq_2168f90e02b7e376",
+  "last_mention": [
+   {
+    "accession": "0000107263-20-000034",
+    "filed_date": "2020-11-02",
+    "form": "10-Q",
+    "kind": "legal_proceedings",
+    "matter_text": "On June 13, 2013, an explosion and fire occurred at our formerly owned Geismar olefins plant and rendered the facility temporarily inoperable (Geismar Incident). On October 21, 2013, the EPA, Region 6, issued an Inspection Report pursuant to the Clean Air Act's Risk Management Program following its inspection of the facility on June 24 through June 28, 2013. The report notes the EPA's preliminary determinations about the facility's documentation regarding process safety, process hazard analysis, as well as operating procedures, employee training, and other matters. On June 16, 2014, we received a request for information related to the Geismar Incident from the EPA under Section 114 of the Clean Air Act to which we responded on August 13, 2014. We have worked with the agency to resolve these matters and in the second half of 2019, entered into a Stipulation of Settlement, which includes a penalty of $750,000 that will be due within thirty days of the court's entry of the settlement. The court set a fairness hearing on the settlement for December 11, 2019. Prior to the scheduled hearing, the court continued the hearing without setting a new date.",
+    "paragraph_id": "par_290ed3bdcfd93c2e",
+    "paragraph_text": "On June 13, 2013, an explosion and fire occurred at our formerly owned Geismar olefins plant and rendered the facility temporarily inoperable (Geismar Incident). On October 21, 2013, the EPA, Region 6, issued an Inspection Report pursuant to the Clean Air Act's Risk Management Program following its inspection of the facility on June 24 through June 28, 2013. The report notes the EPA's preliminary determinations about the facility's documentation regarding process safety, process hazard analysis, as well as operating procedures, employee training, and other matters. On June 16, 2014, we received a request for information related to the Geismar Incident from the EPA under Section 114 of the Clean Air Act to which we responded on August 13, 2014. We have worked with the agency to resolve these matters and in the second half of 2019, entered into a Stipulation of Settlement, which includes a penalty of $750,000 that will be due within thirty days of the court's entry of the settlement. The court set a fairness hearing on the settlement for December 11, 2019. Prior to the scheduled hearing, the court continued the hearing without setting a new date.",
+    "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726320000034/wmb-20200930.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 14,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA: Geismar plant incident inspection and information request"
+ },
+ "ticker": "WMB",
+ "truncated": false,
+ "verify_version": "1"
+}

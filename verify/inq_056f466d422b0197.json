@@ -1,0 +1,309 @@
+{
+ "cik": "0001834584",
+ "company_name": "Coupang, Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Korean Fair Trade Commission Investigations"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "On June 28, 2021, the Korean Fair Trade Commission (\"KFTC\") initiated an investigation into a potential violation of the Monopoly Regulation and Fair Trade Act (the \"Fair Trade Act\"), including alleged preferential treatments of private labelled products provided by our subsidiary, Coupang Private Label Business (\"CPLB\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "Under Korean law, the issues addressed in the investigations can be resolved through civil, administrative, or criminal proceedings."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "korean"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "lghh"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$3m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "commissioners"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "We have received, and may in the future continue to receive, claims, litigation, governmental audits, inspections, and investigations relating to issues such as employment and labor, worker classification and assignment, worker pay, hours and benefits, labor relations including union and collective bargaining issues, employment authorization and immigration, health and safety, workplace harassment, workplace sexual harassment, intellectual property (including patent, trademark, and copyright), product safety, personal injury, privacy, information security, tax compliance, import/export regulations, foreign exchange regulations, licenses and permits, food safety, medical products, drugs and [TRUNCATED: 698 of 808 characters shown]"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Korean Fair Trade Commission Investigations"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "On June 28, 2021, the Korean Fair Trade Commission (\"KFTC\") initiated an investigation into a potential violation of the Monopoly Regulation and Fair Trade Act (the \"Fair Trade Act\"), including alleged preferential treatments of private labelled products provided by our subsidiary, Coupang Private Label Business (\"CPLB\")."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "fair"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "healthcare"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "household"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "korea"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "large"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "On June 28, 2021, the Korean Fair Trade Commission (\"KFTC\") initiated an investigation into a potential violation of the Monopoly Regulation and Fair Trade Act (the \"Fair Trade Act\"), including alleged preferential treatments of private labelled products provided by our subsidiary, Coupang Private Label Business (\"CPLB\")."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "monopoly"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "retail"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "transactions"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001834584-23-000023",
+  "filed_date": "2023-03-01",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 1669,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 3,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "From time to time, we are subject to legal proceedings, claims, litigation, governmental audits, inspections, investigations, and other various proceedings in the ordinary course of business. We have received, and may in the future continue to receive, claims, litigation, governmental audits, inspections, and investigations relating to issues such as employment and labor, worker classification and assignment, worker pay, hours and benefits, labor relations including union and collective bargaining issues, employment authorization and immigration, health and safety, workplace harassment, workplace sexual harassment, intellectual property (including patent, trademark, and copyright), product safety, personal injury, privacy, information security, tax compliance, import/export regulations, foreign exchange regulations, licenses and permits, food safety, medical products, drugs and devices, financial services, antitrust and fair trade matters, consumer protection, and environmental issues."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "The results of any current or future claims, litigation, governmental audits, inspections, or investigations cannot be predicted with certainty. Regardless of the outcome, these claims, proceedings and investigations could have an adverse impact on us because of defense and settlement costs, diversion of management resources, harm to our brand and reputation, and other factors."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "The most significant of our current legal proceedings are described in Note 13 - \"Commitments and Contingencies\", in Part II, Item 8 - \"Financial Statements and Supplementary Data\", and risks relating to legal matters are described elsewhere in this Form 10-K, see \"Item 1A. Risk Factors.\""
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   },
+   {
+    "characters": 4907,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 12,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Commitments",
+      "text": "The following summarizes our minimum contractual commitments as of December 31, 2022:"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Commitments",
+      "text": "(in thousands) | Unconditional purchase obligations (unrecognized) | Long-term debt (including interest) | Operating leases | Total\n2023 | $ | 249,769 | $ | 155,028 | $ | 409,631 | $ | 814,428\n2024 | 287,554 | 202,571 | 375,354 | 865,479\n2025 | 212,285 | 15,317 | 311,751 | 539,353\n2026 | 182,836 | 59,420 | 237,649 | 479,905\n2027 | 182,438 | 318,949 | 170,947 | 672,334\nThereafter | 195,357 | - | 408,628 | 603,985\nTotal undiscounted payments | $ | 1,310,239 | $ | 751,285 | $ | 1,913,960 | $ | 3,975,484\nLess: lease imputed interest | (354,356)\nTotal lease commitments | $ | 1,559,604"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Commitments",
+      "text": "Unconditional purchase obligations include legally binding contracts with terms in excess of one year that are not reflected on the consolidated balance sheets. These contractual commitments primarily relate to the purchases of technology related services, fulfillment center construction contracts, and software licenses. For contracts with variable terms, we do not estimate the total obligation beyond any minimum pricing as of the reporting date."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "Legal Matters"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Legal Matters",
+      "text": "From time to time, we may become party to litigation incidents and other legal proceedings, including regulatory proceedings, in the ordinary course of business. We assess the likelihood of any adverse judgments or outcomes with respect to these matters and determines loss contingency assessments on a gross basis after assessing the probability of incurrence of a loss and whether a loss is reasonably estimable. In addition, we consider other relevant factors that could impact our ability to reasonably estimate a loss. A determination of the amount of reserves required, if any, for these contingencies is made after analyzing each matter. Our reserves may change in the future due to new developments or changes in strategy in handling these matters. Although the results of litigation and claims cannot be predicted with certainty, we currently believe that the final outcome of currently pending legal matters will not have a material adverse effect on our business, consolidated financial position, results of operations, or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Legal Matters",
+      "text": "Regardless of the outcome, litigation can have an adverse impact on us because of defense and settlement costs, diversion of management resources, and other factors."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Choi v. Coupang, Inc. et al"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Choi v. Coupang, Inc. et al",
+      "text": "On August 26, 2022, a putative class action was filed on behalf of all purchasers of Coupang Class A common stock pursuant and/or traceable to Coupang's registration statement issued in connection with the Company's initial public offering. The action was brought against Coupang, Inc., and certain of its former and current directors, current officers, and certain underwriters of the offering. The action was filed in the United States District Court for the Southern District of New York alleging inaccurate and misleading or omitted statements of material fact in Coupang's Registration Statement in violation of Sections 11 and 15 of the Securities Act of 1933. To date, the Court has not named a lead plaintiff and the specific claims may be amended. The action seeks unspecified compensatory damages, attorneys' fees, and reasonable costs and expenses. We believe that the action is without merit and intend to vigorously defend against it. A reasonable estimate of the amount of any possible loss or range of loss cannot be made at this time. Accordingly, we can provide no assurance as to the scope and outcome of this matter and no assurance as to whether our business, financial position, results of operations or cash flows will not be materially adversely affected."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Korean Fair Trade Commission Investigations"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Korean Fair Trade Commission Investigations",
+      "text": "On June 28, 2021, the Korean Fair Trade Commission (\"KFTC\") initiated an investigation into a potential violation of the Monopoly Regulation and Fair Trade Act (the \"Fair Trade Act\"), including alleged preferential treatments of private labelled products provided by our subsidiary, Coupang Private Label Business (\"CPLB\"). The KFTC is also investigating the Company on other matters related to the alleged violations of the KFTC regulations. We are diligently cooperating with these investigations, and actively defending our practices as appropriate."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Korean Fair Trade Commission Investigations",
+      "text": "Under Korean law, the issues addressed in the investigations can be resolved through civil, administrative, or criminal proceedings. The ultimate case resolution could include fines, orders to alter our processes or procedures, and criminal investigations or charges against individuals or the Company. We cannot reasonably estimate any penalties, loss or range of loss that may arise from the various KFTC Investigations. Accordingly, we can provide no assurance as to the scope and outcome of these matters and no assurance as to whether our business, financial position, results of operations or cash flows will not be materially adversely affected."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1834584/000183458423000023/cpng-20221231.htm"
+ },
+ "terms_not_found": [
+  "lghh",
+  "$3m",
+  "commissioners",
+  "healthcare",
+  "household",
+  "korea",
+  "large",
+  "retail",
+  "transactions"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "KFTC",
+  "filings_with_mention": 4,
+  "first_mention": {
+   "accession": "0001834584-21-000012",
+   "filed_date": "2021-05-13",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "Following the complaint, the KFTC has made two field investigation visits to our office in July 2019 and October 2020. We have provided documents and evidence in response to the investigation. In addition to LGHH's allegations, the investigation addresses our negotiations and contracting with retail suppliers generally. The investigation is ongoing, and we are cooperating with the investigation. Under Korean law, the issues addressed in the investigation can be resolved through civil, administrative, or criminal proceedings. The ultimate case resolution could include fines, orders to alter our processes or procedures, and criminal investigations or charges against individuals or the Company.",
+   "paragraph_id": "par_72560bd487ed8d9b",
+   "paragraph_text": "Following the complaint, the KFTC has made two field investigation visits to our office in July 2019 and October 2020. We have provided documents and evidence in response to the investigation. In addition to LGHH's allegations, the investigation addresses our negotiations and contracting with retail suppliers generally. The investigation is ongoing, and we are cooperating with the investigation. Under Korean law, the issues addressed in the investigation can be resolved through civil, administrative, or criminal proceedings. The ultimate case resolution could include fines, orders to alter our processes or procedures, and criminal investigations or charges against individuals or the Company.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834584/000183458421000012/cpng-20210331.htm"
+  },
+  "id": "inq_056f466d422b0197",
+  "last_mention": [
+   {
+    "accession": "0001834584-22-000015",
+    "filed_date": "2022-03-03",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "In 2019, LG Household & Healthcare (\"LGHH\") filed a complaint with the Korean Fair Trade Commission (\"KFTC\") alleging that we violated the Act on Fair Transactions in Large Retail Business and the Monopoly Regulation and Fair Trade Act of Korea. The complaint claimed, among other allegations, that we engaged in unfair returns of LGHH products, illegally requested that LGHH disclose confidential business information, and unfairly refused to do business with LGHH.",
+    "paragraph_id": "par_c6710620e2219902",
+    "paragraph_text": "In 2019, LG Household & Healthcare (\"LGHH\") filed a complaint with the Korean Fair Trade Commission (\"KFTC\") alleging that we violated the Act on Fair Transactions in Large Retail Business and the Monopoly Regulation and Fair Trade Act of Korea. The complaint claimed, among other allegations, that we engaged in unfair returns of LGHH products, illegally requested that LGHH disclose confidential business information, and unfairly refused to do business with LGHH.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1834584/000183458422000015/cpng-20211231.htm"
+   },
+   {
+    "accession": "0001834584-22-000015",
+    "filed_date": "2022-03-03",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "Following the complaint, the KFTC opened an investigation and conducted two probes at our office in July 2019 and October 2020. We provided documents and other evidence in cooperation with the investigation. In addition to LGHH's allegations, the scope of the investigation includes our negotiations and contracting with retail suppliers generally. The KFTC Commissioners conducted a full panel hearing on August 11, 2021 to determine whether any violations were committed and to decide on possible sanctions. During the third quarter of 2021, the Company received a decision from the KFTC imposing an administrative fine of approximately $3 million on us, alleging violation of the Act on Fair Transactions in Large Retail Business and the Monopoly Regulation and Fair Trade Act.",
+    "paragraph_id": "par_e4864a56c48491ec",
+    "paragraph_text": "Following the complaint, the KFTC opened an investigation and conducted two probes at our office in July 2019 and October 2020. We provided documents and other evidence in cooperation with the investigation. In addition to LGHH's allegations, the scope of the investigation includes our negotiations and contracting with retail suppliers generally. The KFTC Commissioners conducted a full panel hearing on August 11, 2021 to determine whether any violations were committed and to decide on possible sanctions. During the third quarter of 2021, the Company received a decision from the KFTC imposing an administrative fine of approximately $3 million on us, alleging violation of the Act on Fair Transactions in Large Retail Business and the Monopoly Regulation and Fair Trade Act.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1834584/000183458422000015/cpng-20211231.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 5,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "KFTC: supplier dealings investigation following LGHH complaint"
+ },
+ "ticker": "CPNG",
+ "truncated": false,
+ "verify_version": "1"
+}

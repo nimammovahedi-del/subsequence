@@ -1,0 +1,318 @@
+{
+ "cik": "0001551152",
+ "company_name": "AbbVie Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "AbbVie is subject to contingencies, such as various claims, legal proceedings and investigations regarding product liability, intellectual property, commercial, securities and other matters that arise in the normal course of business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "Initiation of new legal proceedings or a change in the status of existing proceedings may result in a change in the estimated loss accrued by AbbVie."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "While it is not feasible to predict the outcome of all proceedings and exposures with certainty, management believes that their ultimate disposition should not have a material adverse effect on AbbVie's consolidated financial position, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Subject to certain exceptions specified in the separation agreement by and between Abbott and AbbVie, AbbVie assumed the liability for, and control of, all pending and threatened legal matters related to its business, including liabilities for any claims or legal proceedings related to products that had been part of its business, but were discontinued prior to the distribution, as well as assumed or retained liabilities, and will indemnify Abbott for any liability arising out of or resulting from such assumed legal matters."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Several pending lawsuits filed against Unimed Pharmaceuticals, Inc., Solvay Pharmaceuticals, Inc. (a company Abbott acquired in February 2010 and now known as AbbVie Products LLC) and others are consolidated for pre-trial purposes in the United States District Court for the Northern District of Georgia under the Multi-District Litigation (MDL) Rules as In re: AndroGel Antitrust Litigation, MDL No. 2084."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "Lawsuits are pending against AbbVie and others generally alleging that the 2005 patent litigation settlement involving Niaspan entered into between Kos Pharmaceuticals, Inc. (a company acquired by Abbott in 2006 and presently a subsidiary of AbbVie) and a generic company violates federal and state antitrust laws and state unfair and deceptive trade practices and unjust enrichment laws."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "In September 2014, the FTC filed suit in the United States District Court for the Eastern District of Pennsylvania against AbbVie and others, alleging that the 2011 patent litigation with two generic companies regarding AndroGel was sham litigation and the patent litigation settlement with one of those generic companies violates federal antitrust laws."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "In March 2015, the State of Louisiana filed a lawsuit, State of Louisiana v. Fournier Industrie et Sante, et al., against AbbVie, Abbott and affiliated Abbott entities in Louisiana state court."
+    }
+   ],
+   "sentences_with_term": 27,
+   "term": "abbvie"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "alaska"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "In October 2016, the State of California filed a lawsuit regarding the Niaspan patent litigation settlement in Orange County Superior Court, asserting a claim under the unfair competition provision of the California Business and Professions Code seeking injunctive relief, restitution, civil penalties and attorneys' fees."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "In March 2017, AbbVie filed a lawsuit, AbbVie Inc. v. Novartis Vaccines and Diagnostics, Inc. and Grifols Worldwide Operations Ltd., in the United States District Court for the Northern District of California against Novartis Vaccines and Grifols Worldwide seeking a declaratory judgment that eleven HCV-related patents licensed to AbbVie in 2002 are invalid."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "california"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "Lawsuits are pending against AbbVie and others generally alleging that the 2005 patent litigation settlement involving Niaspan entered into between Kos Pharmaceuticals, Inc. (a company acquired by Abbott in 2006 and presently a subsidiary of AbbVie) and a generic company violates federal and state antitrust laws and state unfair and deceptive trade practices and unjust enrichment laws."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The lawsuits consist of four individual plaintiff lawsuits and two consolidated purported class actions: one brought by three named direct purchasers of Niaspan and the other brought by ten named end-payer purchasers of Niaspan."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The cases are consolidated for pre-trial proceedings in the United States District Court for the Eastern District of Pennsylvania under the MDL Rules as In re: Niaspan Antitrust Litigation, MDL No. 2460."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "In October 2016, the State of California filed a lawsuit regarding the Niaspan patent litigation settlement in Orange County Superior Court, asserting a claim under the unfair competition provision of the California Business and Professions Code seeking injunctive relief, restitution, civil penalties and attorneys' fees."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "niaspan"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "In October 2016, the State of California filed a lawsuit regarding the Niaspan patent litigation settlement in Orange County Superior Court, asserting a claim under the unfair competition provision of the California Business and Professions Code seeking injunctive relief, restitution, civil penalties and attorneys' fees."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "orange"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "In October 2016, the State of California filed a lawsuit regarding the Niaspan patent litigation settlement in Orange County Superior Court, asserting a claim under the unfair competition provision of the California Business and Professions Code seeking injunctive relief, restitution, civil penalties and attorneys' fees."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "professions"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001551152-18-000014",
+  "filed_date": "2018-02-16",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 257,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Information pertaining to legal proceedings is provided in Note 14, \"Legal Proceedings and Contingencies\" to the Consolidated Financial Statements included under Item 8, \"Financial Statements and Supplementary Data,\" and is incorporated by reference herein."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 14"
+   },
+   {
+    "characters": 11269,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 16,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "AbbVie is subject to contingencies, such as various claims, legal proceedings and investigations regarding product liability, intellectual property, commercial, securities and other matters that arise in the normal course of business. Loss contingency provisions are recorded for probable losses at management's best estimate of a loss, or when a best estimate cannot be made, a minimum loss contingency amount within a probable range is recorded. The recorded accrual balance for litigation was approximately $445 million as of December 31, 2017 and approximately $225 million at December 31, 2016. Initiation of new legal proceedings or a change in the status of existing proceedings may result in a change in the estimated loss accrued by AbbVie. While it is not feasible to predict the outcome of all proceedings and exposures with certainty, management believes that their ultimate disposition should not have a material adverse effect on AbbVie's consolidated financial position, results of operations or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Subject to certain exceptions specified in the separation agreement by and between Abbott and AbbVie, AbbVie assumed the liability for, and control of, all pending and threatened legal matters related to its business, including liabilities for any claims or legal proceedings related to products that had been part of its business, but were discontinued prior to the distribution, as well as assumed or retained liabilities, and will indemnify Abbott for any liability arising out of or resulting from such assumed legal matters."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Several pending lawsuits filed against Unimed Pharmaceuticals, Inc., Solvay Pharmaceuticals, Inc. (a company Abbott acquired in February 2010 and now known as AbbVie Products LLC) and others are consolidated for pre-trial purposes in the United States District Court for the Northern District of Georgia under the Multi-District Litigation (MDL) Rules as In re: AndroGel Antitrust Litigation, MDL No. 2084. These cases, brought by private plaintiffs and the Federal Trade Commission (FTC), generally allege Solvay's patent litigation involving AndroGel was sham litigation and the 2006 patent litigation settlement agreements and related agreements with three generic companies violate federal antitrust laws. Plaintiffs generally seek monetary damages and/or injunctive relief and attorneys' fees. These cases include: (a) four individual plaintiff lawsuits; (b) three purported class actions; and (c) Federal Trade Commission v. Actavis, Inc. et al. Following the district court's dismissal of all plaintiffs' claims, appellate proceedings led to the reinstatement of the claims regarding the patent litigation settlements, which are proceeding in the district court."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "Lawsuits are pending against AbbVie and others generally alleging that the 2005 patent litigation settlement involving Niaspan entered into between Kos Pharmaceuticals, Inc. (a company acquired by Abbott in 2006 and presently a subsidiary of AbbVie) and a generic company violates federal and state antitrust laws and state unfair and deceptive trade practices and unjust enrichment laws. Plaintiffs generally seek monetary damages and/or injunctive relief and attorneys' fees. The lawsuits consist of four individual plaintiff lawsuits and two consolidated purported class actions: one brought by three named direct purchasers of Niaspan and the other brought by ten named end-payer purchasers of Niaspan. The cases are consolidated for pre-trial proceedings in the United States District Court for the Eastern District of Pennsylvania under the MDL Rules as In re: Niaspan Antitrust Litigation, MDL No. 2460. In October 2016, the State of California filed a lawsuit regarding the Niaspan patent litigation settlement in Orange County Superior Court, asserting a claim under the unfair competition provision of the California Business and Professions Code seeking injunctive relief, restitution, civil penalties and attorneys' fees."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "In September 2014, the FTC filed suit in the United States District Court for the Eastern District of Pennsylvania against AbbVie and others, alleging that the 2011 patent litigation with two generic companies regarding AndroGel was sham litigation and the patent litigation settlement with one of those generic companies violates federal antitrust laws. The FTC's complaint seeks monetary damages and injunctive relief. In May 2015, the court dismissed the FTC's claim regarding the patent litigation settlement."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "In March 2015, the State of Louisiana filed a lawsuit, State of Louisiana v. Fournier Industrie et Sante, et al., against AbbVie, Abbott and affiliated Abbott entities in Louisiana state court. Plaintiff alleges that patent applications and patent litigation filed and other alleged conduct from the early 2000's and before related to the drug TriCor violated Louisiana State antitrust and unfair trade practices laws. The lawsuit seeks monetary damages and attorneys' fees."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "In November 2014, a putative class action lawsuit, Medical Mutual of Ohio v. AbbVie Inc., et al., was filed against several manufacturers of testosterone replacement therapies (TRTs), including AbbVie, in the United States District Court for the Northern District of Illinois on behalf of all insurance companies, health benefit providers, and other third party payers who paid for TRTs, including AndroGel. The claims asserted include violations of the federal RICO Act and state consumer fraud and deceptive trade practices laws. The complaint seeks monetary damages and injunctive relief."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "Product liability cases are pending in which plaintiffs generally allege that AbbVie and other manufacturers of TRTs did not adequately warn about risks of certain injuries, primarily heart attacks, strokes and blood clots. Approximately 4,300 claims are consolidated for pre-trial purposes in the United States District Court for the Northern District of Illinois under the MDL Rules as In re: Testosterone Replacement Therapy Products Liability Litigation, MDL No. 2545. Approximately 210 claims are pending in various state courts. Plaintiffs generally seek compensatory and punitive damages. In July 2017, a jury in the United States District Court for the Northern District of Illinois reached a verdict in the first case to be tried. The jury found for AbbVie on the plaintiff's strict liability and negligence claims and for the plaintiff on the plaintiff's fraud claim. The jury awarded no compensatory damages, but did award plaintiffs $150 million in punitive damages. In December 2017, the court vacated the jury's verdict and punitive damage award on the fraud claim and ordered a new trial on that claim. In a second case, a jury in the United States District Court for the Northern District of Illinois reached a verdict for AbbVie in August 2017 on all claims, which is the subject of post-trial proceedings. In another case, a jury in the United States District Court for the Northern District of Illinois reached a verdict for AbbVie in October 2017 on strict liability but for the plaintiff on remaining claims and awarded $140,000 in compensatory damages and $140 million in punitive damages, which is the subject of post-trial proceedings. In a separate case, a jury in the United States District Court for the Northern District of Illinois reached a verdict for AbbVie in January 2018 on all claims."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "",
+      "text": "Product liability cases are pending in which plaintiffs generally allege that AbbVie did not adequately warn about risk of certain injuries, primarily various birth defects, arising from use of Depakote. Over ninety percent of the approximately 635 claims are pending in the United States District Court for the Southern District of Illinois, and the rest are pending in various other federal and state courts. Plaintiffs generally seek compensatory and punitive damages."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "",
+      "text": "In November 2014, five individuals filed a putative class action lawsuit, Rubinstein, et al. v Gonzalez, et al., on behalf of purchasers and sellers of certain Shire plc (Shire) securities between June 20 and October 14, 2014, against AbbVie and its chief executive officer in the United States District Court for the Northern District of Illinois alleging that the defendants made and/or are responsible for material misstatements in violation of federal securities laws in connection with AbbVie's proposed transaction with Shire."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "",
+      "text": "In June 2016, a lawsuit, Elliott Associates, L.P., et al. v. AbbVie Inc., was filed by five investment funds against AbbVie in the Cook County, Illinois Circuit Court alleging that AbbVie made misrepresentations and omissions in connection with its proposed transaction with Shire. Similar lawsuits were filed between July and September 2017 against AbbVie and in some instances its chief executive officer in the same court by twelve additional investment funds. Plaintiffs seek compensatory and punitive damages."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "",
+      "text": "In May 2017, a shareholder derivative lawsuit, Ellis v. Gonzalez, et al., was filed in Delaware Chancery Court, alleging that AbbVie's directors breached their fiduciary duties in connection with statements made regarding the Shire transaction. The lawsuit seeks unspecified compensatory damages for AbbVie, among other relief."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "",
+      "text": "Beginning in May 2016, the Patent Trial & Appeal Board of the U.S. Patent & Trademark Office (PTO) instituted five inter partes review proceedings brought by Coherus Biosciences and Boehringer Ingelheim related to three AbbVie patents covering methods of treatment of rheumatoid arthritis using adalimumab. In these proceedings, the PTO reviewed the validity of the patents and issued decisions of invalidity in May, June and July of 2017. AbbVie's appeal of the decisions is pending in the Court of Appeals for the Federal Circuit."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "",
+      "text": "In March 2017, AbbVie filed a lawsuit, AbbVie Inc. v. Novartis Vaccines and Diagnostics, Inc. and Grifols Worldwide Operations Ltd., in the United States District Court for the Northern District of California against Novartis Vaccines and Grifols Worldwide seeking a declaratory judgment that eleven HCV-related patents licensed to AbbVie in 2002 are invalid."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "",
+      "text": "AbbVie is seeking to enforce certain patent rights related to adalimumab (a drug AbbVie sells under the trademark HUMIRA®). In a case filed in United States District Court for the District of Delaware in August 2017, AbbVie alleges that Boehringer Ingelheim International GmbH's, Boehringer Ingelheim Pharmaceutical, Inc.'s, and Boehringer Ingelheim Fremont, Inc.'s proposed biosimilar adalimumab product infringes certain AbbVie patents. AbbVie seeks declaratory and injunctive relief."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "",
+      "text": "Pharmacyclics LLC, a wholly owned subsidiary of AbbVie, is seeking to enforce its patent rights relating to ibrutinib capsules (a drug Pharmacyclics sells under the trademark IMBRUVICA®). In a case filed in the United States District Court for the District of Delaware on February 1, 2018, Pharmacyclics alleges that Fresenius Kabi USA, LLC, Fresenius Kabi USA, Inc., and Fresenius Kabi Oncology Limited's proposed generic ibrutinib product infringes Pharmacyclics' patents and Pharmacyclics seeks declaratory and injunctive relief. Janssen Biotech, Inc. which is in a global collaboration with Pharmacyclics concerning the development and marketing of IMBRUVICA, is the co-plaintiff in this suit."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Note 14 Legal Proceedings and Contingencies",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115218000014/abbv-20171231x10k.htm"
+ },
+ "terms_not_found": [
+  "alaska"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "State AGs",
+  "filings_with_mention": 6,
+  "first_mention": {
+   "accession": "0001047469-16-010239",
+   "filed_date": "2016-02-19",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "The office of the Attorney General of the State of Alaska has served AbbVie with a Civil Investigative Demand, primarily seeking documents that AbbVie produced in this lawsuit.",
+   "paragraph_id": "par_91f659b9430fb2a6",
+   "paragraph_text": "Lawsuits are pending against AbbVie and others generally alleging that the 2005 patent litigation settlement involving Niaspan entered into between Kos Pharmaceuticals, Inc. (a company acquired by Abbott in 2006 and presently a subsidiary of AbbVie) and a generic company violates federal and state antitrust laws and state unfair and deceptive trade practices and unjust enrichment laws. Plaintiffs generally seek monetary damages and/or injunctive relief and attorneys' fees. The lawsuits consist of three individual plaintiff lawsuits and two consolidated purported class actions: one brought by three named direct purchasers of Niaspan and the other brought by ten named end-payor purchasers of Niaspan. The cases are consolidated for pre-trial proceedings in the United States District Court for the Eastern District of Pennsylvania under the MDL Rules as In re: Niaspan Antitrust Litigation, MDL No. 2460. The office of the Attorney General of the State of Alaska has served AbbVie with a Civil Investigative Demand, primarily seeking documents that AbbVie produced in this lawsuit.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000104746916010239/a2227341z10-k.htm"
+  },
+  "id": "inq_e40178671d1fa523",
+  "last_mention": [
+   {
+    "accession": "0001551152-17-000016",
+    "filed_date": "2017-05-05",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "The office of the Attorney General of the State of Alaska had also served AbbVie with a Civil Investigative Demand, primarily seeking documents that AbbVie produced in this lawsuit. In January 2017, the Alaska Attorney General's office reported that it had closed that matter and would not be taking further action. In October 2016, the State of California filed a lawsuit regarding the Niaspan patent litigation settlement in Orange County Superior Court, asserting a claim under the unfair competition provision of the California Business and Professions Code seeking injunctive relief, restitution, civil penalties and attorneys' fees.",
+    "paragraph_id": "par_13519d019cb18b98",
+    "paragraph_text": "Lawsuits are pending against AbbVie and others generally alleging that the 2005 patent litigation settlement involving Niaspan entered into between Kos Pharmaceuticals, Inc. (a company acquired by Abbott in 2006 and presently a subsidiary of AbbVie) and a generic company violates federal and state antitrust laws and state unfair and deceptive trade practices and unjust enrichment laws. Plaintiffs generally seek monetary damages and/or injunctive relief and attorneys' fees. The lawsuits consist of four individual plaintiff lawsuits and two consolidated purported class actions: one brought by three named direct purchasers of Niaspan and the other brought by ten named end-payor purchasers of Niaspan. The cases are consolidated for pre-trial proceedings in the United States District Court for the Eastern District of Pennsylvania under the MDL Rules as In re: Niaspan Antitrust Litigation, MDL No. 2460. The office of the Attorney General of the State of Alaska had also served AbbVie with a Civil Investigative Demand, primarily seeking documents that AbbVie produced in this lawsuit. In January 2017, the Alaska Attorney General's office reported that it had closed that matter and would not be taking further action. In October 2016, the State of California filed a lawsuit regarding the Niaspan patent litigation settlement in Orange County Superior Court, asserting a claim under the unfair competition provision of the California Business and Professions Code seeking injunctive relief, restitution, civil penalties and attorneys' fees.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115217000016/abbv-20170331x10q.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 6,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Alaska AG: Niaspan antitrust civil investigative demand"
+ },
+ "ticker": "ABBV",
+ "truncated": false,
+ "verify_version": "1"
+}

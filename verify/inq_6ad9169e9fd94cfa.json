@@ -1,0 +1,734 @@
+{
+ "cik": "0001783879",
+ "company_name": "Robinhood Markets, Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Beginning in December 2020, multiple putative securities fraud class action lawsuits were filed against RHM, RHF, and RHS."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "The SEC's Examinations Division conducted an examination and identified deficiencies, to which RHF responded, with respect to account takeovers, identity theft in connection with new account opening, processes for approving or rejecting certain accounts for options trading, and customer support response times."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "Certain state regulatory authorities are conducting investigations regarding RHF's options trading and related customer communications and displays and options trading approval process."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "RHF is cooperating with the regulators' requests."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "FINRA also conducted an investigation and reached a settlement, described below, with RHF regarding the same options trading issues."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "On June 30, 2021, RHF resolved with FINRA, on a no admit, no deny basis, certain investigations and examinations, including investigations into systems outages, RHF's options product offering, and margin-related communications with customers, among others."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "RHF and RHS have continued to cooperate with FINRA on these matters."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "In November 2020, FINRA Enforcement commenced an investigation into RHF concerning account takeovers, or circumstances under which an unauthorized actor successfully logs into a customer account, as well as anti-money laundering and cybersecurity issues."
+    }
+   ],
+   "sentences_with_term": 26,
+   "term": "rhf"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Beginning in December 2020, multiple putative securities fraud class action lawsuits were filed against RHM, RHF, and RHS."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Additionally, state regulators, including the New York Attorney General's Office, have opened inquiries into RHM, RHF, and RHC related to account takeovers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "A number of individual and putative class actions related to the Early 2021 Trading Restrictions were filed against RHM, RHF, and RHS, among others, in various federal and state courts."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 29,
+     "sentence": "RHM, RHF, RHS, and our Co-Founder and CEO, Vladimir Tenev, among others, have received requests for information, and in some cases, subpoenas and requests for testimony, related to investigations and examinations of the Early 2021 Trading Restrictions from the United States Attorney's Office for the Northern District of California (\"USAO\"), the U.S. Department of Justice, Antitrust Division, the SEC's Division of Enforcement, FINRA, the New York Attorney General's Office, other state attorneys general offices, and a number of state securities regulators."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 33,
+     "sentence": "In December 2021, Philip Golubowski filed a putative class action in the U.S. District Court for the Northern District of California against RHM, the officers and directors who signed Robinhood's IPO offering documents, and Robinhood's IPO underwriters."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "rhm"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "you"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "active"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "available"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "In September 2021, approximately 400 jointly-represented customers initiated an arbitration of individual claims against us arising out of the March 2020 Outages and other alleged system outages."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "On June 30, 2021, RHF resolved with FINRA, on a no admit, no deny basis, certain investigations and examinations, including investigations into systems outages, RHF's options product offering, and margin-related communications with customers, among others."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "In January 2021, Siddharth Mehta filed a putative class action in California state court against RHF and RHS, purportedly on behalf of approximately 2,000 Robinhood customers whose accounts were allegedly accessed by unauthorized users."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "Plaintiff generally alleges that RHF and RHS breached commitments made and duties owed to customers to safeguard customer data and assets and seek monetary damages and injunctive relief."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "If RHF were to lose its license to operate in Massachusetts, we would not be able to acquire any new customers in Massachusetts, and we expect that our current customers in Massachusetts would be unable to continue utilizing any of the services or products offered on our platform (other than closing their positions) and that we may be forced to transfer such customers' accounts to other broker-dealers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "Beginning on January 28, 2021, due to increased deposit requirements imposed on RHS by the NSCC in response to unprecedented market volatility, particularly in certain securities, RHS temporarily restricted or limited its customers' purchase of certain securities, including GameStop Corp. and AMC Entertainment Holdings, Inc., on our platform (the \"Early 2021 Trading Restrictions\")."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "customers"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "displaying"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "The SEC's Examinations Division conducted an examination and identified deficiencies, to which RHF responded, with respect to account takeovers, identity theft in connection with new account opening, processes for approving or rejecting certain accounts for options trading, and customer support response times."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "The matter was subsequently referred to the NYDFS's Consumer Protection and Financial Enforcement Division for investigation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Since February 2021, RHF has received requests for documents and information from the SEC's Enforcement Division in connection with its investigation into account takeovers and, more recently, suspicious activity report filings and issues related to the Electronic Funds Transfer Act."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "The SEC's Examinations Division also conducted an examination and identified deficiencies, to which RHF responded, with respect to, among other things, account takeovers and identity theft in connection with new account opening."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "Massachusetts Securities Division Matter"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "In December 2020, the Enforcement Section of the Massachusetts Securities Division (\"MSD\") filed an administrative complaint against RHF, which stems from an investigation initiated by the MSD in July 2020."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 29,
+     "sentence": "RHM, RHF, RHS, and our Co-Founder and CEO, Vladimir Tenev, among others, have received requests for information, and in some cases, subpoenas and requests for testimony, related to investigations and examinations of the Early 2021 Trading Restrictions from the United States Attorney's Office for the Northern District of California (\"USAO\"), the U.S. Department of Justice, Antitrust Division, the SEC's Division of Enforcement, FINRA, the New York Attorney General's Office, other state attorneys general offices, and a number of state securities regulators."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 29,
+     "sentence": "We have also received requests from the SEC's Division of Examinations and Division of Enforcement and FINRA related to employee trading in certain securities that were subject to the Early 2021 Trading Restrictions, including GameStop Corp. and AMC Entertainment Holdings, Inc., during the week of January 25, 2021."
+    }
+   ],
+   "sentences_with_term": 9,
+   "term": "division"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "The matter was subsequently referred to the NYDFS's Consumer Protection and Financial Enforcement Division for investigation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "In November 2020, FINRA Enforcement commenced an investigation into RHF concerning account takeovers, or circumstances under which an unauthorized actor successfully logs into a customer account, as well as anti-money laundering and cybersecurity issues."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Since February 2021, RHF has received requests for documents and information from the SEC's Enforcement Division in connection with its investigation into account takeovers and, more recently, suspicious activity report filings and issues related to the Electronic Funds Transfer Act."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "In December 2020, the Enforcement Section of the Massachusetts Securities Division (\"MSD\") filed an administrative complaint against RHF, which stems from an investigation initiated by the MSD in July 2020."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "The complaint alleges three counts of Massachusetts securities law violations regarding alleged unethical and dishonest conduct or practices, failure to supervise, and failure to act in accordance with the Massachusetts fiduciary duty standard, which became effective on March 6, 2020 and had an effective enforcement date beginning September 1, 2020."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 29,
+     "sentence": "RHM, RHF, RHS, and our Co-Founder and CEO, Vladimir Tenev, among others, have received requests for information, and in some cases, subpoenas and requests for testimony, related to investigations and examinations of the Early 2021 Trading Restrictions from the United States Attorney's Office for the Northern District of California (\"USAO\"), the U.S. Department of Justice, Antitrust Division, the SEC's Division of Enforcement, FINRA, the New York Attorney General's Office, other state attorneys general offices, and a number of state securities regulators."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 29,
+     "sentence": "We have also received requests from the SEC's Division of Examinations and Division of Enforcement and FINRA related to employee trading in certain securities that were subject to the Early 2021 Trading Restrictions, including GameStop Corp. and AMC Entertainment Holdings, Inc., during the week of January 25, 2021."
+    }
+   ],
+   "sentences_with_term": 7,
+   "term": "enforcement"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "feature"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "Among other things, the MSD alleges that our product features and marketing strategies, outages, and options trading approval process constitute violations of Massachusetts securities laws."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "features"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "FINRA also conducted an investigation and reached a settlement, described below, with RHF regarding the same options trading issues."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "FINRA Multi-Matter Settlement"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "On June 30, 2021, RHF resolved with FINRA, on a no admit, no deny basis, certain investigations and examinations, including investigations into systems outages, RHF's options product offering, and margin-related communications with customers, among others."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "The resolution did not address all the matters FINRA is investigating, including those relating to the Early 2021 Trading Restrictions (as defined below), account takeovers and anti-money laundering issues, RHS's fractional share trade reporting, customer support procedures, or customer arbitration agreements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "RHF and RHS have continued to cooperate with FINRA on these matters."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "The resolution involved the following components: (i) charges of violations of FINRA rules;"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "In November 2020, FINRA Enforcement commenced an investigation into RHF concerning account takeovers, or circumstances under which an unauthorized actor successfully logs into a customer account, as well as anti-money laundering and cybersecurity issues."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "A revocation of RHF's license to operate in Massachusetts would result in RHF and RHS being subject to statutory disqualification by FINRA and the SEC, which would then result in RHF needing to obtain relief from FINRA subject to SEC review in order to remain a FINRA member and RHS possibly needing relief from FINRA or other SROs."
+    }
+   ],
+   "sentences_with_term": 12,
+   "term": "finra"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "lists"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "On June 30, 2021, RHF resolved with FINRA, on a no admit, no deny basis, certain investigations and examinations, including investigations into systems outages, RHF's options product offering, and margin-related communications with customers, among others."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 33,
+     "sentence": "In December 2021, Philip Golubowski filed a putative class action in the U.S. District Court for the Northern District of California against RHM, the officers and directors who signed Robinhood's IPO offering documents, and Robinhood's IPO underwriters."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 33,
+     "sentence": "Plaintiff's claims are based on alleged false or misleading statements in Robinhood's IPO offering documents allegedly in violation of Sections 11 and 12(a) of the Securities Act."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 34,
+     "sentence": "Plaintiff's claims are based on allegations of false or misleading statements in Robinhood's IPO offering documents, and plaintiff seeks an award of damages and restitution to the Company, injunctive relief, and an award for attorney's fees and costs."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "offering"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "A consolidated putative class action lawsuit relating to service outages on our stock trading platform on March 2-3, 2020 and March 9, 2020 (the \"March 2020 Outages\") is pending in the United States District Court for the Northern District of California."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "The lawsuit generally alleges that putative class members were unable to execute trades during the March 2020 Outages because our platform was inadequately designed to handle customer demand and we failed to implement appropriate backup systems."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "Additionally, in April 2021, the California Attorney General's Office issued an investigative subpoena to RHC, seeking documents and answers to interrogatories about RHC's trading platform, business and operations, application of California's commodities regulations to RHC, and other matters."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "If RHF were to lose its license to operate in Massachusetts, we would not be able to acquire any new customers in Massachusetts, and we expect that our current customers in Massachusetts would be unable to continue utilizing any of the services or products offered on our platform (other than closing their positions) and that we may be forced to transfer such customers' accounts to other broker-dealers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "Beginning on January 28, 2021, due to increased deposit requirements imposed on RHS by the NSCC in response to unprecedented market volatility, particularly in certain securities, RHS temporarily restricted or limited its customers' purchase of certain securities, including GameStop Corp. and AMC Entertainment Holdings, Inc., on our platform (the \"Early 2021 Trading Restrictions\")."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "platform"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "On June 30, 2021, RHF resolved with FINRA, on a no admit, no deny basis, certain investigations and examinations, including investigations into systems outages, RHF's options product offering, and margin-related communications with customers, among others."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "Among other things, the MSD alleges that our product features and marketing strategies, outages, and options trading approval process constitute violations of Massachusetts securities laws."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "product"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In February 2022, the court granted Robinhood's motion to dismiss the amended consolidated complaint without prejudice."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Plaintiffs' motion for class certification, which we oppose, and our motion for summary judgment in favor of Robinhood are currently pending."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "Robinhood is contesting the claims, and a hearing has been scheduled for September 2022."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "In January 2021, Siddharth Mehta filed a putative class action in California state court against RHF and RHS, purportedly on behalf of approximately 2,000 Robinhood customers whose accounts were allegedly accessed by unauthorized users."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "The court subsequently divided plaintiffs' claims against Robinhood into three tranches: federal antitrust claims, federal securities law claims, and state law claims."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "In February 2022, Robinhood moved to dismiss the amended complaint filed in connection with the federal antitrust tranche."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 31,
+     "sentence": "Robinhood is cooperating with the investigation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 33,
+     "sentence": "In December 2021, Philip Golubowski filed a putative class action in the U.S. District Court for the Northern District of California against RHM, the officers and directors who signed Robinhood's IPO offering documents, and Robinhood's IPO underwriters."
+    }
+   ],
+   "sentences_with_term": 12,
+   "term": "robinhood"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "website"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001783879-22-000044",
+  "filed_date": "2022-02-24",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 75,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "See Note 16 to our consolidated financial statements in this Annual Report."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 16"
+   },
+   {
+    "characters": 19948,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 35,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We are subject to contingencies arising in the ordinary course of our business, including contingencies related to legal, regulatory, non-income tax and other matters. We record an accrual for loss contingencies at management's best estimate when we determine that it is probable that a loss has been incurred and the amount of the loss can be reasonably estimated. If the reasonable estimate is a range and no amount within that range is considered a better estimate than any other amount, an accrual is recorded based on the bottom amount of the range. Amounts accrued for contingencies in the aggregate were $57.6 million and $84.8 million as of December 31, 2020 and 2021. In our opinion, an adequate accrual had been made as of December 31, 2021 to provide for the probable losses of which we are aware and for which we can reasonably estimate an amount."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Legal and Regulatory Matters"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Legal and Regulatory Matters",
+      "text": "The securities industry is highly regulated and many aspects of our business involve substantial risk of liability. In past years, there has been an increasing incidence of litigation involving the brokerage industry, including class action suits that generally seek substantial damages. Damages may include, in some cases, punitive damages. Compliance and trading problems that are reported to federal and state regulators, exchanges, or other SROs by dissatisfied users are investigated by such regulatory bodies, and, if pursued by such regulatory bodies or such users, may rise to the level of arbitration or disciplinary action. We are also subject to periodic regulatory audits and inspections."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Legal and Regulatory Matters",
+      "text": "Like other brokerage firms, we have been named as a defendant in lawsuits and from time to time we have been threatened with, or named as a defendant in arbitrations and administrative proceedings. The outcomes of these matters are inherently uncertain and some may result in adverse judgments or awards, including penalties, injunctions, or other relief, and we may also determine to settle a matter because of the uncertainty and risks of litigation."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Legal and Regulatory Matters",
+      "text": "With respect to matters discussed below for which no accrual has been made or which have a potential loss in excess of amounts accrued, we believe, based on current knowledge, that any losses or ranges of losses (in excess of amounts accrued, if applicable) as of December 31, 2021 that are reasonably possible and can be reasonably estimated will not, in the aggregate, have a material adverse effect on our business, financial position, operating results, or cash flows. However, for many of the matters disclosed below, particularly those in early stages, we cannot reasonably estimate the reasonably possible loss (or range of loss), if any. In addition, the ultimate outcome of legal proceedings involves judgments, estimates, and inherent uncertainties and cannot be predicted with certainty. Any judgment entered against us, or any adverse settlement, could materially and adversely impact our business, financial condition, operating results, and cash flows. We might also incur substantial legal fees, which are expensed as incurred, in defending against legal and regulatory claims."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Legal and Regulatory Matters",
+      "text": "Described below are certain pending matters in which there is at least a reasonable possibility that a material loss could be incurred. We intend to continue to defend these matters vigorously."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Best Execution, Payment for Order Flow, and Sources of Revenue Matters"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Best Execution, Payment for Order Flow, and Sources of Revenue Matters",
+      "text": "Beginning in December 2020, multiple putative securities fraud class action lawsuits were filed against RHM, RHF, and RHS. Five cases were consolidated in the United States District Court for the Northern District of California. An amended consolidated complaint was filed in May 2021, alleging violations of Section 10(b) of the Exchange Act and various state law causes of action based on claims that we violated the duty of best execution and misled putative class members by publishing misleading statements and omissions in customer communications relating to the execution of trades and revenue sources (including PFOF). Plaintiffs seek damages, restitution, disgorgement, and other relief. In February 2022, the court granted Robinhood's motion to dismiss the amended consolidated complaint without prejudice."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "March 2020 Outages"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "March 2020 Outages",
+      "text": "A consolidated putative class action lawsuit relating to service outages on our stock trading platform on March 2-3, 2020 and March 9, 2020 (the \"March 2020 Outages\") is pending in the United States District Court for the Northern District of California. The lawsuit generally alleges that putative class members were unable to execute trades during the March 2020 Outages because our platform was inadequately designed to handle customer demand and we failed to implement appropriate backup systems. The lawsuit includes, among other things, claims for breach of contract, negligence, gross negligence, breach of fiduciary duty, unjust enrichment and violations of certain California consumer protection statutes. The lawsuit generally seeks damages, restitution, and/or disgorgement, as well as declaratory and injunctive relief. Plaintiffs' motion for class certification, which we oppose, and our motion for summary judgment in favor of Robinhood are currently pending."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "March 2020 Outages",
+      "text": "In September 2021, approximately 400 jointly-represented customers initiated an arbitration of individual claims against us arising out of the March 2020 Outages and other alleged system outages. Robinhood is contesting the claims, and a hearing has been scheduled for September 2022."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "Options Trading and Related Customer Communications and Displays"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Options Trading and Related Customer Communications and Displays",
+      "text": "The SEC's Examinations Division conducted an examination and identified deficiencies, to which RHF responded, with respect to account takeovers, identity theft in connection with new account opening, processes for approving or rejecting certain accounts for options trading, and customer support response times. Certain state regulatory authorities are conducting investigations regarding RHF's options trading and related customer communications and displays and options trading approval process. RHF is cooperating with the regulators' requests. FINRA also conducted an investigation and reached a settlement, described below, with RHF regarding the same options trading issues."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "FINRA Multi-Matter Settlement"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "FINRA Multi-Matter Settlement",
+      "text": "On June 30, 2021, RHF resolved with FINRA, on a no admit, no deny basis, certain investigations and examinations, including investigations into systems outages, RHF's options product offering, and margin-related communications with customers, among others. The resolution did not address all the matters FINRA is investigating, including those relating to the Early 2021 Trading Restrictions (as defined below), account takeovers and anti-money laundering issues, RHS's fractional share trade reporting, customer support procedures, or customer arbitration agreements. RHF and RHS have continued to cooperate with FINRA on these matters. The resolution involved the following components: (i) charges of violations of FINRA rules; (ii) a fine of $57.0 million; (iii) customer restitution of approximately $12.6 million; (iv) a censure; and (v) engagement of an independent consultant. In July 2021, we paid the $57.0 million penalty in cash. As of December 31, 2021, we had paid all of the customer restitution."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "RHC Anti-Money Laundering, Cybersecurity, and Other Issues"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "RHC Anti-Money Laundering, Cybersecurity, and Other Issues",
+      "text": "In July 2020, the NYDFS issued a report of its examination of RHC citing a number of \"matters requiring attention\" focused primarily on anti-money laundering and cybersecurity-related issues. The matter was subsequently referred to the NYDFS's Consumer Protection and Financial Enforcement Division for investigation. In March 2021, the NYDFS informed RHC of alleged violations of applicable (i) anti-money laundering and New York Banking Law requirements, including the failure to maintain and certify a compliant anti-money laundering program, (ii) notification provisions under RHC's Supervisory Agreement with the NYDFS, and (iii) cybersecurity and virtual currency requirements, including deficiencies in our policies and procedures regarding risk assessment, lack of an adequate incident response and business continuity plan, and deficiencies in our application development security. RHC and the NYDFS have reached a settlement in principle with respect to these allegations, subject to final documentation, in connection with which, among other things, RHC expects to pay a monetary penalty and engage a monitor."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "RHC Anti-Money Laundering, Cybersecurity, and Other Issues",
+      "text": "Additionally, in April 2021, the California Attorney General's Office issued an investigative subpoena to RHC, seeking documents and answers to interrogatories about RHC's trading platform, business and operations, application of California's commodities regulations to RHC, and other matters. RHC is cooperating with this investigation. We cannot predict the outcome of this investigation or any consequences that might result from it."
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "Account Takeovers"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Account Takeovers",
+      "text": "In November 2020, FINRA Enforcement commenced an investigation into RHF concerning account takeovers, or circumstances under which an unauthorized actor successfully logs into a customer account, as well as anti-money laundering and cybersecurity issues. Since February 2021, RHF has received requests for documents and information from the SEC's Enforcement Division in connection with its investigation into account takeovers and, more recently, suspicious activity report filings and issues related to the Electronic Funds Transfer Act. Additionally, state regulators, including the New York Attorney General's Office, have opened inquiries into RHM, RHF, and RHC related to account takeovers. We are cooperating with these investigations and inquiries. The SEC's Examinations Division also conducted an examination and identified deficiencies, to which RHF responded, with respect to, among other things, account takeovers and identity theft in connection with new account opening."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Account Takeovers",
+      "text": "In January 2021, Siddharth Mehta filed a putative class action in California state court against RHF and RHS, purportedly on behalf of approximately 2,000 Robinhood customers whose accounts were allegedly accessed by unauthorized users. RHF and RHS removed this action to the United States District Court for the Northern District of California. Plaintiff generally alleges that RHF and RHS breached commitments made and duties owed to customers to safeguard customer data and assets and seek monetary damages and injunctive relief. The matter is currently in the discovery stage."
+     },
+     {
+      "heading": true,
+      "ord": 21,
+      "text": "Massachusetts Securities Division Matter"
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Massachusetts Securities Division Matter",
+      "text": "In December 2020, the Enforcement Section of the Massachusetts Securities Division (\"MSD\") filed an administrative complaint against RHF, which stems from an investigation initiated by the MSD in July 2020. The complaint alleges three counts of Massachusetts securities law violations regarding alleged unethical and dishonest conduct or practices, failure to supervise, and failure to act in accordance with the Massachusetts fiduciary duty standard, which became effective on March 6, 2020 and had an effective enforcement date beginning September 1, 2020. Among other things, the MSD alleges that our product features and marketing strategies, outages, and options trading approval process constitute violations of Massachusetts securities laws. MSD subsequently filed an amended complaint that seeks, among other things, injunctive relief (a permanent cease and desist order), censure, restitution, disgorgement, appointment of an independent consultant, an administrative fine, and revocation of RHF's license to operate in Massachusetts. If RHF were to lose its license to operate in Massachusetts, we would not be able to acquire any new customers in Massachusetts, and we expect that our current customers in Massachusetts would be unable to continue utilizing any of the services or products offered on our platform (other than closing their positions) and that we may be forced to transfer such customers' accounts to other broker-dealers. Additionally, revocation of RHF's Massachusetts license could trigger similar disqualification or proceedings to restrict or condition RHF's registration by other state regulators. A revocation of RHF's license to operate in Massachusetts would result in RHF and RHS being subject to statutory disqualification by FINRA and the SEC, which would then result in RHF needing to obtain relief from FINRA subject to SEC review in order to remain a FINRA member and RHS possibly needing relief from FINRA or other SROs."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Massachusetts Securities Division Matter",
+      "text": "In April 2021, RHF filed a complaint and motion for preliminary injunction and declaratory relief in Massachusetts state court seeking to enjoin the MSD administrative proceeding and challenging the legality of the Massachusetts fiduciary duty standard. In May 2021, the state court denied RHF's motion for a preliminary injunction, finding that RHF would not suffer irreparable harm if MSD proceeded with the pending administrative action, but determined that RHF may seek a declaration that the disputed regulation is unlawful without first exhausting its remedies in the administrative action. In September 2021, the parties filed cross-motions for partial judgment on the pleadings and a hearing was held on those motions in December 2021."
+     },
+     {
+      "heading": true,
+      "ord": 24,
+      "text": "Text Message Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Text Message Litigation",
+      "text": "In August 2021, Cooper Moore filed a putative class action against RHF alleging that RHF initiated or assisted in the transmission of commercial electronic text messages to Washington State residents without their consent in violation of Washington state law. The complaint seeks statutory and treble damages, injunctive relief, and attorneys' fees and costs. The case is currently pending in the U.S. District Court for the Western District of Washington. RHF has filed a motion to dismiss the complaint."
+     },
+     {
+      "heading": true,
+      "ord": 26,
+      "text": "Early 2021 Trading Restrictions Matters"
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Early 2021 Trading Restrictions Matters",
+      "text": "Beginning on January 28, 2021, due to increased deposit requirements imposed on RHS by the NSCC in response to unprecedented market volatility, particularly in certain securities, RHS temporarily restricted or limited its customers' purchase of certain securities, including GameStop Corp. and AMC Entertainment Holdings, Inc., on our platform (the \"Early 2021 Trading Restrictions\")."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Early 2021 Trading Restrictions Matters",
+      "text": "A number of individual and putative class actions related to the Early 2021 Trading Restrictions were filed against RHM, RHF, and RHS, among others, in various federal and state courts. In April 2021, the Judicial Panel on Multidistrict Litigation entered an order centralizing the federal cases identified in a motion to transfer and coordinate or consolidate the actions filed in connection with the Early 2021 Trading Restrictions in the United States District Court for the Southern District of Florida (the \"MDL\"). The court subsequently divided plaintiffs' claims against Robinhood into three tranches: federal antitrust claims, federal securities law claims, and state law claims. In July 2021, plaintiffs filed consolidated complaints seeking monetary damages in connection with the federal antitrust and state law tranches. The federal antitrust complaint asserted one violation of Section 1 of the Sherman Act; the state law complaint asserted negligence and breach of fiduciary duty claims. In August 2021, we moved to dismiss both of these complaints. In September 2021, plaintiffs filed an amended complaint asserting state law claims of negligence, breach of fiduciary duty, tortious interference with contract and business relationship, civil conspiracy, and breaches of the covenant of good faith and fair dealing and implied duty of care. In November 2021, the court dismissed the federal antitrust complaint without prejudice, and plaintiffs for the federal securities tranche filed a complaint alleging violations of Sections 9(a) and 10(b) of the Exchange Act. In January 2022, we moved to dismiss the federal securities law complaint, and plaintiffs filed an amended complaint in connection with the federal antitrust tranche. In January 2022, the court dismissed the state law complaint with prejudice. In February 2022, Robinhood moved to dismiss the amended complaint filed in connection with the federal antitrust tranche."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Early 2021 Trading Restrictions Matters",
+      "text": "RHM, RHF, RHS, and our Co-Founder and CEO, Vladimir Tenev, among others, have received requests for information, and in some cases, subpoenas and requests for testimony, related to investigations and examinations of the Early 2021 Trading Restrictions from the United States Attorney's Office for the Northern District of California (\"USAO\"), the U.S. Department of Justice, Antitrust Division, the SEC's Division of Enforcement, FINRA, the New York Attorney General's Office, other state attorneys general offices, and a number of state securities regulators. Also, a related search warrant was executed by the USAO to obtain Mr. Tenev's cell phone. There have been several inquiries based on specific customer complaints. We have also received requests from the SEC's Division of Examinations and Division of Enforcement and FINRA related to employee trading in certain securities that were subject to the Early 2021 Trading Restrictions, including GameStop Corp. and AMC Entertainment Holdings, Inc., during the week of January 25, 2021. These matters include requests related to whether any employee trading in these securities may have occurred after the decision to impose the Early 2021 Trading Restrictions and before the public announcement of the Early 2021 Trading Restrictions on January 28, 2021. The SEC's Division of Examinations concluded their examinations related to the Early 2021 Trading Restrictions. In February 2021, SEC staff notified us of their findings to which we are in the process of responding. FINRA has also requested information about policies, procedures, and supervision related to employee trading generally. In addition, we have received information and testimony requests from certain committees and members of the U.S. Congress and Mr. Tenev, among others, has provided testimony with respect to the Early 2021 Trading Restrictions. We are cooperating with these investigations and examinations."
+     },
+     {
+      "heading": true,
+      "ord": 30,
+      "text": "Registration Requirements for Member Personnel"
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Registration Requirements for Member Personnel",
+      "text": "In July 2021, RHF received a FINRA investigative request seeking documents and information related to its compliance with FINRA registration requirements for member personnel, including related to the FINRA non-registration status of Mr. Tenev and Co-Founder and Chief Creative Officer Mr. Bhatt. Robinhood is cooperating with the investigation."
+     },
+     {
+      "heading": true,
+      "ord": 32,
+      "text": "IPO Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "IPO Litigation",
+      "text": "In December 2021, Philip Golubowski filed a putative class action in the U.S. District Court for the Northern District of California against RHM, the officers and directors who signed Robinhood's IPO offering documents, and Robinhood's IPO underwriters. Plaintiff's claims are based on alleged false or misleading statements in Robinhood's IPO offering documents allegedly in violation of Sections 11 and 12(a) of the Securities Act. Plaintiff seek compensatory damages, rescission of shareholders' share purchases, and an award for attorneys' fees and costs. In February 2022, certain alleged Robinhood stockholders submitted applications seeking appointment by the court to be the lead plaintiff to represent the putative class in this matter. Pursuant to the Private Securities Litigation Reform Act of 1995, the deadline for the court to appoint a lead putative class plaintiff is March 17, 2022."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "IPO Litigation",
+      "text": "In January 2022, Robert Zito filed a complaint derivatively on behalf of Robinhood against Robinhood's directors at the time of its IPO in the U.S. District Court for the District of Delaware. Plaintiff alleges claims for breach of fiduciary duties, waste of corporate assets, unjust enrichment, and violations of Section 10(b) of the Exchange Act. Plaintiff's claims are based on allegations of false or misleading statements in Robinhood's IPO offering documents, and plaintiff seeks an award of damages and restitution to the Company, injunctive relief, and an award for attorney's fees and costs."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387922000044/hood-20211231.htm"
+ },
+ "terms_not_found": [
+  "you",
+  "active",
+  "available",
+  "displaying",
+  "feature",
+  "lists",
+  "website"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "SEC; FINRA",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0001783879-21-000029",
+   "filed_date": "2021-08-18",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "On May 26, 2021, the SEC's Enforcement Division issued a request to RHM and RHF seeking documents and information related to the \"For You\" feature, which was available in the past on our website only and is not currently an active product offering on our website or platform, and other features displaying lists of securities to customers. Robinhood is cooperating with the Staff's investigation.",
+   "paragraph_id": "par_b4407e125362f805",
+   "paragraph_text": "On May 26, 2021, the SEC's Enforcement Division issued a request to RHM and RHF seeking documents and information related to the \"For You\" feature, which was available in the past on our website only and is not currently an active product offering on our website or platform, and other features displaying lists of securities to customers. Robinhood is cooperating with the Staff's investigation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387921000029/hood-20210630.htm"
+  },
+  "id": "inq_6ad9169e9fd94cfa",
+  "last_mention": [
+   {
+    "accession": "0001783879-21-000054",
+    "filed_date": "2021-10-29",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In May 2021, the SEC's Enforcement Division issued a request to RHM and RHF seeking documents and information related to the \"For You\" feature, which was available in the past on our website only and is not currently an active product offering on our website or platform, and other features displaying lists of securities to customers. In October 2021, RHF also received a request from FINRA for information about the \"For You\" feature. Robinhood is cooperating with these inquiries.",
+    "paragraph_id": "par_4a808860f5a30f0b",
+    "paragraph_text": "In May 2021, the SEC's Enforcement Division issued a request to RHM and RHF seeking documents and information related to the \"For You\" feature, which was available in the past on our website only and is not currently an active product offering on our website or platform, and other features displaying lists of securities to customers. In October 2021, RHF also received a request from FINRA for information about the \"For You\" feature. Robinhood is cooperating with these inquiries.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387921000054/hood-20210930.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "SEC and FINRA: \"For You\" feature requests"
+ },
+ "ticker": "HOOD",
+ "truncated": false,
+ "verify_version": "1"
+}

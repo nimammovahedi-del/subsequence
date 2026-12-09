@@ -1,0 +1,522 @@
+{
+ "cik": "0000895126",
+ "company_name": "EXPAND ENERGY Corp",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$100000"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 14,
+     "sentence": "In addition to these steps, resolution of the matter may result in monetary sanctions of more than $300,000."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "In addition to these steps, resolution of the matter may result in monetary sanctions of more than $300,000."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "100"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "air"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "clean"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "finding"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "Putative statewide class actions in Pennsylvania and Ohio and purported class arbitrations in Pennsylvania have been filed on behalf of royalty owners asserting various claims for damages related to alleged underpayment of royalties as a result of the divestiture of substantially all of our midstream business and most of our gathering assets in 2012 and 2013."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Putative statewide class actions in Pennsylvania and Ohio and purported class arbitrations in Pennsylvania have been filed on behalf of royalty owners asserting various claims for damages related to alleged underpayment of royalties as a result of the divestiture of substantially all of our midstream business and most of our gathering assets in 2012 and 2013."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "ohio"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "These cases include claims for violation of and conspiracy to violate the federal Racketeer Influenced and Corrupt Organizations Act and for an unlawful market allocation agreement for mineral rights, intentional interference with contractual relations, and violations of antitrust laws related to purported markets for gas mineral rights, operating rights and gas gathering sources."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "These cases include claims for violation of and conspiracy to violate the federal Racketeer Influenced and Corrupt Organizations Act and for an unlawful market allocation agreement for mineral rights, intentional interference with contractual relations, and violations of antitrust laws related to purported markets for gas mineral rights, operating rights and gas gathering sources."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "violation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "caa"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "implementation"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "The Plan in the Chapter 11 Cases, which became effective on February 9, 2021, provided for the treatment of claims against the Company's bankruptcy estates, including pre-petition liabilities that had not been satisfied or addressed during the Chapter 11 Cases."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Any allowed claim related to such prepetition litigation will be treated in accordance with the Plan."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "On July 24, 2018, Healthcare of Ontario Pension Plan (HOOPP) filed a demand for arbitration with the American Arbitration Association regarding HOOPP's purchase of our interest in Chaparral Energy, Inc. stock for $215 million on January 5, 2014."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 13,
+     "sentence": "Any allowed claim related to such prepetition litigation will be treated in accordance with the Plan."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "The Plan in the Chapter 11 Cases, which became effective on February 9, 2021, provided for the treatment of claims against the Company's bankruptcy estates, including pre-petition liabilities that had not been satisfied or addressed during the Chapter 11 Cases."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Any allowed claim related to such prepetition litigation will be treated in accordance with the Plan."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Any allowed claim related to such prepetition litigation will be treated in accordance with the Plan."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "On July 24, 2018, Healthcare of Ontario Pension Plan (HOOPP) filed a demand for arbitration with the American Arbitration Association regarding HOOPP's purchase of our interest in Chaparral Energy, Inc. stock for $215 million on January 5, 2014."
+    }
+   ],
+   "sentences_with_term": 9,
+   "term": "plan"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000895126-21-000078",
+  "filed_date": "2021-03-01",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 10315,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 17,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Chapter 11 Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Chapter 11 Proceedings",
+      "text": "Commencement of the Chapter 11 Cases automatically stayed the proceedings and actions against us that are described below, in addition to actions seeking to collect pre-petition indebtedness or to exercise control over the property of the Company's bankruptcy estates. The Plan in the Chapter 11 Cases, which became effective on February 9, 2021, provided for the treatment of claims against the Company's bankruptcy estates, including pre-petition liabilities that had not been satisfied or addressed during the Chapter 11 Cases. See Note 2 of the notes to our consolidated financial statements included in Item 8 of this report for additional information."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Litigation and Regulatory Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "We were involved in a number of litigation and regulatory proceedings as of the Petition Date. Many of these proceedings were in early stages, and many of them sought damages and penalties, the amount of which is currently indeterminate. See Note 6 of the notes to our consolidated financial statements included in Item 8 of this report for information regarding our estimation and provision for potential losses related to litigation and regulatory proceedings."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "Business Operations. We are involved in various lawsuits and disputes incidental to our business operations, including commercial disputes, personal injury claims, royalty claims, property damage claims and contract actions. The majority of these prepetition legal proceedings, including the matters below, have been settled during the Chapter 11 Cases or will be resolved in connection with the claims reconciliation process before the Bankruptcy Court. Any allowed claim related to such prepetition litigation will be treated in accordance with the Plan."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "We and other natural gas producers have been named in various lawsuits alleging underpayment of royalties and other shares of the proceeds of production. The lawsuits against us allege, among other things, that we used below-market prices, made improper deductions, utilized improper measurement techniques, entered into arrangements with affiliates that resulted in underpayment of amounts owed in connection with the production and sale of natural gas and NGL, or similar theories. These lawsuits include cases filed by individual royalty owners and putative class actions, some of which seek to certify a statewide class. The lawsuits seek compensatory, consequential, treble, and punitive damages, restitution and disgorgement of profits, declaratory and injunctive relief regarding our payment practices, pre-and post-judgment interest, and attorney's fees and costs. Royalty plaintiffs have varying provisions in their respective leases, oil and gas law varies from state to state, and royalty owners and producers differ in their interpretation of the legal effect of lease provisions governing royalty calculations. We have resolved a number of these claims through negotiated settlements of past and future royalty obligations and have prevailed in various other lawsuits. We are currently defending numerous lawsuits seeking damages with respect to underpayment of royalties or other shares of the proceeds of production in multiple states where we have operated, including those discussed below."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "On December 9, 2015, the Commonwealth of Pennsylvania, by the Office of Attorney General, filed a lawsuit in the Bradford County Court of Common Pleas related to royalty underpayment and lease acquisition and accounting practices with respect to properties in Pennsylvania. The lawsuit, which primarily relates to the Marcellus Shale and Utica Shale, alleges that we violated the Pennsylvania Unfair Trade Practices and Consumer Protection Law (UTPCPL) by making improper deductions and entering into arrangements with affiliates that resulted in underpayment of royalties. The lawsuit includes other UTPCPL claims and antitrust claims, including that a joint exploration agreement to which we are a party established unlawful market allocation for the acquisition of leases. The lawsuit seeks statutory restitution, civil penalties and costs, as well as a temporary injunction from exploration and drilling activities in Pennsylvania until restitution, penalties and costs have been paid, and a permanent injunction from further violations of the UTPCPL."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "Putative statewide class actions in Pennsylvania and Ohio and purported class arbitrations in Pennsylvania have been filed on behalf of royalty owners asserting various claims for damages related to alleged underpayment of royalties as a result of the divestiture of substantially all of our midstream business and most of our gathering assets in 2012 and 2013. These cases include claims for violation of and conspiracy to violate the federal Racketeer Influenced and Corrupt Organizations Act and for an unlawful market allocation agreement for mineral rights, intentional interference with contractual relations, and violations of antitrust laws related to purported markets for gas mineral rights, operating rights and gas gathering sources. These lawsuits seek in aggregate compensatory, consequential, treble, and punitive damages, restitution and disgorgement of profits, declaratory and injunctive relief regarding our royalty payment practices, pre-and post-judgment interest, and attorney's fees and costs. On December 20, 2017 and August 9, 2018, we reached tentative settlements to resolve all Pennsylvania civil royalty cases for a total at that time of approximately $36 million. Subsequent to our Bankruptcy Filing the parties reopened settlement discussions."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "We believe losses are reasonably possible in certain of the pending royalty cases for which we have not accrued a loss contingency, but we are currently unable to estimate an amount or range of loss or the impact the actions could have on our future results of operations or cash flows. Uncertainties in pending royalty cases generally include the complex nature of the claims and defenses, the potential size of the class in class actions, the scope and types of the properties and agreements involved, and the applicable production years."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "On July 24, 2018, Healthcare of Ontario Pension Plan (HOOPP) filed a demand for arbitration with the American Arbitration Association regarding HOOPP's purchase of our interest in Chaparral Energy, Inc. stock for $215 million on January 5, 2014. HOOPP claims that we engaged in material misrepresentations and fraud, and that we violated the Exchange Act and Oklahoma Uniform Securities Act. HOOPP seeks either rescission or $215 million in monetary damages, and in either case, interest, attorney's fees, disgorgement and punitive damages. We intend to vigorously defend these claims."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "On January 29, 2020, a well control incident occurred at one of our wellsites in Burleson County, Texas, causing the deaths of three of our contractors' employees and injuring a fourth. In connection with this incident, eleven lawsuits have been brought against us and our contractors alleging negligence, gross negligence, and breach of contract, and seeking wrongful death damages, survival statute damages, exemplary damages, and interest. Ten of the suits have been filed in Dallas County, Texas. A joint motion to consolidate filed by all the parties in nine of the ten Dallas County lawsuits is currently pending before the Texas Multidistrict Litigation Panel. The eleventh suit is pending in Burleson County, Texas. The proceedings are in their early stages and are all stayed due to the pending bankruptcy. Our general and excess liability insurance policies provide coverage for third party bodily injury and wrongful death claims, and the contracts between us and our contractors with respect to the well contain customary cross-indemnification provisions."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "Environmental Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Environmental Contingencies",
+      "text": "The nature of the oil and gas business carries with it certain environmental risks for us and our subsidiaries. We have implemented various policies, programs, procedures, training and audits to reduce and mitigate such environmental risks. We conduct periodic reviews, on a company-wide basis, to assess changes in our environmental risk profile. Environmental reserves are established for environmental liabilities for which economic losses are probable and reasonably estimable. We manage our exposure to environmental liabilities in acquisitions by using an evaluation process that seeks to identify pre-existing contamination or compliance concerns and address the potential liability. Depending on the extent of an identified environmental concern, we may, among other things, exclude a property from the transaction, require the seller to remediate the property to our satisfaction in an acquisition or agree to assume liability for the remediation of the property."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Environmental Contingencies",
+      "text": "We are named as a defendant in numerous lawsuits in Oklahoma alleging that we and other companies have engaged in activities that have caused earthquakes. These lawsuits seek compensation for injury to real and personal property, diminution of property value, economic losses due to business interruption, interference with the use and enjoyment of property, annoyance and inconvenience, personal injury and emotional distress. In addition, they seek the reimbursement of insurance premiums and the award of punitive damages, attorneys' fees, costs, expenses and interest. We are vigorously defending these claims. Any allowed claim related to such prepetition litigation will be treated in accordance with the Plan."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Environmental Contingencies",
+      "text": "We are in discussions with the Pennsylvania Department of Environmental Protection (PADEP) regarding gas migration in the vicinity of certain of our wells in Wyoming County, Pennsylvania. We believe we are close to identifying agreed-upon steps to resolve PADEP's concerns regarding the issue. In addition to these steps, resolution of the matter may result in monetary sanctions of more than $300,000."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Other Matters",
+      "text": "Based on management's current assessment, we are of the opinion that no pending or threatened lawsuit or dispute relating to our business operations is likely to have a material adverse effect on our future consolidated financial position, results of operations or cash flows. The final resolution of such matters could exceed amounts accrued, however, and actual results could differ materially from management's estimates."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   },
+   {
+    "characters": 14590,
+    "kind": "contingencies",
+    "method": "ixbrl:LegalMattersAndContingenciesTextBlock",
+    "paragraph_count": 32,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Contingencies"
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Chapter 11 Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Chapter 11 Proceedings",
+      "text": "Commencement of the Chapter 11 Cases automatically stayed the proceedings and actions against us that are described below, in addition to actions seeking to collect pre-petition indebtedness or to exercise control over the property of the Company's bankruptcy estates. The Plan in the Chapter 11 Cases, which became effective on February 9, 2021, provided for the treatment of claims against the Company's bankruptcy estates, including pre-petition liabilities that had not been satisfied or addressed during the Chapter 11 Cases. See Note 2 for additional information."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Litigation and Regulatory Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "We were involved in a number of litigation and regulatory proceedings as of the Petition Date. Many of these proceedings were in early stages, and many of them sought damages and penalties, the amount of which is indeterminate. Our total accrued liability in respect of litigation and regulatory proceedings is determined on a case-by-case basis and represents an estimate of probable losses after considering, among other factors, the progress of each case or proceeding, our experience and the experience of others in similar cases or proceedings, and the opinions and views of legal counsel. Significant judgment is required in making these estimates and our final liabilities may ultimately be materially different. The majority of these prepetition legal proceedings, including the matters below, have been settled during the Chapter 11 Cases or will be resolved in connection with the claims reconciliation process before the Bankruptcy Court. Any allowed claim related to such prepetition litigation will be treated in accordance with the Plan."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "Business Operations. We are involved in various lawsuits and disputes incidental to our business operations, including commercial disputes, personal injury claims, royalty claims, property damage claims and contract actions. The majority of these prepetition legal proceedings have been settled during the Chapter 11 Cases or will be resolved in connection with the claims reconciliation process before the Bankruptcy Court. Any allowed claim related to such prepetition litigation will be treated in accordance with the Plan."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "We and other natural gas producers have been named in various lawsuits alleging underpayment of royalties and other shares of the proceeds of production. The lawsuits against us allege, among other things, that we used below-market prices, made improper deductions, utilized improper measurement techniques, entered into arrangements with affiliates that resulted in underpayment of amounts owed in connection with the production and sale of natural gas and NGL, or similar theories. These lawsuits include cases filed by individual royalty owners and putative class actions, some of which seek to certify a statewide class. The lawsuits seek compensatory, consequential, treble, and punitive damages, restitution and disgorgement of profits, declaratory and injunctive relief"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "regarding our payment practices, pre-and post-judgment interest, and attorney's fees and costs. Royalty plaintiffs have varying provisions in their respective leases, oil and gas law varies from state to state, and royalty owners and producers differ in their interpretation of the legal effect of lease provisions governing royalty calculations. We have resolved a number of these claims through negotiated settlements of past and future royalty obligations and have prevailed in various other lawsuits. We are currently defending numerous lawsuits seeking damages with respect to underpayment of royalties or other shares of the proceeds of production in multiple states where we have operated, including those discussed below."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "On December 9, 2015, the Commonwealth of Pennsylvania, by the Office of Attorney General, filed a lawsuit in the Bradford County Court of Common Pleas related to royalty underpayment and lease acquisition and accounting practices with respect to properties in Pennsylvania. The lawsuit, which primarily relates to the Marcellus Shale and Utica Shale, alleges that we violated the Pennsylvania Unfair Trade Practices and Consumer Protection Law (UTPCPL) by making improper deductions and entering into arrangements with affiliates that resulted in underpayment of royalties. The lawsuit includes other UTPCPL claims and antitrust claims, including that a joint exploration agreement to which we are a party established unlawful market allocation for the acquisition of leases. The lawsuit seeks statutory restitution, civil penalties and costs, as well as a temporary injunction from exploration and drilling activities in Pennsylvania until restitution, penalties and costs have been paid, and a permanent injunction from further violations of the UTPCPL."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "Putative statewide class actions in Pennsylvania and Ohio and purported class arbitrations in Pennsylvania have been filed on behalf of royalty owners asserting various claims for damages related to alleged underpayment of royalties as a result of the divestiture of substantially all of our midstream business and most of our gathering assets in 2012 and 2013. These cases include claims for violation of and conspiracy to violate the federal Racketeer Influenced and Corrupt Organizations Act and for an unlawful market allocation agreement for mineral rights, intentional interference with contractual relations, and violations of antitrust laws related to purported markets for gas mineral rights, operating rights and gas gathering sources. These lawsuits seek in aggregate compensatory, consequential, treble, and punitive damages, restitution and disgorgement of profits, declaratory and injunctive relief regarding our royalty payment practices, pre-and post-judgment interest, and attorney's fees and costs. On December 20, 2017 and August 9, 2018, we reached tentative settlements to resolve all Pennsylvania civil royalty cases for a total at that time of approximately $36 million. Subsequent to our Bankruptcy Filing the parties reopened settlement discussions."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "We believe losses are reasonably possible in certain of the pending royalty cases for which we have not accrued a loss contingency, but we are currently unable to estimate an amount or range of loss or the impact the actions could have on our future results of operations or cash flows. Uncertainties in pending royalty cases generally include the complex nature of the claims and defenses, the potential size of the class in class actions, the scope and types of the properties and agreements involved, and the applicable production years."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "On July 24, 2018, Healthcare of Ontario Pension Plan (HOOPP) filed a demand for arbitration with the American Arbitration Association regarding HOOPP's purchase of our interest in Chaparral Energy, Inc. stock for $215 million on January 5, 2014. HOOPP claims that we engaged in material misrepresentations and fraud, and that we violated the Securities Exchange Act of 1934 (the \"Exchange Act\") and Oklahoma Uniform Securities Act. HOOPP seeks either rescission or $215 million in monetary damages, and in either case, interest, attorney's fees, disgorgement and punitive damages. We intend to vigorously defend these claims."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "On January 29, 2020, a well control incident occurred at one of our wellsites in Burleson County, Texas, causing the deaths of three of our contractors' employees and injuring a fourth. In connection with this incident, eleven lawsuits have been brought against us and our contractors alleging negligence, gross negligence, and breach of contract, and seeking wrongful death damages, survival statute damages, exemplary damages, and interest. Ten of the suits have been filed in Dallas County, Texas. A joint motion to consolidate filed by all the parties in nine of the ten Dallas County lawsuits is currently pending before the Texas Multidistrict Litigation Panel. The eleventh suit is pending in Burleson County, Texas. The proceedings are in their early stages and are all stayed due to the pending bankruptcy. Our general and excess liability insurance policies provide coverage for third party bodily injury and wrongful death claims, and the contracts between us and our contractors with respect to the well contain customary cross-indemnification provisions. The well control incident liability was not reduced for the potential insurance recovery and a receivable for the probable recovery was recorded."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Environmental Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Environmental Contingencies",
+      "text": "The nature of the oil and gas business carries with it certain environmental risks for us and our subsidiaries. We have implemented various policies, programs, procedures, training and audits to reduce and mitigate such environmental risks. We conduct periodic reviews, on a company-wide basis, to assess changes in our environmental risk profile. Environmental reserves are established for environmental liabilities for which economic losses are probable and reasonably estimable. We manage our exposure to environmental liabilities in acquisitions by using an evaluation process that seeks to identify pre-existing contamination or compliance concerns and address the potential liability. Depending on the extent of an identified environmental concern, we may, among other things, exclude a property from the transaction, require the seller to remediate the property to our satisfaction in an acquisition or agree to assume liability for the remediation of the property."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Environmental Contingencies",
+      "text": "We are named as a defendant in numerous lawsuits in Oklahoma alleging that we and other companies have engaged in activities that have caused earthquakes. These lawsuits seek compensation for injury to real and personal property, diminution of property value, economic losses due to business interruption, interference with the use and enjoyment of property, annoyance and inconvenience, personal injury and emotional distress. In addition, they seek the reimbursement of insurance premiums and the award of punitive damages, attorneys' fees, costs, expenses and interest. We are vigorously defending these claims. Any allowed claim related to such prepetition litigation will be treated in accordance with the Plan."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Environmental Contingencies",
+      "text": "We are in discussions with the Pennsylvania Department of Environmental Protection (PADEP) regarding gas migration in the vicinity of certain of our wells in Wyoming County, Pennsylvania. We believe we are close to identifying agreed-upon steps to resolve PADEP's concerns regarding the issue. In addition to these steps, resolution of the matter may result in monetary sanctions of more than $300,000."
+     },
+     {
+      "heading": true,
+      "ord": 17,
+      "text": "Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Other Matters",
+      "text": "Based on management's current assessment, we are of the opinion that no pending or threatened lawsuit or dispute relating to our business operations is likely to have a material adverse effect on our future consolidated financial position, results of operations or cash flows. The final resolution of such matters could exceed amounts accrued, however, and actual results could differ materially from management's estimates."
+     },
+     {
+      "heading": true,
+      "ord": 19,
+      "text": "Commitments"
+     },
+     {
+      "heading": true,
+      "ord": 20,
+      "text": "Gathering, Processing and Transportation Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Gathering, Processing and Transportation Agreements",
+      "text": "We have contractual commitments with midstream service companies and pipeline carriers for future gathering, processing and transportation of oil, natural gas and NGL to move certain of our production to market. Working interest owners and royalty interest owners, where appropriate, will be responsible for their proportionate share of these costs. Since filing the Chapter 11 Cases in June 2020, we have successfully renegotiated or terminated certain of our midstream contracts and commitments, including significantly reducing our gathering, processing and transportation expenses. Accordingly, $838 million of damages was accrued in liabilities subject to compromise. As of December 31, 2020, we were still negotiating certain of our midstream contracts pending our emergence from bankruptcy. Commitments related to gathering, processing and transportation agreements are not recorded as obligations in the accompanying consolidated balance sheets; however, they are reflected in our estimates of proved reserves."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Gathering, Processing and Transportation Agreements",
+      "text": "The aggregate undiscounted commitments under our gathering, processing and transportation agreements, excluding any reimbursement from working interest and royalty interest owners, credits for third-party volumes or future costs under cost-of-service agreements, are presented below:"
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Gathering, Processing and Transportation Agreements",
+      "text": "December 31, 2020\n($ in millions)\n2021 | $ | 865\n2022 | 729\n2023 | 596\n2024 | 521\n2025 | 471\n2026 - 2034 | 1,911\nTotal | $ | 5,093"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Gathering, Processing and Transportation Agreements",
+      "text": "In addition, we have entered into long-term agreements for certain natural gas gathering and related services within specified acreage dedication areas in exchange for cost-of-service based fees redetermined annually, or tiered fees based on volumes delivered relative to scheduled volumes. Future gathering fees may vary with the applicable agreement."
+     },
+     {
+      "heading": true,
+      "ord": 25,
+      "text": "Service Contract"
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Service Contract",
+      "text": "We have contracts with third-party contractors to provide maintenance and other services to generators and natural gas compressors. These commitments are not recorded as an obligation in the accompanying consolidated balance sheets. The aggregate undiscounted minimum future payments under these service contracts are detailed below."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Service Contract",
+      "text": "December 31, 2020\n($ in millions)\n2021 | $ | 7\n2022 | 2\nTotal | $ | 9"
+     },
+     {
+      "heading": true,
+      "ord": 28,
+      "text": "Other Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Other Commitments",
+      "text": "As part of our normal course of business, we enter into various agreements providing, or otherwise arranging for, financial or performance assurances to third parties on behalf of our wholly owned guarantor subsidiaries. These agreements may include future payment obligations or commitments regarding operational performance that effectively guarantee our subsidiaries' future performance."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Other Commitments",
+      "text": "In connection with acquisitions and divestitures, our purchase and sale agreements generally provide indemnification to the counterparty for liabilities incurred as a result of a breach of a representation or warranty by the indemnifying party and/or other specified matters. These indemnifications generally have a discrete term and are intended to protect the parties against risks that are difficult to predict or cannot be quantified at the time of entering into or consummating a particular transaction. For divestitures of oil and natural gas properties, our purchase and sale agreements may require the return of a portion of the proceeds we receive as a result of uncured title or environmental defects."
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Other Commitments",
+      "text": "While executing our strategic priorities, we have incurred certain cash charges, including contract termination charges, financing extinguishment costs and charges for unused natural gas transportation and gathering capacity."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/895126/000089512621000078/chk-20201231.htm"
+ },
+ "terms_not_found": [
+  "$100000",
+  "100",
+  "air",
+  "clean",
+  "finding",
+  "caa",
+  "implementation"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA",
+  "filings_with_mention": 7,
+  "first_mention": {
+   "accession": "0000895126-17-000068",
+   "filed_date": "2017-03-03",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "On December 27, 2016, we received a Finding of Violation from the EPA alleging violations of the Clean Air Act at a number of locations in Ohio. We have exchanged information with the EPA and are engaged in discussions aimed at resolving the allegations. Resolution of the matter may result in monetary sanctions of more than $100,000.",
+   "paragraph_id": "par_81064f67cd13b081",
+   "paragraph_text": "On December 27, 2016, we received a Finding of Violation from the EPA alleging violations of the Clean Air Act at a number of locations in Ohio. We have exchanged information with the EPA and are engaged in discussions aimed at resolving the allegations. Resolution of the matter may result in monetary sanctions of more than $100,000.",
+   "url": "https://www.sec.gov/Archives/edgar/data/895126/000089512617000068/chk-20161231_10k.htm"
+  },
+  "id": "inq_8faccada56d67e51",
+  "last_mention": [
+   {
+    "accession": "0000895126-20-000061",
+    "filed_date": "2020-02-27",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "On December 27, 2016, we received a Finding of Violation from the EPA alleging violations of the CAA at a number of locations in Ohio. We have exchanged information with the EPA and are engaged in discussions aimed at resolving the allegations. Resolution of the matter may result in monetary sanctions of more than $100,000. We received another Finding of Violation from EPA on December 20, 2018 alleging violations of the CAA and violations of the Ohio State Implementation Plan at a number of our Ohio facilities. We are in discussions with EPA aimed at resolving the allegations. Resolution of this matter may result in monetary sanctions of more than $100,000.",
+    "paragraph_id": "par_fd7639868493d331",
+    "paragraph_text": "On December 27, 2016, we received a Finding of Violation from the EPA alleging violations of the CAA at a number of locations in Ohio. We have exchanged information with the EPA and are engaged in discussions aimed at resolving the allegations. Resolution of the matter may result in monetary sanctions of more than $100,000. We received another Finding of Violation from EPA on December 20, 2018 alleging violations of the CAA and violations of the Ohio State Implementation Plan at a number of our Ohio facilities. We are in discussions with EPA aimed at resolving the allegations. Resolution of this matter may result in monetary sanctions of more than $100,000.",
+    "url": "https://www.sec.gov/Archives/edgar/data/895126/000089512620000061/chk-2019123110k.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 7,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA: Clean Air Act Findings of Violation in Ohio"
+ },
+ "ticker": "EXE",
+ "truncated": false,
+ "verify_version": "1"
+}

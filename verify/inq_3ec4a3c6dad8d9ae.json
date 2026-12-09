@@ -1,0 +1,865 @@
+{
+ "cik": "0001140536",
+ "company_name": "WILLIS TOWERS WATSON PLC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 33,
+     "sentence": "Aviation Broking Competition Investigations"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 34,
+     "sentence": "In October 2017, the European Commission ('Commission') disclosed to us that it has initiated civil investigation proceedings in respect of a suspected infringement of E.U. competition rules involving several broking firms, including our principal U.K. broking subsidiary and one of its parent entities."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "competition"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "markets"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "activities"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "address"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "On the basis of current information, the Company does not expect that the actual claims, lawsuits and other proceedings to which it is subject, or potential claims, lawsuits, and other proceedings relating to matters of which it is aware, will ultimately have a material adverse effect on its financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Nonetheless, given the large or indeterminate amounts sought in certain of these actions, and the inherent unpredictability of litigation and disputes with insurance companies, it is possible that an adverse outcome or settlement in certain matters could, from time to time, have a material adverse effect on the Company's results of operations or cash flows in particular quarterly or annual periods."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "In addition, given the early stages of some litigation or regulatory proceedings described below, it may not be possible to predict their outcomes or resolutions, and it is possible that any one or more of these events may have a material adverse effect on the Company."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "adverse"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "announced"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "associated"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "authority"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "commenced"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "Based on similar allegations as the Eastern District of Virginia and Delaware actions described above, the complaint asserts claims for common law fraud and negligent misrepresentation."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "common"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "We expect the impact of claims or demands not described below to be immaterial to the Company's consolidated financial statements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "See Note 15 - Supplementary Information for Certain Balance Sheet Accounts for the amounts accrued at December 31, 2020 and 2019 in the consolidated balance sheets."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "On February 20, 2018, the court appointed the Regents of the University of California ('Regents') as Lead Plaintiff and Bernstein Litowitz Berger & Grossman LLP ('Bernstein') as Lead Counsel for the putative class, consolidated all subsequently filed, removed, or transferred actions, and captioned the consolidated action 'In re Willis Towers Watson plc Proxy Litigation,' Master File No. 1:17-cv-1338-AJT-JFA (the 'Federal Action')."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "On April 2, 2018, the court consolidated the Delaware Court of Chancery actions and all related actions subsequently filed in or transferred to the Delaware Court of Chancery."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "On June 20, 2018, Fort Myers and Alaska designated the complaint previously filed by Alaska (the 'Alaska Complaint') as the operative complaint in the consolidated action (the 'Delaware Action')."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "consolidated"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "consultancy"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "consulting"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "The Company provides for contingent liabilities based on ASC 450, Contingencies, when it is determined that a liability, inclusive of defense costs, is probable and reasonably estimable."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Litigation is subject to many factors which are difficult to predict so there can be no assurance that in the event of a material unfavorable result in one or more claims, we will not incur material costs."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "costs"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "customers"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "On the basis of current information, the Company does not expect that the actual claims, lawsuits and other proceedings to which it is subject, or potential claims, lawsuits, and other proceedings relating to matters of which it is aware, will ultimately have a material adverse effect on its financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Nonetheless, given the large or indeterminate amounts sought in certain of these actions, and the inherent unpredictability of litigation and disputes with insurance companies, it is possible that an adverse outcome or settlement in certain matters could, from time to time, have a material adverse effect on the Company's results of operations or cash flows in particular quarterly or annual periods."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "In addition, given the early stages of some litigation or regulatory proceedings described below, it may not be possible to predict their outcomes or resolutions, and it is possible that any one or more of these events may have a material adverse effect on the Company."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "effect"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "expansion"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Based on current projections of profitability and exchange rates, and assuming the put options are exercised, the potential amount payable from these options is not expected to exceed $38 million."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "expected"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "Based on similar allegations as the Eastern District of Virginia action described above, the complaints assert claims against the former directors of Legacy Towers Watson for breach of fiduciary duty and against Legacy Willis and ValueAct for aiding and abetting breach of fiduciary duty."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "Based on similar allegations as the Eastern District of Virginia action described above, the complaint asserts claims against Mr. Haley for breach of fiduciary duty and against all other defendants for aiding and abetting breach of fiduciary duty."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "On October 31, 2018, Fort Myers and Alaska filed an amended complaint, which, based on similar allegations, asserts claims against the former directors of legacy Towers Watson for breach of fiduciary duty and against ValueAct and Mr. Ubben for aiding and abetting breach of fiduciary duty."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "fiduciary"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "We expect the impact of claims or demands not described below to be immaterial to the Company's consolidated financial statements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "On the basis of current information, the Company does not expect that the actual claims, lawsuits and other proceedings to which it is subject, or potential claims, lawsuits, and other proceedings relating to matters of which it is aware, will ultimately have a material adverse effect on its financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "Stanford Financial Group"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "The Company was named as a defendant in 15 similar lawsuits relating to the collapse of The Stanford Financial Group ('Stanford'), for which Willis of Colorado, Inc. acted as broker of record on certain lines of insurance."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 30,
+     "sentence": "The parties to the Settlement Agreement are Ralph S. Janvey (in his capacity as the Court-appointed receiver (the 'Receiver') for The Stanford Financial Group and its affiliated entities in receivership (collectively, 'Stanford')), the Official Stanford Investors Committee, Samuel Troice, Martha Diaz, Paula Gilly-Flores, Punga Punga Financial, Ltd., Manuel Canabal, Daniel Gomez Ferreiro and Promotora Villa Marina, C.A. (collectively, 'Plaintiffs'), on the one hand, and Willis Towers Watson Public Limited Company (formerly Willis Group Holdings Public Limited Company), Willis Limited, Willis North America Inc., Willis of Colorado, Inc. and the Willis associate referenced above (collectively, [TRUNCATED: 699 of 733 characters shown]"
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "financial"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "finding"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "findings"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "first"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Generally, the exercise price of such put options and call options is formula-based (using revenue and earnings) and is designed to reflect fair value."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Generally, these indemnification provisions are included in contracts arising in the normal course of business and in connection with the purchase and sale of certain businesses."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "The complaints in these actions generally alleged that the defendants actively and materially aided Stanford's alleged fraud by providing Stanford with certain letters regarding coverage that they knew would be used to help retain or attract actual or prospective Stanford client investors."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "generally"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "We expect the impact of claims or demands not described below to be immaterial to the Company's consolidated financial statements."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "impact"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "implementing"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "include"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "In January 2019, the Brazil Conselho Administrativo de Defesa Economica ('CADE') launched an administrative proceeding to investigate alleged sharing of competitive and commercially sensitive information in the insurance and reinsurance brokerage industry for aviation and aerospace and related ancillary services."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "industry"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Additionally, the Company has capital commitments with Trident V Parallel Fund, LP, an investment fund managed by Stone Point Capital, and Dowling Capital Partners I, LP."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "investment"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "On November 21, 2017, a purported former stockholder of Legacy Towers Watson filed a putative class action complaint on behalf of a putative class consisting of all Legacy Towers Watson stockholders as of October 2, 2015 against the Company, Legacy Towers Watson, Legacy Willis, ValueAct Capital Management ('ValueAct'), and certain current and former directors and officers of Legacy Towers Watson and Legacy Willis (John Haley, Dominic Casserley, and Jeffrey Ubben), in the United States District Court for the Eastern District of Virginia."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "management"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "mandatory"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "market"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "However, we do not believe that any potential liability that may arise from such indemnity provisions is probable or material."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "On the basis of current information, the Company does not expect that the actual claims, lawsuits and other proceedings to which it is subject, or potential claims, lawsuits, and other proceedings relating to matters of which it is aware, will ultimately have a material adverse effect on its financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Nonetheless, given the large or indeterminate amounts sought in certain of these actions, and the inherent unpredictability of litigation and disputes with insurance companies, it is possible that an adverse outcome or settlement in certain matters could, from time to time, have a material adverse effect on the Company's results of operations or cash flows in particular quarterly or annual periods."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "In addition, given the early stages of some litigation or regulatory proceedings described below, it may not be possible to predict their outcomes or resolutions, and it is possible that any one or more of these events may have a material adverse effect on the Company."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Litigation is subject to many factors which are difficult to predict so there can be no assurance that in the event of a material unfavorable result in one or more claims, we will not incur material costs."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "The complaints further alleged that these letters, which contained statements about Stanford and the insurance policies that the defendants placed for Stanford, contained untruths and omitted material facts and were drafted in this manner to help Stanford promote and sell its allegedly fraudulent certificates of deposit."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "material"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "The Stein Complaint, the Carter Complaint, and the Tang Complaint each seek, among other relief, an order enjoining the proposed combination with Aon unless and until corrective disclosures are made."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "The Kuznik Complaint and the Kent Complaint each seek, among other relief, an order enjoining the proposed combination with Aon and an order directing certain defendants to issue corrective disclosures."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "On July 30, 2018, Lead Plaintiff filed a notice of appeal from the court's July 11, 2018 dismissal order to the United States Court of Appeals for the Fourth Circuit (the 'Fourth Circuit'), and, on December 6, 2018, the parties completed briefing on the appeal."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "On May 8, 2019, the parties argued the appeal, and on August 30, 2019, the Fourth Circuit vacated the dismissal order and remanded the case to the Eastern District of Virginia for further proceedings consistent with its decision."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "Haley and Ubben and ValueAct) from the court's July 25, 2019 dismissal order to the Supreme Court of the State of Delaware."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "On April 23, 2019, the parties filed a Stipulation and Proposed Order Voluntarily Discontinuing Action providing for the dismissal of the action with prejudice, which the court entered on April 29, 2019."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "order"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "performance"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "perimeter"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "process"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "Litigation Relating to the Proposed Combination with Aon plc"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "The Stein Complaint, the Carter Complaint, and the Tang Complaint each seek, among other relief, an order enjoining the proposed combination with Aon unless and until corrective disclosures are made."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "The Kuznik Complaint and the Kent Complaint each seek, among other relief, an order enjoining the proposed combination with Aon and an order directing certain defendants to issue corrective disclosures."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "On October 16, 2020, the defendants filed motions for summary judgment and to exclude Lead Plaintiff's proposed experts."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "Also on October 16, 2020, Lead Plaintiff filed a motion to exclude certain of the defendants' proposed experts."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "On April 23, 2019, the parties filed a Stipulation and Proposed Order Voluntarily Discontinuing Action providing for the dismissal of the action with prejudice, which the court entered on April 29, 2019."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "proposed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "providers"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "For certain subsidiaries and associates, the Company has the right to purchase shares (a call option) from co-shareholders at various dates in the future."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Generally, these indemnification provisions are included in contracts arising in the normal course of business and in connection with the purchase and sale of certain businesses."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "purchase"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001564590-21-007578",
+  "filed_date": "2021-02-23",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 326,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "From time to time, we are party to various lawsuits, arbitrations or mediations that arise in the ordinary course of business. The disclosure called for by Item 3 regarding our legal proceedings is incorporated by reference herein from Note 14 - Commitments and Contingencies, within Item 8 in this Annual Report on Form 10-K."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 14"
+   },
+   {
+    "characters": 27522,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 37,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Guarantees",
+      "text": "Guarantees issued by certain of Willis Towers Watson's subsidiaries with respect to the senior notes and credit facilities are discussed in Note 10 - Debt."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Guarantees",
+      "text": "Certain of Willis Towers Watson's subsidiaries in the U.S. and the U.K. have given the landlords of some leased properties occupied by the Company guarantees with respect to the repayment of the lease obligations. The operating lease obligations subject to such guarantees amounted to $566 million and $536 million at December 31, 2020 and 2019, respectively. The capital lease obligations subject to such guarantees amounted to $5 million and $6 million at December 31, 2020 and 2019, respectively."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Acquisition liabilities"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Acquisition liabilities",
+      "text": "The Company has deferred and contingent consideration related to acquisition due to be paid until 2024 totaling $55 million at December 31, 2020. Total deferred and contingent consideration paid during the year ended December 31, 2020 was $12 million."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Other contractual obligations"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Other contractual obligations",
+      "text": "For certain subsidiaries and associates, the Company has the right to purchase shares (a call option) from co-shareholders at various dates in the future. In addition, the co-shareholders of certain subsidiaries and associates have the right to sell their shares (a put option) to the Company at various dates in the future. Generally, the exercise price of such put options and call options is formula-based (using revenue and earnings) and is designed to reflect fair value. Based on current projections of profitability and exchange rates, and assuming the put options are exercised, the potential amount payable from these options is not expected to exceed $38 million."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Other contractual obligations",
+      "text": "Additionally, the Company has capital commitments with Trident V Parallel Fund, LP, an investment fund managed by Stone Point Capital, and Dowling Capital Partners I, LP. At December 31, 2020, the Company is obligated to make capital contributions of approximately $2 million, collectively, to these funds."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Indemnification Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Indemnification Agreements",
+      "text": "Willis Towers Watson has various agreements which provide that it may be obligated to indemnify the other party to the agreement with respect to certain matters. Generally, these indemnification provisions are included in contracts arising in the normal course of business and in connection with the purchase and sale of certain businesses. It is not possible to predict the maximum potential amount of future payments that may become due under these indemnification agreements because of the conditional nature of the Company's obligations and the unique facts of each particular agreement. However, we do not believe that any potential liability that may arise from such indemnity provisions is probable or material."
+     },
+     {
+      "heading": true,
+      "ord": 10,
+      "text": "Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Legal Proceedings",
+      "text": "In the ordinary course of business, the Company is subject to various actual and potential claims, lawsuits and other proceedings. Some of the claims, lawsuits and other proceedings seek damages in amounts which could, if assessed, be significant. We expect the impact of claims or demands not described below to be immaterial to the Company's consolidated financial statements. The Company also receives subpoenas in the ordinary course of business and, from time to time, receives requests for information in connection with governmental investigations."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Legal Proceedings",
+      "text": "Errors and omissions claims, lawsuits, and other proceedings arising in the ordinary course of business are covered in part by professional indemnity or other appropriate insurance. The terms of this insurance vary by policy year. Regarding self-insured risks, the Company has established provisions which are believed to be adequate in light of current information and legal advice, or, in certain cases, where a range of loss exists, the Company accrues the minimum amount in the range if no amount within the range is a better estimate than any other amount. The Company adjusts such provisions from time to time according to developments. See Note 15 - Supplementary Information for Certain Balance Sheet Accounts for the amounts accrued at December 31, 2020 and 2019 in the consolidated balance sheets."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Legal Proceedings",
+      "text": "On the basis of current information, the Company does not expect that the actual claims, lawsuits and other proceedings to which it is subject, or potential claims, lawsuits, and other proceedings relating to matters of which it is aware, will ultimately have a material adverse effect on its financial condition, results of operations or liquidity. Nonetheless, given the large or indeterminate amounts sought in certain of these actions, and the inherent unpredictability of litigation and disputes with insurance companies, it is possible that an adverse outcome or settlement in certain matters could, from time to time, have a material adverse effect on the Company's results of operations or cash flows in particular quarterly or annual periods. In addition, given the early stages of some litigation or regulatory proceedings described below, it may not be possible to predict their outcomes or resolutions, and it is possible that any one or more of these events may have a material adverse effect on the Company."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Legal Proceedings",
+      "text": "The Company provides for contingent liabilities based on ASC 450, Contingencies, when it is determined that a liability, inclusive of defense costs, is probable and reasonably estimable. The contingent liabilities recorded are primarily developed actuarially. Litigation is subject to many factors which are difficult to predict so there can be no assurance that in the event of a material unfavorable result in one or more claims, we will not incur material costs."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "Litigation Relating to the Proposed Combination with Aon plc"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Litigation Relating to the Proposed Combination with Aon plc",
+      "text": "On May 11, 2020, a purported stockholder of the Company filed a complaint in the United States District Court for the Southern District of New York against the Company and the members of the Company's board of directors, captioned Stein v. Willis Towers Watson Public Limited Company, et al., Case No. 1:20-cv-03656 (S.D.N.Y.), referred to as the 'Stein Complaint.' On May 14, 2020, a purported stockholder of the Company filed a putative class action in the United States District Court for the District of Delaware against the Company, the members of the Company's board of directors, and Aon plc ('Aon'), captioned Kent v. Willis Towers Watson Public Limited Company, et al., Case No. 1:20-cv-00641 (D. Del.), referred to as the 'Kent Complaint.' On May 19, 2020, a purported stockholder of the Company filed a putative class action in the United States District Court for the Southern District of New York against the Company and the members of the Company's board of directors, captioned Carter v. Willis Towers Watson Public Limited Company, et al., Case No. 1:20-cv-03865 (S.D.N.Y.), referred to as the 'Carter Complaint.' On May 28, 2020, a purported stockholder of the Company filed a complaint in the United States District Court for the Southern District of California against the Company and the members of the Company's board of directors, captioned Tang v. Willis Towers Watson Public Limited Company, et al., Case No. 3:20-cv-00986 (S.D. Cal.), referred to as the 'Tang Complaint.' On June 17, 2020, a purported stockholder of the Company filed a complaint in the United States District Court for the Southern District of California against the Company and the members of the Company's board of directors, captioned Kuznik v. Willis Towers Watson Public Limited Company, et al., Case No. 3:20-cv-01097 (S.D. Cal.), referred to as the 'Kuznik Complaint,' and together with the Stein Complaint, the Kent Complaint, the Carter Complaint, and the Tang Complaint, referred to as the 'Complaints.'"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Litigation Relating to the Proposed Combination with Aon plc",
+      "text": "The Complaints assert claims against certain defendants under Section 14(a) of the Securities Exchange Act of 1934 (the 'Exchange Act') for allegedly false and misleading statements in the proxy statement; and against certain defendants under Section 20(a) of the Exchange Act for alleged 'control person' liability with respect to such allegedly false and misleading statements. The Stein Complaint, the Carter Complaint, and the Tang Complaint each seek, among other relief, an order enjoining the proposed combination with Aon unless and until corrective disclosures are made. The Kuznik Complaint and the Kent Complaint each seek, among other relief, an order enjoining the proposed combination with Aon and an order directing certain defendants to issue corrective disclosures. The Stein Complaint and the Carter Complaint also seek damages in an unspecified amount. The Company believes the allegations in the Complaints are without merit."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Litigation Relating to the Proposed Combination with Aon plc",
+      "text": "On August 4, 2020, certain plaintiffs voluntarily dismissed without prejudice the Kent Complaint, the Carter Complaint, and the Stein Complaint. On September 15, 2020, certain plaintiffs voluntarily dismissed without prejudice the Tang Complaint and the Kuznik Complaint."
+     },
+     {
+      "heading": true,
+      "ord": 19,
+      "text": "Willis Towers Watson Merger-Related Securities Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Willis Towers Watson Merger-Related Securities Litigation",
+      "text": "On November 21, 2017, a purported former stockholder of Legacy Towers Watson filed a putative class action complaint on behalf of a putative class consisting of all Legacy Towers Watson stockholders as of October 2, 2015 against the Company, Legacy Towers Watson, Legacy Willis, ValueAct Capital Management ('ValueAct'), and certain current and former directors and officers of Legacy Towers Watson and Legacy Willis (John Haley, Dominic Casserley, and Jeffrey Ubben), in the United States District Court for the Eastern District of Virginia. The complaint asserted claims against certain defendants under Section 14(a) of the Securities Exchange Act of 1934 (the 'Exchange Act') for allegedly false and misleading statements in the proxy statement for the Merger; and against other defendants under Section 20(a) of the Exchange Act for alleged 'control person' liability with respect to such allegedly false and misleading statements. The complaint further contended that the allegedly false and misleading statements caused stockholders of Legacy Towers Watson to accept inadequate Merger consideration. The complaint sought damages in an unspecified amount. On February 20, 2018, the court appointed the Regents of the University of California ('Regents') as Lead Plaintiff and Bernstein Litowitz Berger & Grossman LLP ('Bernstein') as Lead Counsel for the putative class, consolidated all subsequently filed, removed, or transferred actions, and captioned the consolidated action 'In re Willis Towers Watson plc Proxy Litigation,' Master File No. 1:17-cv-1338-AJT-JFA (the 'Federal Action'). On March 9, 2018, Lead Plaintiff filed an Amended Complaint. On April 13, 2018, the defendants filed motions to dismiss the Amended Complaint, and, on July 11, 2018, following briefing and argument, the court granted the motions and dismissed the Amended Complaint in its entirety. On July 30, 2018, Lead Plaintiff filed a notice of appeal from the court's July 11, 2018 dismissal order to the United States Court of Appeals for the Fourth Circuit (the 'Fourth Circuit'), and, on December 6, 2018, the parties completed briefing on the appeal. On May 8, 2019, the parties argued the appeal, and on August 30, 2019, the Fourth Circuit vacated the dismissal order and remanded the case to the Eastern District of Virginia for further proceedings consistent with its decision. On September 13, 2019, the defendants filed a petition for rehearing by the Fourth Circuit en banc, which the Fourth Circuit denied on September 27, 2019. On November 8, 2019, the defendants filed renewed motions to dismiss in the Eastern District of Virginia based upon certain arguments that were advanced in their original motions to dismiss, but undecided by both the district court and the Fourth Circuit. On December 18, 2019, the parties completed briefing on the defendants' renewed motions, and, on December 20, 2019, the court heard argument on the motions. On January 31, 2020, the court denied the motions. On June 12, 2020, Lead Plaintiff filed a motion for class certification, in connection with which it indicated that it is seeking class-wide damages of approximately $456 million. On September 4, 2020, the court granted Lead Plaintiff's motion for class certification, certified the putative class, and appointed Lead Plaintiff as the Class Representative for the certified class. On October 16, 2020, the defendants filed motions for summary judgment and to exclude Lead Plaintiff's proposed experts. Also on October 16, 2020, Lead Plaintiff filed a motion to exclude certain of the defendants' proposed experts."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Willis Towers Watson Merger-Related Securities Litigation",
+      "text": "On February 27, 2018 and March 8, 2018, two additional purported former stockholders of Legacy Towers Watson, City of Fort Myers General Employees' Pension Fund ('Fort Myers') and Alaska Laborers-Employers Retirement Trust ('Alaska'), filed putative class action complaints on behalf of a putative class of Legacy Towers Watson stockholders against the former members of the Legacy Towers Watson board of directors, Legacy Towers Watson, Legacy Willis and ValueAct, in the Delaware Court of Chancery, captioned City of Fort Myers General Employees' Pension Fund v. Towers Watson & Co., et al., C.A. No. 2018-0132, and Alaska Laborers-Employers Retirement Trust v. Victor F. Ganzi, et al., C.A. No. 2018-0155, respectively. Based on similar allegations as the Eastern District of Virginia action described above, the complaints assert claims against the former directors of Legacy Towers Watson for breach of fiduciary duty and against Legacy Willis and ValueAct for aiding and abetting breach of fiduciary duty."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Willis Towers Watson Merger-Related Securities Litigation",
+      "text": "On March 9, 2018, Regents filed a putative class action complaint on behalf of a putative class of Legacy Towers Watson stockholders against the Company, Legacy Willis, ValueAct, and Messrs. Haley, Casserley, and Ubben, in the Delaware Court of Chancery, captioned The Regents of the University of California v. John J. Haley, et al., C.A. No. 2018-0166. Based on similar allegations as the Eastern District of Virginia action described above, the complaint asserts claims against Mr. Haley for breach of fiduciary duty and against all other defendants for aiding and abetting breach of fiduciary duty. Also on March 9, 2018, Regents filed a motion for consolidation of all pending and subsequently filed Delaware Court of Chancery actions, and for appointment as Lead Plaintiff and for the appointment of Bernstein as Lead Counsel for the putative class. On March 29, 2018, Fort Myers and Alaska responded to Regents' motion and cross-moved for appointment as Co-Lead Plaintiffs and for the appointment of their counsel, Grant & Eisenhofer P.A. and Kessler Topaz Meltzer & Check, LLP as Co-Lead Counsel. On April 2, 2018, the court consolidated the Delaware Court of Chancery actions and all related actions subsequently filed in or transferred to the Delaware Court of Chancery. On June 5, 2018, the court denied Regents' motion for appointment of Lead Plaintiff and Lead Counsel and granted Fort Myers' and Alaska's cross-motion. On June 20, 2018, Fort Myers and Alaska designated the complaint previously filed by Alaska (the 'Alaska Complaint') as the operative complaint in the consolidated action (the 'Delaware Action'). On September 14, 2018, the defendants filed motions to dismiss the Alaska Complaint. On October 31, 2018, Fort Myers and Alaska filed an amended complaint, which, based on similar allegations, asserts claims against the former directors of legacy Towers Watson for breach of fiduciary duty and against ValueAct and Mr. Ubben for aiding and abetting breach of fiduciary duty. On January 11, 2019, the defendants filed motions to dismiss the amended complaint, and on March 29, 2019, the parties completed briefing on the motions. The court heard argument on the motions on April 11, 2019 and, on July 25, 2019, dismissed the amended complaint in its entirety. On August 22, 2019, Fort Myers and Alaska filed a notice of appeal (only with respect to Messrs. Haley and Ubben and ValueAct) from the court's July 25, 2019 dismissal order to the Supreme Court of the State of Delaware. On November 22, 2019, the parties completed briefing on the appeal, which was submitted on April 22, 2020 for decision in lieu of argument. On June 30, 2020, the Supreme Court of the State of Delaware reversed and remanded the case to the Court of Chancery for further proceedings consistent with its decision. On July 27, 2020, Fort Myers and Alaska filed a motion for class certification, which is currently pending. On September 14, 2020, Mr. Haley answered the amended complaint."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Willis Towers Watson Merger-Related Securities Litigation",
+      "text": "On October 18, 2018, three additional purported former stockholders of Legacy Towers Watson, Naya Master Fund LP, Naya 174 Fund Limited and Naya Lincoln Park Master Fund Limited (collectively, 'Naya'), filed a complaint against the Company, Legacy Towers Watson, Legacy Willis and John Haley, in the Supreme Court of the State of New York, County of New York, captioned Naya Master Fund LP, et al. v. John J. Haley, et al., Index No. 654968/2018. Based on similar allegations as the Eastern District of Virginia and Delaware actions described above, the complaint asserts claims for common law fraud and negligent misrepresentation. On December 18, 2018, the defendants filed a motion to dismiss the complaint, and on March 21, 2019, the parties completed briefing on the motion. On April 23, 2019, the parties filed a Stipulation and Proposed Order Voluntarily Discontinuing Action providing for the dismissal of the action with prejudice, which the court entered on April 29, 2019."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Willis Towers Watson Merger-Related Securities Litigation",
+      "text": "On or about November 19, 2020, the parties to the Federal Action and the Delaware Action reached an agreement in principle to resolve the Federal Action and the Delaware Action for $75 million and $15 million, respectively. The Company agreed to the settlement and the payment of the settlement amounts to eliminate the distraction, burden, expense and uncertainty of further litigation. Further, in reaching the settlement, the parties understood and agreed that there is no admission of liability or wrongdoing by the Company or any of the other defendants in either the Federal Action or the Delaware Action. The Company and the other defendants expressly deny any liability or wrongdoing with respect to the matters alleged in the Federal Action and the Delaware Action."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Willis Towers Watson Merger-Related Securities Litigation",
+      "text": "On January 15, 2021, the parties to the Federal Action and the Delaware Action signed formal stipulations of settlement, which memorialized the terms of the agreement in principle, and which the plaintiffs in the Federal Action and the Delaware Action then filed with each of the respective courts. Also on January 15, 2021, the plaintiff in the Federal Action filed a motion to preliminarily approve the settlement. On January 21, 2021, the court in the Federal Action preliminarily approved the settlement, approved the form of notice to be disseminated to class members, and scheduled a final fairness hearing on the settlement for May 21, 2021. On January 25, 2021, the court in the Delaware Action approved the form of notice to be disseminated to class members and scheduled a final fairness hearing on the settlement for May 25, 2021. The settlement remains subject to notice to class members in the two actions. The settlement is contingent upon final approval by the courts in both the Federal Action and the Delaware Action. The Company will make the $90 million aggregate settlement payment in February 2021, but it will not be distributed to class members unless and until the settlement is finally approved by the courts in both the Federal Action and the Delaware Action and not subject to any further appeal."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Willis Towers Watson Merger-Related Securities Litigation",
+      "text": "During the three and twelve months ended December 31, 2020, the Company recognized $50 million and $65 million respectively, of expense, net of $25 million of insurance and other recoveries. Additional insurance recoveries are possible."
+     },
+     {
+      "heading": true,
+      "ord": 27,
+      "text": "Stanford Financial Group"
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Stanford Financial Group",
+      "text": "The Company was named as a defendant in 15 similar lawsuits relating to the collapse of The Stanford Financial Group ('Stanford'), for which Willis of Colorado, Inc. acted as broker of record on certain lines of insurance. The complaints in these actions generally alleged that the defendants actively and materially aided Stanford's alleged fraud by providing Stanford with certain letters regarding coverage that they knew would be used to help retain or attract actual or prospective Stanford client investors. The complaints further alleged that these letters, which contained statements about Stanford and the insurance policies that the defendants placed for Stanford, contained untruths and omitted material facts and were drafted in this manner to help Stanford promote and sell its allegedly fraudulent certificates of deposit. The plaintiffs in these actions sought overlapping damages, representing either the entirety or a portion of the approximately $4.6 billion in total alleged collective losses incurred by investors in Stanford certificates of deposit, notwithstanding the fact that Legacy Willis acted as broker of record for only a portion of time that Stanford issued certificates of deposit."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Stanford Financial Group",
+      "text": "On March 31, 2016, the Company entered into a settlement in principle, as reflected in a Settlement Term Sheet, relating to the Stanford litigation. The Company agreed to the Settlement Term Sheet to eliminate the distraction, burden, expense and uncertainty of further litigation. In particular, the settlement and the related bar orders described below would enable the Company to conduct itself with the bar orders' protection from the continued overhang of matters alleged to have occurred over a decade ago. Further, the Settlement Term Sheet provided that the parties understood and agreed that there was no admission of liability or wrongdoing by the Company. The Company expressly denies any liability or wrongdoing with respect to the matters alleged in the Stanford litigation."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Stanford Financial Group",
+      "text": "On or about August 31, 2016, the parties to the settlement signed a formal Settlement Agreement memorializing the terms of the settlement as originally set forth in the Settlement Term Sheet. The parties to the Settlement Agreement are Ralph S. Janvey (in his capacity as the Court-appointed receiver (the 'Receiver') for The Stanford Financial Group and its affiliated entities in receivership (collectively, 'Stanford')), the Official Stanford Investors Committee, Samuel Troice, Martha Diaz, Paula Gilly-Flores, Punga Punga Financial, Ltd., Manuel Canabal, Daniel Gomez Ferreiro and Promotora Villa Marina, C.A. (collectively, 'Plaintiffs'), on the one hand, and Willis Towers Watson Public Limited Company (formerly Willis Group Holdings Public Limited Company), Willis Limited, Willis North America Inc., Willis of Colorado, Inc. and the Willis associate referenced above (collectively, 'Defendants'), on the other hand. Under the terms of the Settlement Agreement, the parties agreed to settle and dismiss all current or future claims arising from or related to Stanford in exchange for a one-time cash payment to the Receiver by the Company of $120 million to be distributed to all Stanford investors who have claims recognized by the Receiver pursuant to the distribution plan in place at the time the payment was made."
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Stanford Financial Group",
+      "text": "The Settlement Agreement also provided the parties' agreement to seek the Court's entry of bar orders prohibiting any continued or future litigation against the Defendants and their related parties of claims relating to Stanford, whether asserted or not. The terms of the bar orders therefore would prohibit all Stanford-related litigation, and not just the filed actions, but including any pending matters and any actions that may be brought in the future. Final Court approval of these bar orders was a condition of the settlement."
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Stanford Financial Group",
+      "text": "On September 7, 2016, Plaintiffs filed with the Court a motion to approve the settlement. On October 19, 2016, the Court preliminarily approved the settlement. Several of the plaintiffs in the other actions above objected to the settlement, and a hearing to consider final approval of the settlement was held on January 20, 2017, after which the Court reserved decision. On August 23, 2017, the Court approved the settlement, including the bar orders. Several of the objectors appealed the settlement approval and bar orders to the Fifth Circuit. Oral argument on the appeals was heard on December 3, 2018, and, on July 22, 2019, the Fifth Circuit affirmed the approval of the settlement, including the bar orders. On August 5, 2019, certain of the plaintiff-appellants filed a petition for rehearing by the Fifth Circuit en banc (the 'Petition'). On August 19, 2019, the Fifth Circuit requested a response to the Petition. On August 29, 2019, the Receiver filed a response to the Petition. On December 19, 2019, the Fifth Circuit granted the Petition (treating it as a petition for panel rehearing), withdrew its July 22, 2019 opinion, and substituted a new opinion that also affirmed the approval of the settlement, including the bar orders. On January 2, 2020, certain of the plaintiff-appellants filed another petition for rehearing by the Fifth Circuit en banc (the 'Second Petition'), in which the other plaintiff-appellants joined. On January 21, 2020, the Fifth Circuit denied the Second Petition. On June 19, 2020, the plaintiff-appellants filed petitions for writ of certiorari with the United States Supreme Court. On September 10, 2020, the Supreme Court requested responses to the petitions for writ of certiorari, which were filed on November 6, 2020. On December 14, 2020, the Supreme Court denied the petitions. On January 12, 2021, the Company made the $120 million settlement payment. The terms of the bar orders that are a part of the settlement prohibit any claims or litigation related to this matter from being maintained or brought against the Company."
+     },
+     {
+      "heading": true,
+      "ord": 33,
+      "text": "Aviation Broking Competition Investigations"
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Aviation Broking Competition Investigations",
+      "text": "In October 2017, the European Commission ('Commission') disclosed to us that it has initiated civil investigation proceedings in respect of a suspected infringement of E.U. competition rules involving several broking firms, including our principal U.K. broking subsidiary and one of its parent entities. In particular, the Commission has stated that the civil proceedings concern the exchange of commercially sensitive information between competitors in relation to aviation and aerospace insurance and reinsurance broking products and services in the European Economic Area, as well as possible coordination between competitors. In November 2020, the Commission advised us that it has decided to close the proceedings against us without taking further action."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Aviation Broking Competition Investigations",
+      "text": "Since 2017, we have become aware that other countries are conducting their own investigations of the same or similar alleged conduct, including, without limitation, Brazil. In January 2019, the Brazil Conselho Administrativo de Defesa Economica ('CADE') launched an administrative proceeding to investigate alleged sharing of competitive and commercially sensitive information in the insurance and reinsurance brokerage industry for aviation and aerospace and related ancillary services. The CADE identified 11 entities under investigation, including Willis Group Limited, one of our U.K. subsidiaries."
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "Aviation Broking Competition Investigations",
+      "text": "Given the status of the above-noted investigations, the Company is currently unable to assess the terms on which they will be resolved, or how any other regulatory matter or civil claims emanating from the conduct being investigated will be resolved, and thus is unable to provide an estimate of the reasonably possible loss or range of loss."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1140536/000156459021007578/wltw-10k_20201231.htm"
+ },
+ "terms_not_found": [
+  "markets",
+  "activities",
+  "address",
+  "announced",
+  "associated",
+  "authority",
+  "commenced",
+  "consultancy",
+  "consulting",
+  "customers",
+  "expansion",
+  "finding",
+  "findings",
+  "first",
+  "implementing",
+  "include",
+  "mandatory",
+  "market",
+  "performance",
+  "perimeter",
+  "process",
+  "providers"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "UK CMA; UK FCA",
+  "filings_with_mention": 10,
+  "first_mention": {
+   "accession": "0001140536-17-000034",
+   "filed_date": "2017-11-06",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "In September 2017, the FCA announced that it would make a market investigation referral with respect to the investment consulting industry to the U.K. Competition & Markets Authority (the 'CMA'). The CMA then commenced a market investigation, and the Company is currently cooperating with the investigation.",
+   "paragraph_id": "par_578bf4d964316a53",
+   "paragraph_text": "In September 2017, the FCA announced that it would make a market investigation referral with respect to the investment consulting industry to the U.K. Competition & Markets Authority (the 'CMA'). The CMA then commenced a market investigation, and the Company is currently cooperating with the investigation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1140536/000114053617000034/wltw-20170930_10q.htm"
+  },
+  "id": "inq_3ec4a3c6dad8d9ae",
+  "last_mention": [
+   {
+    "accession": "0001564590-20-006736",
+    "filed_date": "2020-02-26",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "In September 2017, the FCA announced that it would make a referral with respect to the investment consulting industry to the U.K. Competition & Markets Authority (the 'CMA').",
+    "paragraph_id": "par_30efbd3cb251f58f",
+    "paragraph_text": "In September 2017, the FCA announced that it would make a referral with respect to the investment consulting industry to the U.K. Competition & Markets Authority (the 'CMA').",
+    "url": "https://www.sec.gov/Archives/edgar/data/1140536/000156459020006736/wltw-10k_20191231.htm"
+   },
+   {
+    "accession": "0001564590-20-006736",
+    "filed_date": "2020-02-26",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "The CMA released its final report on December 12, 2018, finding that there is an adverse effect on competition. To address these findings, the CMA has set out certain remedies, including mandatory tendering when trustees first purchase fiduciary management services, the reporting of investment performance to customers using a set of common standards, transparency in reporting of fees in fiduciary management and the expansion of the FCA's regulatory perimeter to include the main activities of investment consultancy and fiduciary management providers. The Company is generally supportive of these proposed remedies. The CMA issued its final order setting out these remedies on June 10, 2019. The Company is now in the process of implementing these remedies. The costs associated with these remedies are not expected to have a material impact on the Company's consolidated financial statements.",
+    "paragraph_id": "par_3180bdd5e73766fe",
+    "paragraph_text": "The CMA released its final report on December 12, 2018, finding that there is an adverse effect on competition. To address these findings, the CMA has set out certain remedies, including mandatory tendering when trustees first purchase fiduciary management services, the reporting of investment performance to customers using a set of common standards, transparency in reporting of fees in fiduciary management and the expansion of the FCA's regulatory perimeter to include the main activities of investment consultancy and fiduciary management providers. The Company is generally supportive of these proposed remedies. The CMA issued its final order setting out these remedies on June 10, 2019. The Company is now in the process of implementing these remedies. The costs associated with these remedies are not expected to have a material impact on the Company's consolidated financial statements.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1140536/000156459020006736/wltw-10k_20191231.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 20,
+  "merged_from": [
+   "inq_ff38b94a0f384bf2"
+  ],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "UK CMA: investment consulting market investigation"
+ },
+ "ticker": "WTW",
+ "truncated": false,
+ "verify_version": "1"
+}

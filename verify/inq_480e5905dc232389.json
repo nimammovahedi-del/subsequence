@@ -1,0 +1,396 @@
+{
+ "cik": "0000875045",
+ "company_name": "BIOGEN INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "average"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "In 2017, 2018 and 2019 we filed patent infringement proceedings relating to TECFIDERA Orange-Book listed patents pursuant to the Drug Price Competition and Patent Term Restoration Act of 1984, commonly known as the Hatch-Waxman Act, against Accord Healthcare Inc., Alkem Laboratories Ltd., Amneal Pharmaceuticals LLC, Aurobindo Pharma U.S.A., Inc., Cipla Limited, Glenmark Pharmaceuticals Ltd., Graviti Pharmaceuticals Pvt."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "In January 2020 the Delaware Court entered judgment that Banner's drug product does not infringe the '001 patent."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "drug"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "In May 2010 Biogen MA Inc. (formerly Biogen Idec MA Inc.) filed a complaint in the U.S. District Court for the District of New Jersey alleging infringement by Bayer Healthcare Pharmaceuticals Inc. (Bayer) (manufacturer, marketer and seller of BETASERON and manufacturer of EXTAVIA), EMD Serono, Inc. (EMD Serono) (manufacturer, marketer and seller of REBIF), Pfizer (co-marketer of REBIF) and Novartis Pharmaceuticals Corp. (Novartis) (marketer and seller of EXTAVIA) of our U.S. Patent No. 7,588,755 ('755 Patent), which claims the use of interferon beta for immunomodulation or treating a viral condition, viral disease, cancers or tumors."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "manufacturer"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "medicaid"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "prices"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "rebate"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000875045-20-000005",
+  "filed_date": "2020-02-06",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 208,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "For a discussion of legal matters as of December 31, 2019, please read Note 20, Litigation, to our consolidated financial statements included in this report, which is incorporated into this item by reference."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 20"
+   },
+   {
+    "characters": 12894,
+    "kind": "contingencies",
+    "method": "ixbrl:LegalMattersAndContingenciesTextBlock",
+    "paragraph_count": 42,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We are currently involved in various claims and legal proceedings, including the matters described below. For information as to our accounting policies relating to claims and legal proceedings, including use of estimates and contingencies, please read Note 1, Summary of Significant Accounting Policies, to these consolidated financial statements."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "With respect to some loss contingencies, an estimate of the possible loss or range of loss cannot be made until management has further information, including, for example, (i) which claims, if any, will survive dispositive motion practice; (ii) information to be obtained through discovery; (iii) information as to the parties' damages claims and supporting evidence; (iv) the parties' legal theories; and (v) the parties' settlement positions."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "The claims and legal proceedings in which we are involved also include challenges to the scope, validity or enforceability of the patents relating to our products, pipeline or processes, and challenges to the scope, validity or enforceability of the patents held by others. These include claims by third parties that we infringe their patents. An adverse outcome in any of these proceedings could result in one or more of the following and have a material impact on our business or consolidated results of operations and financial position: (i) loss of patent protection; (ii) inability to continue to engage in certain activities; and (iii) payment of significant damages, royalties, penalties and/or license fees to third parties."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Loss Contingencies"
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "IMRALDI Patent Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "IMRALDI Patent Litigation",
+      "text": "In September 2018 Fresenius Kabi Deutschland GmbH (Fresenius Kabi) commenced proceedings for damages and injunctive relief against Biogen France SAS in the Tribunal de Grande Instance de Paris, alleging that IMRALDI, the adalimumab biosimilar product of Samsung Bioepis UK Limited that Biogen has commercialized in Europe, infringes the French counterpart of European Patent No. 3 148 510 (the '510 Patent), which was issued in June 2018 and expires in May 2035. No hearing on the merits has been scheduled."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "IMRALDI Patent Litigation",
+      "text": "In October 2018 Fresenius Kabi commenced preliminary injunction proceedings against Biogen (Denmark) Manufacturing ApS and Biogen Denmark A/S in Denmark's Maritime and Commercial High Court alleging infringement of Danish Utility Models. In June 2019 the Danish court denied Fresenius Kabi's request for a preliminary injunction and Fresenius Kabi has appealed that decision."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "IMRALDI Patent Litigation",
+      "text": "In November 2018 Fresenius Kabi commenced infringement proceedings for damages and injunctive relief against Biogen Italia S.R.L. in the District Court of Milan relating to the Italian counterpart of the '510 Patent, and against Biogen GmbH in the Düsseldorf Regional Court relating to the German counterpart of the '510 Patent. In Italy, Fresenius Kabi has surrendered the Italian counterpart of the '510 Patent and has moved to dismiss its infringement action. A hearing in the proceeding in Germany has not yet been set but is expected to occur after a decision on our pending opposition to the '510 patent in the EPO."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "IMRALDI Patent Litigation",
+      "text": "In July 2019 Gedeon Richter PLC (Gedeon Richter) commenced proceedings against Biogen GmbH in the Düsseldorf Regional Court alleging infringement of the German counterpart of European Patent No. 3 212 667 (the '667 Patent), which was issued in September 2018 and expires in October 2035, and seeking damages and injunctive relief. A hearing has been set for November 2020."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "IMRALDI Patent Litigation",
+      "text": "In July 2019 Biogen Idec Ltd. (Biogen UK) and Samsung Bioepis UK Limited filed an action in the United Kingdom Patents Court to revoke the United Kingdom (U.K.) counterpart of the '667 Patent. In January 2020 the U.K. court revoked the patent."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "IMRALDI Patent Litigation",
+      "text": "In August 2019 Biogen B.V. (Netherlands) and Samsung Bioepis UK Limited filed an action in the District Court of the Hague, Netherlands to revoke the Dutch counterpart of the '667 Patent. Gedeon Richter filed a separate action for infringement in the same court and a hearing in both cases has been set for May 2020."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "IMRALDI Patent Litigation",
+      "text": "An estimate of the possible loss or range of loss in the pending IMRALDI patent litigation described above cannot be made at this time."
+     },
+     {
+      "heading": true,
+      "ord": 12,
+      "text": "Qui Tam Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Qui Tam Litigation",
+      "text": "In July 2015 a qui tam action filed by Michael Bawduniak on behalf of the U.S. and certain states was unsealed by the U.S. District Court for the District of Massachusetts. The action alleges sales and promotional activities in violation of the federal False Claims Act and state law counterparts and seeks single and treble damages, civil penalties, interest, attorneys' fees and costs. No trial date has been set. The U.S. has not made an intervention decision. An estimate of the possible loss or range of loss cannot be made at this time."
+     },
+     {
+      "heading": true,
+      "ord": 14,
+      "text": "Dispute with Former Convergence Shareholders"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Dispute with Former Convergence Shareholders",
+      "text": "In November and December 2019 Shareholder Representative Services LLC, on behalf of the former shareholders of Convergence, sent us correspondence asserting claims of $200.0 million for alleged breach of the contract under which we acquired Convergence. We dispute the claims."
+     },
+     {
+      "heading": true,
+      "ord": 16,
+      "text": "Other Matters"
+     },
+     {
+      "heading": true,
+      "ord": 17,
+      "text": "Petition for Inter Partes Review"
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Petition for Inter Partes Review",
+      "text": "In July 2018 Mylan Pharmaceuticals, Inc. (Mylan) filed a petition that was granted by the U.S. Patent Trial and Appeal Board (PTAB) for inter partes review of our U.S. Patent No. 8,399,514 (the '514 Patent), which covers treatment of MS with 480 mg of dimethyl fumarate per day as provided for in our TECFIDERA label. Sawai USA, Inc. and Sawai Pharmaceutical Co. Ltd. were later joined as petitioners, but in January 2020 the PTAB terminated their involvement in the proceeding. A hearing on Mylan's petition was held in November 2019 and on February 5, 2020, the PTAB issued a final written decision upholding the patentability of the '514 Patent."
+     },
+     {
+      "heading": true,
+      "ord": 19,
+      "text": "Hatch-Waxman Act Litigation relating to TECFIDERA Orange-Book Listed Patents"
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Hatch-Waxman Act Litigation relating to TECFIDERA Orange-Book Listed Patents",
+      "text": "In 2017, 2018 and 2019 we filed patent infringement proceedings relating to TECFIDERA Orange-Book listed patents pursuant to the Drug Price Competition and Patent Term Restoration Act of 1984, commonly known as the Hatch-Waxman Act, against Accord Healthcare Inc., Alkem Laboratories Ltd., Amneal Pharmaceuticals LLC, Aurobindo Pharma U.S.A., Inc., Cipla Limited, Glenmark Pharmaceuticals Ltd., Graviti Pharmaceuticals Pvt. Ltd., Hetero USA, Inc., Lupin Atlantis Holdings SA, Macleods Pharmaceuticals, Ltd., MSN Laboratories Pvt. Ltd., Pharmathen S.A., Prinston Pharmaceutical Inc., Sandoz Inc., Sawai USA, Inc., Shipla Medicare Limited, Slayback Pharma LLC, Torrent Pharmaceuticals Ltd., TWi Pharmaceuticals, Inc., Windlas Healthcare Pvt. Ltd. and Zydus Pharmaceuticals (USA) Inc. (the Delaware Defendants) in the U.S. District Court for the District of Delaware (the Delaware Court) and against Mylan in the U.S. District Court for the Northern District of West Virginia. The litigation against Aurobindo Pharma U.S.A., Inc., Glenmark Pharmaceuticals Ltd. and Sawai USA was dismissed in the fourth quarter of 2019."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Hatch-Waxman Act Litigation relating to TECFIDERA Orange-Book Listed Patents",
+      "text": "A trial against the remaining Delaware Defendants was held in the Delaware Court in December 2019 and we are awaiting a decision."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Hatch-Waxman Act Litigation relating to TECFIDERA Orange-Book Listed Patents",
+      "text": "A trial is ongoing in the West Virginia action against Mylan."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Hatch-Waxman Act Litigation relating to TECFIDERA Orange-Book Listed Patents",
+      "text": "We have entered into settlement agreements with some of the Delaware Defendants and we now anticipate market entry of a generic product equivalent to TECFIDERA before the '514 Patent expires in February 2028."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Hatch-Waxman Act Litigation relating to TECFIDERA Orange-Book Listed Patents",
+      "text": "In December 2018 we filed an action under the Hatch-Waxman Act against Banner Life Sciences LLC (Banner) for infringement of our U.S. Patent No. 7,619,001 (the '001 patent) expiring on June 20, 2020, and claiming treatment of MS with dimethyl fumarate or methyl hydrogen fumarate or a combination thereof. In January 2020 the Delaware Court entered judgment that Banner's drug product does not infringe the '001 patent. We have appealed the decision."
+     },
+     {
+      "heading": true,
+      "ord": 25,
+      "text": "European Patent Office Oppositions"
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "European Patent Office Oppositions",
+      "text": "In 2016 the EPO revoked our European patent number 2 137 537 (the '537 Patent), which covers the treatment of MS with 480 mg of dimethyl fumarate as provided for in our TECFIDERA label. We have appealed to the Technical Boards of Appeal of the EPO and a hearing has been set for March 2020."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "European Patent Office Oppositions",
+      "text": "In March 2018 the EPO revoked Forward Pharma's European Patent No. 2 801 355, which expires in October 2025. Forward Pharma has filed an appeal to the Technical Boards of Appeal of the EPO and a hearing has been set for June 2020. For additional information regarding this matter, please read Note 6, Intangible Assets and Goodwill, to these consolidated financial statements."
+     },
+     {
+      "heading": true,
+      "ord": 28,
+      "text": "TYSABRI Patent Revocation Matters"
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "TYSABRI Patent Revocation Matters",
+      "text": "In November 2017 Bioeq GMBH, affiliated with the Polpharma Group, brought an action in the Polish Patent Office seeking to revoke Polish Patent Number 215263 (the Polish '263 Patent), corresponding to our European Patent Number 1 485 127 (the E.U. '127 Patent) and covering administration of natalizumab (TYSABRI) to treat MS. The Polish '263 Patent expires in February 2023. No hearing on the merits has been set in this matter."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "TYSABRI Patent Revocation Matters",
+      "text": "Swiss Pharma International AG, also affiliated with the Polpharma Group, filed actions in the District Court of the Hague, Netherlands (January 2016), the German Patents Court (March 2016) and the Commercial Court of Rome (November 2017) seeking to invalidate the Dutch, German and Italian counterparts, respectively, of the E.U. '127 Patent, which also cover administration of natalizumab (TYSABRI) to treat MS and expire in February 2023. The Dutch and German counterparts were ruled invalid. The decision in the Dutch action was affirmed on appeal and a hearing has been set for July 2020 in our appeal in the German action. No date for a hearing on the merits has been set in the Italian action."
+     },
+     {
+      "heading": true,
+      "ord": 31,
+      "text": "'755 Patent Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "'755 Patent Litigation",
+      "text": "In May 2010 Biogen MA Inc. (formerly Biogen Idec MA Inc.) filed a complaint in the U.S. District Court for the District of New Jersey alleging infringement by Bayer Healthcare Pharmaceuticals Inc. (Bayer) (manufacturer, marketer and seller of BETASERON and manufacturer of EXTAVIA), EMD Serono, Inc. (EMD Serono) (manufacturer, marketer and seller of REBIF), Pfizer (co-marketer of REBIF) and Novartis Pharmaceuticals Corp. (Novartis) (marketer and seller of EXTAVIA) of our U.S. Patent No. 7,588,755 ('755 Patent), which claims the use of interferon beta for immunomodulation or treating a viral condition, viral disease, cancers or tumors. The complaint seeks monetary damages, including lost profits and royalties."
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "'755 Patent Litigation",
+      "text": "Bayer, Pfizer, Novartis and EMD Serono all filed counterclaims seeking declaratory judgments of patent invalidity and non-infringement and seeking monetary relief in the form of costs and attorneys' fees. Bayer had previously filed a complaint against us in the same court, on May 27, 2010, seeking a declaratory judgment that it does not infringe the '755 Patent and that the '755 Patent is invalid, and seeking monetary relief in the form of attorneys' fees, costs and expenses."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "'755 Patent Litigation",
+      "text": "In September 2018 the trial court entered judgment against EMD Serono and Pfizer that the '755 Patent is infringed and valid and ordered a new trial on damages. EMD Serono and Pfizer filed an appeal in the U.S. Court of Appeals for the Federal Circuit and oral argument is scheduled for March 2020. The trial court has not yet scheduled the new damages trial or a trial against Bayer and Novartis."
+     },
+     {
+      "heading": true,
+      "ord": 35,
+      "text": "Government Matters"
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "Government Matters",
+      "text": "We have learned that state and U.S. governmental authorities are investigating our sales and promotional practices and have received related subpoenas. We are cooperating with the investigation."
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "Government Matters",
+      "text": "We have received subpoenas and other requests from the U.S. government for documents and information relating to our relationship with non-profit organizations that assist patients taking drugs sold by Biogen and the government has challenged some of our contributions to these organizations. We are cooperating with the investigation and have participated in preliminary discussions with the government regarding potential resolution of aspects of the matter. We have accrued the amount of our best estimate of the minimum probable loss in this matter."
+     },
+     {
+      "heading": true,
+      "ord": 38,
+      "text": "Tax Matter"
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Tax Matter",
+      "text": "In the second quarter of 2018 the State Treasury of Goias, Brazil issued tax assessments for the period 2013 through February 2018 relating to tax on the circulation of goods and totaling approximately $70.0 million including interest and penalties. We dispute the assessments and have filed defenses with the Administrative Court of Appeals for the State of Goias, which are pending. We have not formed an opinion that an unfavorable outcome of the dispute is either probable or remote."
+     },
+     {
+      "heading": true,
+      "ord": 40,
+      "text": "Product Liability and Other Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "Product Liability and Other Legal Proceedings",
+      "text": "We are also involved in product liability claims and other legal proceedings generally incidental to our normal business activities. While the outcome of any of these proceedings cannot be accurately predicted, we do not believe the ultimate resolution of any of these existing matters would have a material adverse effect on our business or financial condition."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504520000005/biib-20191231x10k.htm"
+ },
+ "terms_not_found": [
+  "average",
+  "medicaid",
+  "prices",
+  "rebate"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "DOJ",
+  "filings_with_mention": 10,
+  "first_mention": {
+   "accession": "0000875045-16-000065",
+   "filed_date": "2016-07-21",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "On July 1, 2016, we received civil investigative demands from the federal government for documents and information relating to our treatment of certain service agreements with wholesalers when calculating and reporting Average Manufacturer Prices in connection with the Medicaid Drug Rebate Program. We are in the process of responding to the government.",
+   "paragraph_id": "par_2bfe2bb82d459e2e",
+   "paragraph_text": "On July 1, 2016, we received civil investigative demands from the federal government for documents and information relating to our treatment of certain service agreements with wholesalers when calculating and reporting Average Manufacturer Prices in connection with the Medicaid Drug Rebate Program. We are in the process of responding to the government.",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504516000065/biib-2016630x10q.htm"
+  },
+  "id": "inq_480e5905dc232389",
+  "last_mention": [
+   {
+    "accession": "0000875045-19-000017",
+    "filed_date": "2019-04-24",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In July 2016 we received civil investigative demands from the federal government for documents and information relating to our treatment of certain service agreements with wholesalers when calculating and reporting Average Manufacturer Prices in connection with the Medicaid Drug Rebate Program. We are cooperating with the government.",
+    "paragraph_id": "par_2acf7740e27a1dcd",
+    "paragraph_text": "In July 2016 we received civil investigative demands from the federal government for documents and information relating to our treatment of certain service agreements with wholesalers when calculating and reporting Average Manufacturer Prices in connection with the Medicaid Drug Rebate Program. We are cooperating with the government.",
+    "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504519000017/biib-2019331x10q.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 10,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Federal government: AMP reporting civil investigative demands"
+ },
+ "ticker": "BIIB",
+ "truncated": false,
+ "verify_version": "1"
+}

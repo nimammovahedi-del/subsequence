@@ -1,0 +1,930 @@
+{
+ "cik": "0001020569",
+ "company_name": "IRON MOUNTAIN INC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "french"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "Brooklyn Fire (Recall)"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "On January 31, 2015, a former Recall leased facility located in Brooklyn, New York was completely destroyed by a fire."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "recall"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "Although our warehouse legal liability insurer has reserved its rights to contest coverage related to certain types of potential claims, we believe we carry adequate insurance."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "We believe we carry adequate insurance and do not expect that this event will have a material impact to our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "We believe we carry adequate insurance to cover any losses resulting from the fire."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "adequate"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "Although our warehouse legal liability insurer has reserved its rights to contest coverage related to certain types of potential claims, we believe we carry adequate insurance."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "We believe we carry adequate insurance and do not expect that this event will have a material impact to our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "We believe we carry adequate insurance to cover any losses resulting from the fire."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "carry"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "charge"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "civil"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "We believe we carry adequate insurance and do not expect that this event will have a material impact to our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "condition"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "conducted"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "At December 31, 2019 and 2018 there were $43,127 and $41,328, respectively, of self-insurance accruals reflected in Accrued expenses on our Consolidated Balance Sheets."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "We believe we carry adequate insurance and do not expect that this event will have a material impact to our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Revenues from our operations at this facility represent less than 0.5% of our consolidated revenues."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Our policy related to business interruption insurance recoveries is to record gains within Other expense (income), net in our Consolidated Statements of Operations and proceeds received within cash flows from operating activities in our Consolidated Statements of Cash Flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Our policy with respect to involuntary conversion of property, plant and equipment is to record any gain or loss within (Gain) loss on disposal/write-down of property, plant and equipment, net within operating income in our Consolidated Statements of Operations and proceeds received within cash flows from investing activities within our Consolidated Statements of Cash Flows."
+    }
+   ],
+   "sentences_with_term": 7,
+   "term": "consolidated"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "corresponding"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "Although our warehouse legal liability insurer has reserved its rights to contest coverage related to certain types of potential claims, we believe we carry adequate insurance."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "coverage"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "criminal"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "In the notification of assessment, the Dutch tax authorities have asserted that (i) we inappropriately deferred VAT for goods imported under Article 23 for certain of our customers between March 2017 and August 2018 and (ii) we are liable for the amount of VAT related to those goods for which VAT was inappropriately deferred."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "We have been sued by six customers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "We have also received correspondence from other affected customers, including certain customers demanding payment under various theories of liability."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "Approximately 900,000 cartons of customer records were lost impacting approximately 1,200 customers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "We have also received correspondence from other customers, under various theories of liability."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "customers"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "defend"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "We have also received correspondence from other affected customers, including certain customers demanding payment under various theories of liability."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "demanding"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "As a result of the quick response by local fire authorities, the fire was contained before the entire facility was destroyed and all employees were safely evacuated; however, a number of first responders lost their lives, or in some cases, were severely injured."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "On January 31, 2015, a former Recall leased facility located in Brooklyn, New York was completely destroyed by a fire."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "destroyed"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "In certain instances, we remit import VAT to the Dutch tax authorities and subsequently are reimbursed by the entity on behalf of which the goods are being imported."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "In other instances, however, the payment of VAT may be deferred and paid upon the sale of the goods to the ultimate end customer in cases where the entity receiving the goods holds a valid license allowing for the deferment of VAT (referred to as an Article 23 license)."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "entity"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "We believe we carry adequate insurance and do not expect that this event will have a material impact to our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "event"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "We believe we carry adequate insurance and do not expect that this event will have a material impact to our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "expect"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "expectation"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "The measurement of these costs requires the consideration of historical cost experience and judgments about the present and expected levels of cost per claim."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "expected"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "On November 4, 2011, we experienced a fire at a facility we leased in Aprilia, Italy."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "The facility primarily stored archival and inactive business records for local area businesses."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "On February 5, 2014, we experienced a fire at a facility we own in Buenos Aires, Argentina."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "As a result of the quick response by local fire authorities, the fire was contained before the entire facility was destroyed and all employees were safely evacuated; however, a number of first responders lost their lives, or in some cases, were severely injured."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Revenues from our operations at this facility represent less than 0.5% of our consolidated revenues."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "In December 2018, we received insurance proceeds of approximately $13,700 related to the involuntary conversion of assets included in the facility and, as a result, we recorded a gain on disposal/write-down of property, plant and equipment, net of $8,814 during the fourth quarter of 2018."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "On January 31, 2015, a former Recall leased facility located in Brooklyn, New York was completely destroyed by a fire."
+    }
+   ],
+   "sentences_with_term": 7,
+   "term": "facility"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "We believe we carry adequate insurance and do not expect that this event will have a material impact to our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "financial"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "We believe we carry adequate insurance and do not expect that this event will have a material impact to our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Our policy related to business interruption insurance recoveries is to record gains within Other expense (income), net in our Consolidated Statements of Operations and proceeds received within cash flows from operating activities in our Consolidated Statements of Cash Flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Our policy with respect to involuntary conversion of property, plant and equipment is to record any gain or loss within (Gain) loss on disposal/write-down of property, plant and equipment, net within operating income in our Consolidated Statements of Operations and proceeds received within cash flows from investing activities within our Consolidated Statements of Cash Flows."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "flows"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "We believe we carry adequate insurance and do not expect that this event will have a material impact to our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "impact"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "impacted"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Our policy related to business interruption insurance recoveries is to record gains within Other expense (income), net in our Consolidated Statements of Operations and proceeds received within cash flows from operating activities in our Consolidated Statements of Cash Flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Our policy with respect to involuntary conversion of property, plant and equipment is to record any gain or loss within (Gain) loss on disposal/write-down of property, plant and equipment, net within operating income in our Consolidated Statements of Operations and proceeds received within cash flows from investing activities within our Consolidated Statements of Cash Flows."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "income"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "A portion of the defense and/or settlement costs associated with such litigation is covered by various commercial liability insurance policies purchased by us and, in limited cases, indemnification from third parties."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "At December 31, 2019 and 2018 there were $43,127 and $41,328, respectively, of self-insurance accruals reflected in Accrued expenses on our Consolidated Balance Sheets."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "A portion of the defense and/or settlement costs associated with such litigation is covered by various commercial liability insurance policies purchased by us and, in limited cases, indemnification from third parties."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "We believe it is reasonably possible that we could incur aggregate losses in addition to amounts currently accrued for all matters up to an additional $6,000 over the next several years, of which certain amounts would be covered by insurance or indemnity arrangements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "Although our warehouse legal liability insurer has reserved its rights to contest coverage related to certain types of potential claims, we believe we carry adequate insurance."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "We believe we carry adequate insurance and do not expect that this event will have a material impact to our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "In December 2018, we received insurance proceeds of approximately $13,700 related to the involuntary conversion of assets included in the facility and, as a result, we recorded a gain on disposal/write-down of property, plant and equipment, net of $8,814 during the fourth quarter of 2018."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "We believe we carry adequate insurance to cover any losses resulting from the fire."
+    }
+   ],
+   "sentences_with_term": 9,
+   "term": "insurance"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "items"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "known"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "On November 4, 2011, we experienced a fire at a facility we leased in Aprilia, Italy."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "On January 31, 2015, a former Recall leased facility located in Brooklyn, New York was completely destroyed by a fire."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "leased"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "A portion of the defense and/or settlement costs associated with such litigation is covered by various commercial liability insurance policies purchased by us and, in limited cases, indemnification from third parties."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "We account for these costs primarily through actuarial methods, which develop estimates of the undiscounted liability for claims incurred, including those claims incurred but not reported."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "A portion of the defense and/or settlement costs associated with such litigation is covered by various commercial liability insurance policies purchased by us and, in limited cases, indemnification from third parties."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Netherlands VAT Liability"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "In June 2019, we received a notification of assessment from tax and customs authorities in the Netherlands related to VAT liability of approximately 16,800 Euros primarily related to the years ending December 31, 2018 and 2017."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "We have also received correspondence from other affected customers, including certain customers demanding payment under various theories of liability."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "Although our warehouse legal liability insurer has reserved its rights to contest coverage related to certain types of potential claims, we believe we carry adequate insurance."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "We deny any liability with respect to the fire and we have referred these claims to our warehouse legal liability insurer for an appropriate response."
+    }
+   ],
+   "sentences_with_term": 11,
+   "term": "liability"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "We are involved in litigation from time to time in the ordinary course of business."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "A portion of the defense and/or settlement costs associated with such litigation is covered by various commercial liability insurance policies purchased by us and, in limited cases, indemnification from third parties."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Litigation-General"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "We are involved in litigation from time to time in the ordinary course of business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "A portion of the defense and/or settlement costs associated with such litigation is covered by various commercial liability insurance policies purchased by us and, in limited cases, indemnification from third parties."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "litigation"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "The facility primarily stored archival and inactive business records for local area businesses."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "Despite quick response by local fire authorities, damage to the building was extensive, and the building and its contents were a total loss."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "As a result of the quick response by local fire authorities, the fire was contained before the entire facility was destroyed and all employees were safely evacuated; however, a number of first responders lost their lives, or in some cases, were severely injured."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "local"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "In the opinion of management, no material legal proceedings are pending to which we, or any of our properties, are subject."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "We believe we carry adequate insurance and do not expect that this event will have a material impact to our consolidated financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "material"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "negligence"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "non-compliance"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "owner"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "In other instances, however, the payment of VAT may be deferred and paid upon the sale of the goods to the ultimate end customer in cases where the entity receiving the goods holds a valid license allowing for the deferment of VAT (referred to as an Article 23 license)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "We have also received correspondence from other affected customers, including certain customers demanding payment under various theories of liability."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "payment"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "regulations"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001020569-20-000029",
+  "filed_date": "2020-02-13",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 425,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We are involved in litigation from time to time in the ordinary course of business. A portion of the defense and/or settlement costs associated with such litigation is covered by various commercial liability insurance policies purchased by us and, in limited cases, indemnification from third parties. In the opinion of management, no material legal proceedings are pending to which we, or any of our properties, are subject."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": null
+   },
+   {
+    "characters": 8707,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 20,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We have certain contractual obligations related to purchase commitments which require minimum payments as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Year | Purchase Commitments(1)\n2020 | $ | 134,127\n2021 | 68,208\n2022 | 32,480\n2023 | 2,004\n2024 | 1,985\nThereafter | 340\n$ | 239,144"
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "______________________________________________________________________"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "______________________________________________________________________",
+      "text": "(1) Purchase commitments (i) include obligations for future construction costs associated with the expansion of our Global Data Center Business, which represent a significant amount of the purchase commitments due in 2020 and (ii) exclude our operating and financing lease obligations (see Note 2.m.)."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "b. Self-Insured Liabilities"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "b. Self-Insured Liabilities",
+      "text": "We are self-insured up to certain limits for costs associated with workers' compensation claims, vehicle accidents, property and general business liabilities, and benefits paid under employee healthcare and short-term disability programs. At December 31, 2019 and 2018 there were $43,127 and $41,328, respectively, of self-insurance accruals reflected in Accrued expenses on our Consolidated Balance Sheets. The measurement of these costs requires the consideration of historical cost experience and judgments about the present and expected levels of cost per claim. We account for these costs primarily through actuarial methods, which develop estimates of the undiscounted liability for claims incurred, including those claims incurred but not reported. These methods provide estimates of future claim costs based on claims incurred as of the balance sheet date."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "c. Litigation-General"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "c. Litigation-General",
+      "text": "We are involved in litigation from time to time in the ordinary course of business. A portion of the defense and/or settlement costs associated with such litigation is covered by various commercial liability insurance policies purchased by us and, in limited cases, indemnification from third parties. Our policy is to establish reserves for loss contingencies when the losses are both probable and reasonably estimable. We record legal costs associated with loss contingencies as expenses in the period in which they are incurred. The matters described below represent our significant loss contingencies. We have evaluated each matter and, if both probable and estimable, accrued an amount that represents our estimate of any probable loss associated with such matter. In addition, we have estimated a reasonably possible range for all loss contingencies including those described below. We believe it is reasonably possible that we could incur aggregate losses in addition to amounts currently accrued for all matters up to an additional $6,000 over the next several years, of which certain amounts would be covered by insurance or indemnity arrangements."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "DECEMBER 31, 2019"
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "d. Netherlands VAT Liability"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "d. Netherlands VAT Liability",
+      "text": "In June 2019, we received a notification of assessment from tax and customs authorities in the Netherlands related to VAT liability of approximately 16,800 Euros primarily related to the years ending December 31, 2018 and 2017. The notification of assessment is related to our customs clearing and logistics business in the Netherlands, which we acquired through the acquisition of Bonded in September 2017. As part of the import and declaration services we provide in the Netherlands, we file import declaration forms to the customs authorities for all goods imported in a particular month and calculate the amount of VAT that is due on the goods being imported. In certain instances, we remit import VAT to the Dutch tax authorities and subsequently are reimbursed by the entity on behalf of which the goods are being imported. In other instances, however, the payment of VAT may be deferred and paid upon the sale of the goods to the ultimate end customer in cases where the entity receiving the goods holds a valid license allowing for the deferment of VAT (referred to as an Article 23 license). In the notification of assessment, the Dutch tax authorities have asserted that (i) we inappropriately deferred VAT for goods imported under Article 23 for certain of our customers between March 2017 and August 2018 and (ii) we are liable for the amount of VAT related to those goods for which VAT was inappropriately deferred. We have responded to the notification of assessment and have requested additional information regarding the matter from the Dutch tax authorities."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "e. Italy Fire"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "e. Italy Fire",
+      "text": "On November 4, 2011, we experienced a fire at a facility we leased in Aprilia, Italy. The facility primarily stored archival and inactive business records for local area businesses. Despite quick response by local fire authorities, damage to the building was extensive, and the building and its contents were a total loss. We have been sued by six customers. Four of those lawsuits have been settled and two remain pending, including a claim asserted by Azienda per i Transporti Autoferrotranviari del Comune di Roma, S.p.A, seeking 42,600 Euros for the loss of its current and historical archives. We have also received correspondence from other affected customers, including certain customers demanding payment under various theories of liability. Although our warehouse legal liability insurer has reserved its rights to contest coverage related to certain types of potential claims, we believe we carry adequate insurance. We deny any liability with respect to the fire and we have referred these claims to our warehouse legal liability insurer for an appropriate response. We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows. We sold our Italian operations on April 27, 2012, and we indemnified the buyers related to certain obligations and contingencies associated with this fire. As a result of the sale of the Italian operations, any future statement of operations and cash flow impacts related to the fire will be reflected as discontinued operations."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "f. Argentina Fire"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "f. Argentina Fire",
+      "text": "On February 5, 2014, we experienced a fire at a facility we own in Buenos Aires, Argentina. As a result of the quick response by local fire authorities, the fire was contained before the entire facility was destroyed and all employees were safely evacuated; however, a number of first responders lost their lives, or in some cases, were severely injured. The cause of the fire is currently being investigated. We believe we carry adequate insurance and do not expect that this event will have a material impact to our consolidated financial condition, results of operations or cash flows. Revenues from our operations at this facility represent less than 0.5% of our consolidated revenues. In December 2018, we received insurance proceeds of approximately $13,700 related to the involuntary conversion of assets included in the facility and, as a result, we recorded a gain on disposal/write-down of property, plant and equipment, net of $8,814 during the fourth quarter of 2018."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "DECEMBER 31, 2019"
+     },
+     {
+      "heading": true,
+      "ord": 16,
+      "text": "g. Brooklyn Fire (Recall)"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "g. Brooklyn Fire (Recall)",
+      "text": "On January 31, 2015, a former Recall leased facility located in Brooklyn, New York was completely destroyed by a fire. Approximately 900,000 cartons of customer records were lost impacting approximately 1,200 customers. No one was injured as a result of the fire. We believe we carry adequate insurance to cover any losses resulting from the fire. There is one pending customer-related lawsuit stemming from the fire, which is being defended by our warehouse legal liability insurer. We have also received correspondence from other customers, under various theories of liability. We deny any liability with respect to the fire and we have referred these claims to our insurer for an appropriate response. We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows."
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "_______________________________________________________________________________"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "_______________________________________________________________________________",
+      "text": "Our policy related to business interruption insurance recoveries is to record gains within Other expense (income), net in our Consolidated Statements of Operations and proceeds received within cash flows from operating activities in our Consolidated Statements of Cash Flows. Such amounts are recorded in the period the cash is received. Our policy with respect to involuntary conversion of property, plant and equipment is to record any gain or loss within (Gain) loss on disposal/write-down of property, plant and equipment, net within operating income in our Consolidated Statements of Operations and proceeds received within cash flows from investing activities within our Consolidated Statements of Cash Flows. Losses are recorded when incurred and gains are recorded in the period when the cash received exceeds the carrying value of the related property, plant and equipment."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1020569/000102056920000029/irm201910k.htm"
+ },
+ "terms_not_found": [
+  "french",
+  "charge",
+  "civil",
+  "conducted",
+  "corresponding",
+  "criminal",
+  "defend",
+  "expectation",
+  "impacted",
+  "items",
+  "known",
+  "negligence",
+  "non-compliance",
+  "owner",
+  "regulations"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "French authorities",
+  "filings_with_mention": 3,
+  "first_mention": {
+   "accession": "0001020569-17-000010",
+   "filed_date": "2017-02-23",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "Local French authorities conducted an investigation relating to the fire and issued a charge of criminal negligence for non-compliance with security regulations against the Recall entity that leased the facility. We intend to defend this matter vigorously. We are currently corresponding with various customers impacted by the fire who are seeking payment under various theories of liability. There is also pending civil litigation with the owner of the destroyed facility, who is demanding payment for lost rental income and other items. Based on known and expected claims and our expectation of the ultimate outcome of those claims, we believe we carry adequate insurance coverage. We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows.",
+   "paragraph_id": "par_9f0f573f32dd9337",
+   "paragraph_text": "On January 28, 2002, a former leased Recall records management facility located in Roye, France was destroyed by a fire. Local French authorities conducted an investigation relating to the fire and issued a charge of criminal negligence for non-compliance with security regulations against the Recall entity that leased the facility. We intend to defend this matter vigorously. We are currently corresponding with various customers impacted by the fire who are seeking payment under various theories of liability. There is also pending civil litigation with the owner of the destroyed facility, who is demanding payment for lost rental income and other items. Based on known and expected claims and our expectation of the ultimate outcome of those claims, we believe we carry adequate insurance coverage. We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1020569/000102056917000010/irm201610k.htm"
+  },
+  "id": "inq_9b5e8c7e5676065b",
+  "last_mention": [
+   {
+    "accession": "0001020569-19-000018",
+    "filed_date": "2019-02-14",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "Local French authorities conducted an investigation relating to the fire and issued a charge of criminal negligence for non-compliance with security regulations against the Recall entity that leased the facility. We intend to defend this matter vigorously. We are currently corresponding with various customers impacted by the fire who are seeking payment under various theories of liability. There is also pending civil litigation with the owner of the destroyed facility, who is demanding payment for lost rental income and other items. Based on known and expected claims and our expectation of the ultimate outcome of those claims, we believe we carry adequate insurance coverage. We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows.",
+    "paragraph_id": "par_cf105bf0cb661f4c",
+    "paragraph_text": "On January 28, 2002, a former leased Recall records management facility located in Roye, France was destroyed by a fire. Local French authorities conducted an investigation relating to the fire and issued a charge of criminal negligence for non-compliance with security regulations against the Recall entity that leased the facility. We intend to defend this matter vigorously. We are currently corresponding with various customers impacted by the fire who are seeking payment under various theories of liability. There is also pending civil litigation with the owner of the destroyed facility, who is demanding payment for lost rental income and other items. Based on known and expected claims and our expectation of the ultimate outcome of those claims, we believe we carry adequate insurance coverage. We do not expect that this event will have a material impact on our consolidated financial condition, results of operations or cash flows.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1020569/000102056919000018/irm201810k.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 3,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "French authorities: Roye warehouse fire criminal negligence charge"
+ },
+ "ticker": "IRM",
+ "truncated": false,
+ "verify_version": "1"
+}
