@@ -1,0 +1,263 @@
+{
+ "cik": "0000040729",
+ "company_name": "Ally Financial Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "covering"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "These legal matters may be formal or informal and include litigation and arbitration with one or more identified claimants, certified or purported class actions with yet-to-be-identified claimants, and regulatory or other governmental information-gathering requests, examinations, investigations, and enforcement proceedings."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "include"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "mortgage-related"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "We do not believe, however, that an estimate of reasonably possible losses or a range of reasonably possible losses in excess of established reserves-whether in excess of any related accrual or where no accrual exists-can be made for any of these matters."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "range"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "Separately, in December 2014, we received a subpoena from the DOJ requesting similar information."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "separately"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000040729-17-000067",
+  "filed_date": "2017-02-27",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 108,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Refer to Note 30 to the Consolidated Financial Statements for a discussion related to our legal proceedings."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 30"
+   },
+   {
+    "characters": 10274,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 20,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Concentration with GM and Chrysler"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Concentration with GM and Chrysler",
+      "text": "While we are continuing to diversify our automotive finance and insurance businesses and to expand into other financial services, General Motors Company (GM) and Fiat Chrysler Automobiles US LLC (Chrysler) dealers and their retail customers continue to constitute a significant portion of our customer base. GM, Chrysler, and their captive finance companies compete forcefully with us and could take further actions that negatively impact the amount of business that we do with GM and Chrysler dealers and their customers. Further, a significant adverse change in GM's or Chrysler's business-including, for example, in the production or sale of GM or Chrysler vehicles, the quality or resale value of GM or Chrysler vehicles, GM's or Chrysler's relationships with its key suppliers, or the rate or volume of recalls of GM or Chrysler vehicles-could negatively impact our GM and Chrysler dealer and retail customer bases. Any future reductions in GM and Chrysler business that we are not able to offset could adversely affect our business and financial results."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Legal Matters"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Legal Matters",
+      "text": "Ally and its subsidiaries, including Ally Bank, are or may be subject to potential liability in connection with pending or threatened legal proceedings and other matters. These legal matters may be formal or informal and include litigation and arbitration with one or more identified claimants, certified or purported class actions with yet-to-be-identified claimants, and regulatory or other governmental information-gathering requests, examinations, investigations, and enforcement proceedings. Our legal matters exist in varying stages of adjudication, arbitration, negotiation, or investigation and span our lines of business and operations. Claims may be based in law or equity-such as those arising under contracts or in tort and those involving banking, consumer-protection, securities, tax, employment, and other laws-and some can present novel legal theories and allege substantial or indeterminate damages."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Legal Matters",
+      "text": "We accrue for a legal matter when a loss becomes probable and the amount of loss can be reasonably estimated. Accruals are evaluated each quarter and may be adjusted, upward or downward, based on our best judgment after consultation with counsel. No assurance exists that our accruals will not need to be adjusted in the future."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Legal Matters",
+      "text": "The course and outcome of legal matters are inherently unpredictable. This is especially so when a matter is still in its early stages, the damages sought are indeterminate or unsupported, significant facts are unclear or disputed, novel questions of law or other meaningful legal uncertainties exist, a request to certify a proceeding as a class action is outstanding or granted, multiple parties are named, or regulatory or other governmental entities are involved. As a result, we cannot state with confidence how or when threatened or pending legal matters will be resolved and what losses may be incurred. Actual losses may be higher or lower than any amounts accrued for those matters, possibly to a significant degree."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Legal Matters",
+      "text": "On the basis of information currently available, advice of counsel, available insurance coverage, and established reserves, it is the opinion of management that, except as described in the next paragraph, the eventual outcome of our existing legal matters will not have a material adverse effect on our consolidated financial condition, results of operations, or cash flows. It is possible, however, that an unfavorable resolution of legal matters may be material to our consolidated financial condition, results of operations, or cash flows in a particular period."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Legal Matters",
+      "text": "Descriptions of our material legal matters follow. In each case, the matter could have material adverse consequences for us, including substantial damages or settlements, injunctions, governmental fines or penalties, and reputational or operational risks. We do not believe, however, that an estimate of reasonably possible losses or a range of reasonably possible losses in excess of established reserves-whether in excess of any related accrual or where no accrual exists-can be made for any of these matters."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Securities Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Securities Litigation",
+      "text": "In October 2016, a purported class action-Bucks County Employees Retirement Fund v. Ally Financial Inc. et al.-was filed in the Circuit Court for Wayne County in the State of Michigan. This matter was removed to the U.S. District Court for the Eastern District of Michigan on November 18, 2016, and is currently pending there as Case No. 2:16-CV-14104. The complaint alleges material misstatements and omissions in connection with Ally's initial public offering in April 2014, including a failure to adequately disclose the severity of rising subprime automotive loan delinquency rates, deficient underwriting measures employed in the origination of subprime automotive loans, and aggressive tactics used with low-income borrowers. The request for relief includes an indeterminate amount of damages, fees, and costs and other remedies. In January 2017, another purported class action-National Shopmen Pension Fund v. Ally Financial Inc. et al.-was filed in the Circuit Court for Oakland County in the State of Michigan. This matter was removed to the U.S. District Court for the Eastern District of Michigan on January 30, 2017, and is currently pending there as Case No. 2:17-CV-10289. The allegations and requested relief in the complaint are substantially similar to those included in the complaint filed by Bucks County Employees Retirement Fund. We intend to vigorously defend against these actions."
+     },
+     {
+      "heading": true,
+      "ord": 10,
+      "text": "Automotive Subprime Matters"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Automotive Subprime Matters",
+      "text": "In October 2014, we received a document request from the SEC in connection with its investigation related to subprime automotive finance and related securitization activities. Separately, in December 2014, we received a subpoena from the DOJ requesting similar information. In May 2015 and December 2016, we received information requests from the New York Department of Financial Services requesting similar information. We have cooperated with each of these agencies with respect to these matters."
+     },
+     {
+      "heading": true,
+      "ord": 12,
+      "text": "Indirect Automotive Finance Matters"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Indirect Automotive Finance Matters",
+      "text": "In December 2013, Ally Financial Inc. and Ally Bank entered into a Consent Order issued by the U.S. Consumer Financial Protection Bureau (CFPB) and a Consent Order jointly submitted with the DOJ and entered by the U.S. District Court for the Eastern District of Michigan (United States v. Ally Financial Inc. and Ally Bank, Civil Action No. 13-15180), in each case, pertaining to allegations of discrimination involving the automotive finance business. The Consent Orders require Ally to create a compliance plan addressing, at a minimum, the communication of Ally's expectations of Equal Credit Opportunity Act (ECOA) compliance to our automotive dealer clients, maintenance of Ally's existing limits on dealer finance income for contracts acquired by Ally, and monitoring for potential discrimination both at the dealer level and within our portfolio of contracts acquired across all of our automotive dealer clients. Ally formed a compliance committee consisting of certain Ally Financial Inc. and Ally Bank directors to oversee Ally's execution of the Consent Orders' terms. Ally is required to meet certain stipulations under the Consent Orders, including a requirement to make monetary payments when ongoing remediation targets are not attained."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Indirect Automotive Finance Matters",
+      "text": "Since 2013, Ally has recognized expenses of approximately $240 million for judgments, fines, and monetary remuneration payments to customers related to the Consent Orders. The Consent Orders terminate, according to their terms, in 2017, and preclude the CFPB and the DOJ from pursuing any potential violations of the ECOA against Ally Financial Inc. or Ally Bank for conduct undertaken pursuant to the Consent Orders during the period of the Consent Orders. If the CFPB or the DOJ were to assert that Ally Financial Inc. or Ally Bank is violating the ECOA after the Consent Orders terminate, further legal proceedings could occur."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "Mortgage Matters"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Mortgage Matters",
+      "text": "We previously disclosed investigations by the DOJ relating to residential mortgage-backed securities issued by our former mortgage subsidiary, Residential Capital, LLC and its subsidiaries (ResCap RMBS). The DOJ was investigating potential fraud and other potential legal claims related to ResCap RMBS, including potential claims under the Financial Institutions Reform, Recovery, and Enforcement Act of 1989, as well as potential claims under the False Claims Act related to representations made by us in connection with investments in Ally Financial Inc. made by the U.S. Department of the Treasury pursuant to the Troubled Asset Relief Program in 2008 and 2009 regarding certain claims against Residential Capital, LLC or its subsidiaries at that time."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Mortgage Matters",
+      "text": "On November 21, 2016, we comprehensively resolved these investigations and potential claims with the DOJ and entered into a settlement agreement. Under the agreement, we in 2016 (1) paid $52 million to the DOJ, which is included in discontinued operations, (2) withdrew the broker-dealer registration for Ally Securities LLC (formerly known as Residential Funding Securities LLC) (Ally Securities), which is one of our wholly-owned subsidiaries, and (3) began to wind down the affairs of Ally Securities."
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "Other Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Other Contingencies",
+      "text": "Ally and its subsidiaries, including Ally Bank, are or may be subject to potential liability under various other contingent exposures, including indemnification, tax, self-insurance, and other miscellaneous contingencies. We accrue for a contingent exposure when a loss becomes probable and the amount of loss can be reasonably estimated. Accruals are evaluated each quarter and may be adjusted, upward or downward, based on our best judgment. No assurance exists that our accruals will not need to be adjusted in the future, and actual losses may be higher or lower than any amounts accrued for those exposures, possibly to a significant degree. On the basis of information currently available, available insurance coverage, and established reserves, it is the opinion of management that the eventual outcome of our other contingent exposures will not have a material adverse effect on our consolidated financial condition, results of operations, or cash flows."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "30. Contingencies and Other Risks",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/40729/000004072917000067/ally2016123110-k.htm"
+ },
+ "terms_not_found": [
+  "covering",
+  "mortgage-related"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "SEC",
+  "filings_with_mention": 3,
+  "first_mention": {
+   "accession": "0000040729-16-000473",
+   "filed_date": "2016-02-24",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "We have separately received subpoenas and document requests from the SEC that include information covering a wide range of mortgage-related matters.",
+   "paragraph_id": "par_0b6cd898da02de37",
+   "paragraph_text": "We have separately received subpoenas and document requests from the SEC that include information covering a wide range of mortgage-related matters.",
+   "url": "https://www.sec.gov/Archives/edgar/data/40729/000004072916000473/ally2015123110k.htm"
+  },
+  "id": "inq_eb2daece580c666b",
+  "last_mention": [
+   {
+    "accession": "0000040729-16-000701",
+    "filed_date": "2016-08-04",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "We have separately received subpoenas and document requests from the SEC that include information covering a wide range of mortgage-related matters.",
+    "paragraph_id": "par_f665f809b8fbf08d",
+    "paragraph_text": "We have separately received subpoenas and document requests from the SEC that include information covering a wide range of mortgage-related matters.",
+    "url": "https://www.sec.gov/Archives/edgar/data/40729/000004072916000701/ally201663010-q.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 3,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "SEC: mortgage-related subpoenas and document requests"
+ },
+ "ticker": "ALLY",
+ "truncated": false,
+ "verify_version": "1"
+}

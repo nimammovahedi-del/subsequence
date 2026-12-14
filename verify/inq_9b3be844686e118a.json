@@ -1,0 +1,192 @@
+{
+ "cik": "0000078003",
+ "company_name": "PFIZER INC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "d:eastern pennsylvania"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "hospira"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "icu"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "medical"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "new"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "pennsylvania"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "pfizer"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "york"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000078003-19-000015",
+  "filed_date": "2019-02-28",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 246,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Certain legal proceedings in which we are involved are discussed in the Notes to Consolidated Financial Statements-Note 17A. Contingencies and Certain Commitments-Legal Proceedings in our 2018 Financial Report, which is incorporated by reference."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 17A"
+   },
+   {
+    "characters": 4779,
+    "kind": "contingencies",
+    "method": "title_heading",
+    "paragraph_count": 6,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We and certain of our subsidiaries are involved in various legal proceedings, including patent litigation, such as claims that our patents are invalid and/or do not cover the product of the generic drug manufacturer or where one or more third parties seeks damages and/or injunctive relief to compensate for alleged infringement of its patents by our commercial or other activities, product liability and other product-related litigation, including personal injury, consumer, off-label promotion, securities, antitrust and breach of contract claims, commercial, environmental, government investigations, employment, tax litigation and other legal proceedings, including various means for resolving asbestos litigation, that arise from time to time in the ordinary course of our business. Litigation is inherently unpredictable, and excessive verdicts do occur. Although we believe that our claims and defenses in matters in which we are a defendant are substantial, we could in the future incur judgments, enter into settlements of claims or revise our expectations regarding the outcomes of certain matters, and such developments could have a material adverse effect on our results of operations in the period in which the amounts are accrued and/or our cash flows in the period in which the amounts are paid."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Claims against our patents include challenges to the coverage and/or validity of our patents on various products or processes. Although we believe we have substantial defenses to these challenges with respect to all of our material patents, there can be no assurance as to the outcome of these matters, and a loss in any of these cases could result in a loss of patent protection for the product at issue, which could lead to a significant loss of sales of that product and could materially affect future results of operations."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Like other pharmaceutical companies, we are subject to extensive regulation by government agencies in the U.S., other developed markets and multiple emerging markets in which we operate. As a result, we have interactions with government agencies on an ongoing basis. Criminal charges, substantial fines and/or civil penalties, limitations on our ability to conduct business in applicable jurisdictions, corporate integrity or deferred prosecution agreements, as well as reputational harm and increased public interest in the matter could result from government investigations. In addition, in a qui tam lawsuit in which the government declines to intervene, the relator may still pursue a suit for the recovery of civil damages and penalties on behalf of the government."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "Our activities relating to the sale and marketing and the pricing of our products are subject to extensive regulation under the FFDCA, the Medicaid Drug Rebate Program, the FCPA and other federal and state statutes, including those discussed elsewhere in this 2018 Form 10-K, as well as anti-kickback and false claims laws, and similar laws in international jurisdictions. Like many companies in our industry, we have from time to time received inquiries and subpoenas and other types of information demands from government authorities, and been subject to claims and other actions related to our business activities brought by governmental authorities, as well as by consumers and private payers. In some instances, we have incurred significant expense, civil payments, fines and other adverse consequences as a result of these claims, actions and inquiries. For example, these claims, actions and inquiries may relate to alleged failures to accurately interpret or identify or prevent non-compliance with the laws and regulations associated with the dissemination of product information (approved and unapproved), potentially resulting in government enforcement and damage to our reputation. This risk may be heightened by digital marketing, including social media, mobile applications and blogger outreach."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "In connection with the resolution of a U.S. government investigation concerning independent copay assistance organizations that provide financial assistance to Medicare patients, in May 2018, we entered into a Corporate Integrity Agreement (CIA) with the Office of the Inspector General of the U.S. Department of Health and Human Services, which is effective for a period of five years. In the CIA, we agreed to implement and/or maintain certain compliance program elements to promote compliance with federal healthcare program requirements. Breaches of the CIA could result in severe sanctions against us."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "For additional information, including information regarding certain legal proceedings in which we are involved in, see Notes to Consolidated Financial Statements-Note 17A. Contingencies and Certain Commitments-Legal Proceedings in our 2018 Financial Report."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800319000015/pfe-12312018x10kshell.htm"
+ },
+ "terms_not_found": [
+  "d:eastern pennsylvania",
+  "hospira",
+  "icu",
+  "medical",
+  "new",
+  "pennsylvania",
+  "pfizer",
+  "york"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "DOJ; New York Attorney General",
+  "filings_with_mention": 6,
+  "first_mention": {
+   "accession": "0000078003-17-000024",
+   "filed_date": "2017-05-11",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "Separately, in April 2017, Pfizer, Hospira and an employee of Pfizer received grand jury subpoenas issued by the United States District Court for the Eastern District of Pennsylvania, in connection with an investigation by the U.S. Department of Justice, Antitrust Division. The subpoenas seek documents related to the sale, manufacture, pricing and shortages of intravenous solutions, including saline, as well as communications among market participants regarding these issues. The Department of Justice investigation is also the subject of cross-claims for indemnification by both Pfizer and ICU Medical under the purchase agreement. In addition, in August 2015, the New York Attorney General issued a subpoena to Hospira for similar information. Hospira has produced records to the New York Attorney General and will coordinate with ICU Medical to produce records to the New York Attorney General as appropriate going forward, and Hospira and Pfizer will coordinate with ICU Medical to produce records to the Department of Justice.",
+   "paragraph_id": "par_1f2fac475dc13251",
+   "paragraph_text": "Separately, in April 2017, Pfizer, Hospira and an employee of Pfizer received grand jury subpoenas issued by the United States District Court for the Eastern District of Pennsylvania, in connection with an investigation by the U.S. Department of Justice, Antitrust Division. The subpoenas seek documents related to the sale, manufacture, pricing and shortages of intravenous solutions, including saline, as well as communications among market participants regarding these issues. The Department of Justice investigation is also the subject of cross-claims for indemnification by both Pfizer and ICU Medical under the purchase agreement. In addition, in August 2015, the New York Attorney General issued a subpoena to Hospira for similar information. Hospira has produced records to the New York Attorney General and will coordinate with ICU Medical to produce records to the New York Attorney General as appropriate going forward, and Hospira and Pfizer will coordinate with ICU Medical to produce records to the Department of Justice.",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800317000024/pfe-04022017x10q.htm"
+  },
+  "id": "inq_9b3be844686e118a",
+  "last_mention": [
+   {
+    "accession": "0000078003-18-000091",
+    "filed_date": "2018-11-08",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "Separately, in April 2017, Pfizer, Hospira and two employees of Pfizer received grand jury subpoenas issued by the United States District Court for the Eastern District of Pennsylvania, in connection with an investigation by the U.S. Department of Justice, Antitrust Division. The subpoenas seek documents related to the sale, manufacture, pricing and shortages of intravenous solutions, including saline, as well as communications among industry participants regarding these issues. The Department of Justice investigation is also the subject of cross-claims for indemnification by both Pfizer and ICU Medical under the purchase agreement. In addition, in August 2015, the New York Attorney General issued a subpoena to Hospira for similar information. Hospira has produced records to the New York Attorney General and coordinated with ICU Medical to produce records to the U.S. Department of Justice.",
+    "paragraph_id": "par_6f34f0f4249da33c",
+    "paragraph_text": "Separately, in April 2017, Pfizer, Hospira and two employees of Pfizer received grand jury subpoenas issued by the United States District Court for the Eastern District of Pennsylvania, in connection with an investigation by the U.S. Department of Justice, Antitrust Division. The subpoenas seek documents related to the sale, manufacture, pricing and shortages of intravenous solutions, including saline, as well as communications among industry participants regarding these issues. The Department of Justice investigation is also the subject of cross-claims for indemnification by both Pfizer and ICU Medical under the purchase agreement. In addition, in August 2015, the New York Attorney General issued a subpoena to Hospira for similar information. Hospira has produced records to the New York Attorney General and coordinated with ICU Medical to produce records to the U.S. Department of Justice.",
+    "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800318000091/pfe-09302018x10q.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 6,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "DOJ and NY AG: intravenous solutions antitrust subpoenas"
+ },
+ "ticker": "PFE",
+ "truncated": false,
+ "verify_version": "1"
+}

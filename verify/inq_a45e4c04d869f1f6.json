@@ -1,0 +1,266 @@
+{
+ "cik": "0001611983",
+ "company_name": "Liberty Broadband Corp",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "internet"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "On August 21, 2015, a purported stockholder of Legacy Charter filed a lawsuit in the Delaware Court of Chancery (the \"Court\"), on behalf of a putative class of Legacy Charter stockholders, challenging the Transactions."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "This suit alleges infringement of 15 patents related to Charter's provision of VoIP services (ten of which were asserted against Legacy TWC in the matter described above)."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "legacy"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "new"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "A similar investigation involving TWC was initiated in February 2012."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "On December 19, 2011, Sprint Communications Company L.P. (\"Sprint\") filed a complaint in the U.S. District Court for the District of Kansas alleging that TWC infringed certain U.S. patents purportedly relating to VOIP services."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "At the trial, the jury returned a verdict of $140 million against TWC and further concluded that TWC had willfully infringed Sprint's patents."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "This suit alleges infringement of 15 patents related to Charter's provision of VoIP services (ten of which were asserted against Legacy TWC in the matter described above)."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "twc"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "york"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001558370-20-000441",
+  "filed_date": "2020-02-03",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 6112,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 9,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Charter and Liberty Broadband - Delaware Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Charter and Liberty Broadband - Delaware Litigation",
+      "text": "On August 21, 2015, a purported stockholder of Legacy Charter filed a lawsuit in the Delaware Court of Chancery (the \"Court\"), on behalf of a putative class of Legacy Charter stockholders, challenging the Transactions. The lawsuit is captioned Sciabacucchi v. Liberty Broadband Corp., C.A. No. 11418-VCG (the \"Delaware Action\"), and names as defendants Liberty Broadband, Charter and the board of directors of Charter. Plaintiff alleged that the Transactions resulted from breaches of fiduciary duty by Charter's directors and that Liberty Broadband improperly benefited from the challenged transactions at the expense of other Charter stockholders. The lawsuit has proceeded to the discovery phase. Charter and Liberty Broadband deny any liability, believe that they have substantial defenses, and are vigorously defending this lawsuit. Although Charter is unable to predict the outcome of this lawsuit, it does not expect the outcome will have a material effect on its operations, financial condition or cash flows."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Other Charter Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Other Charter Proceedings",
+      "text": "The California Attorney General and the Alameda County, California District Attorney are investigating whether certain of Charter's waste disposal policies, procedures and practices are in violation of the California Business and Professions Code and the California Health and Safety Code. That investigation was commenced in January 2014. A similar investigation involving TWC was initiated in February 2012. Charter is cooperating with these investigations. While Charter is unable to predict the outcome of these investigations, it does not expect that the outcome will have a material effect on its operations, financial condition, or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Other Charter Proceedings",
+      "text": "On December 19, 2011, Sprint Communications Company L.P. (\"Sprint\") filed a complaint in the U.S. District Court for the District of Kansas alleging that TWC infringed certain U.S. patents purportedly relating to VOIP services. At the trial, the jury returned a verdict of $140 million against TWC and further concluded that TWC had willfully infringed Sprint's patents. The court subsequently declined to enhance the damage award as a result of the purported willful infringement and awarded Sprint an additional $6 million, representing pre-judgment interest on the damages award. Charter appealed the case to the United States Court of Appeals for the Federal Circuit where it lost the appeal. Charter filed a petition for writ of certiorari with the United States Supreme Court which was denied on November 4, 2019. Charter has now paid the verdict, interest and costs in full. Charter continues to pursue indemnity from one of its vendors and has brought a patent suit against Sprint (TC Tech v. Sprint) in the U.S. District Court for the District of Delaware implicating Sprint's LTE technology. The ultimate outcomes of the pursuit of indemnity against Charter's vendor and the TC Tech litigation cannot be predicted. Charter does not expect the outcome of its indemnity claim nor the outcome of the TC Tech litigation will have a material adverse effect on its operations or financial condition."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Other Charter Proceedings",
+      "text": "Sprint filed a suit against Charter and Bright House on December 2, 2017 in the United States District Court for the District of Delaware. This suit alleges infringement of 15 patents related to Charter's provision of VoIP services (ten of which were asserted against Legacy TWC in the matter described above). Charter is vigorously defending this case. While Charter is unable to predict the outcome of this Sprint suit, it does not expect that this litigation will have a material effect on its operations, financial condition, or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Other Charter Proceedings",
+      "text": "Sprint filed a third suit against Charter on May 17, 2018 in the United States District Court for the Eastern District of Virginia. This suit alleges infringement of three patents related to Charter's video on demand services. Charter is vigorously defending this case. The court transferred this case to the United States District Court for the District of Delaware on December 20, 2018 pursuant to an agreement between the parties. While Charter is unable to predict the outcome of this litigation, it does not expect that this litigation will have a material effect on its operations, financial condition, or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Other Charter Proceedings",
+      "text": "In addition to the Sprint litigation described above, Charter is a defendant or co-defendant in several additional lawsuits involving alleged infringement of intellectual property relating to various aspects of its businesses. Other industry participants are also defendants in certain of these cases. In the event that a court ultimately determines that Charter infringes on any intellectual property, Charter may be subject to substantial damages and/or an injunction that could require Charter or its vendors to modify certain products and services it offers to its subscribers, as well as negotiate royalty or license agreements with respect to the intellectual property at issue. While Charter believes the lawsuits are without merit and intends to defend the actions vigorously, no assurance can be given that any adverse outcome would not be material to Charter's consolidated financial condition, results of operations, or liquidity. Charter cannot predict the outcome of any such claims nor can it reasonably estimate a range of possible loss."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Other Charter Proceedings",
+      "text": "Charter is party to other lawsuits, claims and regulatory inquiries that arise in the ordinary course of conducting its business. The ultimate outcome of these other legal matters pending against Charter or its subsidiaries cannot be predicted, and although such lawsuits and claims are not expected individually to have a material adverse effect on our or Charters' consolidated financial condition, results of operations, or liquidity, such lawsuits could have in the aggregate a material adverse effect on ours or Charter's consolidated financial condition, results of operations, or liquidity. Whether or not Charter ultimately prevails in any particular lawsuit or claim, litigation can be time consuming and costly and injure its reputation."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   },
+   {
+    "characters": 1664,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 10,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "(11) Commitments and Contingencies"
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Leases"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Leases",
+      "text": "Skyhook leases various properties under operating leases expiring at various times through 2022. The aggregate minimum annual lease payments under the noncancelable operating leases as of December 31, 2019 are as follows (amounts in thousands):"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Leases",
+      "text": "Operating Leases\n2020 | $ | 630\n2021 | 432\n2022 | 440\nTotal lease payments | 1,502\nLess: imputed interest | 144\nTotal lease liabilities | $ | 1,358"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Leases",
+      "text": "Skyhook's two principal facilities are under lease through December 2020 and December 2022, respectively. Total operating lease cost for the year ended December 31, 2019 was $0.7 million. Total rental expense for the years ended December 31, 2018 and 2017 was $1.0 million and $1.1 million, respectively."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "General Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "General Litigation",
+      "text": "In the ordinary course of business, the Company and its consolidated subsidiaries are parties to legal proceedings and claims involving alleged infringement of third-party intellectual property rights, defamation, and other claims. Although it is reasonably possible that the Company may incur losses upon conclusion of such matters, an estimate of any loss or range of loss cannot be made. In the opinion of management, it is expected that amounts, if any, which may be required to satisfy such contingencies will not be material in relation to the accompanying consolidated financial statements."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "December 31, 2019, 2018 and 2017"
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Off-Balance Sheet Arrangements"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Off-Balance Sheet Arrangements",
+      "text": "Liberty Broadband did not have any off-balance sheet arrangements that have, or are reasonably likely to have, a current or future effect on the Company's financial condition, results of operations, liquidity, capital expenditures or capital resources."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1611983/000155837020000441/lbrda-20191231x10k26291c.htm"
+ },
+ "terms_not_found": [
+  "internet",
+  "new",
+  "york"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "New York AG",
+  "filings_with_mention": 7,
+  "first_mention": {
+   "accession": "0001558370-17-000665",
+   "filed_date": "2017-02-17",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "On October 23, 2015, the New York Office of the Attorney General (the \"NY AG\") began an investigation of Legacy TWC's advertised Internet speeds and other Internet product advertising. On February 1, 2017, the NY AG filed suit in the Supreme Court for the State of New York alleging that Legacy TWC's advertising of Internet speeds was false and misleading. The suit seeks restitution and injunctive relief. The Company denies that Legacy TWC engaged in any wrongdoing and the Company intends to defend itself vigorously. However, no assurances can be made that such defenses would ultimately be successful. At this time, the Company does not expect that the outcome of this litigation will have a material adverse effect on its operations, financial condition or cash flows.",
+   "paragraph_id": "par_56f23e3e6215fc30",
+   "paragraph_text": "On October 23, 2015, the New York Office of the Attorney General (the \"NY AG\") began an investigation of Legacy TWC's advertised Internet speeds and other Internet product advertising. On February 1, 2017, the NY AG filed suit in the Supreme Court for the State of New York alleging that Legacy TWC's advertising of Internet speeds was false and misleading. The suit seeks restitution and injunctive relief. The Company denies that Legacy TWC engaged in any wrongdoing and the Company intends to defend itself vigorously. However, no assurances can be made that such defenses would ultimately be successful. At this time, the Company does not expect that the outcome of this litigation will have a material adverse effect on its operations, financial condition or cash flows.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1611983/000155837017000665/lbrd-20161231x10k.htm"
+  },
+  "id": "inq_a45e4c04d869f1f6",
+  "last_mention": [
+   {
+    "accession": "0001558370-19-000515",
+    "filed_date": "2019-02-08",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "On October 23, 2015, the New York Office of the Attorney General (the \"NY AG\") began an investigation of TWC's advertised Internet speeds and other Internet product advertising. On February 1, 2017, the NY AG filed suit in the Supreme Court for the State of New York alleging TWC's advertising of Internet speeds was false and misleading. The case settled in December 2018.",
+    "paragraph_id": "par_4f6ca08fd8756811",
+    "paragraph_text": "On October 23, 2015, the New York Office of the Attorney General (the \"NY AG\") began an investigation of TWC's advertised Internet speeds and other Internet product advertising. On February 1, 2017, the NY AG filed suit in the Supreme Court for the State of New York alleging TWC's advertising of Internet speeds was false and misleading. The case settled in December 2018.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1611983/000155837019000515/lbrd-20181231x10k.htm"
+   }
+  ],
+  "matter_type": "litigation",
+  "mentions": 7,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "New York AG: internet speed advertising"
+ },
+ "ticker": "",
+ "truncated": false,
+ "verify_version": "1"
+}

@@ -1,0 +1,618 @@
+{
+ "cik": "0001692819",
+ "company_name": "Vistra Corp.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "caa"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 29,
+     "sentence": "In October 2017, the EPA issued a final rule addressing BART for Texas electricity generation units, with the rule serving as a partial approval of Texas' 2009 State Implementation Plan (SIP) and a partial Federal Implementation Plan (FIP)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 40,
+     "sentence": "We are working towards implementation of those closure plans."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "implementation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "nov"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "novs"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "States where we operate coal plants (Texas, Illinois and Ohio) have begun the development of their state plans to comply with the rule."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 31,
+     "sentence": "In May 2015, the EPA finalized a rule requiring 36 states, including Texas, Illinois and Ohio, to remove or replace either EPA-approved exemptions or affirmative defense provisions for excess emissions during upset events and unplanned maintenance and startup and shutdown events, referred to as the SIP Call."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 31,
+     "sentence": "Various parties (including Luminant, the State of Texas and the State of Ohio) filed petitions for review of the EPA's final rule, and all of those petitions were consolidated in the D.C. Circuit Court."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "ohio"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The table above excludes TRA and pension and OPEB plan obligations due to the uncertainty in the timing of those payments."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 26,
+     "sentence": "In August 2015, the EPA finalized rules to address greenhouse gas (GHG) emissions from electricity generation units, referred to as the Clean Power Plan, including rules for existing facilities that would establish state-specific emissions rate goals to reduce nationwide CO2 emissions."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 26,
+     "sentence": "In July 2019, petitioners filed a joint motion to dismiss in light of the EPA's new rule that replaces the Clean Power Plan, the Affordable Clean Energy rule, discussed below."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 26,
+     "sentence": "In September 2019, the D.C. Circuit Court granted petitioners' motion to dismiss and dismissed all of the petitions challenging the Clean Power Plan as moot."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "In July 2019, the EPA finalized a rule to repeal the Clean Power Plan, with new regulations addressing GHG emissions from existing coal-fueled electric generation units, referred to as the Affordable Clean Energy (ACE) rule."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "Environmental groups and certain states filed petitions for review of the ACE rule and the repeal of the Clean Power Plan in the D.C. Circuit Court, and the D.C. Circuit Court heard argument on those issues in October 2020."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "In its decision, the D.C. Circuit Court concluded that the EPA's basis for repealing the Clean Power Plan and adopting the ACE rule was not supported by the Clean Air Act."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 29,
+     "sentence": "In October 2017, the EPA issued a final rule addressing BART for Texas electricity generation units, with the rule serving as a partial approval of Texas' 2009 State Implementation Plan (SIP) and a partial Federal Implementation Plan (FIP)."
+    }
+   ],
+   "sentences_with_term": 13,
+   "term": "plan"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "zimmer"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "d:southern ohio"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "Wood River Rail Dispute - In November 2017, Dynegy Midwest Generation, LLC (DMG) received notification that BNSF Railway Company and Norfolk Southern Railway Company were initiating dispute resolution related to DMG's suspension of its Wood River Rail Transportation Agreement with the railroads."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 47,
+     "sentence": "Dynegy is a named party in one of the complaints."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 47,
+     "sentence": "Complainants also alleged that Dynegy may have engaged in economic or physical withholding in Zone 4 constituting market manipulation in the PRA."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 47,
+     "sentence": "Dynegy also responded to this complaint with respect to Dynegy's conduct alleged in the complaint."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 50,
+     "sentence": "In July 2019, FERC issued an order denying the remaining issues raised by the complaints and noted that the investigation into Dynegy was closed."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 50,
+     "sentence": "FERC found that Dynegy's conduct did not constitute market manipulation and the results of the PRA were just and reasonable because the PRA was conducted in accordance with MISO's tariff."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 50,
+     "sentence": "With the issuance of the order, this matter has been resolved in Dynegy's favor."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 50,
+     "sentence": "The order was appealed by Public Citizen, Inc. to the D.C. Circuit Court in May 2020, and Vistra, Dynegy and Illinois Power Marketing Company intervened in the case in June 2020."
+    }
+   ],
+   "sentences_with_term": 8,
+   "term": "dynegy"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001692819-21-000004",
+  "filed_date": "2021-02-26",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 141,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "See Note 13 to the Financial Statements for discussion of litigation, including matters related to our generation facilities and EPA reviews."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 13"
+   },
+   {
+    "characters": 33850,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 61,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Contractual Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Contractual Commitments",
+      "text": "At December 31, 2020, we had contractual commitments under long-term service and maintenance contracts, energy-related contracts, leases and other agreements as follows."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Contractual Commitments",
+      "text": "Long-Term Service and Maintenance Contracts | Coal purchase and transportation agreements | Pipeline transportation and storage reservation fees | Nuclear Fuel Contracts | Other Contracts\n2021 | $ | 165 | $ | 516 | $ | 100 | $ | 92 | $ | 256\n2022 | 186 | 47 | 73 | 43 | 49\n2023 | 137 | 34 | 49 | 57 | 29\n2024 | 142 | 36 | 36 | 40 | 24\n2025 | 170 | 37 | 30 | 36 | 11\nThereafter | 1,824 | 79 | 111 | 107 | 80\nTotal | $ | 2,624 | $ | 749 | $ | 399 | $ | 375 | $ | 449"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Contractual Commitments",
+      "text": "The table above excludes TRA and pension and OPEB plan obligations due to the uncertainty in the timing of those payments."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Contractual Commitments",
+      "text": "Expenditures under our coal purchase and coal transportation agreements totaled $845 million, $1.092 billion, and $955 million for the years ended December 31, 2020, 2019 and 2018, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Contractual Commitments",
+      "text": "Rent reported as operating costs and SG&A expenses totaled $111 million, $89 million, and $74 million for the years ended December 31, 2020, 2019 and 2018, respectively."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Guarantees",
+      "text": "We have entered into contracts that contain guarantees to unaffiliated parties that could require performance or payment under certain conditions. As of December 31, 2020, there are no material outstanding claims related to our guarantee obligations, and we do not anticipate we will be required to make any material payments under these guarantees in the near term."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Letters of Credit"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Letters of Credit",
+      "text": "At December 31, 2020, we had outstanding letters of credit totaling $1.286 billion as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Letters of Credit",
+      "text": "*$878 million to support commodity risk management collateral requirements in the normal course of business, including over-the-counter and exchange-traded transactions and collateral postings with ISOs/RTOs;"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Letters of Credit",
+      "text": "*$190 million to support battery and solar development projects;"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Letters of Credit",
+      "text": "*$34 million to support executory contracts and insurance agreements;"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Letters of Credit",
+      "text": "*$102 million to support our REP financial requirements with the PUCT; and"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Letters of Credit",
+      "text": "*$82 million for other credit support requirements."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "Surety Bonds"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Surety Bonds",
+      "text": "At December 31, 2020, we had outstanding surety bonds totaling $100 million to support performance under various contracts and legal obligations in the normal course of business."
+     },
+     {
+      "heading": true,
+      "ord": 17,
+      "text": "Litigation and Regulatory Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "Our material legal proceedings and regulatory proceedings affecting our business are described below. We believe that we have valid defenses to the legal proceedings described below and intend to defend them vigorously. We also intend to participate in the regulatory processes described below. We record reserves for estimated losses related to these matters when information available indicates that a loss is probable and the amount of the loss, or range of loss, can be reasonably estimated. As applicable, we have established an adequate reserve for the matters discussed below. In addition, legal costs are expensed as incurred. Management has assessed each of the following legal matters based on current information and made a judgment concerning its potential outcome, considering the nature of the claim, the amount and nature of damages sought, and the probability of success. Unless specified below, we are unable to predict the outcome of these matters or reasonably estimate the scope or amount of any associated costs and potential liabilities, but they could have a material impact on our results of operations, liquidity, or financial condition. As additional information becomes available, we adjust our assessment and estimates of such contingencies accordingly. Because litigation and rulemaking proceedings are subject to inherent uncertainties and unfavorable rulings or developments, it is possible that the ultimate resolution of these matters could be at amounts that are different from our currently recorded reserves and that such differences could be material."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "Gas Index Pricing Litigation - We, through our subsidiaries, and other companies are named as defendants in several lawsuits claiming damages resulting from alleged price manipulation through false reporting of natural gas prices to various index publications, wash trading and churn trading from 2000-2002. The plaintiffs in these cases allege that the defendants engaged in an antitrust conspiracy to inflate natural gas prices during the relevant time period and seek damages under the respective state antitrust statutes. We remain as defendants in two consolidated putative class actions (Wisconsin) and one individual action (Kansas) both pending in federal court in those states. The Kansas action is currently on appeal in the U.S. Court of Appeals for the Tenth Circuit."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "Wood River Rail Dispute - In November 2017, Dynegy Midwest Generation, LLC (DMG) received notification that BNSF Railway Company and Norfolk Southern Railway Company were initiating dispute resolution related to DMG's suspension of its Wood River Rail Transportation Agreement with the railroads. Settlement discussions required under the dispute resolution process have been unsuccessful. In March 2018, BNSF Railway Company (BNSF) and Norfolk Southern Railway Company (NS) filed a demand for arbitration and an arbitration hearing is currently scheduled for March 2021."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "Coffeen and Duck Creek Rail Disputes - In April 2020, IPH, LLC (IPH) received notification that BNSF and NS were initiating dispute resolution related to IPH's suspension of its Coffeen Rail Transportation Agreement with the railroads, and Illinois Power Resources Generating, LLC (IPRG), received notification that BNSF was initiating dispute resolution related to IPRG's suspension of its Duck Creek Rail Transportation Agreement with BNSF. In November 2019, IPH and IPRG sent suspension notices to the railroads asserting that the MPS rule requirement to retire at least 2,000 megawatts of generation (see discussion below) was a change-in-law under the agreement that rendered continued operation of the plants no longer economically feasible. In addition, IPH and IPRG asserted that the MPS rule's retirement requirement also qualified as a force majeure event under the agreements excusing performance."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Litigation and Regulatory Proceedings",
+      "text": "ME2C Patent Dispute - In July 2019, Midwest Energy Emissions Corporation and MES Inc. (collectively, the plaintiffs) filed a patent infringement complaint in federal court in Delaware against numerous parties, including Vistra and some of its subsidiaries (collectively, the Vistra defendants), and its amended complaint in July 2020. The amended complaint alleges that the Vistra defendants infringed five patents owned by the plaintiffs by using specific processes for mercury control at certain coal-fueled plants. The amended complaint seeks injunctive relief and unspecified damages. In July 2020, the plaintiffs and the Vistra defendants entered into an agreement resolving all the claims alleged against the Vistra defendants in the complaint. The court signed its stipulation and order of dismissal in July 2020, dismissing the Vistra defendants from the lawsuit."
+     },
+     {
+      "heading": true,
+      "ord": 23,
+      "text": "Climate Change"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Climate Change",
+      "text": "In January 2021, the Biden administration issued a series of Executive Orders, including one titled Protecting Public Health and the Environment and Restoring Science to Tackle the Climate Crisis (the Environment Executive Order) which directed agencies, including the EPA, to review various agency actions promulgated during the prior administration and take action where the previous administration's action conflicts with national objectives. Several of the EPA agency actions discussed below are now subject to this review."
+     },
+     {
+      "heading": true,
+      "ord": 25,
+      "text": "Greenhouse Gas Emissions"
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Greenhouse Gas Emissions",
+      "text": "In August 2015, the EPA finalized rules to address greenhouse gas (GHG) emissions from electricity generation units, referred to as the Clean Power Plan, including rules for existing facilities that would establish state-specific emissions rate goals to reduce nationwide CO2 emissions. Various parties filed petitions for review in the U.S. Court of Appeals for the District of Columbia Circuit (D.C. Circuit Court). In July 2019, petitioners filed a joint motion to dismiss in light of the EPA's new rule that replaces the Clean Power Plan, the Affordable Clean Energy rule, discussed below. In September 2019, the D.C. Circuit Court granted petitioners' motion to dismiss and dismissed all of the petitions challenging the Clean Power Plan as moot."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Greenhouse Gas Emissions",
+      "text": "In July 2019, the EPA finalized a rule to repeal the Clean Power Plan, with new regulations addressing GHG emissions from existing coal-fueled electric generation units, referred to as the Affordable Clean Energy (ACE) rule. The ACE rule develops emission guidelines that states must use when developing plans to regulate GHG emissions from existing coal-fueled electric generating units. The ACE rule set a deadline of July 2022 for states to submit their plans for regulating GHG emissions from existing facilities. States where we operate coal plants (Texas, Illinois and Ohio) have begun the development of their state plans to comply with the rule. Environmental groups and certain states filed petitions for review of the ACE rule and the repeal of the Clean Power Plan in the D.C. Circuit Court, and the D.C. Circuit Court heard argument on those issues in October 2020. In January 2021, the D.C. Circuit Court vacated the ACE rule and remanded the rule to the EPA for further action. In its decision, the D.C. Circuit Court concluded that the EPA's basis for repealing the Clean Power Plan and adopting the ACE rule was not supported by the Clean Air Act. Additionally, in December 2018, the EPA issued proposed revisions to the emission standards for new, modified and reconstructed units. Vistra submitted comments on that proposed rulemaking in March 2019. In January 2021, the EPA, just prior to the transition to the Biden administration, issued a final rule setting forth a significant contribution finding for the purpose of regulating GHG emissions from new, modified, or reconstructed electric utility generating units. The final rule excludes sectors from future regulation where GHG emissions make up less than three percent of U.S. GHG emissions. The final rule did not set any specific emission limits for new, modified, or reconstructed electric utility generating units. The ACE rule and the rule on significant contribution are subject to the Environment Executive Order discussed above."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Greenhouse Gas Emissions",
+      "text": "Regional Haze - Reasonable Progress and Best Available Retrofit Technology (BART) for Texas"
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Greenhouse Gas Emissions",
+      "text": "In October 2017, the EPA issued a final rule addressing BART for Texas electricity generation units, with the rule serving as a partial approval of Texas' 2009 State Implementation Plan (SIP) and a partial Federal Implementation Plan (FIP). For SO2, the rule established an intrastate Texas emission allowance trading program as a \"BART alternative\" that operates in a similar fashion to a CSAPR trading program. The program includes 39 generating units (including our Martin Lake, Big Brown, Monticello, Sandow 4, Coleto Creek, Stryker 2 and Graham 2 plants). The compliance obligations in the program started on January 1, 2019. The retirements of our Monticello, Big Brown and Sandow 4 plants have enhanced our ability to comply with this BART rule for SO2. For NOX, the rule adopted the CSAPR's ozone program as BART and for particulate matter, the rule approved Texas's SIP that determines that no electricity generation units are subject to BART for particulate matter. Various parties filed a petition challenging the rule in the U.S. Court of Appeals for the Fifth Circuit (Fifth Circuit Court) as well as a petition for reconsideration filed with the EPA. Luminant intervened on behalf of the EPA in the Fifth Circuit Court action. In March 2018, the Fifth Circuit Court abated its proceedings pending conclusion of the EPA's reconsideration process. In August 2020, the EPA issued a final rule affirming the prior BART final rule but also included additional revisions that were proposed in November 2019. In October 2020, environmental groups petitioned for review of this rule in both the D.C. Circuit Court and the Fifth Circuit Court. Briefing is underway on the proper venue for any challenge to the final rule. As finalized, we expect that we will be able to comply with the rule. The BART rule is subject to the Environment Executive Order discussed above."
+     },
+     {
+      "heading": true,
+      "ord": 30,
+      "text": "Affirmative Defenses During Malfunctions"
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Affirmative Defenses During Malfunctions",
+      "text": "In May 2015, the EPA finalized a rule requiring 36 states, including Texas, Illinois and Ohio, to remove or replace either EPA-approved exemptions or affirmative defense provisions for excess emissions during upset events and unplanned maintenance and startup and shutdown events, referred to as the SIP Call. Various parties (including Luminant, the State of Texas and the State of Ohio) filed petitions for review of the EPA's final rule, and all of those petitions were consolidated in the D.C. Circuit Court. In April 2017, the D.C. Circuit Court ordered the case to be held in abeyance. In April 2019, the EPA Region 6 proposed a rule to withdraw the SIP Call with respect to the Texas affirmative defense provisions. We submitted comments on that proposed rulemaking in June 2019. In February 2020, the EPA issued the final rule withdrawing the Texas SIP Call. In April 2020, a group of environmental petitioners, including the Sierra Club, filed a petition in the D.C. Circuit Court challenging the EPA's action with respect to Texas. Briefing is currently underway in the challenge to the EPA's action with respect to Texas. In October 2020, the EPA issued new guidance on the inclusion of startup, shutdown and malfunction (SSM) provisions in SIPs, which is intended to supersede the policy in the multi-state SIP Call. The guidance provides that the SIPs may contain provisions for SSM events if certain conditions are met. The EPA SSM guidance is subject to the Environment Executive Order discussed above."
+     },
+     {
+      "heading": true,
+      "ord": 32,
+      "text": "Illinois Multi-Pollutant Standards (MPS)"
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Illinois Multi-Pollutant Standards (MPS)",
+      "text": "In August 2019, changes proposed by the Illinois Pollution Control Board to the MPS rule, which places NOX, SO2 and mercury emissions limits on our coal plants located in MISO went into effect. Under the revised MPS rule, our allowable SO2 and NOX emissions from the MISO fleet are 48% and 42% lower, respectively, than prior to the rule changes. The revised MPS rule requires the continuous operation of existing selective catalytic reduction (SCR) control systems during the ozone season, requires SCR-controlled units to meet an ozone season NOX emission rate limit, and set an additional, site-specific annual SO2 limit for our Joppa Power Station. Additionally, in 2019, the Company retired its Havana, Hennepin, Coffeen and Duck Creek plants in order to comply with the MPS rule's requirement to retire at least 2,000 MW of our generation in MISO. See Note 4 for information regarding the retirement of these four plants."
+     },
+     {
+      "heading": true,
+      "ord": 34,
+      "text": "SO2 Designations for Texas"
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "SO2 Designations for Texas",
+      "text": "In November 2016, the EPA finalized its nonattainment designations for counties surrounding our Big Brown, Monticello and Martin Lake generation plants. The final designations require Texas to develop nonattainment plans for these areas. In February 2017, the State of Texas and Luminant filed challenges to the nonattainment designations in the Fifth Circuit Court. Subsequently, in October 2017, the Fifth Circuit Court granted the EPA's motion to hold the case in abeyance considering the EPA's representation that it intended to revisit the nonattainment rule. In December 2017, the TCEQ submitted a petition for reconsideration to the EPA. In August 2019, the EPA issued a proposed Error Correction Rule for all three areas, which, if finalized, would revise its previous nonattainment designations and each area at issue would be designated unclassifiable. In September 2019, we submitted comments in support of the proposed Error Correction Rule. In April 2020, the Sierra Club filed suit to compel the EPA to issue a Finding of Failure to submit an attainment plan with respect to the three areas in Texas. In August 2020, the EPA issued a Finding of Failure for Texas to submit an attainment plan. In September 2020, the EPA proposed a \"Clean Data\" determination for the areas surrounding the retired Big Brown and Monticello plants, which, if finalized, would redesignate those areas as attainment based on monitoring data supporting an attainment designation. We expect the TCEQ to develop a SIP for Texas for submittal to the EPA in 2021."
+     },
+     {
+      "heading": true,
+      "ord": 36,
+      "text": "Effluent Limitation Guidelines (ELGs)"
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "Effluent Limitation Guidelines (ELGs)",
+      "text": "In November 2015, the EPA revised the ELGs for steam electricity generation facilities, which will impose more stringent standards (as individual permits are renewed) for wastewater streams, such as flue gas desulfurization (FGD), fly ash, bottom ash and flue gas mercury control wastewaters. Various parties filed petitions for review of the ELG rule, and the petitions were consolidated in the Fifth Circuit Court. In April 2017, the EPA granted petitions requesting reconsideration of the ELG rule and administratively stayed the rule's compliance date deadlines. In August 2017, the EPA announced that its reconsideration of the ELG rule would be limited to a review of the effluent limitations applicable to FGD and bottom ash wastewaters and the agency subsequently postponed the earliest compliance dates in the ELG rule for the application of effluent limitations for FGD and bottom ash wastewaters from November 1, 2018 to November 1, 2020. Based on these administrative developments, the Fifth Circuit Court agreed to sever and hold in abeyance challenges to effluent limitations. The remainder of the case proceeded, and in April 2019 the Fifth Circuit Court vacated and remanded portions of the EPA's ELG rule pertaining to effluent limitations for legacy wastewater and leachate. In November 2019, the EPA issued a proposal that would extend the compliance deadline for FGD wastewater to no later than December 31, 2025 and maintains the December 31, 2023 compliance date for bottom ash transport water. The proposal also creates new sub-categories of facilities with more flexible FGD compliance options, including a retirement exemption to 2028 and a low utilization boiler exemption. The proposed rule also modified some of the FGD final effluent limitations. We filed comments on the proposal in January 2020. The EPA published the final rule in October 2020. The final rule extends the compliance date for both FGD and bottom ash transport water to no later than December 2025, as negotiated with the state permitting agency. Additionally, the final rule allows for a retirement exemption that exempts facilities certifying that units will retire by December 2028 provided certain effluent limitations are met. Notification to the state agency on the retirement exemption is due by October 2021. In November 2020, environmental groups petitioned for review of the new ELG revisions, and Vistra subsidiaries filed a motion to intervene in support of the EPA in December 2020. The final rule is subject to the Environment Executive Order discussed above."
+     },
+     {
+      "heading": true,
+      "ord": 38,
+      "text": "Coal Combustion Residuals (CCR)/Groundwater"
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Coal Combustion Residuals (CCR)/Groundwater",
+      "text": "In July 2018, the EPA published a final rule, which became effective in August 2018, that amends certain provisions of the CCR rule that the agency issued in 2015. Among other changes, the 2018 revisions extended closure deadlines to October 31, 2020, related to the aquifer location restriction and groundwater monitoring requirements. Also, in August 2018, the D.C. Circuit Court issued a decision that vacates and remands certain provisions of the 2015 CCR rule, including an applicability exemption for legacy impoundments. In December 2019, the EPA issued a proposed rule containing a revised closure deadline for unlined CCR impoundments and new procedures for seeking extensions of that revised closure deadline. We filed comments on the proposal in January 2020. In August 2020, the EPA issued a rule finalizing the December 2019 proposal, establishing a deadline of April 11, 2021 to cease receipt of waste and initiate closure at unlined CCR impoundments. The final rule allows a generation plant to seek the EPA's approval to extend this deadline if no alternative disposal capacity is available and either a conversion to comply with the CCR rule is underway or retirement will occur by either 2023 or 2028 (depending on the size of the impoundment at issue). Prior to the November 2020 deadline, we submitted applications to the EPA requesting compliance extensions under both conversion and retirement scenarios. In November 2020, environmental groups petitioned for review of this rule in the D.C. Circuit Court, and Vistra subsidiaries filed a motion to intervene in support of the EPA in December 2020. Also, in November 2020, the EPA finalized a rule that would allow an alternative liner demonstration for certain qualifying facilities. In November 2020, we submitted an alternate liner demonstration for one CCR unit at Martin Lake. In October 2020, the EPA published an advanced notice of proposed rulemaking requesting information to inform the EPA in the development of a rule to address legacy impoundments that existed prior to the 2015 CCR regulation as required by the August 2018 D.C. Circuit Court decision. We filed comments on this proposal in February 2021. The rules on revised closure deadlines and alternative liner demonstrations are subject to the Environment Executive Order discussed above."
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "Coal Combustion Residuals (CCR)/Groundwater",
+      "text": "MISO - In 2012, the Illinois Environmental Protection Agency (IEPA) issued violation notices alleging violations of groundwater standards onsite at our Baldwin and Vermilion facilities' CCR surface impoundments. These violation notices remain unresolved; however, in 2016, the IEPA approved our closure and post-closure care plans for the Baldwin old east, east, and west fly ash CCR surface impoundments. We are working towards implementation of those closure plans."
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "Coal Combustion Residuals (CCR)/Groundwater",
+      "text": "At our retired Vermilion facility, which was not subject to the EPA's 2015 CCR rule until the aforementioned D.C. Circuit Court decision in August 2018, we submitted proposed corrective action plans involving closure of two CCR surface impoundments (i.e., the old east and the north impoundments) to the IEPA in 2012, and we submitted revised plans in 2014. In May 2017, in response to a request from the IEPA for additional information regarding the closure of these Vermilion surface impoundments, we agreed to perform additional groundwater sampling and closure options and riverbank stabilizing options. In May 2018, Prairie Rivers Network filed a citizen suit in federal court in Illinois against DMG, alleging violations of the Clean Water Act for alleged unauthorized discharges. In August 2018, we filed a motion to dismiss the lawsuit. In November 2018, the district court granted our motion to dismiss and judgment was entered in our favor. Plaintiffs have appealed the judgment to the U.S. Court of Appeals for the Seventh Circuit and argument was heard in November 2020. In April 2019, PRN also filed a complaint against DMG before the IPCB, alleging that groundwater flows allegedly associated with the ash impoundments at the Vermilion site have resulted in exceedances both of surface water standards and Illinois groundwater standards dating back to 1992. This matter is in the very early stages."
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "Coal Combustion Residuals (CCR)/Groundwater",
+      "text": "In 2012, the IEPA issued violation notices alleging violations of groundwater standards at the Newton and Coffeen facilities' CCR surface impoundments. We are addressing these CCR surface impoundments in accordance with the federal CCR rule. In June 2018, the IEPA issued a violation notice for alleged seep discharges claimed to be coming from the surface impoundments at our retired Vermilion facility and that notice has since been referred to the Illinois Attorney General."
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "Coal Combustion Residuals (CCR)/Groundwater",
+      "text": "In December 2018, the Sierra Club filed a complaint with the IPCB alleging the disposal and storage of coal ash at the Coffeen, Edwards and Joppa generation facilities are causing exceedances of the applicable groundwater standards."
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "Coal Combustion Residuals (CCR)/Groundwater",
+      "text": "In July 2019, coal ash disposal and storage legislation in Illinois was enacted. The legislation addresses state requirements for the proper closure of coal ash ponds in the state of Illinois. The law tasks the IEPA and the IPCB to set up a series of guidelines, rules and permit requirements for closure of ash ponds. In March 2020, the IEPA issued its proposed rule, and we expect the rulemaking process should be completed by early 2021. Under the proposed rule, coal ash impoundment owners would be required to submit a closure alternative analysis to the IEPA for the selection of the best method for coal ash remediation at a particular site. The proposed rule does not mandate closure by removal at any site. Public hearings for the proposed rule were held in August 2020 and September 2020. We expect that the rule will be finalized by March 2021."
+     },
+     {
+      "heading": false,
+      "ord": 45,
+      "subheading": "Coal Combustion Residuals (CCR)/Groundwater",
+      "text": "For all of the above matters, if certain corrective action measures, including groundwater treatment or removal of ash, are required at any of our coal-fueled facilities, we may incur significant costs that could have a material adverse effect on our financial condition, results of operations, and cash flows. Until the revisions to the Illinois coal ash rulemaking are finalized and we undertake further site specific evaluations required by each program we will not know the full range of costs of groundwater remediation, if any, that ultimately may be required under those rules. However, the currently anticipated CCR surface impoundment and landfill closure costs, as contained in our AROs, reflect the costs of closure methods that our operations and environmental services teams believe are appropriate and protective of the environment for each location."
+     },
+     {
+      "heading": true,
+      "ord": 46,
+      "text": "MISO 2015-2016 Planning Resource Auction"
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "MISO 2015-2016 Planning Resource Auction",
+      "text": "In May 2015, three complaints were filed at FERC regarding the Zone 4 results for the 2015-2016 planning resource auction (PRA) conducted by MISO. Dynegy is a named party in one of the complaints. The complainants, Public Citizen, Inc., the Illinois Attorney General and Southwestern Electric Cooperative, Inc. (Complainants), challenged the results of the PRA as unjust and unreasonable, requested rate relief/refunds, and requested changes to the MISO planning resource auction structure going forward. Complainants also alleged that Dynegy may have engaged in economic or physical withholding in Zone 4 constituting market manipulation in the PRA. The Independent Market Monitor for MISO (MISO IMM), which was responsible for monitoring the PRA, determined that all offers were competitive and that no physical or economic withholding occurred. The MISO IMM also stated, in a filing responding to the complaints, that there is no basis for the remedies sought by the Complainants. We filed our answer to these complaints explaining that we complied fully with the terms of the MISO tariff in connection with the PRA and disputing the allegations. The Illinois Industrial Energy Consumers filed a related complaint at FERC against MISO in June 2015 requesting prospective changes to the MISO tariff. Dynegy also responded to this complaint with respect to Dynegy's conduct alleged in the complaint."
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "MISO 2015-2016 Planning Resource Auction",
+      "text": "In October 2015, FERC issued an order of nonpublic, formal investigation (the investigation) into whether market manipulation or other potential violations of FERC orders, rules and regulations occurred before or during the PRA."
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "MISO 2015-2016 Planning Resource Auction",
+      "text": "In December 2015, FERC issued an order on the complaints requiring a number of prospective changes to the MISO tariff provisions effective as of the 2016-2017 planning resource auction. The order did not address the arguments of the Complainants regarding the PRA and stated that those issues remained under consideration and would be addressed in a future order."
+     },
+     {
+      "heading": false,
+      "ord": 50,
+      "subheading": "MISO 2015-2016 Planning Resource Auction",
+      "text": "In July 2019, FERC issued an order denying the remaining issues raised by the complaints and noted that the investigation into Dynegy was closed. FERC found that Dynegy's conduct did not constitute market manipulation and the results of the PRA were just and reasonable because the PRA was conducted in accordance with MISO's tariff. With the issuance of the order, this matter has been resolved in Dynegy's favor. The request for rehearing was denied by FERC in March 2020. The order was appealed by Public Citizen, Inc. to the D.C. Circuit Court in May 2020, and Vistra, Dynegy and Illinois Power Marketing Company intervened in the case in June 2020. The appeal remains pending."
+     },
+     {
+      "heading": true,
+      "ord": 51,
+      "text": "Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 52,
+      "subheading": "Other Matters",
+      "text": "We are involved in various legal and administrative proceedings in the normal course of business, the ultimate resolutions of which, in the opinion of management, are not anticipated to have a material effect on our results of operations, liquidity or financial condition."
+     },
+     {
+      "heading": true,
+      "ord": 53,
+      "text": "Labor Contracts"
+     },
+     {
+      "heading": false,
+      "ord": 54,
+      "subheading": "Labor Contracts",
+      "text": "We employ certain personnel who are represented by labor unions, the terms of whose employment are governed by collective bargaining agreements. The terms of all current collective bargaining agreements covering represented personnel engaged in lignite mining operations, lignite-, coal- and nuclear-fueled generation operations and some of our natural gas-fueled generation operations expire on various dates between May 2021 and November 2023, but remain effective thereafter unless and until terminated by either party. We are also presently negotiating the terms of first contracts at two of our natural gas-fueled generation facilities. While we cannot predict the outcome of labor contract negotiations, we do not expect any negotiated terms in our new collective bargaining agreements or changes in our existing agreements to have a material adverse effect on our results of operations, liquidity or financial condition."
+     },
+     {
+      "heading": true,
+      "ord": 55,
+      "text": "Nuclear Insurance"
+     },
+     {
+      "heading": false,
+      "ord": 56,
+      "subheading": "Nuclear Insurance",
+      "text": "Nuclear insurance includes nuclear liability coverage, property damage, nuclear accident decontamination and accidental premature decommissioning coverage and accidental outage and/or extra expense coverage. We maintain nuclear insurance that meets or exceeds requirements promulgated by Section 170 (Price-Anderson) of the Atomic Energy Act (the Act) and Title 10 of the Code of Federal Regulations. We intend to maintain insurance against nuclear risks as long as such insurance is available. We are self-insured to the extent that losses (i) are within the policy deductibles, (ii) are not covered per policy exclusions, terms and limitations, (iii) exceed the amount of insurance maintained, or (iv) are not covered due to lack of insurance availability. Any such self-insured losses could have a material adverse effect on our results of operations, liquidity or financial condition."
+     },
+     {
+      "heading": false,
+      "ord": 57,
+      "subheading": "Nuclear Insurance",
+      "text": "With regard to nuclear liability coverage, the Act provides for financial protection for the public in the event of a significant nuclear generation plant incident. The Act sets the statutory limit of public liability for a single nuclear incident at $13.8 billion and requires nuclear generation plant operators to provide financial protection for this amount. However, the U.S. Congress could impose revenue-raising measures on the nuclear industry to pay claims that exceed the $13.8 billion limit for a single incident. As required, we insure against a possible nuclear incident at our Comanche Peak facility resulting in public nuclear-related bodily injury and property damage through a combination of private insurance and an industry-wide retrospective payment plan known as Secondary Financial Protection (SFP)."
+     },
+     {
+      "heading": false,
+      "ord": 58,
+      "subheading": "Nuclear Insurance",
+      "text": "Under the SFP, in the event of any single nuclear liability loss in excess of $450 million at any nuclear generation facility in the U.S., each operating licensed reactor in the U.S. is subject to an annual assessment of up to $137.6 million. This approximately $137.6 million maximum assessment is subject to increases for inflation every five years, with the next expected adjustment scheduled to occur by November 2023. Assessments are currently limited to $20.5 million per operating licensed reactor per year per incident. As of December 31, 2020, our maximum potential assessment under the industry retrospective plan would be approximately $275 million per incident but no more than $41 million in any one year for each incident. The potential assessment is triggered by a nuclear liability loss in excess of $450 million per accident at any nuclear facility."
+     },
+     {
+      "heading": false,
+      "ord": 59,
+      "subheading": "Nuclear Insurance",
+      "text": "The United States Nuclear Regulatory Commission (NRC) requires that nuclear generation plant license holders maintain at least $1.06 billion of nuclear accident decontamination and reactor damage stabilization insurance, and requires that the proceeds thereof be used to place a plant in a safe and stable condition, to decontaminate a plant pursuant to a plan submitted to, and approved by, the NRC prior to using the proceeds for plant repair or restoration, or to provide for premature decommissioning. We maintain nuclear accident decontamination and reactor damage stabilization insurance for our Comanche Peak facility in the amount of $2.25 billion and non-nuclear accident related property damage in the amount of $1.0 billion (subject to a $5 million deductible per accident except for natural hazards which are subject to a $9.5 million deductible per accident), above which we are self-insured."
+     },
+     {
+      "heading": false,
+      "ord": 60,
+      "subheading": "Nuclear Insurance",
+      "text": "We also maintain Accidental Outage insurance to cover the additional costs of obtaining replacement electricity from another source if one or both of the units at our Comanche Peak facility are out of service for more than twelve weeks as a result of covered direct physical damage. Such coverage provides for weekly payments per unit up to $4.5 million for the first 52 weeks and up to $3.6 million for the remaining 71 weeks. The total maximum coverage is $328 million for non-nuclear property damage and $490 million for nuclear property damage. The coverage amounts applicable to each unit will be reduced to 80% if both units are out of service at the same time as a result of the same accident."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281921000004/vistra-20201231.htm"
+ },
+ "terms_not_found": [
+  "caa",
+  "nov",
+  "novs",
+  "zimmer",
+  "d:southern ohio"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA; DOJ",
+  "filings_with_mention": 7,
+  "first_mention": {
+   "accession": "0001692819-19-000005",
+   "filed_date": "2019-02-28",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "Zimmer NOVs - In December 2014, the EPA issued a notice of violation (NOV) alleging violation of opacity standards at the Zimmer facility. The EPA previously had issued NOVs to Zimmer in 2008 and 2010 alleging violations of the CAA, the Ohio State Implementation Plan and the station's air permits including standards applicable to opacity, sulfur dioxide, sulfuric acid mist and heat input. The NOVs remain unresolved. We are unable to predict the outcome of these matters.",
+   "paragraph_id": "par_54ee073d384b4d7f",
+   "paragraph_text": "Zimmer NOVs - In December 2014, the EPA issued a notice of violation (NOV) alleging violation of opacity standards at the Zimmer facility. The EPA previously had issued NOVs to Zimmer in 2008 and 2010 alleging violations of the CAA, the Ohio State Implementation Plan and the station's air permits including standards applicable to opacity, sulfur dioxide, sulfuric acid mist and heat input. The NOVs remain unresolved. We are unable to predict the outcome of these matters.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281919000005/vistra-20181231x10k.htm"
+  },
+  "id": "inq_a86fa9dd02d09dae",
+  "last_mention": [
+   {
+    "accession": "0001692819-20-000015",
+    "filed_date": "2020-08-05",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "Zimmer NOVs - In December 2014, the EPA issued a notice of violation (NOV) alleging violation of opacity standards at the Zimmer facility. The EPA previously had issued NOVs to Zimmer in 2008 and 2010 alleging violations of the CAA, the Ohio State Implementation Plan and the station's air permits including standards applicable to opacity, sulfur dioxide, sulfuric acid mist and heat input. In January 2020, the U.S. Department of Justice filed a complaint and proposed consent decree agreed to by Dynegy Zimmer, LLC in the U.S. District Court for the Southern District of Ohio that would resolve claims alleged in the 2008, 2010 and 2014 NOVs. The District Court approved that consent decree in May 2020. The consent decree does not have a material impact on our results of operations, liquidity or financial condition.",
+    "paragraph_id": "par_2661bf009ef185af",
+    "paragraph_text": "Zimmer NOVs - In December 2014, the EPA issued a notice of violation (NOV) alleging violation of opacity standards at the Zimmer facility. The EPA previously had issued NOVs to Zimmer in 2008 and 2010 alleging violations of the CAA, the Ohio State Implementation Plan and the station's air permits including standards applicable to opacity, sulfur dioxide, sulfuric acid mist and heat input. In January 2020, the U.S. Department of Justice filed a complaint and proposed consent decree agreed to by Dynegy Zimmer, LLC in the U.S. District Court for the Southern District of Ohio that would resolve claims alleged in the 2008, 2010 and 2014 NOVs. The District Court approved that consent decree in May 2020. The consent decree does not have a material impact on our results of operations, liquidity or financial condition.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281920000015/vistra-20200630.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 7,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA and DOJ: Zimmer station notices of violation"
+ },
+ "ticker": "VST",
+ "truncated": false,
+ "verify_version": "1"
+}

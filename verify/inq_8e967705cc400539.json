@@ -1,0 +1,272 @@
+{
+ "cik": "0000073124",
+ "company_name": "NORTHERN TRUST CORP",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "A wide variety of cash and securities transactions are settled through these organizations, including those involving obligations of states and political subdivisions, asset-backed securities, commercial paper, dollar placements, and securities issued by the Government National Mortgage Association."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "association"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "The Bank is a participating member of various cash, securities, and foreign exchange clearing and settlement organizations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "As a result of its participation in cash, securities, and foreign exchange clearing and settlement organizations, the Bank could be responsible for a pro rata share of certain credit-related losses arising out of the clearing activities."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "bank"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "futures"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "nfa"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In 2015, Northern Trust Fiduciary Services (Guernsey) Limited (NTFS), an indirect subsidiary of the Corporation, was charged by a French investigating magistrate judge with complicity in estate tax fraud in connection with the administration of two trusts for which it serves as trustee."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "Northern Trust, as a member of Visa U.S.A. Inc. (Visa U.S.A.) and in connection with the 2007 restructuring of Visa U.S.A. and its affiliates and the 2008 initial public offering of Visa Inc. (Visa), received certain Visa Class B common shares."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "In June 2016 and 2015, Northern Trust recorded a $123.1 million and $99.9 million net gain on the sale of 1.1 million and 1.0 million of its Visa Class B common shares, respectively."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "These sales do not affect Northern Trust's risk related to the impact of the covered litigation on the rate at which such shares will ultimately convert into Visa Class A common shares."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "Northern Trust continued to hold approximately 4.1 million Visa Class B common shares, which are recorded at their original cost basis of zero, as of both December 31, 2019 and 2018."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "Controls related to these clearing transactions are closely monitored by management to protect the assets of Northern Trust and its clients."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "trust"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$1.0m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "commodity"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000073124-20-000101",
+  "filed_date": "2020-02-25",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 243,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The information presented under the caption \"Legal Proceedings\" in Note 26, \"Contingent Liabilities,\" included under Item 8, \"Financial Statements and Supplementary Data,\" of this Annual Report on Form 10-K is incorporated herein by reference."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 26"
+   },
+   {
+    "characters": 8472,
+    "kind": "contingencies",
+    "method": "ixbrl:LossContingencyDisclosures",
+    "paragraph_count": 13,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Legal Proceedings. In the normal course of business, the Corporation and its subsidiaries are routinely defendants in or parties to pending and threatened legal actions, and are subject to regulatory examinations, information-gathering requests, investigations, and proceedings, both formal and informal. In certain legal actions, claims for substantial monetary damages are asserted. In regulatory matters, claims for disgorgement, restitution, penalties and/or other remedial actions or sanctions may be sought."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Based on current knowledge, after consultation with legal counsel and after taking into account current accruals, management does not believe that losses, fines or penalties, if any, arising from pending litigation or threatened legal actions or regulatory matters either individually or in the aggregate, after giving effect to applicable reserves and insurance coverage will have a material adverse effect on the consolidated financial position or liquidity of the Corporation, although such matters could have a material adverse effect on the Corporation's operating results for a particular period."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Under GAAP, (i) an event is \"probable\" if the \"future event or events are likely to occur\"; (ii) an event is \"reasonably possible\" if \"the chance of the future event or events occurring is more than remote but less than likely\"; and (iii) an event is \"remote\" if \"the chance of the future event or events occurring is slight.\""
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "The outcome of litigation and regulatory matters is inherently difficult to predict and/or the range of loss often cannot be reasonably estimated, particularly for matters that (i) will be decided by a jury, (ii) are in early stages, (iii) involve uncertainty as to the likelihood of a class being certified or the ultimate size of the class, (iv) are subject to appeals or motions, (v) involve significant factual issues to be resolved, including with respect to the amount of damages, (vi) do not specify the amount of damages sought or (vii) seek very large damages based on novel and complex damage and liability legal theories. Accordingly, the Corporation cannot reasonably estimate the eventual outcome of these pending matters, the timing of their ultimate resolution or what the eventual loss, fines or penalties, if any, related to each pending matter will be."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "In accordance with applicable accounting guidance, the Corporation records accruals for litigation and regulatory matters when those matters present loss contingencies that are both probable and reasonably estimable. When loss contingencies are not both probable and reasonably estimable, the Corporation does not record accruals. No material accruals have been recorded for pending litigation or threatened legal actions or regulatory matters."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "For a limited number of matters for which a loss is reasonably possible in future periods, whether in excess of an accrued liability or where there is no accrued liability, the Corporation is able to estimate a range of possible loss. As of December 31, 2019, the Corporation has estimated the range of reasonably possible loss for these matters to be from zero to approximately $20 million in the aggregate. The Corporation's estimate with respect to the aggregate range of reasonably possible loss is based upon currently available information and is subject to significant judgment and a variety of assumptions and known and unknown uncertainties. The matters underlying the estimated range will change from time to time, and actual results may vary significantly from the current estimate."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "In certain other pending matters, there may be a range of reasonably possible loss (including reasonably possible loss in excess of amounts accrued) that cannot be reasonably estimated for the reasons described above. Such matters are not included in the estimated range of reasonably possible loss discussed above."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "In 2015, Northern Trust Fiduciary Services (Guernsey) Limited (NTFS), an indirect subsidiary of the Corporation, was charged by a French investigating magistrate judge with complicity in estate tax fraud in connection with the administration of two trusts for which it serves as trustee. Charges also were brought against a number of other persons and entities related to this matter. In 2017, a French court found no estate tax fraud had occurred and NTFS and all other persons and entities charged were acquitted. The Public Prosecutor's Office of France appealed the court decision and in June 2018 a French appellate court issued its opinion on the matter, acquitting all persons and entities charged, including NTFS. The Public Prosecutor's Office of France has appealed the appellate court's decision to the Cour de Cassation, the highest court in France. As trustee, NTFS provided no tax advice and had no involvement in the preparation or filing of the challenged estate tax filings."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "",
+      "text": "Visa Class B Common Shares. Northern Trust, as a member of Visa U.S.A. Inc. (Visa U.S.A.) and in connection with the 2007 restructuring of Visa U.S.A. and its affiliates and the 2008 initial public offering of Visa Inc. (Visa), received certain Visa Class B common shares. The Visa Class B common shares are subject to certain selling restrictions until the final resolution of certain litigation related to interchange fees involving Visa (the covered litigation), at which time the shares are convertible into Visa Class A common shares based on a conversion rate dependent upon the ultimate cost of resolving the covered litigation. On June 28, 2018, and September 27, 2019, Visa deposited an additional $600 million and $300 million, respectively, into an escrow account previously established with respect to the covered litigation. As a result of the additional contributions to the escrow account, the rate at which Visa Class B common shares will convert into Visa Class A common shares was reduced."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "",
+      "text": "In September 2018, Visa reached a proposed class settlement agreement covering damage claims but not injunctive relief claims regarding the covered litigation. In December 2019, the district court granted final approval for the proposed class settlement agreement. Certain merchants have opted out of the class settlement and are pursuing claims separately, while other merchants have appealed the approval order granted by the district court. The ultimate resolution of the covered litigation, the timing for removal of the selling restrictions on the Visa Class B common shares and the rate at which such shares will ultimately convert into Visa Class A common shares are uncertain."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "",
+      "text": "In June 2016 and 2015, Northern Trust recorded a $123.1 million and $99.9 million net gain on the sale of 1.1 million and 1.0 million of its Visa Class B common shares, respectively. These sales do not affect Northern Trust's risk related to the impact of the covered litigation on the rate at which such shares will ultimately convert into Visa Class A common shares. Northern Trust continued to hold approximately 4.1 million Visa Class B common shares, which are recorded at their original cost basis of zero, as of both December 31, 2019 and 2018."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "",
+      "text": "Clearing and Settlement Organizations. The Bank is a participating member of various cash, securities, and foreign exchange clearing and settlement organizations. It participates in these organizations on behalf of its clients and on its own behalf as a result of its own activities. A wide variety of cash and securities transactions are settled through these organizations, including those involving obligations of states and political subdivisions, asset-backed securities, commercial paper, dollar placements, and securities issued by the Government National Mortgage Association."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "",
+      "text": "As a result of its participation in cash, securities, and foreign exchange clearing and settlement organizations, the Bank could be responsible for a pro rata share of certain credit-related losses arising out of the clearing activities. The method in which such losses would be shared by the clearing members is stipulated in each clearing organization's membership agreement. Credit exposure related to these agreements varies from day to day, primarily as a result of fluctuations in the volume of transactions cleared through the organizations. At December 31, 2019 and 2018, we have not recorded any material liabilities under these arrangements. Controls related to these clearing transactions are closely monitored by management to protect the assets of Northern Trust and its clients."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/73124/000007312420000101/a201910-k.htm"
+ },
+ "terms_not_found": [
+  "futures",
+  "nfa",
+  "$1.0m",
+  "commodity"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "CFTC",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0000073124-19-000197",
+   "filed_date": "2019-07-30",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "In the first quarter of 2018, Northern Trust received a document request from the U.S. Commodity Futures Trading Commission (CFTC), Division of Enforcement, seeking the production of documents related to the Bank's activities as a swap dealer provisionally registered with the CFTC. In addition, the National Futures Association (NFA) provided the Bank with a letter dated April 30, 2018, summarizing certain findings related to the Bank's swap dealer compliance program identified during a then-recently completed examination. Northern Trust is cooperating with both the NFA and CFTC and working to address and resolve certain findings related to these matters.",
+   "paragraph_id": "par_e9df00f188b86190",
+   "paragraph_text": "In the first quarter of 2018, Northern Trust received a document request from the U.S. Commodity Futures Trading Commission (CFTC), Division of Enforcement, seeking the production of documents related to the Bank's activities as a swap dealer provisionally registered with the CFTC. In addition, the National Futures Association (NFA) provided the Bank with a letter dated April 30, 2018, summarizing certain findings related to the Bank's swap dealer compliance program identified during a then-recently completed examination. Northern Trust is cooperating with both the NFA and CFTC and working to address and resolve certain findings related to these matters.",
+   "url": "https://www.sec.gov/Archives/edgar/data/73124/000007312419000197/q22019form10-q.htm"
+  },
+  "id": "inq_8e967705cc400539",
+  "last_mention": [
+   {
+    "accession": "0000073124-19-000237",
+    "filed_date": "2019-10-28",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In the first quarter of 2018, Northern Trust received a document request from the U.S. Commodity Futures Trading Commission (CFTC), Division of Enforcement, seeking the production of documents related to the Bank's activities as a swap dealer provisionally registered with the CFTC. On September 30, 2019, the CFTC filed an agreed order finding that the Bank failed to comply with certain swap reporting requirements under the Commodity Exchange Act and applicable CFTC regulations and that those reporting failures were a result of the Bank's failure to supervise its U.S.-based swap dealer program adequately. Among other sanctions, the Bank was assessed a $1.0 million civil monetary penalty in conjunction with the resolution of this matter.",
+    "paragraph_id": "par_37bb36fbdd5665bd",
+    "paragraph_text": "In the first quarter of 2018, Northern Trust received a document request from the U.S. Commodity Futures Trading Commission (CFTC), Division of Enforcement, seeking the production of documents related to the Bank's activities as a swap dealer provisionally registered with the CFTC. On September 30, 2019, the CFTC filed an agreed order finding that the Bank failed to comply with certain swap reporting requirements under the Commodity Exchange Act and applicable CFTC regulations and that those reporting failures were a result of the Bank's failure to supervise its U.S.-based swap dealer program adequately. Among other sanctions, the Bank was assessed a $1.0 million civil monetary penalty in conjunction with the resolution of this matter.",
+    "url": "https://www.sec.gov/Archives/edgar/data/73124/000007312419000237/q32019form10-q.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "CFTC: swap dealer reporting document request"
+ },
+ "ticker": "NTRS",
+ "truncated": false,
+ "verify_version": "1"
+}

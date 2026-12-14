@@ -1,0 +1,236 @@
+{
+ "cik": "0000313616",
+ "company_name": "DANAHER CORP /DE/",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$175000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "175"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "air"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "biosystems"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "The Company has received notification from the U.S. Environmental Protection Agency, and from state and non-U.S. environmental agencies, that conditions at certain sites where the Company and others previously disposed of hazardous wastes and/or are or were property owners require clean-up and other possible remedial action, including sites where the Company has been identified as a potentially responsible party under U.S. federal and state environmental laws."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "clean"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "illinois"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "leica"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "richmond"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "violation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$175"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000313616-19-000035",
+  "filed_date": "2019-02-21",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 101,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "For information regarding legal proceedings, refer to the section titled \"Legal Proceedings\" in MD&A."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Legal Proceedings"
+   },
+   {
+    "characters": 10991,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 9,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The Company is subject to a variety of litigation and other legal and regulatory proceedings incidental to its business (or the business operations of previously owned entities), including claims or counterclaims for damages arising out of the use of products or services and claims relating to intellectual property matters, employment matters, tax matters, commercial disputes, breach of contract claims, competition and sales and trading practices, environmental matters, personal injury, insurance coverage and acquisition or divestiture-related matters, as well as regulatory subpoenas, requests for information, investigations and enforcement. The Company may also become subject to lawsuits as a result of past or future acquisitions or as a result of liabilities retained from, or representations, warranties or indemnities provided in connection with, divested businesses. The types of claims made in lawsuits include claims for compensatory damages, punitive and consequential damages (and in some cases, treble damages) and/or injunctive relief. Based upon the Company's experience, current information and applicable law, it does not believe it is reasonably possible that any amounts it may be required to pay in connection with litigation and other legal and regulatory proceedings in excess of its reserves as of December 31, 2018 will have a material effect on its Consolidated Financial Statements."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "While the Company maintains general, products, property, workers' compensation, automobile, cargo, aviation, crime, fiduciary and directors' and officers' liability insurance (and has acquired rights under similar policies in connection with certain acquisitions) up to certain limits that cover certain of these claims, this insurance may be insufficient or unavailable to cover such losses. For general, products and property liability and most other insured risks, the Company purchases outside insurance coverage only for severe losses and must establish and maintain reserves with respect to amounts within the self-insured retention. In addition, while the Company believes it is entitled to indemnification from third-parties for some of these claims, these rights may also be insufficient or unavailable to cover such losses."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "The Company records a liability in the Consolidated Financial Statements for loss contingencies when a loss is known or considered probable and the amount can be reasonably estimated. If the reasonable estimate of a known or probable loss is a range, and no amount within the range is a better estimate than any other, the minimum amount of the range is accrued. If a loss does not meet the known or probable level but is reasonably possible it is disclosed and if the loss or range of loss can be reasonably estimated, the estimated loss or range of loss is disclosed. The Company's reserves consist of specific reserves for individual claims and additional amounts for anticipated developments of these claims as well as for incurred but not yet reported claims. The specific reserves for individual known claims are quantified with the assistance of legal counsel and outside risk professionals where appropriate. In addition, outside risk professionals assist in the determination of reserves for incurred but not yet reported claims through evaluation of the Company's specific loss history, actual claims reported and industry trends among statistical and other factors. Reserve estimates may be adjusted as additional information regarding a claim becomes known. Because most contingencies are resolved over long periods of time, liabilities may change in the future due to new developments (including litigation developments, the discovery of new facts, changes in legislation and outcomes of similar cases), changes in assumptions or changes in the Company's strategy. While the Company actively pursues financial recoveries from insurance providers and indemnifying parties, it does not recognize any recoveries until realized or until such time as a sustained pattern of collections is established related to historical matters of a similar nature and magnitude. If the Company's self-insurance and litigation reserves prove inadequate, it would be required to incur an expense equal to the amount of the loss incurred in excess of the reserves, which would adversely affect the Company's Consolidated Financial Statements."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "In addition, the Company's operations, products and services are subject to environmental laws and regulations, which impose limitations on the discharge of pollutants into the environment, establish standards for the use, generation, treatment, storage and disposal of hazardous and nonhazardous wastes and impose end-of-life disposal and take-back programs. A number of the Company's operations involve the handling, manufacturing, use or sale of substances that are or could be classified as hazardous materials within the meaning of applicable laws. The Company must also comply with various health and safety regulations in both the United States and abroad in connection with the Company's operations. Compliance with these laws and regulations has not had and, based on current information and the applicable laws and regulations currently in effect, is not expected to have a material effect on the Company's capital expenditures, earnings or competitive position, and the Company does not anticipate material capital expenditures for environmental control facilities."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "In addition to environmental compliance costs, the Company from time to time incurs costs related to alleged damages associated with past or current waste disposal practices or other hazardous materials handling practices. For example, generators of hazardous substances found in disposal sites at which environmental problems are alleged to exist, as well as the current and former owners of those sites and certain other classes of persons, are subject to claims brought by state and federal regulatory agencies pursuant to statutory authority. The Company has received notification from the U.S. Environmental Protection Agency, and from state and non-U.S. environmental agencies, that conditions at certain sites where the Company and others previously disposed of hazardous wastes and/or are or were property owners require clean-up and other possible remedial action, including sites where the Company has been identified as a potentially responsible party under U.S. federal and state environmental laws. The Company has projects underway at a number of current and former facilities, in both the United States and abroad, to investigate and remediate environmental contamination resulting from past operations. Remediation activities generally relate to soil and/or groundwater contamination and may include pre-remedial activities such as fact-finding and investigation, risk assessment, feasibility study and/or design, as well as remediation actions such as contaminant removal, monitoring and/or installation, operation and maintenance of longer-term remediation systems. The Company is also from time to time party to personal injury or other claims brought by private parties alleging injury due to the presence of, or exposure to, hazardous substances."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "The Company has recorded a provision for environmental investigation and remediation and environmental-related claims with respect to sites owned or formerly owned by the Company and its subsidiaries and third-party sites where the Company has been determined to be a potentially responsible party. The Company generally makes an assessment of the costs involved for its remediation efforts based on environmental studies, as well as its prior experience with similar sites. The ultimate cost of site cleanup is difficult to predict given the uncertainties of the Company's involvement in certain sites, uncertainties regarding the extent of the required cleanup, the availability of alternative cleanup methods, variations in the interpretation of applicable laws and regulations, the possibility of insurance recoveries with respect to certain sites and the fact that imposition of joint and several liability with right of contribution is possible under the Comprehensive Environmental Response, Compensation and Liability Act of 1980 and other environmental laws and regulations. If the Company determines that potential liability for a particular site or with respect to a personal injury claim is known or considered probable and reasonably estimable, the Company accrues the total estimated loss, including investigation and remediation costs, associated with the site or claim. As of December 31, 2018, the Company had a reserve of $147 million for environmental matters which are known or considered probable and reasonably estimable (of which $110 million are noncurrent), which reflects the Company's best estimate of the costs to be incurred with respect to such matters."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "All reserves have been recorded without giving effect to any possible future third-party recoveries. While the Company actively pursues insurance recoveries, as well as recoveries from other potentially responsible parties, it does not recognize any insurance recoveries for environmental liability claims until realized or until such time as a sustained pattern of collections is established related to historical matters of a similar nature and magnitude."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "The Company's Restated Certificate of Incorporation requires it to indemnify to the full extent authorized or permitted by law any person made, or threatened to be made a party to any action or proceeding by reason of his or her service as a director or officer of the Company, or by reason of serving at the request of the Company as a director or officer of any other entity, subject to limited exceptions. Danaher's Amended and Restated By-laws provide for similar indemnification rights. In addition, Danaher has executed with each director and executive officer of Danaher Corporation an indemnification agreement which provides for substantially similar indemnification rights and under which Danaher has agreed to pay expenses in advance of the final disposition of any such indemnifiable proceeding. While the Company maintains insurance for this type of liability, a significant deductible applies to this coverage and any such liability could exceed the amount of the insurance coverage."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "",
+      "text": "As of December 31, 2018, the Company had approximately $668 million of guarantees consisting primarily of outstanding standby letters of credit, bank guarantees and performance and bid bonds. These guarantees have been provided in connection with certain arrangements with vendors, customers, insurance providers, financing counterparties and governmental entities to secure the Company's obligations and/or performance requirements related to specific transactions. The Company believes that if the obligations under these instruments were triggered, it would not have a material effect on its Consolidated Financial Statements."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "NOTE 17. LITIGATION AND CONTINGENCIES",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361619000035/dhr-20181231x10xk.htm"
+ },
+ "terms_not_found": [
+  "$175000",
+  "000",
+  "175",
+  "air",
+  "biosystems",
+  "illinois",
+  "leica",
+  "richmond",
+  "violation",
+  "$175"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "EPA",
+  "filings_with_mention": 4,
+  "first_mention": {
+   "accession": "0000313616-18-000038",
+   "filed_date": "2018-02-21",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "In September 2016, the U.S. Environmental Protection Agency (\"EPA\") issued a Notice of Violation to the Richmond, Illinois facility of Leica Biosystems Richmond, Inc. (\"Leica Biosystems\"), an indirect subsidiary of the Company, alleging that the facility violated certain provisions of the Clean Air Act and related regulations pertaining to permitting requirements, emissions limitations and the installation and use of proper controls. In December 2017, Leica Biosystems and the EPA reached an agreement in principle on an agency administrative settlement whereby all of Leica Biosystems' alleged violations would be settled for a payment of approximately $175,000 and certain injunctive relief. The parties expect to reflect the terms of the agreement in principle in an administrative order to be negotiated. The Company does not believe that the final resolution of this matter will have a material adverse effect on the Company's results of operations, cash flow or financial condition.",
+   "paragraph_id": "par_82b171d2d4fcfc46",
+   "paragraph_text": "In September 2016, the U.S. Environmental Protection Agency (\"EPA\") issued a Notice of Violation to the Richmond, Illinois facility of Leica Biosystems Richmond, Inc. (\"Leica Biosystems\"), an indirect subsidiary of the Company, alleging that the facility violated certain provisions of the Clean Air Act and related regulations pertaining to permitting requirements, emissions limitations and the installation and use of proper controls. In December 2017, Leica Biosystems and the EPA reached an agreement in principle on an agency administrative settlement whereby all of Leica Biosystems' alleged violations would be settled for a payment of approximately $175,000 and certain injunctive relief. The parties expect to reflect the terms of the agreement in principle in an administrative order to be negotiated. The Company does not believe that the final resolution of this matter will have a material adverse effect on the Company's results of operations, cash flow or financial condition.",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361618000038/dhr-20171231x10xk.htm"
+  },
+  "id": "inq_78d7a7c0cfce6f3b",
+  "last_mention": [
+   {
+    "accession": "0000313616-18-000130",
+    "filed_date": "2018-10-18",
+    "form": "10-Q",
+    "kind": "legal_proceedings",
+    "matter_text": "In September 2016, the U.S. Environmental Protection Agency (\"EPA\") issued a Notice of Violation to the Richmond, Illinois facility of Leica Biosystems Richmond, Inc. (\"Leica Biosystems\"), an indirect subsidiary of the Company, alleging that the facility violated certain provisions of the Clean Air Act and related regulations pertaining to permitting requirements, emissions limitations and the installation and use of proper controls. In July 2018, Leica Biosystems and the EPA executed an agency administrative settlement whereby all of Leica Biosystems' alleged violations were settled for a payment of approximately $175 thousand and certain injunctive relief.",
+    "paragraph_id": "par_d1aaa572f76ac80d",
+    "paragraph_text": "In September 2016, the U.S. Environmental Protection Agency (\"EPA\") issued a Notice of Violation to the Richmond, Illinois facility of Leica Biosystems Richmond, Inc. (\"Leica Biosystems\"), an indirect subsidiary of the Company, alleging that the facility violated certain provisions of the Clean Air Act and related regulations pertaining to permitting requirements, emissions limitations and the installation and use of proper controls. In July 2018, Leica Biosystems and the EPA executed an agency administrative settlement whereby all of Leica Biosystems' alleged violations were settled for a payment of approximately $175 thousand and certain injunctive relief.",
+    "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361618000130/dhr-2018928x10q.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 4,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA: Clean Air Act notice of violation, Richmond Illinois facility"
+ },
+ "ticker": "DHR",
+ "truncated": false,
+ "verify_version": "1"
+}

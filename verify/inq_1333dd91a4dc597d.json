@@ -1,0 +1,563 @@
+{
+ "cik": "0001506307",
+ "company_name": "KINDER MORGAN, INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "#3:14-08165"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "0816"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "We are also currently involved in several governmental proceedings involving groundwater and soil remediation efforts under state or federal administrative orders or related remediation programs."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Effective January 31, 2020, KMLT entered into separate Administrative Settlement Agreements and Orders on Consent (ASAOC) to complete remedial design for two distinct areas within the PHSS associated with KMLT's facilities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "EPEC Polymers, Inc. and EPEC Oil Company Liquidating Trust (collectively EPEC) are identified as PRPs in an administrative action under CERCLA known as the Lower Passaic River Study Area (Site) concerning the lower 17-mile stretch of the Passaic River in New Jersey."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "administrative"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Arizona Line 2000 Rupture"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "On August 15, 2021, the 30\" EPNG Line 2000 natural gas transmission pipeline ruptured in a rural area in Coolidge, Arizona."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "arizona"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "On September 13, 2021, Freeport LNG Marketing, LLC (Freeport) filed a lawsuit against Kinder Morgan Texas Pipeline LLC and Kinder Morgan Tejas Pipeline LLC in the 133rd District Court of Harris County, Texas (Case No. 2021-58787) alleging that defendants breached the parties' base contract for sale and purchase of natural gas by failing to repurchase natural gas nominated by Freeport between February 10-22, 2021 during Winter Storm Uri."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "We believe that our declaration of force majeure was valid and we intend to vigorously defend this case."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "We believe that none of the claims are valid and intend to vigorously defend this case."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 30,
+     "sentence": "In December 2013, the case was removed to the U.S. District Court for the Eastern District of Louisiana."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 30,
+     "sentence": "In April 2015, the U.S. District Court ordered the case to be remanded to the state district court for Plaquemines Parish."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 30,
+     "sentence": "In May 2018, the case was removed for a second time to the U.S. District Court."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 30,
+     "sentence": "In May 2019, the U.S. District Court ordered the case to be remanded to the state district court."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 30,
+     "sentence": "The case has been effectively stayed pending the resolution of jurisdictional issues in separate, consolidated cases to which TGP is not a party;"
+    }
+   ],
+   "sentences_with_term": 16,
+   "term": "case"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "In particular, CERCLA generally imposes joint and several liability for cleanup and enforcement costs on current and predecessor owners and operators of a site, among others, without regard to fault or the legality of the original conduct, subject to the right of a liable party to establish a \"reasonable basis\" for apportionment of costs."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 25,
+     "sentence": "In addition to CERCLA cleanup costs, we are reviewing and will attempt to settle, if possible, NRD claims in the amount of approximately $5 million asserted by state and federal trustees following their natural resource assessment of the PHSS."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "EPEC Polymers, Inc. and EPEC Oil Company Liquidating Trust (collectively EPEC) are identified as PRPs in an administrative action under CERCLA known as the Lower Passaic River Study Area (Site) concerning the lower 17-mile stretch of the Passaic River in New Jersey."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "cercla"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "On February 3, 2023, PHMSA and KMLT entered into a Consent Agreement resolving the allegations in the NOPV."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "Also on February 3, 2023, PHMSA issued a Consent Order approving the Consent Agreement."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "We do not anticipate the costs to resolve this matter, including any costs to implement the Consent Agreement, will have a material adverse impact to our business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Effective January 31, 2020, KMLT entered into separate Administrative Settlement Agreements and Orders on Consent (ASAOC) to complete remedial design for two distinct areas within the PHSS associated with KMLT's facilities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "On December 16, 2022, the United States Department of Justice (DOJ) and EPA announced a settlement and proposed consent decree with 85 PRPs, including EPEC, to resolve their collective liability at the Site."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "Also on December 16, 2022, the DOJ on behalf of the EPA filed a Complaint against the 85 PRPs, including EPEC, a Notice of Lodging of Consent Decree, and a Consent Decree in the U.S. District Court for the District of New Jersey."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "consent"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "d:arizona"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "dgc"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "EPNG FERC Proceeding"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "On April 21, 2022, EPNG was notified by the FERC of the commencement of a rate proceeding against it pursuant to Section 5 of the Natural Gas Act."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "This proceeding sets the matter for hearing to determine whether EPNG's current rates remain just and reasonable."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "On November 18, 2022, EPNG filed a Stipulation and Agreement (S&A) to establish base rates and rate reductions during the term of the S&A, including a cumulative 16% reduction on average across mainline rate zones, to be phased in over 3 years beginning January 1, 2023, and a rate moratorium until September 30, 2027."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "On August 15, 2021, the 30\" EPNG Line 2000 natural gas transmission pipeline ruptured in a rural area in Coolidge, Arizona."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "EPNG began the process of returning the impacted pipeline segment to service on February 6, 2023."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "epng"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "navajo"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "reservation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "scope"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "work"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "In addition, we are involved with and have been identified as a potentially responsible party (PRP) in several federal and state Superfund sites."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "prp"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001506307-23-000023",
+  "filed_date": "2023-02-08",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 84,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "See Note 18 \"Litigation and Environmental\" to our consolidated financial statements."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": "Note 18"
+   },
+   {
+    "characters": 24845,
+    "kind": "contingencies",
+    "method": "ixbrl:LegalMattersAndContingenciesTextBlock",
+    "paragraph_count": 38,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We and our subsidiaries are parties to various legal, regulatory and other matters arising from the day-to-day operations of our businesses or certain predecessor operations that may result in claims against the Company. Although no assurance can be given, we believe, based on our experiences to date and taking into account established reserves and insurance, that the ultimate resolution of such items will not have a material adverse impact to our business. We believe we have meritorious defenses to the matters to which we are a party and intend to vigorously defend the Company. When we determine a loss is probable of occurring and is reasonably estimable, we accrue an undiscounted liability for such contingencies based on our best estimate using information available at that time. If the estimated loss is a range of potential outcomes and there is no better estimate within the range, we accrue the amount at the low end of the range. We disclose the following contingencies where an adverse outcome may be material or, in the judgment of management, we conclude the matter should otherwise be disclosed."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "EPNG FERC Proceeding"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "EPNG FERC Proceeding",
+      "text": "On April 21, 2022, EPNG was notified by the FERC of the commencement of a rate proceeding against it pursuant to Section 5 of the Natural Gas Act. This proceeding sets the matter for hearing to determine whether EPNG's current rates remain just and reasonable. A proceeding under Section 5 of the Natural Gas Act is prospective in nature such that a change in rates charged to customers, if any, would likely only occur after the FERC has issued a final order. On November 18, 2022, EPNG filed a Stipulation and Agreement (S&A) to establish base rates and rate reductions during the term of the S&A, including a cumulative 16% reduction on average across mainline rate zones, to be phased in over 3 years beginning January 1, 2023, and a rate moratorium until September 30, 2027. FERC approved the S&A without modification on January 31, 2023."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Gulf LNG Facility Disputes"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Gulf LNG Facility Disputes",
+      "text": "On September 28, 2018, GLNG filed a lawsuit against Eni S.p.A. in the Supreme Court of the State of New York in New York County to enforce a Guarantee Agreement (Guarantee) entered into by Eni S.p.A. on December 10, 2007 in connection with a contemporaneous terminal use agreement entered into by its affiliate, Eni USA Gas Marketing LLC (Eni USA). The suit to enforce the Guarantee against Eni S.p.A. was filed after an arbitration tribunal delivered an award on June 29, 2018 which called for the termination of the terminal use agreement and payment of compensation by Eni USA to GLNG. In response to GLNG's lawsuit to enforce the Guarantee, Eni S.p.A. filed counterclaims based on the terminal use agreement and a parent direct agreement with Gulf LNG Energy (Port), LLC. The foregoing counterclaims asserted by Eni S.p.A seek unspecified damages and involve the same substantive allegations which were dismissed with prejudice in previous separate arbitrations with Eni USA described above and with GLNG's remaining customer Angola LNG Supply Services LLC (ALSS), a consortium of international oil companies including Eni S.p.A. On January 4, 2022, the trial court entered a decision granting Eni S.p.A's motion for summary judgment on the claims asserted by GLNG to enforce the Guarantee. GLNG filed an interlocutory appeal of the decision, which remains pending. Pending resolution of GLNG's appeal and further proceedings in the trial court, the foregoing counterclaims and other claims asserted by Eni S.p.A based on the terminal use agreement and parent direct agreement remain pending in the trial court. We vigorously dispute that the foregoing counterclaims and other claims asserted by Eni S.p.A. have any merit, particularly since they were dismissed with prejudice in previous arbitrations involving both Eni USA and ALSS. We intend to vigorously pursue our appeal to enforce the Guarantee and are seeking summary judgment on any remaining counterclaims or other claims asserted by Eni S.p.A."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Continental Resources, Inc. v. Hiland Partners Holdings, LLC"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Continental Resources, Inc. v. Hiland Partners Holdings, LLC",
+      "text": "On December 8, 2017, Continental Resources, Inc. (CLR) filed a lawsuit in Garfield County, Oklahoma state court alleging among other claims that Hiland Partners Holdings, LLC (Hiland Partners) breached a Gas Purchase Agreement, dated November 12, 2010, as amended (GPA), by failing to receive and purchase all of CLR's dedicated gas under the GPA produced in three counties in North Dakota. CLR sought damages in excess of $276 million. While Hiland Partners denied all of the claims asserted in the lawsuit, the parties entered into a confidential settlement agreement on September 14, 2022, including an unconditional release and dismissal of the litigation with prejudice."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Freeport LNG Winter Storm Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Freeport LNG Winter Storm Litigation",
+      "text": "On September 13, 2021, Freeport LNG Marketing, LLC (Freeport) filed a lawsuit against Kinder Morgan Texas Pipeline LLC and Kinder Morgan Tejas Pipeline LLC in the 133rd District Court of Harris County, Texas (Case No. 2021-58787) alleging that defendants breached the parties' base contract for sale and purchase of natural gas by failing to repurchase natural gas nominated by Freeport between February 10-22, 2021 during Winter Storm Uri. We deny that we were obligated to repurchase natural gas from Freeport given our declaration of force majeure during the storm and our compliance with emergency orders issued by the Railroad Commission of Texas providing heightened priority for the delivery of gas to human needs customers. Freeport alleges that it is owed approximately $104 million, plus attorney fees and interest. On October 24, 2022, the trial court granted our motion for summary judgment on all of Freeport's claims. On November 21, 2022, Freeport filed a notice of intent to appeal the trial court's decision. We believe that our declaration of force majeure was valid and we intend to vigorously defend this case."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Pension Plan Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Pension Plan Litigation",
+      "text": "On February 22, 2021, Kinder Morgan Retirement Plan A participants Curtis Pedersen and Beverly Leutloff filed a purported class action lawsuit under the Employee Retirement Income Security Act of 1974 (ERISA). The named plaintiffs were hired initially by the ANR Pipeline Company (ANR) in the late 1970s. Following a series of corporate acquisitions, plaintiffs became participants in pension plans sponsored by the Coastal Corporation (Coastal), El Paso Corporation (El Paso) and our company by virtue of our acquisition of El Paso in 2012 and our assumption of certain of El Paso's pension plan obligations. The lawsuit, which was filed initially in federal court in Michigan and then transferred to the U.S. District Court for the Southern District of Texas (Civil Action No. 4:21-3590), alleges that the series of foregoing transactions resulted in changes to plaintiffs' retirement benefits which are now contested on a purported class-wide basis in the lawsuit. The complaint asserts six claims that fall within three primary theories of liability. Claims I, II, and III all seek the same plan modification as to how the plans calculate benefits for former participants in the Coastal plan. These claims challenge plan provisions which are alleged to constitute impermissible \"backloading\" or \"cutback\" of benefits. Claims IV and V allege that former participants in the ANR plans should be eligible for unreduced benefits at younger ages than the plans currently provide. Claim VI asserts that actuarial assumptions used to calculate reduced early retirement benefits for current or former ANR employees are outdated and therefore unreasonable. The complaint alleges that the purported class includes over 10,000 individuals. The lawsuit is in the early stages of discovery and no class has been certified. Plaintiffs seek to recover early retirement benefits as well as declaratory and injunctive relief, but have not pleaded, disclosed or otherwise specified a calculation of alleged damages. Accordingly, the extent of our potential liability for past or future benefits, if any, remains to be determined. We believe that none of the claims are valid and intend to vigorously defend this case."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "Pipeline Integrity and Releases"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Pipeline Integrity and Releases",
+      "text": "From time to time, despite our best efforts, our pipelines experience leaks and ruptures. These leaks and ruptures may cause explosions, fire, and damage to the environment, damage to property and/or personal injury or death. In connection with these incidents, we may be sued for damages caused by an alleged failure to properly mark the locations of our pipelines and/or to properly maintain our pipelines. Depending upon the facts and circumstances of a particular incident, state and federal regulatory authorities may seek civil and/or criminal fines and penalties."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Arizona Line 2000 Rupture"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Arizona Line 2000 Rupture",
+      "text": "On August 15, 2021, the 30\" EPNG Line 2000 natural gas transmission pipeline ruptured in a rural area in Coolidge, Arizona. The failure resulted in a fire which destroyed a home, resulting in two fatalities and one injury. The National Transportation Safety Board is investigating the incident. EPNG began the process of returning the impacted pipeline segment to service on February 6, 2023. While no litigation is pending at this time, we notified our insurers of the incident and do not expect that the resolution of claims will have a material adverse impact to our business."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "General"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "General",
+      "text": "As of December 31, 2022 and 2021, our total reserve for legal matters was $70 million and $231 million, respectively."
+     },
+     {
+      "heading": true,
+      "ord": 17,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Environmental Matters",
+      "text": "We and our subsidiaries are subject to environmental cleanup and enforcement actions from time to time. In particular, CERCLA generally imposes joint and several liability for cleanup and enforcement costs on current and predecessor owners and operators of a site, among others, without regard to fault or the legality of the original conduct, subject to the right of a liable party to establish a \"reasonable basis\" for apportionment of costs. Our operations are also subject to local, state and federal laws and regulations relating to protection of the environment. Although we believe our operations are in substantial compliance with applicable environmental laws and regulations, risks of additional costs and liabilities are inherent in pipeline, terminal and CO2 field and oil field operations, and there can be no assurance that we will not incur significant costs and liabilities. Moreover, it is possible that other developments could result in substantial costs and liabilities to us, such as increasingly stringent environmental laws, regulations and enforcement policies under the terms of authority of those laws, and claims for damages to property or persons resulting from our operations."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Environmental Matters",
+      "text": "We are currently involved in several governmental proceedings involving alleged violations of local, state and federal environmental and safety regulations. As we receive notices of non-compliance, we attempt to negotiate and settle such matters where appropriate. These alleged violations may result in fines and penalties, but we do not believe any such fines and penalties will be material to our business, individually or in the aggregate. We are also currently involved in several governmental proceedings involving groundwater and soil remediation efforts under state or federal administrative orders or related remediation programs. We have established a reserve to address the costs associated with the remediation efforts."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Environmental Matters",
+      "text": "In addition, we are involved with and have been identified as a potentially responsible party (PRP) in several federal and state Superfund sites. Environmental reserves have been established for those sites where our contribution is probable and reasonably estimable. In addition, we are from time to time involved in civil proceedings relating to damages alleged to have occurred as a result of accidental leaks or spills of refined petroleum products, crude oil, NGL, natural gas or CO2, including natural resource damage (NRD) claims."
+     },
+     {
+      "heading": true,
+      "ord": 21,
+      "text": "PHMSA Enforcement Matter for KMLT Midwest Terminals"
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "PHMSA Enforcement Matter for KMLT Midwest Terminals",
+      "text": "On July 11, 2022, Kinder Morgan Liquid Terminals (KMLT) received a Notice of Probable Violation (NOPV) from PHMSA relating to inspections conducted during 2021 at KMLT's Cincinnati, Indianapolis, Dayton, Argo, O'Hare, and Wood River Terminals. The NOPV alleged violations of Department of Transportation regulations, proposed a penalty of approximately $455,000 and sought a compliance agreement relating to certain of the alleged violations. On February 3, 2023, PHMSA and KMLT entered into a Consent Agreement resolving the allegations in the NOPV. Also on February 3, 2023, PHMSA issued a Consent Order approving the Consent Agreement. We do not anticipate the costs to resolve this matter, including any costs to implement the Consent Agreement, will have a material adverse impact to our business."
+     },
+     {
+      "heading": true,
+      "ord": 23,
+      "text": "Portland Harbor Superfund Site, Willamette River, Portland, Oregon"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Portland Harbor Superfund Site, Willamette River, Portland, Oregon",
+      "text": "On January 6, 2017, the EPA issued a Record of Decision (ROD) that established a final remedy and cleanup plan for an industrialized area on the lower reach of the Willamette River commonly referred to as the Portland Harbor Superfund Site (PHSS). The cost for the final remedy is estimated to be more than $2.8 billion and active cleanup is expected to take more than 10 years to complete. KMLT, KMBT, and some 90 other PRPs identified by the EPA are involved in a non-judicial allocation process to determine each party's respective share of the cleanup costs related to the final remedy set forth by the ROD. We are participating in the allocation process on behalf of KMLT (in connection with its ownership or operation of two facilities) and KMBT (in connection with its ownership or operation of two facilities). Effective January 31, 2020, KMLT entered into separate Administrative Settlement Agreements and Orders on Consent (ASAOC) to complete remedial design for two distinct areas within the PHSS associated with KMLT's facilities. The ASAOC obligates KMLT to pay a share of the remedial design costs for cleanup activities related to these two areas as required by the ROD. Our share of responsibility for the PHSS costs will not be determined until the ongoing non-judicial allocation process is concluded or a lawsuit is filed that results in a judicial decision allocating responsibility. At this time we anticipate the non-judicial allocation process will be complete in or around December 2024. Until the allocation process is completed, we are unable to reasonably estimate the extent of our liability for the costs related to the design of the proposed remedy and cleanup of the PHSS. Because costs associated with any remedial plan are expected to be spread over at least several years, we do not anticipate that our share of the costs of the remediation will have a material adverse impact to our business."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Portland Harbor Superfund Site, Willamette River, Portland, Oregon",
+      "text": "In addition to CERCLA cleanup costs, we are reviewing and will attempt to settle, if possible, NRD claims in the amount of approximately $5 million asserted by state and federal trustees following their natural resource assessment of the PHSS."
+     },
+     {
+      "heading": true,
+      "ord": 26,
+      "text": "Lower Passaic River Study Area of the Diamond Alkali Superfund Site, New Jersey"
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Lower Passaic River Study Area of the Diamond Alkali Superfund Site, New Jersey",
+      "text": "EPEC Polymers, Inc. and EPEC Oil Company Liquidating Trust (collectively EPEC) are identified as PRPs in an administrative action under CERCLA known as the Lower Passaic River Study Area (Site) concerning the lower 17-mile stretch of the Passaic River in New Jersey. On March 4, 2016, the EPA issued a Record of Decision (ROD) for the lower eight miles of the Site. At that time the cleanup plan in the ROD was estimated to cost $1.7 billion. The cleanup is expected to take at least six years to complete once it begins. In addition, the EPA and numerous PRPs, including EPEC, engaged in an allocation process for the implementation of the remedy for the lower eight miles of the Site. That process was completed December 28, 2020 and certain PRPs, including EPEC, engaged in discussions with the EPA as a result thereof. On October 4, 2021, the EPA issued a ROD for the upper nine miles of the Site. At that time, the cleanup plan in the ROD was estimated to cost $440 million. No timeline for the cleanup has been established. On December 16, 2022, the United States Department of Justice (DOJ) and EPA announced a settlement and proposed consent decree with 85 PRPs, including EPEC, to resolve their collective liability at the Site. The total amount of the settlement is $150 million. Also on December 16, 2022, the DOJ on behalf of the EPA filed a Complaint against the 85 PRPs, including EPEC, a Notice of Lodging of Consent Decree, and a Consent Decree in the U.S. District Court for the District of New Jersey. We believe our share of the costs to resolve this matter, including our share of the settlement with EPA and the costs to remediate the Site, if any, will not have a material adverse impact to our business."
+     },
+     {
+      "heading": true,
+      "ord": 28,
+      "text": "Louisiana Governmental Coastal Zone Erosion Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Louisiana Governmental Coastal Zone Erosion Litigation",
+      "text": "Beginning in 2013, several parishes in Louisiana and the City of New Orleans filed separate lawsuits in state district courts in Louisiana against a number of oil and gas companies, including TGP and SNG. In these cases, the parishes and New Orleans, as Plaintiffs, allege that certain of the defendants' oil and gas exploration, production and transportation operations were conducted in violation of the State and Local Coastal Resources Management Act of 1978, as amended (SLCRMA) and that those operations caused substantial damage to the coastal waters of Louisiana and nearby lands. The Plaintiffs seek, among other relief, unspecified money damages, attorneys' fees, interest, and payment of costs necessary to restore the affected areas. There are more than 40 of these cases pending in Louisiana against oil and gas companies, one of which is against TGP and one of which is against SNG, both described further below."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Louisiana Governmental Coastal Zone Erosion Litigation",
+      "text": "On November 8, 2013, the Parish of Plaquemines, Louisiana filed a petition for damages in the state district court for Plaquemines Parish, Louisiana against TGP and 17 other energy companies, alleging that the defendants' operations in Plaquemines Parish violated SLCRMA and Louisiana law, and caused substantial damage to the coastal waters and nearby lands. Plaquemines Parish seeks, among other relief, unspecified money damages, attorney fees, interest, and payment of costs necessary to restore the allegedly affected areas. In December 2013, the case was removed to the U.S. District Court for the Eastern District of Louisiana. In April 2015, the U.S. District Court ordered the case to be remanded to the state district court for Plaquemines Parish. In May 2018, the case was removed for a second time to the U.S. District Court. In May 2019, the U.S. District Court ordered the case to be remanded to the state district court. The case has been effectively stayed pending the resolution of jurisdictional issues in separate, consolidated cases to which TGP is not a party; The Parish of Plaquemines, et al. vs. Chevron USA, Inc. et al. consolidated with The Parish of Cameron, et al. v. BP America Production Company, et al. Those cases were removed to federal court and ordered to be remanded to the state district courts for Plaquemines and Cameron Parishes, respectively. The defendants to those consolidated cases pursued an appeal of the remand decisions to the U.S. Court of Appeals for the Fifth Circuit to determine whether there is federal officer jurisdiction. On October 17, 2022, the U.S. Court of Appeals ordered those consolidated cases to be remanded to the state district courts. On November 14, 2022, the defendants to those consolidated cases filed separate Petitions for Panel Rehearing, and for Rehearing En Banc. On November 29, 2022, the U.S. Court of Appeals denied both Petitions. On December 15, 2022, the case against TGP was remanded to the state district court. On January 30, 2023, the defendants to those consolidated cases filed a Petition for Writ of Certiorari with the U.S. Supreme Court seeking review of the decisions of the U.S. Court of Appeals. At this time, we are not able to reasonably estimate the extent of our potential liability, if any. We intend to vigorously defend this case."
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Louisiana Governmental Coastal Zone Erosion Litigation",
+      "text": "On March 29, 2019, the City of New Orleans and Orleans Parish (collectively, Orleans) filed a petition for damages in the state district court for Orleans Parish, Louisiana against SNG and 10 other energy companies alleging that the defendants' operations in Orleans Parish violated the SLCRMA and Louisiana law, and caused substantial damage to the coastal waters and nearby lands. Orleans seeks, among other relief, unspecified money damages, attorney fees, interest, and payment of costs necessary to restore the allegedly affected areas. In April 2019, the case was removed to the U.S. District Court for the Eastern District of Louisiana. In May 2019, Orleans moved to remand the case to the state district court. In January 2020, the U.S. District Court ordered the case to be stayed and administratively closed pending the resolution of issues in a separate case to which SNG is not a party; Parish of Cameron vs. Auster Oil & Gas, Inc., pending in U.S. District Court for the Western District of Louisiana; after which either party may move to re-open the case. On January 23, 2023, the City of New Orleans filed an Ex parte Motion to Reopen Case and Notice of Supplemental Authority asking the U.S. District Court to re-open the case. Until these and other issues are determined, we are not able to reasonably estimate the extent of our potential liability, if any. We intend to vigorously defend this case."
+     },
+     {
+      "heading": true,
+      "ord": 32,
+      "text": "Products Pipeline Incident, Walnut Creek, California"
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Products Pipeline Incident, Walnut Creek, California",
+      "text": "On November 20, 2020, SFPP identified an issue on its Line Section 16 (LS-16) which transports petroleum products in California from Concord to San Jose. We shut down the pipeline and notified the appropriate regulatory agencies of a \"threatened release\" of gasoline. We investigated the issue over the next several days and on November 24, 2020, identified a crack in the pipeline and notified the regulatory agencies of a \"confirmed release.\" The damaged section of the pipeline was removed and replaced, and the pipeline resumed operations on November 26, 2020. We reported the estimated volume of gasoline released to be 8.1 Bbl. On December 2, 2020, complaints of gasoline odors were reported along the LS-16 pipeline corridor in Walnut Creek. A unified response was implemented by us along with the EPA, the California Office of Spill Prevention and Response, the California Fire Marshall, and the San Francisco Regional Water Quality Control Board. On December 8, 2020, we reported an updated estimated spill volume of up to 1,000 Bbl."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Products Pipeline Incident, Walnut Creek, California",
+      "text": "On October 28, 2021, we were informed by the California Attorney General it was contemplating criminal charges against us asserting the November 2020 discharge of gasoline affected waters of the State of California, and there was a failure to make timely notices of this discharge to appropriate state agencies. On December 16, 2021, we entered into a plea agreement with the State of California to resolve misdemeanor charges of the unintentional, non-negligent discharge of gasoline resulting from the release and the claimed failure to provide timely notices of the discharge to appropriate state agencies. Under the plea agreement, SFPP plead no-contest to two misdemeanors and paid approximately $2.5 million in fines, penalties, restitution, environmental improvement project funding, and for enforcement training in the State of California, and was placed on informal, unsupervised probation for a term of 18 months."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Products Pipeline Incident, Walnut Creek, California",
+      "text": "Since the November 2020 release, we have cooperated fully with federal and state agencies and have worked diligently to remediate the affected areas. We anticipate civil enforcement actions by federal and state agencies arising from the November 2020 release as well as ongoing monitoring and, where necessary, remediation under the oversight of the San Francisco Regional Water Quality Control Board until site conditions demonstrate no further actions are required. We do not anticipate the costs to resolve those enforcement matters, including the costs to monitor and further remediate the site, will have a material adverse impact to our business."
+     },
+     {
+      "heading": true,
+      "ord": 36,
+      "text": "General"
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "General",
+      "text": "Although it is not possible to predict the ultimate outcomes, we believe that the resolution of the environmental matters set forth in this note, and other matters to which we and our subsidiaries are a party, will not have a material adverse effect on our business. As of December 31, 2022 and 2021, we have accrued a total reserve for environmental liabilities in the amount of $221 million and $243 million, respectively. In addition, as of both December 31, 2022 and 2021, we had recorded a receivable of $12 million for expected cost recoveries that have been deemed probable."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630723000023/kmi-20221231.htm"
+ },
+ "terms_not_found": [
+  "#3:14-08165",
+  "0816",
+  "d:arizona",
+  "dgc",
+  "navajo",
+  "reservation",
+  "scope",
+  "work"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA",
+  "filings_with_mention": 28,
+  "first_mention": {
+   "accession": "0001506307-16-000072",
+   "filed_date": "2016-02-16",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "In May 2012, EPNG received a general notice letter from the EPA notifying EPNG of the EPA's investigation of certain sites and its determination that the EPA considers EPNG to be a potentially responsible party within the meaning of CERCLA. In August 2013, EPNG and the EPA entered into an Administrative Order on Consent and Scope of Work pursuant to which EPNG will conduct a radiological assessment of the surface of the mines. On September 3, 2014, EPNG filed a complaint in the U.S. District Court for the District of Arizona (Case No. 3:14-08165-DGC) seeking cost recovery and contribution from the applicable federal government agencies toward the cost of environmental activities associated with the mines, given the pervasive control of such federal agencies over all aspects of the nuclear weapons program. Defendants filed an answer and counterclaims seeking contribution and recovery of response costs allegedly incurred by the federal agencies in investigating uranium impacts on the Navajo Reservation. The counterclaim of defendant EPA has been settled, subject to final judicial approval, and no viable claims for reimbursement by the other defendants are known to exist.",
+   "paragraph_id": "par_cde9e2321b90ae49",
+   "paragraph_text": "In the 1950s and 1960s, Rare Metals Inc., a historical subsidiary of EPNG, mined approximately twenty uranium mines in the vicinity of Cameron, Arizona, many of which are located on the Navajo Indian Reservation. The mining activities were in response to numerous incentives provided to industry by the U.S. to locate and produce domestic sources of uranium to support the Cold War-era nuclear weapons program. In May 2012, EPNG received a general notice letter from the EPA notifying EPNG of the EPA's investigation of certain sites and its determination that the EPA considers EPNG to be a potentially responsible party within the meaning of CERCLA. In August 2013, EPNG and the EPA entered into an Administrative Order on Consent and Scope of Work pursuant to which EPNG will conduct a radiological assessment of the surface of the mines. On September 3, 2014, EPNG filed a complaint in the U.S. District Court for the District of Arizona (Case No. 3:14-08165-DGC) seeking cost recovery and contribution from the applicable federal government agencies toward the cost of environmental activities associated with the mines, given the pervasive control of such federal agencies over all aspects of the nuclear weapons program. Defendants filed an answer and counterclaims seeking contribution and recovery of response costs allegedly incurred by the federal agencies in investigating uranium impacts on the Navajo Reservation. The counterclaim of defendant EPA has been settled, subject to final judicial approval, and no viable claims for reimbursement by the other defendants are known to exist.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630716000072/kmi-2015x10k.htm"
+  },
+  "id": "inq_1333dd91a4dc597d",
+  "last_mention": [
+   {
+    "accession": "0001506307-22-000111",
+    "filed_date": "2022-10-21",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In May 2012, EPNG received a general notice letter from the EPA notifying EPNG of the EPA's investigation of certain sites and its determination that the EPA considers EPNG to be a PRP within the meaning of CERCLA. In August 2013, EPNG and the EPA entered into an Administrative Order on Consent and Scope of Work pursuant to which EPNG is conducting environmental assessments of the mines and the immediate vicinity. On September 3, 2014, EPNG filed a complaint in the U.S. District Court for the District of Arizona seeking cost recovery and contribution from the applicable federal government agencies toward the cost of environmental activities associated with the mines. The U.S. District Court issued an order on April 16, 2019 that allocated 35% of past and future response costs to the U.S. The decision does not provide or establish the scope of a remedial plan with respect to the sites, nor does it establish the total cost for addressing the sites, all of which remain to be determined in subsequent proceedings and adversarial actions, if necessary, with the EPA. Until such issues are determined, we are unable to reasonably estimate the extent of our potential liability. Because costs associated with any remedial plan approved by the EPA are expected to be spread over at least several years, we do not anticipate that our share of the costs of the remediation will have a material adverse impact to our business.",
+    "paragraph_id": "par_607a1eb966895f1d",
+    "paragraph_text": "In the 1950s and 1960s, Rare Metals Inc., a historical subsidiary of EPNG, mined approximately 20 uranium mines in the vicinity of Cameron, Arizona, many of which are located on the Navajo Indian Reservation. The mining activities were in response to numerous incentives provided to industry by the U.S. to locate and produce domestic sources of uranium to support the Cold War-era nuclear weapons program. In May 2012, EPNG received a general notice letter from the EPA notifying EPNG of the EPA's investigation of certain sites and its determination that the EPA considers EPNG to be a PRP within the meaning of CERCLA. In August 2013, EPNG and the EPA entered into an Administrative Order on Consent and Scope of Work pursuant to which EPNG is conducting environmental assessments of the mines and the immediate vicinity. On September 3, 2014, EPNG filed a complaint in the U.S. District Court for the District of Arizona seeking cost recovery and contribution from the applicable federal government agencies toward the cost of environmental activities associated with the mines. The U.S. District Court issued an order on April 16, 2019 that allocated 35% of past and future response costs to the U.S. The decision does not provide or establish the scope of a remedial plan with respect to the sites, nor does it establish the total cost for addressing the sites, all of which remain to be determined in subsequent proceedings and adversarial actions, if necessary, with the EPA. Until such issues are determined, we are unable to reasonably estimate the extent of our potential liability. Because costs associated with any remedial plan approved by the EPA are expected to be spread over at least several years, we do not anticipate that our share of the costs of the remediation will have a material adverse impact to our business.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630722000111/kmi-20220930.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 28,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA: Cameron, Arizona uranium mines CERCLA investigation"
+ },
+ "ticker": "KMI",
+ "truncated": false,
+ "verify_version": "1"
+}

@@ -1,0 +1,714 @@
+{
+ "cik": "0001666700",
+ "company_name": "DuPont de Nemours, Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "air"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "Generally, the states raise common law tort claims and seek economic impact damages for alleged harm to natural resources, punitive damages, present and future costs to clean up contamination from certain PFAS compounds, and to abate the alleged nuisance."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 55,
+     "sentence": "2.Pursuant to the DWDP Separation and Distribution Agreement and Letter Agreement, the Company is required to indemnify Dow and Corteva, and pursuant to the Electronics Separation and Distribution Agreement, Qnity, for certain clean-up responsibilities and associated remediation costs."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "clean"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "denka"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "The increase in indemnification liabilities is primarily driven by the NJ Settlement, discussed below, and the Company's obligation to indemnify Qnity for certain tax related liabilities in accordance with the Electronics Tax Matters Agreement between Qnity and DuPont."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "In August 2025, Chemours, Corteva and DuPont have agreed to count the net present value of the settlement under the proposed Judicial Consent Order with the State of New Jersey, as discussed further below, against the $4 billion MOU limit."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "The MOU provides that (1) no later than each of September 30, 2021 and September 30, 2022, Chemours shall deposit $100 million and DuPont and Corteva shall together deposit $100 million in the aggregate into the MOU Escrow Account and (2) no later than September 30 of each subsequent year through and including 2028, Chemours shall deposit $50 million and DuPont and Corteva shall together deposit $50 million in the aggregate into the MOU Escrow Account."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Additionally, if on December 31, 2028, the balance in the MOU Escrow Account (including interest) is less than $700 million, Chemours will make 50 percent of the deposits and DuPont and Corteva together will make 50 percent of the deposits necessary to restore the balance to $700 million."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "DuPont's aggregate MOU escrow deposits of $35 million, not including interest, at December 31, 2025 are reflected in \"Restricted cash and cash equivalents\" on the Consolidated Balance Sheets."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "The agreements provide that when all threshold are met, DuPont will bear 71 percent of Indemnifiable Losses related to EIDP Stray Liabilities and Corteva bears 29 percent."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "DuPont has accrued for future Indemnifiable Losses related to EIDP Stray Liabilities and Qualified Spend accordingly."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "2.As of December 31, 2025, DuPont has recorded an indemnification asset of $75 million, net of taxes, for Qnity's applicable percentage of liabilities associated with the MOU."
+    }
+   ],
+   "sentences_with_term": 38,
+   "term": "dupont"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "elastomer"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "The Company and its subsidiaries are subject to various litigation matters, including, but not limited to, product liability, patent infringement, antitrust claims, and claims for third-party property damage or personal injury stemming from alleged environmental torts."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Environmental Proceedings"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "Litigation, Environmental Matters, and Indemnifications"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "The Company and certain subsidiaries are involved in various lawsuits, claims and environmental actions that have arisen in the normal course of business with respect to product liability, patent infringement, government regulation, contract and commercial litigation, as well as possible obligations to investigate and mitigate the effects on the environment of the disposal or release of certain substances at various sites."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "The term of these indemnifications, which typically pertain to environmental, tax and product liabilities, is generally indefinite."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "1.As of December 31, 2025 and 2024, total indemnification liabilities accrued include $109 million and $128 million, respectively, related to Chemours environmental remediation activities at their site in Fayetteville, North Carolina under the Consent Order between Chemours and the North Carolina Department of Environmental Quality (the \"NC DEQ\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "Some state attorneys general have filed lawsuits, on behalf of their respective states, against DuPont, outside of the AFFF MDL that allege environmental contamination by certain PFAS compounds distinct from AFFF."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 36,
+     "sentence": "Refer to the Environmental Matters section below."
+    }
+   ],
+   "sentences_with_term": 17,
+   "term": "environmental"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "ldeq"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "louisiana"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "On July 1, 2015, EIDP, a Corteva subsidiary since June 1, 2019, completed the separation of EIDP's Performance Chemicals segment through the spin-off of Chemours to holders of EIDP common stock (the \"Chemours Separation\")."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "performance"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "place"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "1.As of December 31, 2025 and 2024, total indemnification liabilities accrued include $109 million and $128 million, respectively, related to Chemours environmental remediation activities at their site in Fayetteville, North Carolina under the Consent Order between Chemours and the North Carolina Department of Environmental Quality (the \"NC DEQ\")."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "quality"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "1.As of December 31, 2025 and 2024, total indemnification liabilities accrued include $109 million and $128 million, respectively, related to Chemours environmental remediation activities at their site in Fayetteville, North Carolina under the Consent Order between Chemours and the North Carolina Department of Environmental Quality (the \"NC DEQ\")."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "deq"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The Company's accruals for indemnification liabilities related to the binding Memorandum of Understanding (\"MOU\") between Chemours, Corteva, EIDP and the Company and to the DowDuPont (\"DWDP\") Separation and Distribution Agreement and the Letter Agreement between the Company and Corteva (together the \"Agreements\") discussed below, are included in the balances above."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "On July 1, 2015, EIDP, a Corteva subsidiary since June 1, 2019, completed the separation of EIDP's Performance Chemicals segment through the spin-off of Chemours to holders of EIDP common stock (the \"Chemours Separation\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "On June 1, 2019, the Company completed the separation of its agriculture business through the spin-off of Corteva, including Corteva's subsidiary EIDP."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "On January 22, 2021, the Company, Corteva, EIDP and Chemours entered into the MOU pursuant to which the parties have agreed to release certain claims that had been raised by Chemours including any claims arising out of or resulting from the process and manner in which EIDP structured or conducted the Chemours Separation, and any other claims that challenge the Chemours Separation or the assumption of Chemours Liabilities (as defined in the Chemours Separation Agreement) by Chemours and the allocation thereof, subject in each case to certain exceptions set forth in the MOU."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "Under the Agreements, Divested Operations and Businesses (\"DDOB\") liabilities of EIDP not allocated to or retained by Corteva or the Company are categorized as relating to either (i) PFAS Stray Liabilities, if they arise out of actions related to or resulting from the development, testing, manufacture or sale of PFAS; or (ii) Non-PFAS Stray Liabilities, (and together with PFAS Stray Liabilities, the \"EIDP Stray Liabilities\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "The Agreements provide that the Company and Corteva will each bear a certain percentage of the Indemnifiable Losses, described below, rising from EIDP Stray Liabilities and that the percentage changes as each company meets its respective threshold of $150 million for PFAS Stray Liabilities and $200 million for EIDP Stray Liabilities inclusive of Indemnifiable Losses of up to $150 million related to PFAS Stray Liabilities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "The agreements provide that when all threshold are met, DuPont will bear 71 percent of Indemnifiable Losses related to EIDP Stray Liabilities and Corteva bears 29 percent."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "DuPont has accrued for future Indemnifiable Losses related to EIDP Stray Liabilities and Qualified Spend accordingly."
+    }
+   ],
+   "sentences_with_term": 21,
+   "term": "eidp"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001666700-26-000013",
+  "filed_date": "2026-02-17",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 1562,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 9,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The Company and its subsidiaries are subject to various litigation matters, including, but not limited to, product liability, patent infringement, antitrust claims, and claims for third-party property damage or personal injury stemming from alleged environmental torts. Information regarding certain of these matters is set forth below and in Note 16 to the Consolidated Financial Statements, which also includes discussion of the allocation of liabilities in connection with the DWDP Distributions."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Litigation",
+      "text": "See Note 16 to the Consolidated Financial Statements."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Environmental Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Environmental Proceedings",
+      "text": "The Company believes it is remote that the following matters will have a material impact on its financial position, liquidity or results of operations. The description is included per Regulation S-K, Item 103(c) of the Securities Exchange Act of 1934."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "New Jersey Directive PFAS"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "New Jersey Directive PFAS",
+      "text": "This matter is resolved by the proposed Judicial Consent Order with the State of New Jersey reached in August 2025. See Note 16 to the Consolidated Financial Statements for more information."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Spruance Site, Richmond, Virginia-EPA Notice to Show Cause"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Spruance Site, Richmond, Virginia-EPA Notice to Show Cause",
+      "text": "On March 25, 2025, Region 3 of EPA issued a Notice to Show Cause letter to the Company's Spruance facility in Richmond, Virginia. The letter alleges violations of the Resource Conservation and Recovery Act (\"RCRA\") relating to the storage of hazardous waste at the site as well as alleged discharges of hazardous waste to the subsurface groundwater from an on-site impoundment. The Company is engaged in discussions with the EPA regarding this matter."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 32097,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 57,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Litigation, Environmental Matters, and Indemnifications"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Litigation, Environmental Matters, and Indemnifications",
+      "text": "The Company and certain subsidiaries are involved in various lawsuits, claims and environmental actions that have arisen in the normal course of business with respect to product liability, patent infringement, government regulation, contract and commercial litigation, as well as possible obligations to investigate and mitigate the effects on the environment of the disposal or release of certain substances at various sites. In addition, in connection with divestitures and the related transactions, the Company from time to time has indemnified and has been indemnified by third parties against certain liabilities that may arise in connection with, among other things, business activities prior to the completion of the respective transactions. The term of these indemnifications, which typically pertain to environmental, tax and product liabilities, is generally indefinite. The Company records liabilities for ongoing and indemnification matters when the information available indicates that it is probable that a liability will be incurred and the amount of the loss can be reasonably estimated."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Litigation, Environmental Matters, and Indemnifications",
+      "text": "As of December 31, 2025, the Company has recorded indemnification assets of $216 million within \"Accounts and notes receivable - net\" and $397 million within \"Deferred charges and other assets\" and indemnification liabilities of $323 million within \"Accrued and other current liabilities\" and $291 million within \"Other noncurrent obligations\" within the Consolidated Balance Sheets. As of December 31, 2024, the Company has recorded indemnification assets of $20 million within \"Accounts and notes receivable - net\" and $298 million within \"Deferred charges and other assets\" and indemnification liabilities of $167 million within \"Accrued and other current liabilities\" and $208 million within \"Other noncurrent obligations\" within the Consolidated Balance Sheets. The increase in indemnification assets primarily reflects the allocation of certain liabilities to Qnity based on Qnity's Applicable Percentage of 44 percent. See Note 4 for further information. The increase in indemnification liabilities is primarily driven by the NJ Settlement, discussed below, and the Company's obligation to indemnify Qnity for certain tax related liabilities in accordance with the Electronics Tax Matters Agreement between Qnity and DuPont. See Note 8 for further information."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Litigation, Environmental Matters, and Indemnifications",
+      "text": "The Company's accruals for indemnification liabilities related to the binding Memorandum of Understanding (\"MOU\") between Chemours, Corteva, EIDP and the Company and to the DowDuPont (\"DWDP\") Separation and Distribution Agreement and the Letter Agreement between the Company and Corteva (together the \"Agreements\") discussed below, are included in the balances above. Additionally, beginning in Q2 2025, the Company recognized a liability, estimated in accordance with the MOU, related to the State of New Jersey matters discussed below. As of December 31, 2025 the balance of this liability is $186 million."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "PFAS Stray Liabilities: Future Eligible PFAS Costs"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "On July 1, 2015, EIDP, a Corteva subsidiary since June 1, 2019, completed the separation of EIDP's Performance Chemicals segment through the spin-off of Chemours to holders of EIDP common stock (the \"Chemours Separation\"). On June 1, 2019, the Company completed the separation of its agriculture business through the spin-off of Corteva, including Corteva's subsidiary EIDP."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "On January 22, 2021, the Company, Corteva, EIDP and Chemours entered into the MOU pursuant to which the parties have agreed to release certain claims that had been raised by Chemours including any claims arising out of or resulting from the process and manner in which EIDP structured or conducted the Chemours Separation, and any other claims that challenge the Chemours Separation or the assumption of Chemours Liabilities (as defined in the Chemours Separation Agreement) by Chemours and the allocation thereof, subject in each case to certain exceptions set forth in the MOU."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "Pursuant to the MOU, the parties have agreed to share certain costs associated with potential future liabilities related to alleged historical releases of certain PFAS out of pre-July 1, 2015 conduct (\"eligible PFAS costs\") until the earlier to occur of (i) December 31, 2040, (ii) the day on which the aggregate amount of Qualified Spend, as defined in the MOU, is equal to $4 billion (\"MOU limit\") or (iii) a termination in accordance with the terms of the MOU. PFAS refers to per- or polyfluoroalkyl substances, which include perfluorooctanoic acids and its ammonium salts (\"PFOA\")."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "The parties have agreed that, during the term of this sharing arrangement, Qualified Spend up to $4 billion will be borne 50 percent by Chemours and 50 percent, up to a MOU limit of $2 billion, by the Company and Corteva. The Company and Corteva will split their 50 percent of Qualified Spend in accordance with the Agreements; accordingly, the Company's portion of the $2 billion MOU limit is approximately $1.4 billion. At December 31, 2025, the Company had paid Qualified Spend of approximately $700 million against its portion of the $2 billion MOU limit. In August 2025, Chemours, Corteva and DuPont have agreed to count the net present value of the settlement under the proposed Judicial Consent Order with the State of New Jersey, as discussed further below, against the $4 billion MOU limit. In addition, the parties agreed that relevant insurance proceeds received by a party will be netted against applicable costs included in the calculation of Qualified Spend. After the term of this arrangement, Chemours' indemnification obligations under the Chemours Separation Agreement would continue unchanged."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "In order to support and manage any potential future eligible PFAS costs, the parties also agreed to establish an escrow account (the \"MOU Escrow Account\"). The MOU provides that (1) no later than each of September 30, 2021 and September 30, 2022, Chemours shall deposit $100 million and DuPont and Corteva shall together deposit $100 million in the aggregate into the MOU Escrow Account and (2) no later than September 30 of each subsequent year through and including 2028, Chemours shall deposit $50 million and DuPont and Corteva shall together deposit $50 million in the aggregate into the MOU Escrow Account. Subject to the terms and conditions set forth in the MOU, each party may be permitted to defer funding in any calendar year beginning with 2022 through and including 2028. Additionally, if on December 31, 2028, the balance in the MOU Escrow Account (including interest) is less than $700 million, Chemours will make 50 percent of the deposits and DuPont and Corteva together will make 50 percent of the deposits necessary to restore the balance to $700 million. Such payments will be made in a series of consecutive annual equal installments commencing on September 30, 2029 pursuant to the replenishment terms set forth in the MOU."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "DuPont's aggregate MOU escrow deposits of $35 million, not including interest, at December 31, 2025 are reflected in \"Restricted cash and cash equivalents\" on the Consolidated Balance Sheets."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "Under the Agreements, Divested Operations and Businesses (\"DDOB\") liabilities of EIDP not allocated to or retained by Corteva or the Company are categorized as relating to either (i) PFAS Stray Liabilities, if they arise out of actions related to or resulting from the development, testing, manufacture or sale of PFAS; or (ii) Non-PFAS Stray Liabilities, (and together with PFAS Stray Liabilities, the \"EIDP Stray Liabilities\")."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "The Agreements provide that the Company and Corteva will each bear a certain percentage of the Indemnifiable Losses, described below, rising from EIDP Stray Liabilities and that the percentage changes as each company meets its respective threshold of $150 million for PFAS Stray Liabilities and $200 million for EIDP Stray Liabilities inclusive of Indemnifiable Losses of up to $150 million related to PFAS Stray Liabilities. The agreements provide that when all threshold are met, DuPont will bear 71 percent of Indemnifiable Losses related to EIDP Stray Liabilities and Corteva bears 29 percent. All thresholds have been met at December 31, 2025. DuPont has accrued for future Indemnifiable Losses related to EIDP Stray Liabilities and Qualified Spend accordingly."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "Indemnifiable Losses, as defined in the DWDP Separation and Distribution Agreement, include, among other things, attorneys', accountants', consultants' and other professionals' fees and expenses incurred in the investigation or defense of EIDP Stray Liabilities. For certain Non-PFAS Liabilities, Corteva must spend specified amounts before costs associated with such matter will be considered Indemnifiable Losses."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "In connection with the MOU and the Agreements, the Company has recognized the following indemnification liabilities related to eligible PFAS costs:"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "Indemnification Related Liabilities Associated with the MOU\nIn millions | December 31, 2025 | December 31, 2024 | Balance Sheet Classification\nCurrent indemnification liabilities | $ | 68 | $ | 99 | Accrued and other current liabilities\nLong-term indemnification liabilities | 117 | 123 | Other noncurrent obligations\nTotal indemnification liabilities accrued under the MOU 1, 2 | $ | 185 | $ | 222"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "1.As of December 31, 2025 and 2024, total indemnification liabilities accrued include $109 million and $128 million, respectively, related to Chemours environmental remediation activities at their site in Fayetteville, North Carolina under the Consent Order between Chemours and the North Carolina Department of Environmental Quality (the \"NC DEQ\"). This excludes amounts related to the State of New Jersey matters discussed further below."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "2.As of December 31, 2025, DuPont has recorded an indemnification asset of $75 million, net of taxes, for Qnity's applicable percentage of liabilities associated with the MOU."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "Future charges associated with the MOU will be recognized over the term of the agreement as a component of (loss)/income from discontinued operations to the extent liabilities become probable and estimable."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "In 2004, EIDP settled the Leach litigation, which allowed certain Ohio and West Virginia residents to pursue personal injury claims for six health conditions that an expert panel later found had a \"probable link\" to PFOA. Following those findings, approximately 3,550 lawsuits were consolidated in multidistrict litigation in the Southern District of Ohio, (the \"Ohio MDL\") which Chemours and EIDP resolved in 2017 for $670 million."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "After that settlement, roughly 100 additional cases were filed, nearly all of which were resolved in 2021 for $83 million. Thereafter, plaintiffs filed about 70 new cases in the Ohio MDL. Before trials began in 2024, EIDP and Chemours reached an agreement in principle to resolve all pending and certain pre-suit claims. The parties finalized this settlement in November 2024, providing for two payments totaling approximately $59 million. DuPont paid $11 million toward the initial payment in December 2024 and accrued $10 million for its share of the contingent second payment, which was finalized and paid in March 2025. Following these dismissals, the Ohio MDL was terminated in February 2025. Any future personal injury claims will proceed in the courts where they are filed."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "In November 2023, DuPont, Chemours and Corteva (for itself and EIDP) reached a settlement agreement with the State of Ohio designed to benefit Ohio's natural resources and the people of the State of Ohio. Among other things, and subject to certain limitations and preservations, the settlement resolves the State's claims relating to releases of PFAS in or into the State from the companies' facilities and claims relating to the manufacture and sale of PFAS-containing products and the State's claims related to AFFF. As part of the settlement, the companies agreed to pay the State of Ohio a combined total of $110 million, 80 percent of which the State has allocated to restoration of natural resources related to operation of the Washington Works facility. Consistent with the MOU, DuPont accrued its share of the settlement, approximately $39 million. In the fourth quarter of 2025, DuPont, Chemours and Corteva agreed to pay 80 percent of the settlement of which DuPont's portion is approximately $32 million. DuPont has accrued the remaining $7 million at December 31, 2025."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "In July 2021, Chemours, Corteva (for itself and EIDP) and DuPont reached a resolution with the State of Delaware for $50 million among other consideration, that avoids litigation and addresses potential natural resources damages from known historical and current releases by the companies in or affecting Delaware. In 2022, the companies paid the settlement consistent with the MOU. DuPont's share was $13 million. The settlement provides for a potential Supplemental Payment to Delaware of up to a total of $25 million if certain conditions are met. The Company's portion of the Settlement Payment, in accordance to the terms of the MOU, is $9 million which is accrued for as of December 31, 2025. The Supplemental Payment conditions were met with the payment of 80 percent of the November 2023 settlement with the State of Ohio and DuPont paid its portion of the Supplemental Payment in January 2026."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "As of December 31, 2025, there are various cases alleging damages due to PFAS which are discussed below. Such actions often include claims alleging that EIDP's transfer of certain PFAS liabilities to Chemours resulted in a fraudulent conveyance or voidable transaction. With the exception of the fraudulent conveyance claims, which are excluded from the MOU, legal fees, expenses, costs, and any potential liabilities for eligible PFAS costs presented by the following matters will be shared in accordance with the MOU between Chemours, EIDP, Corteva and DuPont."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "PFAS Stray Liabilities: Future Eligible PFAS Costs",
+      "text": "Beginning in April 2019, lawsuits alleging damages from the use of PFAS-containing aqueous film-forming foams (\"AFFF\") were filed against EIDP and Chemours, and companies such as 3M that made AFFF. The majority of these lawsuits were consolidated in a multi-district litigation (the \"AFFF MDL\") captioned In Re: Aqueous Film Forming Foams (AFFF) Products Liability Litigation that is pending in the United States District Court for the District of South Carolina (the \"Court\"). The matters pending in the AFFF MDL allege damages as a result of contamination, in most cases allegedly from migration from airports or military installations, or personal injury from exposure to AFFF. The plaintiffs in the MDL include, among others, water districts, individuals alleging personal injury and states attorneys general. DuPont has never made or sold AFFF, perfluorooctanesulfonic acid (\"PFOS\") or PFOS-containing products, and most of the actions in the AFFF MDL name DuPont as a defendant solely related to fraudulent transfer claims related to the Chemours Separation and the DowDuPont separations."
+     },
+     {
+      "heading": true,
+      "ord": 25,
+      "text": "AFFF MDL Water District Settlement"
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "AFFF MDL Water District Settlement",
+      "text": "In June 2023, Chemours, Corteva, EIDP, and DuPont entered into a $1.185 billion agreement to resolve PFAS-related claims brought by a nationwide class of public water systems. DuPont fulfilled its $400 million funding obligation in the third quarter of 2023, which included $100 million previously held in escrow. Following final court approval in the second quarter of 2024, DuPont's total contribution of $408 million, including interest, was released from restricted cash and the related liability was removed from the Company's balance sheet."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "AFFF MDL Water District Settlement",
+      "text": "The settlement class includes U.S. Public Water Systems with current PFAS detections or required monitoring under federal or state law, but excludes governmental systems and small systems without PFAS detections or monitoring requirements. While excluded entities could pursue future claims, the Company cannot estimate any potential losses. As part of the court-approved process, approximately 900 of the more than 14,000 potential class members opted out of the settlement, and the opt-out period has closed."
+     },
+     {
+      "heading": true,
+      "ord": 28,
+      "text": "AFFF MDL Personal Injury Cases"
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "AFFF MDL Personal Injury Cases",
+      "text": "The Court ordered the dismissal of personal injury claims by September 10, 2024, that do not meet certain evidentiary requirements unless they allege one of the following eight health conditions: high cholesterol, pregnancy induced hypertension, ulcerative colitis, thyroid disease, testicular cancer, kidney cancer, liver cancer or thyroid cancer. Cases that are dismissed pursuant to the Court's order may be re-filed within four years if plaintiffs later meet the evidentiary requirements specified in the Court's order. In the first quarter 2025, Plaintiffs' counsel notified the Court that claims alleging high cholesterol and/or pregnancy-induced hypertension, will not be pursued."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "AFFF MDL Personal Injury Cases",
+      "text": "In August 2025, to ensure efficient management of the docket and proper vetting of claims the court entered a case management order that, among other things: (1) indefinitely postponed the bellwether trial that was scheduled for October 20, 2025; and (2) required lead plaintiffs' counsel to file in the AFFF MDL all of the unfiled cases on their client roster within 21 days. The court also entered a \"channeling order\" that states AFFF and other PFAS are so intermingled in the environment that virtually any case alleging personal injury from PFAS necessarily raises the question of whether the claimant was also exposed to AFFF, which should provide a basis for federal court jurisdiction. The channeling order therefore requests the JPML transfer such cases to the AFFF MDL for efficient administration. As anticipated, these orders have resulted in a substantial number of new matters being filed into the AFFF MDL. Consolidating personal injury cases into the AFFF MDL, rather than allowing them to proceed in diverse jurisdictions, allows for the Company to more effectively manage this docket."
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "AFFF MDL Personal Injury Cases",
+      "text": "At December 31, 2025 there are approximately 11,000 personal injury cases filed in the AFFF MDL. Many of the personal injury cases have included and continue to include multiple plaintiffs and, therefore, the number of plaintiffs who have asserted such claims is substantially higher than the number of cases noted above. Defendants will continue to review the docket and will move to dismiss claims that do not allege one of the identified health conditions. Defendants also continue to engage in discussions with a mediator in connection with these cases."
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "AFFF MDL Personal Injury Cases",
+      "text": "Some state attorneys general have filed lawsuits, on behalf of their respective states, against DuPont, outside of the AFFF MDL that allege environmental contamination by certain PFAS compounds distinct from AFFF. Generally, the states raise common law tort claims and seek economic impact damages for alleged harm to natural resources, punitive damages, present and future costs to clean up contamination from certain PFAS compounds, and to abate the alleged nuisance. Most of these actions include fraudulent transfer claims related to the Chemours Separation and the DowDuPont separations."
+     },
+     {
+      "heading": true,
+      "ord": 33,
+      "text": "State of New Jersey"
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "State of New Jersey",
+      "text": "In August 2025, DuPont together with Chemours and Corteva (for itself and EIDP) agreed to a proposed Judicial Consent Order with the State of New Jersey (the \"NJ Settlement\") to resolve all outstanding claims by the State of New Jersey pending against the companies related to legacy use of a wide variety of substances of concern, including, but not limited to DNAPL (\"dense non-aqueous phase liquids\"), chemical solvents, and PFAS. Subject to approval from the Federal District Court of New Jersey (Camden), (the \"NJ Court\"), the Settlement will also resolve legacy claims related to four historic EIDP operating sites (Chambers Works, Parlin, Pompton Lakes and Repauno) in the State, including claims under the New Jersey Industrial Sites Recovery Act, alleged statewide PFAS contamination, including from the use of AFFF, any claims of fraudulent transfer, and claims for known natural resource damages from the Chambers Works, Parlin, Pompton Lakes and Repauno sites that the State of New Jersey and its departments have, or may have, in the future against the companies."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "State of New Jersey",
+      "text": "The NJ Settlement includes an aggregate cash payment to the State of New Jersey of $875 million, payable over a period of 25 years, which will be shared in accordance with the terms of the 2021 binding MOU between Chemours, Corteva and DuPont. Of the $875 million, $16.5 million is allocated to statewide natural resource damages unrelated to the four sites, 25 percent of which (about $4.125 million) relates to alleged statewide AFFF contamination. Accordingly, DuPont recorded a pre-tax charge in June 2025 of $177 million, reflected as discontinued operations in the Company's Consolidated Statement of Operations, reflecting the net present value, using an 8 percent discount rate, of $311 million which is estimated to be the Company's share of the cash payment in accordance with the MOU. DuPont has recorded interest accretion of $9 million for the year ended December 31, 2025, resulting in a liability of $186 million as of December 31, 2025. The first of the scheduled annual payments will be due within 30 days of the date the Judicial Consent Order (\"JCO\") is entered by the NJ Court, but no earlier than January 31, 2026. At December 31, 2025, $66 million is recorded in \"Accrued and other current liabilities\" and the remaining $120 million is recorded within \"Other noncurrent obligations\" within the Consolidated Balance Sheets. The Company intends to utilize the $35 million within the MOU Escrow Account for the first settlement payment in 2026. The parties have the right to prepay Settlement amounts at the discount rate set forth in the NJ Settlement agreement."
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "State of New Jersey",
+      "text": "In addition to the cash payment, the NJ Settlement obligates the companies to continue to undertake remediation at the four sites, which will be determined in accordance with applicable law. Refer to the Environmental Matters section below. The NJ Settlement provides that the Company does not admit any liability or wrongdoing and does not waive any defenses."
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "State of New Jersey",
+      "text": "The NJ Settlement is subject to a public notice and comment period which closed on November 1, 2025. At a hearing on January 7, 2026, the State of New Jersey moved for the final approval of the settlement. The Court requested the State of New Jersey to provide additional information within 30 calendar days regarding the settlement, including its intended use of the proceeds."
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "State of New Jersey",
+      "text": "Contingent upon the NJ Settlement being approved by the NJ Court, DuPont and Corteva will purchase Chemours' interest in future, if any, insurance proceeds related to PFAS claims. DuPont and Corteva will make the purchase by contributing a total of $150 million ($106.5 million from DuPont, $43.5 million from Corteva) into an escrow fund (\"NJ Escrow\") to be applied to Chemours' share of the NJ settlement. In exchange, Chemours shall assign to DuPont and Corteva its rights to $150 million of PFAS-related insurance proceeds plus a fee equal to the lesser of (a) $35 million, or (b) $3 million plus interest (at prime minus 2 percent) on the unrecovered fraction of $150 million, until Chemours' share of insurance recoveries fully recoups the purchase price. After DuPont and Corteva have recovered the $150 million assigned by Chemours, plus the above fee, Chemours shall be entitled to its 50 percent share of further insurance recoveries, if any. The purchase price shall be paid, and the insurance proceeds recovered, by DuPont and Corteva in accordance with the sharing percentages in the Letter Agreement."
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "State of New Jersey",
+      "text": "NJ Settlement payments or releases from the NJ Escrow to make Settlement payments, as applicable, shall be deemed credited against each of DuPont, Corteva and Chemours's respective PFAS MOU escrow obligations for that year. Each of DuPont, Corteva and Chemours's 2025 PFAS MOU escrow funding obligation will be suspended until the first payment of the NJ Settlement."
+     },
+     {
+      "heading": true,
+      "ord": 40,
+      "text": "Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "Other Matters",
+      "text": "In April 2021, a historic DuPont Dutch subsidiary and the Dutch entities of Chemours and Corteva, received a civil summons issued by the Court of Rotterdam, the Netherlands, on behalf of four municipalities neighboring the Chemours Dordrecht facility. The municipalities are seeking liability declarations relating to the Dordrecht site's current and historical PFAS operations and emissions. On September 27, 2023, the Court determined that the defendants were liable to the municipalities for (i) PFOA emissions between July 1, 1984 to March 1, 1998 and (ii) removal costs if deposited emissions on the municipalities' land infringes the applicable municipalities' property rights by an objective standard. Chemours entered into a Letter of Intent (\"LOI\") with the municipalities on June 28, 2024, that includes the implementation of a specific remediation plan for the restoration of restricted vegetable gardens in certain areas of those municipalities to be funded by Chemours, sampling and developing a program to address the Merwelanden recreational lake, and further settlement discussions, including a fund to cover certain other expenditures aimed at environmental-related activities. The LOI contemplates the possibility of settling the court dispute, although still subject to further discussions which are ongoing with the municipalities and there is no guarantee that these discussions will result in a settlement. As of December 31, 2025, an accrual has been established for the Company's estimated portion of the loss associated with this matter."
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "Other Matters",
+      "text": "Additionally, there are cases in Canada that allege harm from PFAS contamination including property and natural resource damage claims, both related and unrelated to AFFF."
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "Other Matters",
+      "text": "In addition to the above matters, there are other legal matters pending that make claims related to PFAS. The Company is specifically named in some of these legal matters and some are pending against Chemours and/or Corteva/EIDP in which the Company is not named. Certain of these actions may purport to be class actions and seek damages in very large amounts. Regardless of whether the Company is named, the costs of litigation and future liabilities, if any, in these matters, are or may be eligible PFAS costs under the MOU and Indemnification Losses under the Agreements."
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "Other Matters",
+      "text": "While Management believes it has appropriately estimated the liability associated with eligible PFAS matters and Indemnifiable Losses as of the date of this report, it is reasonably possible that the Company could incur additional eligible PFAS costs and Indemnifiable Losses in excess of the amounts accrued. It is not possible to predict the outcome of any such matters due to various reasons including, among others, future actions and decisions, as well as factual and legal issues to be resolved in connection with PFAS matters. As such, at this time DuPont is unable to develop an estimate of a possible loss or range of losses, if any, above the liability accrued at December 31, 2025. It is possible that additional costs or losses could have a significant effect on the Company's financial condition and/or cash flows in the period in which they occur; however, costs qualifying as Qualified Spend are limited by the terms of the MOU."
+     },
+     {
+      "heading": true,
+      "ord": 45,
+      "text": "Other Litigation Matters"
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "Other Litigation Matters",
+      "text": "In addition to the matters described above, the Company is party to claims and lawsuits arising out of the normal course of business with respect to product liability, patent infringement, governmental regulation, contract and commercial litigation, and other actions. Certain of these actions may purport to be class actions and seek damages in very large amounts. As of December 31, 2025, the Company has liabilities of $16 million associated with these other litigation matters. It is the opinion of the Company's management that the possibility is remote that the aggregate of all such other claims and lawsuits will have a material adverse impact on the results of operations, financial condition and cash flows of the Company. In accordance with its accounting policy for litigation matters, the Company will expense litigation defense costs as incurred, which could be significant to the Company's financial condition and/or cash flows in the period."
+     },
+     {
+      "heading": true,
+      "ord": 47,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "Environmental Matters",
+      "text": "Accruals for environmental matters are recorded when it is probable that a liability has been incurred and the amount of the liability can be reasonably estimated based on current law and existing technologies."
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "Environmental Matters",
+      "text": "The NJ Settlement obligates the companies to continue to undertake remediation at the four sites (Chambers Works, Parlin, Pompton Lakes and Repauno), which will be determined in accordance with applicable law. DuPont is the primary responsible party for the Parlin site and established an accrual related to Parlin's remediation obligations in connection with the DowDuPont merger and separation and does not anticipate recording additional charges for these remediation activities at this time. However, as part of the NJ Settlement, the companies have agreed to a binding third party review process of the remedial funding source (\"RFS\") for each of the four sites (in the form of surety bond or similar financial instrument) to ensure available funds for future remediation at the sites, with DuPont responsible for the RFS at Parlin. This review process could result in additional remediation, and an increase to any of the four RFS, including for Parlin which could result in future changes to the Company's environmental reserve estimates."
+     },
+     {
+      "heading": false,
+      "ord": 50,
+      "subheading": "Environmental Matters",
+      "text": "In addition, DuPont and Corteva will establish a reserve fund in the amount of $475 million (the \"Reserve Fund\") to be funded (in the form of surety bond or similar financial instrument) in accordance with the sharing percentages in the Letter Agreement entered between the parties in 2019. The Reserve Fund is further financial security, separate from and secondary to the RFS, which will be accessible only in the event the RFS for a site has been exhausted and the party responsible is not otherwise performing the required remediation."
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "Environmental Matters",
+      "text": "At December 31, 2025, the Company had accrued obligations of $253 million for probable environmental remediation and restoration costs. These obligations are included in \"Accrued and other current liabilities\" and \"Other noncurrent obligations\" in the Consolidated Balance Sheets. It is reasonably possible that environmental remediation and restoration costs in excess of amounts accrued could have a material impact on the Company's results of operations, financial condition and cash flows. Inherent uncertainties exist in these estimates primarily due to unknown conditions, changing governmental regulations and legal standards regarding liability, and emerging remediation technologies for handling site remediation and restoration."
+     },
+     {
+      "heading": false,
+      "ord": 52,
+      "subheading": "Environmental Matters",
+      "text": "The accrued environmental obligations include the following:"
+     },
+     {
+      "heading": false,
+      "ord": 53,
+      "subheading": "Environmental Matters",
+      "text": "Environmental Accrued Obligations\nIn millions | December 31, 2025 | December 31, 2024 | Potential exposure above the amount accrued 1\nEnvironmental remediation liabilities not subject to indemnity | $ | 32 | $ | 45 | $ | 108\nEnvironmental remediation indemnified related liabilities:\nIndemnifications related to Dow, Corteva and Qnity 2 | 87 | 83 | 160\nMOU related obligations (discussed above) 3 | 134 | 146 | 39\nOther environmental indemnifications | - | 1 | 3\nTotal environmental related liabilities | $ | 253 | $ | 275 | $ | 310"
+     },
+     {
+      "heading": false,
+      "ord": 54,
+      "subheading": "Environmental Matters",
+      "text": "1.The environmental accrual represents management's best estimate of the costs for remediation and restoration with respect to environmental matters, although it is reasonably possible that the ultimate cost with respect to these particular matters could range above the amount accrued as of December 31, 2025."
+     },
+     {
+      "heading": false,
+      "ord": 55,
+      "subheading": "Environmental Matters",
+      "text": "2.Pursuant to the DWDP Separation and Distribution Agreement and Letter Agreement, the Company is required to indemnify Dow and Corteva, and pursuant to the Electronics Separation and Distribution Agreement, Qnity, for certain clean-up responsibilities and associated remediation costs."
+     },
+     {
+      "heading": false,
+      "ord": 56,
+      "subheading": "Environmental Matters",
+      "text": "3.The MOU related obligations include the Company's estimate of its liability under the MOU for remediation activities based on the current regulatory environment."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000013/dd-20251231.htm"
+ },
+ "terms_not_found": [
+  "air",
+  "denka",
+  "elastomer",
+  "ldeq",
+  "louisiana",
+  "place"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA; DOJ",
+  "filings_with_mention": 29,
+  "first_mention": {
+   "accession": "0001666700-18-000060",
+   "filed_date": "2018-11-02",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "In 2016, the EPA conducted a focused compliance investigation at the Denka Performance Elastomer LLC (\"Denka\") neoprene manufacturing facility in La Place, Louisiana. DuPont sold the neoprene business, including this manufacturing facility, to Denka in the fourth quarter of 2015. Subsequent to this inspection, the EPA, the DOJ, the Louisiana Department of Environmental Quality (\"LDEQ\"), DuPont and Denka began discussions in the spring of 2017 relating to the inspection conclusions and allegations of noncompliance arising under the Clean Air Act, including leak detection and repair. These discussions, which include potential settlement options, continue.",
+   "paragraph_id": "par_a0bd1701cb5e7dfb",
+   "paragraph_text": "In 2016, the EPA conducted a focused compliance investigation at the Denka Performance Elastomer LLC (\"Denka\") neoprene manufacturing facility in La Place, Louisiana. DuPont sold the neoprene business, including this manufacturing facility, to Denka in the fourth quarter of 2015. Subsequent to this inspection, the EPA, the DOJ, the Louisiana Department of Environmental Quality (\"LDEQ\"), DuPont and Denka began discussions in the spring of 2017 relating to the inspection conclusions and allegations of noncompliance arising under the Clean Air Act, including leak detection and repair. These discussions, which include potential settlement options, continue.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670018000060/dowdupont3q18093018.htm"
+  },
+  "id": "inq_d602143953b73617",
+  "last_mention": [
+   {
+    "accession": "0001666700-25-000061",
+    "filed_date": "2025-11-06",
+    "form": "10-Q",
+    "kind": "legal_proceedings",
+    "matter_text": "In 2016, the U.S. Environmental Protection Agency (\"EPA\"), conducted a focused compliance investigation at the Denka Performance Elastomer LLC (\"Denka\") neoprene manufacturing facility in La Place, Louisiana. EIDP sold the neoprene business, including this manufacturing facility, to Denka in the fourth quarter of 2015. Subsequent to this inspection, the EPA, the U.S. Department of Justice (\"DOJ\"), the Louisiana Department of Environmental Quality (\"Louisiana DEQ\"), EIDP and Denka began discussions in the spring of 2017 relating to the inspection conclusions and allegations of noncompliance arising under the Clean Air Act, including leak detection and repair.",
+    "paragraph_id": "par_dbcba86983c233a6",
+    "paragraph_text": "In 2016, the U.S. Environmental Protection Agency (\"EPA\"), conducted a focused compliance investigation at the Denka Performance Elastomer LLC (\"Denka\") neoprene manufacturing facility in La Place, Louisiana. EIDP sold the neoprene business, including this manufacturing facility, to Denka in the fourth quarter of 2015. Subsequent to this inspection, the EPA, the U.S. Department of Justice (\"DOJ\"), the Louisiana Department of Environmental Quality (\"Louisiana DEQ\"), EIDP and Denka began discussions in the spring of 2017 relating to the inspection conclusions and allegations of noncompliance arising under the Clean Air Act, including leak detection and repair.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670025000061/dd-20250930.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 29,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA and DOJ: La Place neoprene facility Clean Air Act inspection"
+ },
+ "ticker": "DD",
+ "truncated": false,
+ "verify_version": "1"
+}

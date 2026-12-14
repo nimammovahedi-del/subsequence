@@ -1,0 +1,632 @@
+{
+ "cik": "0000093410",
+ "company_name": "CHEVRON CORP",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Resolution of this matter may result in the payment of civil penalties of $100,000 or more."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "$100000"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Resolution of this matter may result in the payment of civil penalties of $100,000 or more."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "000"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Resolution of this matter may result in the payment of civil penalties of $100,000 or more."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "100"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "As previously disclosed, the refinery in Pasadena, Texas acquired by Chevron on May 1, 2019 (Pasadena Refining System, Inc. and PRSI Trading LLC) has multiple outstanding Notices of Violation (NOVs) that were issued by the Texas Commission on Environmental Quality related to air emissions at the refinery."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Chevron facilities within the jurisdiction of California's Bay Area Air Quality Management District (BAAQMD) currently have multiple outstanding NOVs issued by BAAQMD."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "As previously disclosed, on April 24, 2019, Chevron received a proposal from the BAAQMD seeking to resolve certain NOVs related to alleged violations that occurred at Chevron's refinery in Richmond, California, and the Richmond terminal between 2016 and 2018."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Chevron facilities within the jurisdiction of California's South Coast Air Quality Management District (SCAQMD) currently have multiple outstanding NOVs issued by SCAQMD."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "As previously disclosed, on April 25 and August 21, 2019, Chevron received correspondence from SCAQMD seeking to resolve certain NOVs related to alleged violations that occurred at Chevron's refinery in El Segundo, California, between 2018 and 2019."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Subsequent to that date, CalGEM issued NOVs and two orders to Chevron related to seeps that occurred in the Cymric Oil Field in Kern County, California."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Chevron has filed an appeal of this order."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "MTBE Chevron and many other companies in the petroleum industry have used methyl tertiary butyl ether (MTBE) as a gasoline additive."
+    }
+   ],
+   "sentences_with_term": 38,
+   "term": "chevron"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "In March 2014, the District Court entered a judgment in favor of Chevron, finding that the Ecuadorian judgment had been procured through fraud, bribery and corruption, and prohibiting the RICO defendants from seeking to enforce the Lago Agrio judgment in the United States or profiting from their illegal acts."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "In September 2013, after the conclusion of Phase One, the Tribunal issued its First Partial Award, finding that the settlement agreements between Ecuador and Texpet applied to both Texpet and Chevron and released them from public environmental claims arising from the consortium's operations, but did not preclude individual claims for personal harm."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "finding"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "fov"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "As previously disclosed, on April 24, 2019, Chevron received a proposal from the BAAQMD seeking to resolve certain NOVs related to alleged violations that occurred at Chevron's refinery in Richmond, California, and the Richmond terminal between 2016 and 2018."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "As previously disclosed, on April 25 and August 21, 2019, Chevron received correspondence from SCAQMD seeking to resolve certain NOVs related to alleged violations that occurred at Chevron's refinery in El Segundo, California, between 2018 and 2019."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "In February 2011, Chevron filed a civil lawsuit in the U.S. District Court for the Southern District of New York against the Lago Agrio plaintiffs and several of their lawyers and supporters, asserting violations of the Racketeer Influenced and Corrupt Organizations (RICO) Act and state law."
+    }
+   ],
+   "sentences_with_term": 9,
+   "term": "violations"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$10m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$150m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$2.95m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "150"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "As previously disclosed, the refinery in Pasadena, Texas acquired by Chevron on May 1, 2019 (Pasadena Refining System, Inc. and PRSI Trading LLC) has multiple outstanding Notices of Violation (NOVs) that were issued by the Texas Commission on Environmental Quality related to air emissions at the refinery."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Chevron facilities within the jurisdiction of California's Bay Area Air Quality Management District (BAAQMD) currently have multiple outstanding NOVs issued by BAAQMD."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Chevron facilities within the jurisdiction of California's South Coast Air Quality Management District (SCAQMD) currently have multiple outstanding NOVs issued by SCAQMD."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "air"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Chevron facilities within the jurisdiction of California's Bay Area Air Quality Management District (BAAQMD) currently have multiple outstanding NOVs issued by BAAQMD."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "As previously disclosed, on April 24, 2019, Chevron received a proposal from the BAAQMD seeking to resolve certain NOVs related to alleged violations that occurred at Chevron's refinery in Richmond, California, and the Richmond terminal between 2016 and 2018."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Chevron facilities within the jurisdiction of California's South Coast Air Quality Management District (SCAQMD) currently have multiple outstanding NOVs issued by SCAQMD."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "As previously disclosed, on April 25 and August 21, 2019, Chevron received correspondence from SCAQMD seeking to resolve certain NOVs related to alleged violations that occurred at Chevron's refinery in El Segundo, California, between 2018 and 2019."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "As previously disclosed, the California Department of Conservation, California Geologic Energy Management Division (CalGEM) (previously known as the Division of Oil, Gas and Geothermal Resources) promulgated revised rules pursuant to the Underground Injection Control program that took effect April 1, 2019."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Subsequent to that date, CalGEM issued NOVs and two orders to Chevron related to seeps that occurred in the Cymric Oil Field in Kern County, California."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "california"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "clean"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "d:northern california"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "hawaii"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "lake"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Chevron facilities within the jurisdiction of California's Bay Area Air Quality Management District (BAAQMD) currently have multiple outstanding NOVs issued by BAAQMD."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Chevron facilities within the jurisdiction of California's South Coast Air Quality Management District (SCAQMD) currently have multiple outstanding NOVs issued by SCAQMD."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "As previously disclosed, the California Department of Conservation, California Geologic Energy Management Division (CalGEM) (previously known as the Division of Oil, Gas and Geothermal Resources) promulgated revised rules pursuant to the Underground Injection Control program that took effect April 1, 2019."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Management's Assessment The ultimate outcome of the foregoing matters, including any financial effect on Chevron, remains uncertain."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Management does not believe an estimate of a reasonably possible loss (or a range of loss) can be made in this case."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Due to the defects associated with the Ecuadorian judgment, management does not believe the judgment has any utility in calculating a reasonably possible loss (or a range of loss)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Moreover, the highly uncertain legal environment surrounding the case provides no basis for management to estimate a reasonably possible loss (or a range of loss)."
+    }
+   ],
+   "sentences_with_term": 7,
+   "term": "management"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "mississippi"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "plan"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "As previously disclosed, on April 24, 2019, Chevron received a proposal from the BAAQMD seeking to resolve certain NOVs related to alleged violations that occurred at Chevron's refinery in Richmond, California, and the Richmond terminal between 2016 and 2018."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "richmond"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "risk"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "rmp"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "salt"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "As previously disclosed, on April 25 and August 21, 2019, Chevron received correspondence from SCAQMD seeking to resolve certain NOVs related to alleged violations that occurred at Chevron's refinery in El Segundo, California, between 2018 and 2019."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "segundo"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "utah"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000093410-20-000010",
+  "filed_date": "2020-02-21",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 3072,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 6,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Governmental Proceedings The following is a description of legal proceedings that the company has determined to disclose for this reporting period that involve governmental authorities and certain monetary sanctions under federal, state and local laws that have been enacted or adopted regulating the discharge of materials into the environment or primarily for the purpose of protecting the environment."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "As previously disclosed, the refinery in Pasadena, Texas acquired by Chevron on May 1, 2019 (Pasadena Refining System, Inc. and PRSI Trading LLC) has multiple outstanding Notices of Violation (NOVs) that were issued by the Texas Commission on Environmental Quality related to air emissions at the refinery. The Pasadena refinery is currently negotiating a resolution of the NOVs with the Texas Attorney General. Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Chevron facilities within the jurisdiction of California's Bay Area Air Quality Management District (BAAQMD) currently have multiple outstanding NOVs issued by BAAQMD. Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more. As previously disclosed, on April 24, 2019, Chevron received a proposal from the BAAQMD seeking to resolve certain NOVs related to alleged violations that occurred at Chevron's refinery in Richmond, California, and the Richmond terminal between 2016 and 2018. Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "Chevron facilities within the jurisdiction of California's South Coast Air Quality Management District (SCAQMD) currently have multiple outstanding NOVs issued by SCAQMD. Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more. As previously disclosed, on April 25 and August 21, 2019, Chevron received correspondence from SCAQMD seeking to resolve certain NOVs related to alleged violations that occurred at Chevron's refinery in El Segundo, California, between 2018 and 2019. Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "As previously disclosed, the California Department of Conservation, California Geologic Energy Management Division (CalGEM) (previously known as the Division of Oil, Gas and Geothermal Resources) promulgated revised rules pursuant to the Underground Injection Control program that took effect April 1, 2019. Subsequent to that date, CalGEM issued NOVs and two orders to Chevron related to seeps that occurred in the Cymric Oil Field in Kern County, California. An October 2, 2019, CalGEM order seeks a civil penalty of approximately $2.7 million. Chevron has filed an appeal of this order. Other state agencies may become engaged in this matter as well. Resolution of this matter may result in the payment of civil penalties of $100,000 or more."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "Other Proceedings Information related to other legal proceedings is included beginning on page 72 in Note 14 to the Consolidated Financial Statements."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   },
+   {
+    "characters": 12195,
+    "kind": "contingencies",
+    "method": "ixbrl:LegalMattersAndContingenciesTextBlock",
+    "paragraph_count": 8,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "MTBE Chevron and many other companies in the petroleum industry have used methyl tertiary butyl ether (MTBE) as a gasoline additive. Chevron is a party to six pending lawsuits and claims, the majority of which involve numerous other petroleum marketers and refiners. Resolution of these lawsuits and claims may ultimately require the company to correct or ameliorate the alleged effects on the environment of prior release of MTBE by the company or other parties. Additional lawsuits and claims related to the use of MTBE, including personal-injury claims, may be filed in the future. The company's ultimate exposure related to pending lawsuits and claims is not determinable. The company no longer uses MTBE in the manufacture of gasoline in the United States."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Ecuador"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Ecuador",
+      "text": "Background Chevron is a defendant in civil litigation proceedings stemming from a lawsuit filed in the Superior Court for the province of Nueva Loja in Lago Agrio, Ecuador in May 2003 by plaintiffs who claim to be representatives of residents of an area where an oil production consortium formerly operated. The lawsuit alleged harm to the environment from the consortium's oil production activities and sought monetary damages and other relief. Texaco Petroleum Company (Texpet), a subsidiary of Texaco Inc., was a minority member of the consortium from 1967 until 1992, with state-owned Petroecuador as the majority partner. Since 1992, Petroecuador has been the sole owner and operator in the concession area. After the termination of the consortium and following an independent third-party environmental audit of the concession area, in 1995, Texpet entered into a formal agreement with the Republic of Ecuador and Petroecuador under which Texpet agreed to remediate specific sites assigned by the government in proportion to Texpet's minority share of the consortium. Pursuant to that agreement, Texpet conducted a three-year remediation program. After certifying that the assigned sites were properly remediated, in 1998, Ecuador granted Texpet and all related corporate entities a full release from any and all environmental liability arising from the consortium operations."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Ecuador",
+      "text": "Chevron defended itself in the Lago Agrio lawsuit on the grounds that the claims lacked both legal and factual merit. As to matters of law, Chevron asserted that the court lacked jurisdiction, the plaintiffs sought to improperly apply a 1999 law retroactively, the claims were time-barred, and the lawsuit was barred by releases signed by the Republic of Ecuador, Petroecuador, and the pertinent provincial and municipal governments. With regard to the facts, the company asserted that the evidence confirmed Texpet's remediation was properly conducted and that any remaining environmental impacts reflected Petroecuador's failure to timely fulfill its own legal obligation to remediate the concession area and Petroecuador's conduct after it assumed control over operations. In February 2011, the provincial court rendered a judgment against Chevron, awarding approximately $8,600 in damages, plus approximately $900 for the plaintiffs' representatives, and approximately $8,600 in additional punitive damages unless the company issued a public apology within 15 days, which Chevron did not do. In January 2012 an appellate panel affirmed the judgment and ordered that Chevron pay an additional 0.10% in attorneys' fees. In November 2013, Ecuador's National Court of Justice ratified the judgment but nullified the $8,600 punitive damage assessment, resulting in a judgment of $9,500. In December 2013, Chevron appealed the decision to Ecuador's highest Constitutional Court, which rejected Chevron's appeal in July 2018. No further appeals are available in Ecuador."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Ecuador",
+      "text": "The Lago Agrio plaintiffs' lawyers have sought to enforce the judgment in Ecuador and other jurisdictions. In May 2012, they filed a recognition and enforcement action against Chevron Corporation, Chevron Canada Limited and another subsidiary (which was later dismissed as a party) in the Superior Court of Justice in Ontario, Canada. In September 2015, the Supreme Court of Canada ruled that the Ontario Superior Court of Justice had jurisdiction over Chevron Corporation and Chevron Canada Limited for purposes of the action. In January 2017, the Superior Court ruled that Chevron Canada Limited and Chevron Corporation are separate legal entities with separate rights and obligations, and dismissed the action against Chevron Canada Limited. In May 2018, the Court of Appeal for Ontario upheld the dismissal of Chevron Canada Limited. The Supreme Court of Canada denied the plaintiffs' application for leave to appeal in April 2019, rendering the dismissal of Chevron Canada Limited final. In July 2019, by consent of the parties, the Ontario Superior Court dismissed the recognition and enforcement action against Chevron Corporation with prejudice and with costs in favor of Chevron. In June 2012, the plaintiffs filed a recognition and enforcement action against Chevron Corporation in the Superior Court of Justice in Brasilia, Brazil. In May 2015, the Brazilian public prosecutor issued an opinion recommending that the court reject the plaintiffs' action on grounds including that the Lago Agrio judgment was procured through fraud and corruption and violated Brazilian and international public order. In November 2017, the Superior Court of Justice dismissed the plaintiffs' recognition and enforcement action on jurisdictional grounds, and in June 2018 the dismissal became final in Brazil. In October 2012, the provincial court in Ecuador issued an ex parte embargo order purporting to order the seizure of assets belonging to separate Chevron subsidiaries in Ecuador, Argentina and Colombia. In November 2012, at the request of the plaintiffs, a court in Argentina issued a freeze order against Chevron Argentina S.R.L. and another Chevron subsidiary. In January 2013, an appellate court upheld the freeze order, but in June 2013, the Supreme Court of Argentina revoked the freeze order in its entirety. In December 2013, Chevron was served with the plaintiffs' complaint seeking recognition and enforcement of the judgment in Argentina. In April 2016, the public prosecutor in Argentina issued an opinion recommending rejection of the plaintiffs' request to recognize the Ecuadorian judgment in Argentina. In November 2017, the National Court, First Instance, dismissed the complaint on jurisdictional grounds and the Federal Civil Court of Appeals affirmed the dismissal in July 2018. The plaintiffs' appeal to the Supreme Court of Argentina remains pending. Chevron continues to believe the Ecuadorian judgment is illegitimate and unenforceable because it is the product of fraud and corruption, and contrary to the law and all legitimate scientific evidence. Chevron cannot predict the timing or outcome of any pending or threatened enforcement action, but expects to continue a vigorous defense against any imposition of liability and to contest and defend any and all enforcement actions."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Ecuador",
+      "text": "In February 2011, Chevron filed a civil lawsuit in the U.S. District Court for the Southern District of New York against the Lago Agrio plaintiffs and several of their lawyers and supporters, asserting violations of the Racketeer Influenced and Corrupt Organizations (RICO) Act and state law. In March 2014, the District Court entered a judgment in favor of Chevron, finding that the Ecuadorian judgment had been procured through fraud, bribery and corruption, and prohibiting the RICO defendants from seeking to enforce the Lago Agrio judgment in the United States or profiting from their illegal acts. In August 2016, the U.S. Court of Appeals for the Second Circuit issued a unanimous decision affirming the New York judgment in full. In June 2017, the U.S. Supreme Court denied the RICO defendants' petition for a Writ of Certiorari, rendering the New York judgment in favor of Chevron final."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Ecuador",
+      "text": "Chevron and Texpet filed an arbitration claim in September 2009 against the Republic of Ecuador before an arbitral tribunal administered by the Permanent Court of Arbitration in The Hague, under the Rules of the United Nations Commission on International Trade Law. The claim alleged violations of Ecuador's obligations under the United States-Ecuador Bilateral Investment Treaty (BIT) and breaches of the settlement and release agreements between Ecuador and Texpet. In January 2012, the Tribunal issued its First Interim Measures Award requiring Ecuador to take all measures at its disposal to suspend or cause to be suspended the enforcement or recognition within and outside of Ecuador of any judgment against Chevron in the Lago Agrio case pending further order of the Tribunal. In February 2012, the Tribunal issued a Second Interim Award mandating that Ecuador take all measures necessary to suspend or cause to be suspended enforcement and recognition proceedings within and outside of Ecuador. Also in February 2012, the Tribunal issued a Third Interim Award confirming its jurisdiction to hear Chevron and Texpet's claims. In February 2013, the Tribunal issued its Fourth Interim Award in which it declared that Ecuador had violated the First and Second Interim Awards. The Tribunal divided the merits phase of the arbitration into three phases. In September 2013, after the conclusion of Phase One, the Tribunal issued its First Partial Award, finding that the settlement agreements between Ecuador and Texpet applied to both Texpet and Chevron and released them from public environmental claims arising from the consortium's operations, but did not preclude individual claims for personal harm. In August 2018, the Tribunal issued its Phase Two award, again in favor of Chevron and Texpet. The Tribunal unanimously held that the Lago Agrio judgment was procured through fraud, bribery and corruption and was based on public claims that Ecuador had settled and released. According to the Tribunal, the Ecuadorian judgment \"violates international public policy\" and \"should not be recognized or enforced by the courts of other States.\" The Tribunal found that: (i) Ecuador breached its obligations under the settlement agreements releasing Texpet and its affiliates from public environmental claims; (ii) Ecuador committed a denial of justice under international law and violated the U.S.-Ecuador BIT due to the fraud and corruption in the Lago Agrio litigation; and (iii) Texpet satisfied its environmental remediation obligations through the remediation program that Ecuador supervised and approved. The Tribunal ordered Ecuador to: (a) take immediate steps to remove the status of enforceability from the Ecuadorian judgment; (b) take measures to \"wipe out all the consequences\" of Ecuador's \"internationally wrongful acts in regard to the Ecuadorian judgment;\" and (c) compensate Chevron for any injuries resulting from the Ecuadorian judgment. The final Phase Three of the arbitration, at which damages for Chevron's injuries will be determined, was set for hearing in March 2021. Ecuador filed in the District Court of The Hague a request to set aside the Tribunal's Interim Awards and its First Partial Award, and in January 2016 that court denied Ecuador's request. In July 2017, the Appeals Court of the Netherlands denied Ecuador's appeal, and in April 2019, the Supreme Court of the Netherlands upheld the decision of the Appeals Court and finally rejected Ecuador's challenges to the Tribunal's Interim Awards and its First Partial Award. In December 2018, Ecuador filed in the District Court of The Hague a request to set aside the Tribunal's Phase Two Award."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Ecuador",
+      "text": "Management's Assessment The ultimate outcome of the foregoing matters, including any financial effect on Chevron, remains uncertain. Management does not believe an estimate of a reasonably possible loss (or a range of loss) can be made in this case. Due to the defects associated with the Ecuadorian judgment, management does not believe the judgment has any utility in calculating a reasonably possible loss (or a range of loss). Moreover, the highly uncertain legal environment surrounding the case provides no basis for management to estimate a reasonably possible loss (or a range of loss)."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341020000010/cvx12312019-10kdoc.htm"
+ },
+ "terms_not_found": [
+  "fov",
+  "$10m",
+  "$150m",
+  "$2.95m",
+  "150",
+  "clean",
+  "d:northern california",
+  "hawaii",
+  "lake",
+  "mississippi",
+  "plan",
+  "risk",
+  "rmp",
+  "salt",
+  "utah"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA; DOJ",
+  "filings_with_mention": 8,
+  "first_mention": {
+   "accession": "0000093410-16-000049",
+   "filed_date": "2016-02-25",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "Based on its civil investigation, the United States Environmental Protection Agency (EPA) issued a Finding of Violations (FOV) to Chevron on December 17, 2013, which includes 62 findings of alleged noncompliance at the refinery. The majority of these findings relate to the August 2012 fire and alleged violations of chemical-accident-prevention laws, but the FOV also addresses a number of release-reporting issues, some of which are unrelated to the fire. Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more.",
+   "paragraph_id": "par_e0c5987cea5052d5",
+   "paragraph_text": "Governmental Proceedings As initially disclosed in the Annual Report on Form 10-K for the year ended December 31, 2013, filed on February 21, 2014, on August 6, 2012, a piping failure and fire occurred at the Chevron U.S.A. Inc. refinery in Richmond, California. Various federal, state, and local agencies initiated investigations as a result of the incident. Based on its civil investigation, the United States Environmental Protection Agency (EPA) issued a Finding of Violations (FOV) to Chevron on December 17, 2013, which includes 62 findings of alleged noncompliance at the refinery. The majority of these findings relate to the August 2012 fire and alleged violations of chemical-accident-prevention laws, but the FOV also addresses a number of release-reporting issues, some of which are unrelated to the fire. Resolution of the alleged violations may result in the payment of a civil penalty of $100,000 or more.",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341016000049/cvx-123115x10kdoc.htm"
+  },
+  "id": "inq_7e182fe79974d683",
+  "last_mention": [
+   {
+    "accession": "0000093410-19-000014",
+    "filed_date": "2019-05-02",
+    "form": "10-Q",
+    "kind": "legal_proceedings",
+    "matter_text": "As previously disclosed, on August 6, 2012, a piping failure and fire occurred at the Chevron refinery in Richmond, California. The United States Environmental Protection Agency (EPA) issued alleged findings of violation related to the incident on December 17, 2013, pursuant to its authority under the Clean Air Act Risk Management Plan program (RMP). Following the Richmond incident, EPA also conducted RMP inspections at Chevron's refineries in El Segundo, California; Pascagoula, Mississippi; Kapolei, Hawaii; and Salt Lake City, Utah. On October 24, 2018, the U.S. Department of Justice (DOJ) lodged with the United States District Court for the Northern District of California (the U.S. District Court) a consent decree executed by Chevron, DOJ, EPA, and the State of Mississippi that resolves all of EPA's alleged findings of violation related to the Richmond incident and subsequent RMP inspections. The consent decree includes the payment of a civil penalty of $2.95 million and the funding of supplemental environmental projects totaling $10 million. Chevron also agreed, as part of the consent decree, to investments in process safety enhancements at its current refineries, estimated at $150 million, a portion of which has already been spent. The consent decree was entered by the U.S. District Court and effective March 7, 2019.",
+    "paragraph_id": "par_448e232a4c418cc7",
+    "paragraph_text": "As previously disclosed, on August 6, 2012, a piping failure and fire occurred at the Chevron refinery in Richmond, California. The United States Environmental Protection Agency (EPA) issued alleged findings of violation related to the incident on December 17, 2013, pursuant to its authority under the Clean Air Act Risk Management Plan program (RMP). Following the Richmond incident, EPA also conducted RMP inspections at Chevron's refineries in El Segundo, California; Pascagoula, Mississippi; Kapolei, Hawaii; and Salt Lake City, Utah. On October 24, 2018, the U.S. Department of Justice (DOJ) lodged with the United States District Court for the Northern District of California (the U.S. District Court) a consent decree executed by Chevron, DOJ, EPA, and the State of Mississippi that resolves all of EPA's alleged findings of violation related to the Richmond incident and subsequent RMP inspections. The consent decree includes the payment of a civil penalty of $2.95 million and the funding of supplemental environmental projects totaling $10 million. Chevron also agreed, as part of the consent decree, to investments in process safety enhancements at its current refineries, estimated at $150 million, a portion of which has already been spent. The consent decree was entered by the U.S. District Court and effective March 7, 2019.",
+    "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341019000014/cvx03312019-10qdoc.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 8,
+  "merged_from": [
+   "inq_a179890140d267c4",
+   "inq_ebb7ab35526fe28b"
+  ],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA and DOJ: Richmond refinery fire Clean Air Act violations"
+ },
+ "ticker": "CVX",
+ "truncated": false,
+ "verify_version": "1"
+}

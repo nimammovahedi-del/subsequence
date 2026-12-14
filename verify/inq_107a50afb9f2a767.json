@@ -1,0 +1,504 @@
+{
+ "cik": "0000885725",
+ "company_name": "BOSTON SCIENTIFIC CORP",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cid"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "crm"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "advice"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "These qui tam actions and governmental investigations could result in the commencement of civil and criminal proceedings, substantial fines, penalties and administrative remedies and have a material adverse effect on our financial position, results of operations and/or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "On November 10, 2017, the Court issued a ruling that convicted one Boston Scientific employee but acquitted two others, and levied a fine of €245 thousand against us and imposed joint and several civil damages of €620 thousand on all defendants."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "civil"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 36,
+     "sentence": "On November 2, 2015, Acacia Research Corporation (ARC) filed an arbitration demand with the American Arbitration Association alleging that we breached an agreement relating to the sale of patents from us to ARC."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "demand"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "In some cases, several competitors are parties in the same proceeding, or in a series of related proceedings, or litigate multiple features of a single class of devices."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "On October 28, 2016, the Regents of the University of California filed a patent infringement action against us in the U.S. District Court for the Northern District of California alleging that two U.S. patents (Lesh) owned by the Regents of the University of California are infringed by certain of our catheters and other devices used to treat atrial fibrillation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Further, we are aware of approximately eight Guidant product liability lawsuits pending in international jurisdictions associated with defibrillators or pacemakers, including devices involved in the 2005 and 2006 product communications."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 30,
+     "sentence": "The relators' complaint, now unsealed, alleges that Boston Scientific Neuromodulation Corp. violated the federal and various states' false claims acts through submission of fraudulent bills for implanted devices, under-reporting of certain adverse events and promotion of off-label uses."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 31,
+     "sentence": "The subpoena seeks information relating to the launch of the CognisTM and TeligenTM line of devices in 2008, the performance of those devices from 2007 to 2009 and the operation of the Physician Guided Learning Program."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 40,
+     "sentence": "In June 2016, Guidant asserted three arbitrations claims related to three insurance policies for indemnity arising out of previously incurred and satisfied liabilities tied to allegedly defective cardiac rhythm management devices, which Guidant had manufactured."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "devices"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "On November 9, 2015, Edwards Lifesciences, LLC filed an invalidity claim against one of our subsidiaries, Sadra Medical, Inc. (Sadra), in the High Court of Justice, Chancery Division Patents Court in the United Kingdom, alleging that a European patent owned by Sadra relating to a repositionable heart valve is invalid."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "The complaint was filed in the U.S. District Court for the Middle District of Florida, Orlando Division and alleges violations of the RICO, negligence, strict liability, breach of an express or implied warranty, intentional and negligent misrepresentation, fraud and unjust enrichment."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "division"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "informed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "investigative"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "longer"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "offered"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "reimbursement"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 25,
+     "sentence": "These master settlement agreements provide that the settlement and distribution of settlement funds to participating claimants are conditional upon, among other things, achieving minimum required claimant participation thresholds."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "While we believe that our accrual associated with this matter is adequate, changes to this accrual may be required in the future as additional information becomes available."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "required"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "retain"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000885725-18-000010",
+  "filed_date": "2018-02-20",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 162,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "See Note J - Commitments and Contingencies to our consolidated financial statements included in Item 8 of this Annual Report and incorporated herein by reference."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note J"
+   },
+   {
+    "characters": 29199,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 41,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The medical device market in which we primarily participate is largely technology driven. As a result, intellectual property rights, particularly patents and trade secrets, play a significant role in product development and differentiation. Over the years, there has been litigation initiated against us by others, including our competitors, claiming that our current or former product offerings infringe patents owned or licensed by them. Intellectual property litigation is inherently complex and unpredictable. In addition, competing parties frequently file multiple suits to leverage patent portfolios across product lines, technologies and geographies and to balance risk and exposure between the parties. In some cases, several competitors are parties in the same proceeding, or in a series of related proceedings, or litigate multiple features of a single class of devices. These forces frequently drive settlement not only for individual cases, but also for a series of pending and potentially related and unrelated cases. Although monetary and injunctive relief is typically sought, remedies and restitution are generally not determined until the conclusion of the trial court proceedings and can be modified on appeal. Accordingly, the outcomes of individual cases are difficult to time, predict or quantify and are often dependent upon the outcomes of other cases in other geographies."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "During recent years, we successfully negotiated closure of several long-standing legal matters and have received favorable rulings in several other matters; however, there continues to be outstanding intellectual property litigation. Adverse outcomes in one or more of these matters could have a material adverse effect on our ability to sell certain products and on our operating margins, financial position, results of operations and/or liquidity."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "In the normal course of business, product liability, securities and commercial claims are asserted against us. Similar claims may be asserted against us in the future related to events not known to management at the present time. We maintain an insurance policy providing limited coverage against securities claims and we are substantially self-insured with respect to product liability claims and fully self-insured with respect to intellectual property infringement claims. The absence of significant third-party insurance coverage increases our potential exposure to unanticipated claims or adverse decisions. Product liability claims, securities and commercial litigation and other legal proceedings in the future, regardless of their outcome, could have a material adverse effect on our financial position, results of operations and/or liquidity."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "In addition, like other companies in the medical device industry, we are subject to extensive regulation by national, state and local government agencies in the U.S. and other countries in which we operate. From time to time we are the subject of qui tam actions and governmental investigations often involving regulatory, marketing and other business practices. These qui tam actions and governmental investigations could result in the commencement of civil and criminal proceedings, substantial fines, penalties and administrative remedies and have a material adverse effect on our financial position, results of operations and/or liquidity."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "In accordance with FASB ASC Topic 450, Contingencies, we accrue anticipated costs of settlement, damages, losses for product liability claims and, under certain conditions, costs of defense, based on historical experience or to the extent specific losses are probable and estimable. Otherwise, we expense these costs as incurred. If the estimate of a probable loss is a range and no amount within the range is more likely, we accrue the minimum amount of the range."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "Our accrual for legal matters that are probable and estimable was $1.612 billion as of December 31, 2017 and $2.023 billion as of December 31, 2016 and includes certain estimated costs of settlement, damages and defense. As of December 31, 2017, a portion of our legal accrual is funded and included in our restricted cash balance as disclosed in Note A - Significant Accounting Policies. We recorded litigation-related net charges in the amount of $285 million in 2017, $804 million in 2016 and $1.105 billion in 2015. We continue to assess certain litigation and claims to determine the amounts, if any, that management believes will be paid as a result of such claims and litigation and, therefore, additional losses may be accrued and paid in the future, which could materially adversely impact our operating results, cash flows and/or our ability to comply with our debt covenants."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "In management's opinion, we are not currently involved in any legal proceedings other than those specifically identified below, which, individually or in the aggregate, could have a material adverse effect on our financial condition, operations and/or cash flows. Unless included in our legal accrual or otherwise indicated below, a range of loss associated with any individual material legal proceeding cannot be estimated."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Patent Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Patent Litigation",
+      "text": "On May 19, 2005, G. David Jang, M.D. filed suit against us alleging breach of contract relating to certain patent rights covering stent technology. The suit was filed in the U.S. District Court for the Central District of California seeking monetary damages and rescission of contract. After a Markman ruling relating to the Jang patent rights, Dr. Jang stipulated to the dismissal of certain claims alleged in the complaint with a right to appeal and the parties subsequently agreed to settle the other claims. In May 2007, Dr. Jang filed an appeal with respect to the remaining patent claims and in July 2008, the Court of Appeals vacated the District Court's consent judgment and remanded the case back to the District Court for further clarification. In August 2011, the District Court entered a stipulated judgment that we did not infringe the Jang patent. Dr. Jang filed an appeal on September 21, 2011 and on August 22, 2012, the Court of Appeals vacated the District Court's judgment and remanded the case to the District Court for further proceedings. On July 8, 2015, a jury found that our ExpressTM Stent family did not literally infringe a Jang patent, but that the stents infringed under the doctrine of equivalents. The court reserved judgment until the conclusion of further proceedings related to the doctrine of equivalents finding. On September 29, 2015, the court ruled that our ExpressTM Stent family did not infringe under the doctrine of equivalents and, on October 30, 2015, the court entered judgment in our favor. On November 25, 2015, Dr. Jang filed a motion for judgment as a matter of law on literal infringement and/or for a new trial. On February 3, 2016, the court denied Dr. Jang's motion for a new trial and judgment as a matter of law. Dr. Jang filed a notice of appeal. On September 29, 2017, the U.S. Court of Appeals for the Federal Circuit affirmed the judgment that our Express Stent did not infringe the Jang patents and we did not owe Dr. Jang any payments. On October 30, 2017, Jang filed a petition for rehearing and on December 21, 2017 the rehearing was denied."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Patent Litigation",
+      "text": "On October 30, 2015, a subsidiary of Boston Scientific filed suit against Edwards Lifesciences Corporation and Edwards Lifesciences Services GmbH in Düsseldorf District Court in Germany for patent infringement. We allege that Edwards' SAPIENTM 3 Heart Valve infringes our patent related to adaptive sealing technology. On February 25, 2016, we extended the action to allege infringement of a second patent related to adaptive sealing technology. The trial began on February 7, 2017. On March 9, 2017, the court found that Edwards infringed both patents. Edwards has filed an appeal."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Patent Litigation",
+      "text": "On November 9, 2015, Edwards Lifesciences, LLC filed an invalidity claim against one of our subsidiaries, Sadra Medical, Inc. (Sadra), in the High Court of Justice, Chancery Division Patents Court in the United Kingdom, alleging that a European patent owned by Sadra relating to a repositionable heart valve is invalid. On January 15, 2016, we filed our defense and counterclaim for a declaration that our European patent is valid and infringed by Edwards. On February 25, 2016, we amended our counterclaim to allege infringement of a second patent related to adaptive sealing technology. A trial was held from January 18 to January 27, 2017. On March 3, 2017, the court found one of our patents valid and infringed and some claims of the second patent invalid and the remaining claims not infringed. Both parties have filed an appeal."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Patent Litigation",
+      "text": "On November 23, 2015, Edwards Lifesciences PVT, Inc. filed a patent infringement action against us and one of our subsidiaries, Boston Scientific Medizintechnik GmbH, in the District Court of Düsseldorf, Germany alleging a European patent (Spenser '672) owned by Edwards is infringed by our LotusTM Valve System. The trial began on February 7, 2017. On March 9, 2017, the court found that we did not infringe the Spenser '672 patent. Edwards has filed an appeal."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Patent Litigation",
+      "text": "On November 23, 2015, Edwards Lifesciences Corporation filed a patent infringement action against us and Boston Scientific Medizintechnik GmbH in the District Court of Düsseldorf, Germany alleging an European patent (Bourang) owned by Edwards is infringed by our LotusTM Valve System. The trial began on February 7, 2017. On March 28, 2017, the European Patent Office revoked the Bourang patent and on April 3, 2017, the court suspended the infringement action pending Edwards' appeal of the revocation of the patent at the European Patent Office."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Patent Litigation",
+      "text": "On April 19, 2016, a subsidiary of Boston Scientific filed suit against Edwards Lifesciences Corporation in the U.S. District Court for the District of Delaware for patent infringement. We allege that Edwards' SAPIENTM 3 Valve infringes a patent related to adaptive sealing technology. On June 9, 2016, Edwards filed a counterclaim alleging that our Lotus Valve System infringes three patents owned by Edwards. On October 12, 2016, Edwards filed a petition for inter partes review of our patent with the U.S. Patent and Trademark Office (USPTO), Patent Trial and Appeal Board. On March 29, 2017, the USPTO granted the inter partes review request. On April 18, 2017, Edwards filed a second petition for inter partes review of our patent with the USPTO. The trial has been set to begin on July 30, 2018."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Patent Litigation",
+      "text": "On April 19, 2016, a subsidiary of Boston Scientific filed suit against Edwards Lifesciences Corporation in the U.S. District Court for the Central District of California for patent infringement. We allege that Edwards' aortic valve delivery systems infringe eight of our catheter related patents. On October 13, 2016, Edwards filed a petition for inter partes review of one asserted patent with the USPTO, Patent Trial and Appeal Board. On April 21, 2017, the USPTO denied the petition. On April 19 and 20, 2017, Edwards filed multiple inter partes review petitions against the patents in suit. On September 8, 2017, the court granted a stay of the action pending an inter partes review of the patents in suit."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Patent Litigation",
+      "text": "On April 26, 2016, Edwards Lifesciences PVT, Inc. filed a patent infringement action against us and one of our subsidiaries, Boston Scientific Medizintechnik GmbH, in the District Court of Düsseldorf, Germany alleging a European patent (Spenser '550) owned by Edwards is infringed by our Lotus Transcatheter Heart Valve System. The trial began on February 7, 2017. On March 9, 2017, the court found that we infringed the Spenser '550 patent. We have filed an appeal."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Patent Litigation",
+      "text": "On October 27, 2016, Edwards Lifesciences PVT, Inc. filed a patent infringement action against us and one of our subsidiaries, Boston Scientific, LTD, in the Federal Court of Canada alleging that three Canadian patents (Spenser) owned by Edwards are infringed by our Lotus Transcatheter Heart Valve System."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Patent Litigation",
+      "text": "On October 28, 2016, the Regents of the University of California filed a patent infringement action against us in the U.S. District Court for the Northern District of California alleging that two U.S. patents (Lesh) owned by the Regents of the University of California are infringed by certain of our catheters and other devices used to treat atrial fibrillation."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Patent Litigation",
+      "text": "On November 29, 2016 Nevro Corp. (Nevro) filed a patent infringement action against us and one of our subsidiaries, Boston Scientific Neuromodulation Corporation, in the U.S. District Court for the Northern District of California alleging that six U.S. patents (Alataris) owned by Nevro are infringed by our spinal cord stimulation systems. On June 29, 2017, Nevro amended the complaint to add an additional patent (Fang). We deny the plaintiff's allegations and intend to defend ourselves vigorously."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Patent Litigation",
+      "text": "On December 9, 2016, the Company and Boston Scientific Neuromodulation Corporation filed a patent infringement action against Nevro Corp. in U.S. District Court for the District of Delaware alleging that ten U.S. patents owned by Boston Scientific Neuromodulation Corporation are infringed by Nevro's SenzaTM Spinal Cord Stimulation System."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Patent Litigation",
+      "text": "On December 22, 2016, Edwards Lifesciences PVT, Inc. and Edwards Lifesciences SA (AG) filed a plenary summons against Boston Scientific Limited and Boston Scientific Group Public Company in the High Court of Ireland alleging that a European patent (Spenser) owned by Edwards is infringed by our Lotus Valve System."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Patent Litigation",
+      "text": "On March 10, 2017, Imran Niazi filed a patent infringement action against us in the U.S. District Court for the Western District of Wisconsin alleging that a U.S. patent owned by him is infringed by our AcuityTM Lead Delivery System. On June 30, 2017, we filed a Motion to Dismiss for improper venue and on November 7, 2017 the Wisconsin Court granted the motion to dismiss. On November 13, 2017 Niazi refiled the same action in the U.S. District of Minnesota."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Patent Litigation",
+      "text": "On November 20, 2017, The Board of Regents, University of Texas System (UT) and TissueGen. Inc. (TissueGen), served a lawsuit against us in the Western District of Texas. The complaint against us alleges patent infringement of two U.S. patents owned by UT, relating to \"Drug Releasing Biodegradable Fiber Implant\" and \"Drug Releasing Biodegradable Fiber for Delivery of Therapeutics,\" and affects the manufacture, use and sale of our SynergyTM Stent System."
+     },
+     {
+      "heading": true,
+      "ord": 23,
+      "text": "Product Liability Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Product Liability Litigation",
+      "text": "No individual lawsuits remain pending in state court jurisdictions against Guidant alleging personal injuries associated with defibrillators or pacemakers involved in certain 2005 and 2006 product communications. Further, we are aware of approximately eight Guidant product liability lawsuits pending in international jurisdictions associated with defibrillators or pacemakers, including devices involved in the 2005 and 2006 product communications. Four of these suits are pending in Canada involving certain models of Guidant pacemakers, three of which are stayed pending the outcome of one lead class action. On May 8, 2009, the Justice of Ontario Court certified a class of persons in whom pacemakers were implanted in Canada and a class of family members with derivative claims. In each case, these matters generally seek monetary damages from us. This class action has been inactive since 2011. On March 24, 2014, the Ontario Superior Court approved a $3 million settlement of a class action involving certain models of Guidant defibrillators. We believe Guidant has satisfied its obligations pursuant to the settlement agreement."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Product Liability Litigation",
+      "text": "As of January 31, 2018, approximately 49,000 product liability cases or claims related to transvaginal surgical mesh products designed to treat stress urinary incontinence and pelvic organ prolapse have been asserted against us. The pending cases are in various federal and state courts in the U.S. and include eight putative class actions. There were also fewer than 25 cases in Canada, inclusive of one certified and three putative class actions and fewer than 20 claims in the United Kingdom. Generally, the plaintiffs allege personal injury associated with use of our transvaginal surgical mesh products. The plaintiffs assert design and manufacturing claims, failure to warn, breach of warranty, fraud, violations of state consumer protection laws and loss of consortium claims. Over 3,100 of the cases have been specially assigned to one judge in state court in Massachusetts. On February 7, 2012, the Judicial Panel on Multi-District Litigation (MDL) established MDL-2326 in the U.S. District Court for the Southern District of West Virginia and transferred the federal court transvaginal surgical mesh cases to MDL-2326 for coordinated pretrial proceedings. During the fourth quarter of 2013, we received written discovery requests from certain state attorneys general offices regarding our transvaginal surgical mesh products. We have responded to those requests. As of January 31, 2018, we have entered into master settlement agreements in principle or are in the final stages of entering one with certain plaintiffs' counsel to resolve an aggregate of approximately 44,000 cases and claims. These master settlement agreements provide that the settlement and distribution of settlement funds to participating claimants are conditional upon, among other things, achieving minimum required claimant participation thresholds. Of the approximately 44,000 cases and claims, approximately 20,000 have met the conditions of the settlement and are final. All settlement agreements were entered into solely by way of compromise and without any admission or concession by us of any liability or wrongdoing."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Product Liability Litigation",
+      "text": "On or about January 12, 2016, Teresa L. Stevens filed a claim against us and three other defendants asserting for herself and on behalf of a putative class of similarly situated women, that she was harmed by a vaginal mesh implant that she alleges contained a counterfeit or adulterated resin product that we imported from China. The complaint was filed in the U.S. District Court for the Southern District of West Virginia, before the same Court that is hearing the mesh MDL. The complaint, which alleges Racketeer Influenced and Corrupt Organizations Act (RICO) violations, fraud, misrepresentation, deceptive trade practices and unjust enrichment, seeks both equitable relief and damages under state and federal law. On January 26, 2016, the Court issued an order staying the case and directing the plaintiff to submit information to allow the FDA to issue a determination with respect to her allegations. In addition, we are in contact with the U.S. Attorney's Office for the Southern District of West Virginia and are responding voluntarily to their requests in connection with that office's review of the allegations concerning the use of mesh resin in the complaint. We deny the plaintiff's allegations and intend to defend ourselves vigorously."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Product Liability Litigation",
+      "text": "On February 27, 2017, Carolyn Turner filed a complaint against us and five other defendants asserting for herself and on behalf of a putative class of similarly situated women, that she was harmed by a vaginal mesh implant that she alleges contained a counterfeit or adulterated resin product that we imported from China. The complaint was filed in the U.S. District Court for the Middle District of Florida, Orlando Division and alleges violations of the RICO, negligence, strict liability, breach of an express or implied warranty, intentional and negligent misrepresentation, fraud and unjust enrichment. Ms. Turner served this complaint against us on April 7, 2017. As of April 27, 2017, this case has been stayed, pending resolution of the transfer petition to the mesh multidistrict litigation. We deny the plaintiff's allegations and intend to defend ourselves vigorously."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Product Liability Litigation",
+      "text": "We have established a product liability accrual for known and estimated future cases and claims asserted against us as well as with respect to the actions that have resulted in verdicts against us and the costs of defense thereof associated with our transvaginal surgical mesh products. While we believe that our accrual associated with this matter is adequate, changes to this accrual may be required in the future as additional information becomes available. While we continue to engage in discussions with plaintiffs' counsel regarding potential resolution of pending cases and claims and intend to vigorously contest the cases and claims asserted against us, that do not settle, the final resolution of the cases and claims is uncertain and could have a material impact on our results of operations, financial condition and/or liquidity. Initial trials involving our transvaginal surgical mesh products have resulted in both favorable and unfavorable judgments for us. We do not believe that the judgment in any one trial is representative of potential outcomes of all cases or claims related to our transvaginal surgical mesh products."
+     },
+     {
+      "heading": true,
+      "ord": 29,
+      "text": "Governmental Investigations and Qui Tam Matters"
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Governmental Investigations and Qui Tam Matters",
+      "text": "On August 3, 2012, we were served with a qui tam complaint that had previously been filed under seal against Boston Scientific Neuromodulation Corp. in the U.S. District Court for the District of New Jersey on March 2, 2011. On August 8, 2012, we learned that the federal government had previously declined to intervene in this matter. The relators' complaint, now unsealed, alleges that Boston Scientific Neuromodulation Corp. violated the federal and various states' false claims acts through submission of fraudulent bills for implanted devices, under-reporting of certain adverse events and promotion of off-label uses. On September 10, 2012, the relators filed an amended complaint revising and restating certain of the claims in the original complaint. Our motion to dismiss, filed subsequently, was denied on May 31, 2013 and on June 28, 2013, we answered the amended complaint and brought certain counterclaims arising from relators' unauthorized removal of documents from the business during their employments, which the relators moved to dismiss on July 22, 2013. The Court denied relators' motion to dismiss the counterclaims on September 4, 2014. Following the completion of fact and expert discovery, we filed a motion for summary judgment against all claims on January 27, 2017, relators filed their own motion for summary judgment against our counterclaims that same date and the parties await the Court's rulings on the motions. On December 15, 2017, the Court denied both motions for summary judgment, but has not yet assigned a trial date."
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Governmental Investigations and Qui Tam Matters",
+      "text": "On May 5, 2014, we were served with a subpoena from the U.S. Department of Health and Human Services, Office of the Inspector General. The subpoena seeks information relating to the launch of the CognisTM and TeligenTM line of devices in 2008, the performance of those devices from 2007 to 2009 and the operation of the Physician Guided Learning Program. We are cooperating with this request. On May 6, 2016, a qui tam lawsuit in this matter was unsealed in the U.S. District Court for the District of Minnesota. At the same time, we learned that the U.S. government and the State of California had earlier declined to intervene in that lawsuit on April 15, 2016. The complaint was served on us on July 21, 2016. On October 7, 2016, the plaintiff/relator served an amended complaint that dropped the allegations relating to the Physician Guided Learning Program. We filed a motion to dismiss the amended complaint on December 7, 2016 and the court heard our motion to dismiss on April 5, 2017. On August 29, 2017, the Court granted the motion to dismiss, without prejudice and on September 19, 2017, the relator filed a Second Amended Complaint. We filed a motion to dismiss the Second Amended Complaint on October 10, 2017 and the Court denied that motion on December 13, 2017."
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Governmental Investigations and Qui Tam Matters",
+      "text": "On February 23, 2015, a judge for the Court of Modena (Italy) ordered a trial for Boston Scientific SpA and three of its employees, as well as numerous other defendants charged in criminal proceedings. The charges arise from allegations that the defendants made improper donations to certain health care providers and other employees of the Hospital of Modena in order to induce them to conduct unauthorized clinical trials, as well as related government fraud in relation to the financing of such clinical trials. A trial began on February 24, 2016 and is ongoing. On November 10, 2017, the Court issued a ruling that convicted one Boston Scientific employee but acquitted two others, and levied a fine of €245 thousand against us and imposed joint and several civil damages of €620 thousand on all defendants. We continue to deny these allegations, will appeal the decisions when they become finalized in early February 2018 and intend to continue to defend ourselves vigorously."
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Governmental Investigations and Qui Tam Matters",
+      "text": "On December 1, 2015, the Brazilian governmental entity known as CADE (the Administrative Council of Economic Defense), served a search warrant on the offices of our Brazilian subsidiary, as well as on the Brazilian offices of several other major medical device makers who do business in Brazil, in furtherance of an investigation into alleged anti-competitive activity with respect to certain tender offers for government contracts. On June 20, 2017, CADE, through the publication of a \"technical note,\" announced that it was launching a formal administrative proceeding against Boston Scientific's Brazilian subsidiary, Boston Scientific do Brasil Ltda., as well as against the Brazilian operations of Medtronic, Biotronik and St. Jude Medical, two Brazilian associations, ABIMED and AMBIMO and 29 individuals for alleged anti-competitive behavior. We deny the allegations and intend to defend ourselves vigorously."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Governmental Investigations and Qui Tam Matters",
+      "text": "On December 14, 2016, we learned that the Associacao Brasileira de Medicina de Grupo d/b/a ABRAMGE filed a complaint against us, Arthrex, and Zimmer Biomet Holdings, in the U.S. District Court for the District of Delaware. This complaint, which ABRAMGE never served against us, alleges that the defendants or their agents paid kickbacks to health care providers in order to increase sales and prices and are liable under a variety of common law theories. On February 6, 2017, ABRAMGE filed and served an amended complaint on us and the other defendants. The amended complaint does not contain any material changes in the allegations against us. Subsequently, on March 2, 2017, ABRAMGE filed a motion to consolidate this lawsuit with two other similar suits that it had brought against Stryker and Abbott Laboratories, in a multidistrict litigation proceeding. On April 13, 2017, we filed a motion to dismiss the amended complaint, as well as a separate opposition to the multidistrict litigation motion and on May 31, 2017, the Joint Panel on Multi-District Litigation denied ABRAMGE's motion for the multidistrict litigation. On September 1, 2017, ABRAMGE filed a motion for leave to file a Second Amended Complaint, while our motion to dismiss the Amended Complaint remained pending. On September 15, 2017, we filed an opposition to the motion seeking leave to amend. Both our motion to dismiss and the motion seeking leave to amend remain pending."
+     },
+     {
+      "heading": true,
+      "ord": 35,
+      "text": "Other Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "Other Proceedings",
+      "text": "On November 2, 2015, Acacia Research Corporation (ARC) filed an arbitration demand with the American Arbitration Association alleging that we breached an agreement relating to the sale of patents from us to ARC. The hearing began on February 20, 2017. On May 12, 2017 the arbitrators reached a confidential decision."
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "Other Proceedings",
+      "text": "Refer to Note I - Income Taxes for information regarding our tax litigation."
+     },
+     {
+      "heading": true,
+      "ord": 38,
+      "text": "Matters Concluded Since December 31, 2016"
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Matters Concluded Since December 31, 2016",
+      "text": "On September 27, 2010, Boston Scientific Scimed, Inc., Boston Scientific Ltd., Endovascular Technologies, Inc. and we filed suit against Taewoong Medical, Co., Ltd., Standard Sci-Tech, Inc., EndoChoice, Inc. and Sewoon Medical Co., Ltd for infringement of three patents on stents for use in the gastrointestinal system (the Pulnev and Hankh patents) and against Cook Medical Inc. (and related entities) for infringement of the same three patents and an additional patent (the Thompson patent). The suit was filed in the U.S. District Court for the District of Massachusetts seeking monetary damages and injunctive relief. In December 2010, we amended our complaint to add infringement of six additional Pulnev patents. In January 2011, the defendants filed a counterclaim of invalidity and unenforceability. In September 2011, we amended the complaint to add Chek-Med Systems d/b/a GI Supply as a defendant. On December 22, 2016 the following defendants were dismissed: Taewoong Medical Co., Ltd., GI Supply, Inc., Standard Sci-Tech, Inc., EndoChoice, Inc. and Sewoon Medical Co. The remaining parties reached a settlement and on March 21, 2017, the case was dismissed."
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "Matters Concluded Since December 31, 2016",
+      "text": "In June 2016, Guidant asserted three arbitrations claims related to three insurance policies for indemnity arising out of previously incurred and satisfied liabilities tied to allegedly defective cardiac rhythm management devices, which Guidant had manufactured. Guidant claimed indemnities against such liabilities under insurance policies which it purchased for the 2004 policy year. All of these claims were resolved in 2017."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "NOTE J - COMMITMENTS AND CONTINGENCIES",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572518000010/a2017form10-k.htm"
+ },
+ "terms_not_found": [
+  "cid",
+  "crm",
+  "advice",
+  "informed",
+  "investigative",
+  "longer",
+  "offered",
+  "reimbursement",
+  "retain"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "DOJ",
+  "filings_with_mention": 3,
+  "first_mention": {
+   "accession": "0000885725-16-000035",
+   "filed_date": "2016-05-04",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "On March 12, 2010, we received a Civil Investigative Demand (CID) from the Civil Division of the U.S. Department of Justice (DOJ) requesting documents and information relating to reimbursement advice offered by us relating to certain CRM devices. On February 9, 2016, the DOJ informed us that we are no longer required to retain documents and information relating to the CID.",
+   "paragraph_id": "par_16ab52f679b742b5",
+   "paragraph_text": "On March 12, 2010, we received a Civil Investigative Demand (CID) from the Civil Division of the U.S. Department of Justice (DOJ) requesting documents and information relating to reimbursement advice offered by us relating to certain CRM devices. On February 9, 2016, the DOJ informed us that we are no longer required to retain documents and information relating to the CID.",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572516000035/q12016form10-q.htm"
+  },
+  "id": "inq_107a50afb9f2a767",
+  "last_mention": [
+   {
+    "accession": "0000885725-17-000006",
+    "filed_date": "2017-02-23",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "On March 12, 2010, we received a Civil Investigative Demand (CID) from the Civil Division of the U.S. Department of Justice (DOJ) requesting documents and information relating to reimbursement advice offered by us relating to certain CRM devices. On February 9, 2016, the DOJ informed us that we are no longer required to retain documents and information relating to the CID.",
+    "paragraph_id": "par_11dbddb6f0f805ec",
+    "paragraph_text": "On March 12, 2010, we received a Civil Investigative Demand (CID) from the Civil Division of the U.S. Department of Justice (DOJ) requesting documents and information relating to reimbursement advice offered by us relating to certain CRM devices. On February 9, 2016, the DOJ informed us that we are no longer required to retain documents and information relating to the CID.",
+    "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572517000006/a2016form10-k.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 3,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "DOJ: CRM device reimbursement advice CID"
+ },
+ "ticker": "BSX",
+ "truncated": false,
+ "verify_version": "1"
+}

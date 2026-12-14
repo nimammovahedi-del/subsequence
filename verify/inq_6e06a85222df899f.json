@@ -1,0 +1,283 @@
+{
+ "cik": "0001370946",
+ "company_name": "Owens Corning",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$105000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "105"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "700"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "chinese"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Under the terms of the settlement, TopBuild Corp. paid Owens Corning $30 million in cash in 2017."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Owens Corning is involved in remedial response activities and is responsible for environmental remediation at a number of sites, including certain of its currently owned or formerly owned plants."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Taking these factors into account, Owens Corning has predicted the costs of remediation reasonably estimated to be paid over a period of years."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "corning"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "fiberglas"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "nov"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "ocsf"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Under the terms of the settlement, TopBuild Corp. paid Owens Corning $30 million in cash in 2017."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Owens Corning is involved in remedial response activities and is responsible for environmental remediation at a number of sites, including certain of its currently owned or formerly owned plants."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Taking these factors into account, Owens Corning has predicted the costs of remediation reasonably estimated to be paid over a period of years."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "owens"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "shanghai"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "violation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "yuan"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001370946-19-000012",
+  "filed_date": "2019-02-20",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 229,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 4,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Environmental Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Environmental Legal Proceedings",
+      "text": "None."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Litigation, Other Regulatory Proceedings and Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Litigation, Other Regulatory Proceedings and Environmental Matters",
+      "text": "Additional information required by this item is incorporated by reference to Note 16, Contingent Liabilities and Other Matters."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 16"
+   },
+   {
+    "characters": 4395,
+    "kind": "contingencies",
+    "method": "title_heading",
+    "paragraph_count": 8,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The Company is involved in litigation and regulatory Proceedings from time to time in the regular course of its business. The Company believes that adequate provisions for resolution of all contingencies, claims and pending matters have been made for probable losses that are reasonably estimable."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Litigation Settlement Gain"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Litigation Settlement Gain",
+      "text": "In 2017, the Company and TopBuild Corp. entered into a settlement agreement in connection with a commercial breach of contract dispute. Under the terms of the settlement, TopBuild Corp. paid Owens Corning $30 million in cash in 2017. During the second quarter of 2017, a $29 million litigation settlement gain, net of legal fees, was recorded in Other expenses, net on the Consolidated Statements of Earnings in the Corporate, Other and Eliminations category."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Environmental Matters",
+      "text": "The Company has established policies and procedures designed to ensure that its operations are conducted in compliance with all relevant laws and regulations and that enable the Company to meet its high standards for corporate sustainability and environmental stewardship. Our manufacturing facilities are subject to numerous foreign, federal, state and local laws and regulations relating to the presence of hazardous materials, pollution and protection of the environment, including emissions to air, discharges to water, management of hazardous materials, handling and disposal of solid wastes, and remediation of contaminated sites. All Company manufacturing facilities operate using an ISO 14001 or equivalent environmental management system. The Company's 2020 Sustainability Goals require significant global reductions in energy use, water consumption, waste to landfill, emissions of greenhouse gases, fine particulate matter and toxic air emissions.The Company is dedicated to continuous improvement in our environmental, health and safety performance and to achieving its 2020 Sustainability Goals."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Environmental Matters",
+      "text": "Owens Corning is involved in remedial response activities and is responsible for environmental remediation at a number of sites, including certain of its currently owned or formerly owned plants. These responsibilities arise under a number of laws, including, but not limited to, the Federal Resource Conservation and Recovery Act, and similar state or local laws pertaining to the management and remediation of hazardous materials and petroleum. The Company has also been named a potentially responsible party under the U.S. Federal Superfund law, or state equivalents, at a number of disposal sites. The Company became involved in these sites as a result of government action or in connection with business acquisitions. As of December 31, 2018, the Company was involved with a total of 22 sites worldwide, including 8 Superfund sites and 14 owned or formerly owned sites. None of the liabilities for these sites are individually significant to the Company."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Environmental Matters",
+      "text": "Remediation activities generally involve a potential range of activities and costs related to soil and groundwater contamination. This can include pre-cleanup activities such as fact finding and investigation, risk assessment, feasibility studies, remedial action design and implementation (where actions may range from monitoring to removal of contaminants, to installation of longer-term remediation systems). A number of factors affect the cost of environmental remediation, including the number of parties involved in a particular site, the determination of the extent of contamination, the length of time the remediation may require, the complexity of environmental regulations, variability in clean-up standards, the need for legal action, and changes in remediation technology. Taking these factors into account, Owens Corning has predicted the costs of remediation reasonably estimated to be paid over a period of years. The Company accrues an amount on an undiscounted basis, consistent with the reasonable estimates of these costs when it is probable that a liability has been incurred. Actual cost may differ from these estimates for the reasons mentioned above."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Environmental Matters",
+      "text": "At December 31, 2018, the Company had an accrual totaling $16 million for its environmental liabilities, of which the current portion is $8 million. Changes in required remediation procedures or timing of those procedures, or discovery of contamination at additional sites, could result in material increases to the Company's environmental obligations."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Litigation and Regulatory Proceedings",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094619000012/oc-20181231x10k.htm"
+ },
+ "terms_not_found": [
+  "$105000",
+  "000",
+  "105",
+  "700",
+  "chinese",
+  "fiberglas",
+  "nov",
+  "ocsf",
+  "shanghai",
+  "violation",
+  "yuan"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "Shanghai Environmental Protection Agency",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0001370946-17-000030",
+   "filed_date": "2017-10-25",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "In July 2017, Owens Corning (Shanghai) Fiberglas Co., Ltd., (\"OCSF\") received a Notice of Violation (\"NOV\") from the Shanghai Environmental Protection Agency (\"Shanghai\") alleging that the OCSF facility in Shanghai had exceeded Shanghai air emission standards for certain air pollutants. In September 2017, OCSF and Shanghai negotiated a resolution to the NOV under which OCSF agreed to pay Shanghai a penalty of 700,000 Chinese Yuan. This penalty was paid in October 2017. At the time of payment, the penalty amounted to approximately $105,000.",
+   "paragraph_id": "par_510870dae82d6bb2",
+   "paragraph_text": "In July 2017, Owens Corning (Shanghai) Fiberglas Co., Ltd., (\"OCSF\") received a Notice of Violation (\"NOV\") from the Shanghai Environmental Protection Agency (\"Shanghai\") alleging that the OCSF facility in Shanghai had exceeded Shanghai air emission standards for certain air pollutants. In September 2017, OCSF and Shanghai negotiated a resolution to the NOV under which OCSF agreed to pay Shanghai a penalty of 700,000 Chinese Yuan. This penalty was paid in October 2017. At the time of payment, the penalty amounted to approximately $105,000.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094617000030/oc-2017x09x30x10q.htm"
+  },
+  "id": "inq_6e06a85222df899f",
+  "last_mention": [
+   {
+    "accession": "0001370946-18-000010",
+    "filed_date": "2018-02-21",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "In July 2017, Owens Corning (Shanghai) Fiberglas Co., Ltd., (OCSF) received a NOV from the Shanghai Environmental Protection Agency (\"Shanghai\") alleging that the OCSF facility in Shanghai had exceeded Shanghai air emission standards for certain air pollutants. In September 2017, OCSF and Shanghai negotiated a resolution to the NOV under which OCSF agreed to pay Shanghai a penalty of 700,000 Chinese Yuan. This penalty was paid in October 2017. At the time of payment, the penalty amounted to approximately $105,000.",
+    "paragraph_id": "par_fc2470c4c363b73e",
+    "paragraph_text": "In July 2017, Owens Corning (Shanghai) Fiberglas Co., Ltd., (OCSF) received a NOV from the Shanghai Environmental Protection Agency (\"Shanghai\") alleging that the OCSF facility in Shanghai had exceeded Shanghai air emission standards for certain air pollutants. In September 2017, OCSF and Shanghai negotiated a resolution to the NOV under which OCSF agreed to pay Shanghai a penalty of 700,000 Chinese Yuan. This penalty was paid in October 2017. At the time of payment, the penalty amounted to approximately $105,000.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094618000010/oc-20171231x10k.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Shanghai EPA: Shanghai facility air emission notice of violation"
+ },
+ "ticker": "OC",
+ "truncated": false,
+ "verify_version": "1"
+}

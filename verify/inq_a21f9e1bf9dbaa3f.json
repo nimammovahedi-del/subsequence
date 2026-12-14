@@ -1,0 +1,1008 @@
+{
+ "cik": "0000078003",
+ "company_name": "PFIZER INC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Dr. MacKenzie represents Pfizer as a member of the Board of Directors of ViiV Healthcare Limited, TransCelerate Biopharma Inc. and the National Health Council."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Our legal contingencies include, but are not limited to, the following:"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "We are involved in suits relating to our patents, including but not limited to, those discussed below."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "In January 2021, we brought a separate patent-infringement action against Aurobindo Pharma Limited (Aurobindo) asserting the infringement and validity of the 2025 Patent and the 2023 Patent, which Aurobindo challenged in its ANDA seeking approval to market a generic version of tofacitinib 5 mg and 10 mg tablets."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 25,
+     "sentence": "In 2019, Glenmark Pharmaceuticals Limited (Glenmark) notified us that it had filed an ANDA with the FDA seeking approval to market a generic version of Inlyta."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 37,
+     "sentence": "In January 2017, Sawai Pharmaceutical Company Limited (a Japanese generic company) (Sawai) filed an invalidation action against the Lyrica pain use patent in the Japanese Patent Office (JPO)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 42,
+     "sentence": "We are defendants in numerous cases, including but not limited to those discussed below, related to our pharmaceutical and other products."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 80,
+     "sentence": "As the result of its reorganization under Chapter 11 of the U.S. Bankruptcy Code, Solutia's indemnification obligations relating to Former Monsanto's chemical businesses are primarily limited to sites that Solutia has owned or operated."
+    }
+   ],
+   "sentences_with_term": 10,
+   "term": "limited"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Each of the executive officers is a member of the Pfizer Executive Leadership Team."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Group President, Pfizer Innovative Health from June 2016 until December 2017."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Board member of The Pfizer Foundation, which promotes access to quality healthcare."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "President of Pfizer BioTherapeutics Research & Development Group from October 2009 until May 2010."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Director of Tegna, Inc. Angela Hwang | 55 | Group President, Pfizer Biopharmaceuticals Group since January 2019."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Group President, Pfizer Essential Health from January 2018 until December 2018."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Global President, Pfizer Inflammation and Immunology from January 2016 until December 2017."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Dr. MacKenzie represents Pfizer as a member of the Board of Directors of ViiV Healthcare Limited, TransCelerate Biopharma Inc. and the National Health Council."
+    }
+   ],
+   "sentences_with_term": 58,
+   "term": "pfizer"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "For example, several of the patents in our pneumococcal vaccine portfolio were challenged in inter partes review and post-grant review proceedings in the U.S. In 2017, the Patent Trial and Appeal Board (PTAB) initiated proceedings, which remain pending, with respect to two of our pneumococcal vaccine patents."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 30,
+     "sentence": "Our request for preliminary relief was denied in a January 2015 hearing, and the denial subsequently was confirmed on appeal."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 59,
+     "sentence": "In April 2020, plaintiffs filed a notice of appeal in the U.S. Court of Appeals for the Ninth Circuit."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "appeal"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Also, counterclaims, as well as various independent actions, have been filed alleging that our assertions of, or attempts to enforce, patent rights with respect to certain products constitute unfair competition and/or violations of antitrust laws."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "competition"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Vice President, Emerging Markets for the Primary Care therapeutic area from September 2011 until December 2013."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 52,
+     "sentence": "The plaintiffs allege delay in the launch of generic Lipitor, in violation of federal antitrust laws and/or state antitrust, consumer protection and various other laws, resulting from (i) the 2008 agreement pursuant to which Pfizer and Ranbaxy settled certain patent litigation involving Lipitor and Pfizer granted Ranbaxy a license to sell a generic version of Lipitor in various markets beginning on varying dates, and (ii) in certain of the actions, the procurement and/or enforcement of certain patents for Lipitor."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 94,
+     "sentence": "We are subject to extensive regulation by government agencies in the U.S., other developed markets and multiple emerging markets in which we operate."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "markets"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "tribunal"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000078003-21-000038",
+  "filed_date": "2021-02-25",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 6685,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 5,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Certain legal proceedings in which we are involved are discussed in Note 16A."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "INFORMATION ABOUT OUR EXECUTIVE OFFICERS"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "INFORMATION ABOUT OUR EXECUTIVE OFFICERS",
+      "text": "The executive officers of the Company are set forth in this table. Each holds the office or offices indicated until his or her successor is chosen and qualified at the regular meeting of the BOD to be held on the date of the 2021 Annual Meeting of Shareholders, or until his or her earlier death, resignation or removal. Each of the executive officers is a member of the Pfizer Executive Leadership Team."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "INFORMATION ABOUT OUR EXECUTIVE OFFICERS",
+      "text": "Name | Age | Position\nAlbert Bourla | 59 | Chairman of the Board since January 2020 and Chief Executive Officer since January 2019. Chief Operating Officer from January 2018 until December 2018. Group President, Pfizer Innovative Health from June 2016 until December 2017. Group President, Global Innovative Pharma Business (responsible for Vaccines, Oncology and Consumer Healthcare since 2014) from February 2016 until June 2016. President and General Manager of Established Products Business Unit from December 2010 until December 2013. Our Director since February 2018. Board member of Pharmaceutical Research and Manufacturers of America (PhRMA). Board member of The Pfizer Foundation, which promotes access to quality healthcare. Director of the Partnership for New York City and Catalyst, a global non-profit organization accelerating progress for the advancement of women into leadership.\nWilliam Carapezzi | 63 | Executive Vice President, Global Business Services and Transformation since June 2020. Senior Vice President of Global Business Operations from June 2013 until June 2020. Senior Vice President of Global Tax from 2008 until June 2013."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "INFORMATION ABOUT OUR EXECUTIVE OFFICERS",
+      "text": "Name | Age | Position\nFrank A. D'Amelio | 63 | Chief Financial Officer and Executive Vice President, Global Supply since June 2020. Chief Financial Officer, Executive Vice President, Business Operations and Global Supply from November 2018 until June 2020. Executive Vice President, Business Operations and Chief Financial Officer from December 2010 until October 2018. Senior Vice President and Chief Financial Officer from September 2007 until December 2010. Director of Zoetis Inc. and Humana Inc. and Chair of the Humana Inc. Board of Directors' Audit Committee. Director of the Independent College Fund of New Jersey.\nMikael Dolsten | 62 | Chief Scientific Officer, President, Worldwide Research, Development and Medical since January 2019. President of Worldwide Research and Development from December 2010 until December 2018. Senior Vice President; President of Worldwide Research and Development from May 2010 until December 2010. Senior Vice President; President of Pfizer BioTherapeutics Research & Development Group from October 2009 until May 2010. He was Senior Vice President of Wyeth and President, Wyeth Research from June 2008 until October 2009. Director of Karyopharm Therapeutics Inc. Director of PhRMA Foundation and Governor of New York Academy of Science (NYAS).\nLidia Fonseca | 52 | Chief Digital and Technology Officer, Executive Vice President since January 2019. Chief Information Officer and Senior Vice President of Quest Diagnostics Incorporated from 2014 to 2018. Senior Vice President of Laboratory Corporation of America Holdings from 2008 until March 2013. Director of Tegna, Inc.\nAngela Hwang | 55 | Group President, Pfizer Biopharmaceuticals Group since January 2019. Group President, Pfizer Essential Health from January 2018 until December 2018. Global President, Pfizer Inflammation and Immunology from January 2016 until December 2017. Regional Head, U.S. Vaccines from January 2014 until December 2015. Vice President, Emerging Markets for the Primary Care therapeutic area from September 2011 until December 2013. Vice President, U.S. Brands commercial organization within Essential Health from October 2009 until August 2011. Director of United Parcel Service, Inc.\nRady A. Johnson | 59 | Chief Compliance, Quality and Risk Officer, Executive Vice President since January 2019. Executive Vice President, Chief Compliance and Risk Officer from December 2013 until December 2018. Senior Vice President and Associate General Counsel from October 2006 until December 2013.\nDouglas M. Lankler | 55 | General Counsel, Executive Vice President since December 2013. Corporate Secretary from January 2014 until February 2014. Executive Vice President, Chief Compliance and Risk Officer from February 2011 until December 2013. Executive Vice President, Chief Compliance Officer from December 2010 until February 2011. Senior Vice President and Chief Compliance Officer from January 2010 until December 2010. Senior Vice President, Deputy General Counsel and Chief Compliance Officer from August 2009 until January 2010.\nA. Rod MacKenzie | 61 | Chief Development Officer, Executive Vice President since June 2016. Senior Vice President, Chief Development Officer from March 2016 until June 2016. Group Senior Vice President and Head, Pharma Therapeutics Research and Development from 2010 until March 2016. Dr. MacKenzie represents Pfizer as a member of the Board of Directors of ViiV Healthcare Limited, TransCelerate Biopharma Inc. and the National Health Council.\nPayal Sahni | 46 | Chief Human Resources Officer, Executive Vice President since June 2020. From May 2016 until June 2020 served as Senior Vice President of Human Resources for multiple operating units. Vice President of Human Resources, Vaccines, Oncology & Consumer from 2015 until 2016. Ms. Sahni has served in a number of positions in the Human Resources organization with increasing responsibility since joining Pfizer in 1997.\nSally Susman | 59 | Chief Corporate Affairs Officer, Executive Vice President since January 2019. Executive Vice President, Corporate Affairs (formerly Policy, External Affairs and Communications) from December 2010 until December 2018. Senior Vice President, Policy, External Affairs and Communications from December 2009 until December 2010. Director of WPP plc.\nJohn D. Young | 56 | Chief Business Officer, Group President since January 2019. Group President, Pfizer Innovative Health from January 2018 until December 2018. Group President, Pfizer Essential Health from June 2016 until December 2017. Group President, Global Established Pharma Business from January 2014 until June 2016. President and General Manager, Pfizer Primary Care from June 2012 until December 2013. Primary Care Business Unit's Regional President for Europe and Canada from 2009 until June 2012. Director of Johnson Controls International plc. Mr. Young represents Pfizer as a member of the Board of Directors of the Consumer Healthcare JV. Director of Biotechnology Innovation Organization (BIO)."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 52828,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 129,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We and certain of our subsidiaries are subject to numerous contingencies arising in the ordinary course of business, including tax and legal contingencies. The following outlines our legal contingencies. For a discussion of our tax contingencies, see Note 5B."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "A. Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "A. Legal Proceedings",
+      "text": "Our legal contingencies include, but are not limited to, the following:"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "A. Legal Proceedings",
+      "text": "*Patent litigation, which typically involves challenges to the coverage and/or validity of patents on various products, processes or dosage forms. We are the plaintiff in the majority of these actions. An adverse outcome in actions in which we are the plaintiff could result in loss of patent protection for a drug, a significant loss of revenues from that drug or impairment of the value of associated assets."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "A. Legal Proceedings",
+      "text": "*Product liability and other product-related litigation, which can include personal injury, consumer, off-label promotion, securities, antitrust and breach of contract claims, among others, often involves highly complex issues relating to medical causation, label warnings and reliance on those warnings, scientific evidence and findings, actual, provable injury and other matters."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "A. Legal Proceedings",
+      "text": "*Commercial and other matters, which can include acquisition-, licensing-, collaboration- or co-promotion-related and product-pricing claims and environmental claims and proceedings, can involve complexities that will vary from matter to matter."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "A. Legal Proceedings",
+      "text": "*Government investigations, which often are related to the extensive regulation of pharmaceutical companies by national, state and local government agencies in the U.S. and in other jurisdictions."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "A. Legal Proceedings",
+      "text": "Certain of these contingencies could result in losses, including damages, fines and/or civil penalties, which could be substantial, and/or criminal charges."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "A. Legal Proceedings",
+      "text": "We believe that our claims and defenses in matters in which we are a defendant are substantial, but litigation is inherently unpredictable and excessive verdicts do occur. We do not believe that any of these matters will have a material adverse effect on our financial position. However, we could incur judgments, enter into settlements or revise our expectations regarding the outcome of matters, which could have a material adverse effect on our results of operations and/or our cash flows in the period in which the amounts are accrued or paid."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "A. Legal Proceedings",
+      "text": "We have accrued for losses that are both probable and reasonably estimable. Substantially all of our contingencies are subject to significant uncertainties and, therefore, determining the likelihood of a loss and/or the measurement of any loss can be complex. Consequently, we are unable to estimate the range of reasonably possible loss in excess of amounts accrued. Our assessments, which result from a complex series of judgments about future events and uncertainties, are based on estimates and assumptions that have been deemed reasonable by management, but that may prove to be incomplete or inaccurate, and unanticipated events and circumstances may occur that might cause us to change those estimates and assumptions."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "A. Legal Proceedings",
+      "text": "Amounts recorded for legal and environmental contingencies can result from a complex series of judgments about future events and uncertainties and can rely heavily on estimates and assumptions. In August 2020, the SEC amended its disclosure rules regarding the threshold for disclosure of proceedings under environmental laws to which a governmental authority is a party. In accordance with the amended rule, we have adopted a disclosure threshold for such proceedings of $1 million in potential or actual governmental monetary sanctions."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "A. Legal Proceedings",
+      "text": "The principal pending matters to which we are a party are discussed below. In determining whether a pending matter is a principal matter, we consider both quantitative and qualitative factors to assess materiality, such as, among others, the amount of damages and the nature of other relief sought, if specified; our view of the merits of the claims and of the strength of our defenses; whether the action purports to be, or is, a class action and, if not certified, our view of the likelihood that a class will be certified by the court; the jurisdiction in which the proceeding is pending; whether related actions have been transferred to multidistrict litigation; any experience that we or, to our knowledge, other companies have had in similar proceedings; whether disclosure of the action would be important to a reader of our financial statements, including whether disclosure might change a reader's judgment about our financial statements in light of all of the information that is available to the reader; the potential impact of the proceeding on our reputation; and the extent of public interest in the matter. In addition, with respect to patent matters in which we are the plaintiff, we consider, among other things, the financial significance of the product protected by the patent(s) at issue. Some of the matters discussed below include those which management believes that the likelihood of possible loss in excess of amounts accrued is remote."
+     },
+     {
+      "heading": true,
+      "ord": 12,
+      "text": "A1. Legal Proceedings--Patent Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "A1. Legal Proceedings--Patent Litigation",
+      "text": "We are involved in suits relating to our patents, including but not limited to, those discussed below. Most involve claims by generic drug manufacturers that patents covering our products, processes or dosage forms are invalid and/or do not cover the product of the generic drug manufacturer. Also, counterclaims, as well as various independent actions, have been filed alleging that our assertions of, or attempts to enforce, patent rights with respect to certain products constitute unfair competition and/or violations of antitrust laws. In addition to the challenges to the U.S. patents that are discussed below, patent rights to certain of our products are being challenged in various other jurisdictions. We are also party to patent damages suits in various jurisdictions pursuant to which generic drug manufacturers, payers, governments or other parties are seeking damages from us for allegedly causing delay of generic entry. Additionally, our licensing and collaboration partners face challenges by generic drug manufacturers to patents covering products for which we have licenses or co-promotion rights."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "A1. Legal Proceedings--Patent Litigation",
+      "text": "We also are often involved in other proceedings, such as inter partes review, post-grant review, re-examination or opposition proceedings, before the U.S. Patent and Trademark Office, the European Patent Office, or other foreign counterparts relating to our intellectual property or the intellectual property rights of others. Also, if one of our patents is found to be invalid by such proceedings, generic or competitive products could be introduced into the market resulting in the erosion of sales of our existing products. For example, several of the patents in our pneumococcal vaccine portfolio were challenged in inter partes review and post-grant review proceedings in the U.S. In 2017, the Patent Trial and Appeal Board (PTAB) initiated proceedings, which remain pending, with respect to two of our pneumococcal vaccine patents. However, the PTAB declined to initiate proceedings as to two other pneumococcal vaccine patents. Various legal challenges to other pneumococcal vaccine patents remain pending in jurisdictions outside the U.S. The invalidation of all of the patents in our pneumococcal portfolio could potentially allow a competitor's pneumococcal vaccine into the marketplace. In the event that any of the patents are found valid and infringed, a competitor's pneumococcal vaccine might be prohibited from entering the market or a competitor might be required to pay us a royalty."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "A1. Legal Proceedings--Patent Litigation",
+      "text": "We are also subject to patent litigation pursuant to which one or more third parties seek damages and/or injunctive relief to compensate for alleged infringement of its patents by our commercial or other activities. For example, our Hospira subsidiaries are involved in patent disputes over their attempts to bring generic pharmaceutical and biosimilar products to market. If one of our marketed products is found to infringe valid patent rights of a third party, such third party may be awarded significant damages, or we may be prevented from further sales of that product. Such damages may be enhanced as much as three-fold if we or one of our subsidiaries is found to have willfully infringed valid patent rights of a third party."
+     },
+     {
+      "heading": true,
+      "ord": 16,
+      "text": "Actions In Which We Are The Plaintiff"
+     },
+     {
+      "heading": true,
+      "ord": 17,
+      "text": "EpiPen"
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "EpiPen",
+      "text": "In 2010, King, which we acquired in 2011 and is a wholly-owned subsidiary, brought a patent-infringement action against Sandoz in the U.S. District Court for the District of New Jersey in connection with Sandoz's abbreviated new drug application (ANDA) filed with the FDA seeking approval to market an epinephrine injectable product. Sandoz is challenging patents, which expire in 2025, covering the next-generation autoinjector for use with epinephrine that is sold under the EpiPen brand name."
+     },
+     {
+      "heading": true,
+      "ord": 19,
+      "text": "Xeljanz (tofacitinib)"
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Xeljanz (tofacitinib)",
+      "text": "Beginning in 2017, we brought patent-infringement actions against several generic manufacturers that filed separate ANDAs with the FDA seeking approval to market their generic versions of tofacitinib tablets in one or both of 5 mg and 10 mg dosage strengths, and in both immediate and extended release forms. To date, we have settled actions with several generic manufacturers on terms not material to Pfizer. The remaining actions continue in the U.S. District Court for the District of Delaware as described below."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Xeljanz (tofacitinib)",
+      "text": "In 2017, we brought a patent-infringement action against Zydus Pharmaceuticals (USA) Inc. and Cadila Healthcare Ltd. (collectively, Zydus) asserting the infringement and validity of three patents: the patent covering the active ingredient expiring in December 2025 (the 2025 Patent), the patent covering an enantiomer of tofacitinib expiring in 2022, and the patent covering a polymorphic form of tofacitinib expiring in 2023 (the 2023 Patent), which Zydus challenged in its ANDA seeking approval to market a generic version of tofacitinib 5 mg tablets. In November 2020, we settled the case against Zydus on terms not material to Pfizer. In February 2021, we brought a separate patent-infringement action against Zydus asserting the infringement and validity of our composition of matter and crystalline form patents challenged by Zydus in its ANDA seeking approval to market a generic version of tofacitinib 22 mg extended release tablets."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Xeljanz (tofacitinib)",
+      "text": "In 2018, we brought a separate patent infringement action against Teva Pharmaceuticals USA, Inc. (Teva) asserting the infringement and validity of our patent covering extended release formulations of tofacitinib that was challenged by Teva in its ANDA seeking approval to market a generic version of tofacitinib 11 mg extended release tablets."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Xeljanz (tofacitinib)",
+      "text": "In January 2021, we brought a separate patent-infringement action against Aurobindo Pharma Limited (Aurobindo) asserting the infringement and validity of the 2025 Patent and the 2023 Patent, which Aurobindo challenged in its ANDA seeking approval to market a generic version of tofacitinib 5 mg and 10 mg tablets."
+     },
+     {
+      "heading": true,
+      "ord": 24,
+      "text": "Inlyta (axitinib)"
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Inlyta (axitinib)",
+      "text": "In 2019, Glenmark Pharmaceuticals Limited (Glenmark) notified us that it had filed an ANDA with the FDA seeking approval to market a generic version of Inlyta. Glenmark asserts the invalidity and non-infringement of the crystalline form patent for Inlyta that expires in 2030. In June 2019, we filed suit against Glenmark in the U.S. District Court for the District of Delaware, asserting the validity and infringement of the crystalline form patent for Inlyta."
+     },
+     {
+      "heading": true,
+      "ord": 26,
+      "text": "Ibrance (palbociclib)"
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Ibrance (palbociclib)",
+      "text": "In March 2019, several generic companies notified us that they had filed ANDAs with the FDA seeking approval to market generic versions of Ibrance. The generic companies assert the invalidity and non-infringement of two composition of matter patents, one of which expires in 2023 and one of which expires in 2027, as a result of a U.S. Patent Term Extension certificate issued in January 2021, and a method of use patent covering palbociclib, which expires in 2023. In April 2019, we brought patent infringement actions against each of the generic filers in various federal courts, asserting the validity and infringement of the patents challenged by the generic companies. Beginning in September 2020, we received correspondence from several generic companies notifying us that they would seek approval to market generic versions of Ibrance. The generic companies assert the invalidity and non-infringement of our crystalline form patent which expires in 2034. Beginning in October 2020, we brought patent infringement actions against each of these generic companies in various federal courts, asserting the validity and infringement of the crystalline form patent."
+     },
+     {
+      "heading": true,
+      "ord": 28,
+      "text": "Lyrica (pregabalin)"
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Lyrica (pregabalin)",
+      "text": "*U.K."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Lyrica (pregabalin)",
+      "text": "In June 2014, Generics (U.K.) Ltd (trading as Mylan) filed an invalidity action against the Lyrica pain use patent in the High Court of Justice in London. Subsequently, Actavis Group PTC ehf filed an invalidity action in the same court, and Pfizer sued Actavis Group PTC ehf, Actavis U.K. Ltd and Caduceus Pharma Ltd (together, Actavis) for infringement and requested preliminary relief. Our request for preliminary relief was denied in a January 2015 hearing, and the denial subsequently was confirmed on appeal."
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Lyrica (pregabalin)",
+      "text": "In February 2015, the National Health Service (NHS) England was ordered by the High Court, as an intermediary, to issue guidance for prescribers and pharmacists directing the prescription and dispensing of Lyrica by brand when pregabalin was prescribed for the treatment of neuropathic pain. NHS Wales and NHS Northern Ireland also issued prescribing guidance. The guidance to prescribe and dispense Lyrica for neuropathic pain was withdrawn upon patent expiration in July 2017."
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Lyrica (pregabalin)",
+      "text": "We also filed infringement actions against (i) Teva UK Ltd, and (ii) Dr. Reddy's Laboratories (UK) Ltd and Caduceus Pharma Ltd (together, Dr. Reddy's) in February 2015, seeking the same relief as in the action against Actavis. Dr. Reddy's filed an invalidity counterclaim. These actions were stayed pending the outcome of the Mylan and Actavis cases."
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Lyrica (pregabalin)",
+      "text": "The Mylan and Actavis invalidity actions were heard in the High Court at the same time as the Actavis infringement action. The High Court ruled against us, holding that the asserted claims were either not infringed or invalid, and appeals followed. In November 2018, the U.K. Supreme Court ruled that all the relevant claims directed to neuropathic pain were invalid."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Lyrica (pregabalin)",
+      "text": "In October 2015, after Sandoz GmbH and Sandoz Ltd (together, Sandoz) launched a full label generic pregabalin product, we obtained from the High Court a preliminary injunction enjoining Sandoz from further sales of the product and ordering Sandoz to identify the parties holding its product. Sandoz identified wholesaler AAH Pharmaceuticals Ltd and pharmacy chain Lloyds Pharmacy Ltd (supplied by AAH), and we requested that these parties cease further sales and withdraw the Sandoz full label product. In October 2015, Lloyds was added to the Sandoz action, and we obtained a preliminary order from the High Court requiring Lloyds to advise its pharmacists that the Sandoz full label product should not be dispensed. In November 2015, the High Court confirmed the preliminary injunction against Sandoz and Lloyds. Sandoz filed an invalidity counterclaim. Upon agreement of the parties, in December 2015, the proceedings against Lloyds were discontinued, and the proceedings against Sandoz were stayed pending outcome of the Mylan and Actavis cases. The preliminary injunction against Sandoz remained in place until patent expiration in July 2017."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Lyrica (pregabalin)",
+      "text": "In May 2020, Dr. Reddy's filed a claim for damages in connection with the above-referenced legal actions. In July 2020, the Scottish Ministers and fourteen Scottish Health Boards (together, NHS Scotland) filed a claim for damages in connection with the above-referenced legal action concerning Sandoz. In September 2020, Teva, Sandoz, Ranbaxy, Inc. (Ranbaxy), Actavis, and the Secretary of State for Health and Social Care, together with 32 other National Health Service entities (together, NHS England, Wales, and Northern Ireland) filed claims for damages in the above-referenced legal actions. In November 2020, we and Mylan completed the transaction to spin-off our Upjohn Business and combine it with Mylan to form Viatris. As part of the transaction, Viatris has agreed to assume, and to indemnify Pfizer for, liabilities arising out of this matter."
+     },
+     {
+      "heading": true,
+      "ord": 36,
+      "text": "◦Japan"
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "◦Japan",
+      "text": "In January 2017, Sawai Pharmaceutical Company Limited (a Japanese generic company) (Sawai) filed an invalidation action against the Lyrica pain use patent in the Japanese Patent Office (JPO). Hexal AG has filed a separate invalidation action that was stayed pending the result of the Sawai action. Multiple parties were allowed to intervene in the Sawai case. In July 2020, the JPO recognized the validity of certain amended claims of the patent covering Lyrica. We are appealing the decision. In August 2020, the Japanese regulatory authority granted regulatory approval to multiple generic companies and we filed legal actions against the generic companies seeking preliminary and permanent injunctions to prevent infringement of our patent. In November 2020, we and Mylan completed the transaction to spin-off our Upjohn Business and combine it with Mylan to form Viatris. As part of the transaction, Viatris has agreed to assume, and to indemnify Pfizer for, liabilities arising out of this matter."
+     },
+     {
+      "heading": true,
+      "ord": 38,
+      "text": "Matter Involving Our Collaboration/Licensing Partners"
+     },
+     {
+      "heading": true,
+      "ord": 39,
+      "text": "Eliquis"
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "Eliquis",
+      "text": "In February, March, and April 2017, twenty-five generic companies sent BMS Paragraph-IV certification letters informing BMS that they had filed ANDAs seeking approval of generic versions of Eliquis, challenging the validity and infringement of one or more of the three patents listed in the Orange Book for Eliquis. One of the patents expired in December 2019 and the remaining patents currently are set to expire in 2026 and 2031. Eliquis has been jointly developed and is being commercialized by BMS and Pfizer. In April 2017, BMS and Pfizer filed patent-infringement actions against all generic filers in the U.S. District Court for the District of Delaware and the U.S. District Court for the District of West Virginia, asserting that each of the generic companies' proposed products would infringe each of the patent(s) that each generic filer challenged. Some generic filers challenged only the 2031 patent, some challenged both the 2031 and 2026 patent, and one generic company challenged all three patents. In August 2020, the U.S. District Court for the District of Delaware ruled that both the 2026 patent and the 2031 patent are valid and infringed by the proposed generic products. In August and September 2020, the generic filers appealed the District Court's decision to the U.S. Court of Appeals for the Federal Circuit. Prior to the August 2020 ruling, we and BMS settled with certain of the generic companies on terms not material to Pfizer, and we and BMS may settle with other generic companies in the future."
+     },
+     {
+      "heading": true,
+      "ord": 41,
+      "text": "A2. Legal Proceedings--Product Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "A2. Legal Proceedings--Product Litigation",
+      "text": "We are defendants in numerous cases, including but not limited to those discussed below, related to our pharmaceutical and other products. Plaintiffs in these cases seek damages and other relief on various grounds for alleged personal injury and economic loss."
+     },
+     {
+      "heading": true,
+      "ord": 43,
+      "text": "Asbestos"
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "Asbestos",
+      "text": "Between 1967 and 1982, Warner-Lambert owned American Optical Corporation (American Optical), which manufactured and sold respiratory protective devices and asbestos safety clothing. In connection with the sale of American Optical in 1982, Warner-Lambert agreed to indemnify the purchaser for certain liabilities, including certain asbestos-related and other claims. Warner-Lambert was acquired by Pfizer in 2000 and is a wholly owned subsidiary of Pfizer. Warner-Lambert is actively engaged in the defense of, and will continue to explore various means of resolving, these claims."
+     },
+     {
+      "heading": false,
+      "ord": 45,
+      "subheading": "Asbestos",
+      "text": "Numerous lawsuits against American Optical, Pfizer and certain of its previously owned subsidiaries are pending in various federal and state courts seeking damages for alleged personal injury from exposure to products allegedly containing asbestos and other allegedly hazardous materials sold by Pfizer and certain of its previously owned subsidiaries."
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "Asbestos",
+      "text": "There also are a small number of lawsuits pending in various federal and state courts seeking damages for alleged exposure to asbestos in facilities owned or formerly owned by Pfizer or its subsidiaries."
+     },
+     {
+      "heading": true,
+      "ord": 47,
+      "text": "Effexor"
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "Effexor",
+      "text": "Beginning in May 2011, actions, including purported class actions, were filed in various federal courts against Wyeth and, in certain of the actions, affiliates of Wyeth and certain other defendants relating to Effexor XR, which is the extended-release formulation of Effexor. The plaintiffs in each of the class actions seek to represent a class consisting of all persons in the U.S. and its territories who directly purchased, indirectly purchased or reimbursed patients for the purchase of Effexor XR or generic Effexor XR from any of the defendants from June 14, 2008 until the time the defendants' allegedly unlawful conduct ceased. The plaintiffs in all of the actions allege delay in the launch of generic Effexor XR in the U.S. and its territories, in violation of federal antitrust laws and, in certain of the actions, the antitrust, consumer protection and various other laws of certain states, as the result of Wyeth fraudulently obtaining and improperly listing certain patents for Effexor XR in the Orange Book, enforcing certain patents for Effexor XR and entering into a litigation settlement agreement with a generic drug manufacturer with respect to Effexor XR. Each of the plaintiffs seeks treble damages (for itself in the individual actions or on behalf of the putative class in the purported class actions) for alleged price overcharges for Effexor XR or generic Effexor XR in the U.S. and its territories since June 14, 2008. All of these actions have been consolidated in the U.S. District Court for the District of New Jersey."
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "Effexor",
+      "text": "In October 2014, the District Court dismissed the direct purchaser plaintiffs' claims based on the litigation settlement agreement, but declined to dismiss the other direct purchaser plaintiff claims. In January 2015, the District Court entered partial final judgments as to all settlement agreement claims, including those asserted by direct purchasers and end-payer plaintiffs, which plaintiffs appealed to the U.S. Court of Appeals for the Third Circuit. In August 2017, the U.S. Court of Appeals for the Third Circuit reversed the District Court's decisions and remanded the claims to the District Court."
+     },
+     {
+      "heading": true,
+      "ord": 50,
+      "text": "Lipitor"
+     },
+     {
+      "heading": true,
+      "ord": 51,
+      "text": "*Antitrust Actions"
+     },
+     {
+      "heading": false,
+      "ord": 52,
+      "subheading": "Antitrust Actions",
+      "text": "Beginning in November 2011, purported class actions relating to Lipitor were filed in various federal courts against, among others, Pfizer, certain Pfizer affiliates, and, in most of the actions, Ranbaxy and certain Ranbaxy affiliates. The plaintiffs in these various actions seek to represent nationwide, multi-state or statewide classes consisting of persons or entities who directly purchased, indirectly purchased or reimbursed patients for the purchase of Lipitor (or, in certain of the actions, generic Lipitor) from any of the defendants from March 2010 until the cessation of the defendants' allegedly unlawful conduct (the Class Period). The plaintiffs allege delay in the launch of generic Lipitor, in violation of federal antitrust laws and/or state antitrust, consumer protection and various other laws, resulting from (i) the 2008 agreement pursuant to which Pfizer and Ranbaxy settled certain patent litigation involving Lipitor and Pfizer granted Ranbaxy a license to sell a generic version of Lipitor in various markets beginning on varying dates, and (ii) in certain of the actions, the procurement and/or enforcement of certain patents for Lipitor. Each of the actions seeks, among other things, treble damages on behalf of the putative class for alleged price overcharges for Lipitor (or, in certain of the actions, generic Lipitor) during the Class Period. In addition, individual actions have been filed against Pfizer, Ranbaxy and certain of their affiliates, among others, that assert claims and seek relief for the plaintiffs that are substantially similar to the claims asserted and the relief sought in the purported class actions described above. These various actions have been consolidated for pre-trial proceedings in a Multi-District Litigation (In re Lipitor Antitrust Litigation MDL-2332) in the U.S. District Court for the District of New Jersey."
+     },
+     {
+      "heading": false,
+      "ord": 53,
+      "subheading": "Antitrust Actions",
+      "text": "In September 2013 and 2014, the District Court dismissed with prejudice the claims of the direct purchasers. In October and November 2014, the District Court dismissed with prejudice the claims of all other Multi-District Litigation plaintiffs. All plaintiffs have appealed the District Court's orders dismissing their claims with prejudice to the U.S. Court of Appeals for the Third Circuit. In addition, the direct purchaser class plaintiffs appealed the order denying their motion to amend the judgment and for leave to amend their complaint to the Court of Appeals. In August 2017, the Court of Appeals reversed the District Court's decisions and remanded the claims to the District Court."
+     },
+     {
+      "heading": false,
+      "ord": 54,
+      "subheading": "Antitrust Actions",
+      "text": "Also, in January 2013, the State of West Virginia filed an action in West Virginia state court against Pfizer and Ranbaxy, among others, that asserts claims and seeks relief on behalf of the State of West Virginia and residents of that state that are substantially similar to the claims asserted and the relief sought in the purported class actions described above."
+     },
+     {
+      "heading": true,
+      "ord": 55,
+      "text": "*Personal Injury Actions"
+     },
+     {
+      "heading": false,
+      "ord": 56,
+      "subheading": "Personal Injury Actions",
+      "text": "A number of individual and multi-plaintiff lawsuits have been filed against Pfizer in various federal and state courts alleging that the plaintiffs developed type 2 diabetes purportedly as a result of the ingestion of Lipitor. Plaintiffs seek compensatory and punitive damages."
+     },
+     {
+      "heading": false,
+      "ord": 57,
+      "subheading": "Personal Injury Actions",
+      "text": "In February 2014, the federal actions were transferred for consolidated pre-trial proceedings to a Multi-District Litigation (In re Lipitor (Atorvastatin Calcium) Marketing, Sales Practices and Products Liability Litigation (No. II) MDL-2502) in the U.S. District Court for the District of South Carolina. Since 2016, certain cases in the Multi-District Litigation were remanded to certain state courts. In January 2017, the District Court granted our motion for summary judgment, dismissing substantially all of the remaining cases pending in the Multi-District Litigation. In January 2017, the plaintiffs appealed the District Court's decision to the U.S. Court of Appeals for the Fourth Circuit. In June 2018, the Court of Appeals affirmed the District Court's decision. In November 2020, we and Mylan completed the transaction to spin-off our Upjohn Business and combine it with Mylan to form Viatris. As part of the transaction, Viatris has agreed to assume, and to indemnify Pfizer for, liabilities arising out of this matter."
+     },
+     {
+      "heading": true,
+      "ord": 58,
+      "text": "Viagra"
+     },
+     {
+      "heading": false,
+      "ord": 59,
+      "subheading": "Viagra",
+      "text": "Since April 2016, a Multi-District Litigation has been pending in the U.S. District Court for the Northern District of California (In Re: Viagra (Sildenafil Citrate) Products Liability Litigation, MDL-2691), in which plaintiffs allege that they developed melanoma and/or the exacerbation of melanoma purportedly as a result of the ingestion of Viagra. Additional cases filed against Lilly with respect to Cialis have also been consolidated in the Multi-District Litigation (In re: Viagra (Sildenafil Citrate) and Cialis (Tadalafil) Products Liability Litigation, MDL-2691). In January 2020, the District Court granted our and Lilly's motion to exclude all of plaintiffs' general causation opinions. As a result, in April 2020, the District Court entered summary judgment in favor of defendants and dismissed all of plaintiffs' claims. In April 2020, plaintiffs filed a notice of appeal in the U.S. Court of Appeals for the Ninth Circuit. In November 2020, we and Mylan completed the transaction to spin-off our Upjohn Business and combine it with Mylan to form Viatris. As part of the transaction, Viatris has agreed to assume, and to indemnify Pfizer for, liabilities arising out of this matter."
+     },
+     {
+      "heading": true,
+      "ord": 60,
+      "text": "EpiPen"
+     },
+     {
+      "heading": false,
+      "ord": 61,
+      "subheading": "EpiPen",
+      "text": "Beginning in February 2017, purported class actions were filed in various federal courts by indirect purchasers of EpiPen against Pfizer, and/or its affiliates King and Meridian, and/or various entities affiliated with Mylan, and Mylan Chief Executive Officer, Heather Bresch. The plaintiffs in these actions seek to represent U.S. nationwide classes comprising persons or entities who paid for any portion of the end-user purchase price of an EpiPen between 2009 until the cessation of the defendants' allegedly unlawful conduct. In February 2020, a similar lawsuit was filed in the U.S. District Court for the District of Kansas against Pfizer, King, Meridian and the Mylan entities on behalf of a purported U.S. nationwide class of direct purchaser plaintiffs who purchased EpiPen devices directly from the defendants (the 2020 Lawsuit). Against Pfizer and/or its affiliates, plaintiffs in these actions generally allege that Pfizer's and/or its affiliates' settlement of patent litigation regarding EpiPen delayed market entry of generic EpiPen in violation of federal antitrust laws and various state antitrust laws. At least one lawsuit also alleges that Pfizer and/or Mylan violated the federal Racketeer Influenced and Corrupt Organizations Act (RICO). Plaintiffs also filed various federal antitrust, state consumer protection and unjust enrichment claims against, and relating to conduct attributable solely to, Mylan and/or its affiliates regarding EpiPen. Plaintiffs seek treble damages for alleged overcharges for EpiPen since 2011. In August 2017, all of these actions, except for the 2020 Lawsuit, were consolidated for coordinated pre-trial proceedings in a Multi-District Litigation (In re: EpiPen (Epinephrine Injection, USP) Marketing, Sales Practices and Antitrust Litigation, MDL-2785) in the U.S. District Court for the District of Kansas with other EpiPen-related actions against Mylan and/or its affiliates to which Pfizer, King and Meridian are not parties."
+     },
+     {
+      "heading": false,
+      "ord": 62,
+      "subheading": "EpiPen",
+      "text": "In July 2020, a new lawsuit was filed in the U.S. District Court for the District of Colorado on behalf of indirect purchasers. Plaintiff represents a putative U.S. nationwide class of persons or entities who paid for any portion of the end-user purchase price of certain refill or replacement EpiPens since 2010. Plaintiff alleges that Pfizer and Meridian misrepresented the shelf-life and expiration date of EpiPen, in violation of the federal RICO statute. Plaintiff seeks treble damages for alleged unnecessary replacement or refill purchases of EpiPens by members of the putative class."
+     },
+     {
+      "heading": true,
+      "ord": 63,
+      "text": "Nexium 24HR and Protonix"
+     },
+     {
+      "heading": false,
+      "ord": 64,
+      "subheading": "Nexium 24HR and Protonix",
+      "text": "A number of individual and multi-plaintiff lawsuits have been filed against Pfizer, certain of its subsidiaries and/or other pharmaceutical manufacturers in various federal and state courts alleging that the plaintiffs developed kidney-related injuries purportedly as a result of the ingestion of certain proton pump inhibitors. The cases against Pfizer involve Protonix and/or Nexium 24HR and seek compensatory and punitive damages and, in some cases, treble damages, restitution or disgorgement. In August 2017, the federal actions were ordered transferred for coordinated pre-trial proceedings to a Multi-District Litigation (In re: Proton-Pump Inhibitor Products Liability Litigation (No. II)) in the U.S. District Court for the District of New Jersey. In 2019, we and GSK combined our respective consumer healthcare businesses into a new Consumer Healthcare JV that operates globally under the GSK Consumer Healthcare name. As part of the JV transaction, the JV has agreed to assume, and to indemnify Pfizer for, liabilities arising out of such litigation to the extent related to Nexium 24HR."
+     },
+     {
+      "heading": true,
+      "ord": 65,
+      "text": "Docetaxel"
+     },
+     {
+      "heading": true,
+      "ord": 66,
+      "text": "*Personal Injury Actions"
+     },
+     {
+      "heading": false,
+      "ord": 67,
+      "subheading": "Personal Injury Actions",
+      "text": "A number of lawsuits have been filed against Hospira and Pfizer in various federal and state courts alleging that plaintiffs who were treated with Docetaxel developed permanent hair loss. The significant majority of the cases also name other defendants, including the manufacturer of the branded product, Taxotere. Plaintiffs seek compensatory and punitive damages."
+     },
+     {
+      "heading": false,
+      "ord": 68,
+      "subheading": "Personal Injury Actions",
+      "text": "In October 2016, the federal cases were transferred for coordinated pre-trial proceedings to a Multi-District Litigation (In re Taxotere (Docetaxel) Products Liability Litigation, MDL-2740) in the U.S. District Court for the Eastern District of Louisiana."
+     },
+     {
+      "heading": true,
+      "ord": 69,
+      "text": "*Mississippi Attorney General Government Action"
+     },
+     {
+      "heading": false,
+      "ord": 70,
+      "subheading": "Mississippi Attorney General Government Action",
+      "text": "In October 2018, the Attorney General of Mississippi filed a complaint in Mississippi state court against the manufacturer of the branded product and eight other manufacturers including Pfizer and Hospira, alleging, with respect to Pfizer and Hospira, a failure to warn about a risk of permanent hair loss in violation of the Mississippi Consumer Protection Act. The action seeks civil penalties and injunctive relief."
+     },
+     {
+      "heading": true,
+      "ord": 71,
+      "text": "Array Securities Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 72,
+      "subheading": "Array Securities Litigation",
+      "text": "In November 2017, two purported class actions were filed in the U.S. District Court for the District of Colorado alleging that Array, which we acquired in July 2019 and is our wholly owned subsidiary, and certain of its former officers violated federal securities laws in connection with certain disclosures made, or omitted, by Array regarding the NRAS-mutant melanoma program. In March 2018, the actions were consolidated into a single proceeding."
+     },
+     {
+      "heading": true,
+      "ord": 73,
+      "text": "Zantac"
+     },
+     {
+      "heading": false,
+      "ord": 74,
+      "subheading": "Zantac",
+      "text": "A number of lawsuits have been filed against Pfizer in various federal and state courts alleging that plaintiffs developed various types of cancer, or face an increased risk of developing cancer, purportedly as a result of the ingestion of Zantac. The significant majority of these cases also name other defendants that have historically manufactured and/or sold Zantac. Pfizer has not sold Zantac since 2006, and only sold an OTC version of the product. Plaintiffs seek compensatory and punitive damages and, in some cases, treble damages, restitution or disgorgement."
+     },
+     {
+      "heading": false,
+      "ord": 75,
+      "subheading": "Zantac",
+      "text": "In February 2020, the federal actions were transferred for coordinated pre-trial proceedings to a Multi-District Litigation (In re Zantac/Ranitidine NDMA Litigation, MDL-2924) in the U.S. District Court for the Southern District of Florida. From June to December 2020: (i) plaintiffs in the Multi-District Litigation filed against Pfizer and many other defendants a consolidated consumer class action complaint alleging, among other things, violations of the RICO statute and consumer protection statutes of all 50 states, and a consolidated third-party payor class action complaint alleging violation of the RICO statute and seeking reimbursement for payments made for the prescription version of Zantac; (ii) Pfizer received service of two Canadian class action complaints naming Pfizer and other defendants, and seeking compensatory and punitive damages for personal injury and economic loss, allegedly arising from the defendants' sale of Zantac in Canada; (iii) the State of New Mexico filed a civil action against Pfizer and many other defendants, alleging various state statutory and common law claims in connection with the defendants' alleged sale of Zantac in New Mexico; and (iv) Pfizer received service of a suit filed by the Mayor and City Council of Baltimore naming Pfizer and other defendants alleging various claims under Maryland law."
+     },
+     {
+      "heading": true,
+      "ord": 76,
+      "text": "A3. Legal Proceedings--Commercial and Other Matters"
+     },
+     {
+      "heading": true,
+      "ord": 77,
+      "text": "Monsanto-Related Matters"
+     },
+     {
+      "heading": false,
+      "ord": 78,
+      "subheading": "Monsanto-Related Matters",
+      "text": "In 1997, Monsanto Company (Former Monsanto) contributed certain chemical manufacturing operations and facilities to a newly formed corporation, Solutia Inc. (Solutia), and spun off the shares of Solutia. In 2000, Former Monsanto merged with Pharmacia & Upjohn Company to form Pharmacia. Pharmacia then transferred its agricultural operations to a newly created subsidiary, named Monsanto Company (New Monsanto), which it spun off in a two-stage process that was completed in 2002. Pharmacia was acquired by Pfizer in 2003 and is a wholly owned subsidiary of Pfizer."
+     },
+     {
+      "heading": false,
+      "ord": 79,
+      "subheading": "Monsanto-Related Matters",
+      "text": "In connection with its spin-off that was completed in 2002, New Monsanto assumed, and agreed to indemnify Pharmacia for, any liabilities related to Pharmacia's former agricultural business. New Monsanto has defended and/or is defending Pharmacia in connection with various claims and litigation arising out of, or related to, the agricultural business, and has been indemnifying Pharmacia when liability has been imposed or settlement has been reached regarding such claims and litigation."
+     },
+     {
+      "heading": false,
+      "ord": 80,
+      "subheading": "Monsanto-Related Matters",
+      "text": "In connection with its spin-off in 1997, Solutia assumed, and agreed to indemnify Pharmacia for, liabilities related to Former Monsanto's chemical businesses. As the result of its reorganization under Chapter 11 of the U.S. Bankruptcy Code, Solutia's indemnification obligations relating to Former Monsanto's chemical businesses are primarily limited to sites that Solutia has owned or operated. In addition, in connection with its spin-off that was completed in 2002, New Monsanto assumed, and agreed to indemnify Pharmacia for, any liabilities primarily related to Former Monsanto's chemical businesses, including, but not limited to, any such liabilities that Solutia assumed. Solutia's and New Monsanto's assumption of, and agreement to indemnify Pharmacia for, these liabilities apply to pending actions and any future actions related to Former Monsanto's chemical businesses in which Pharmacia is named as a defendant, including, without limitation, actions asserting environmental claims, including alleged exposure to polychlorinated biphenyls. Solutia and/or New Monsanto are defending Pharmacia in connection with various claims and litigation arising out of, or related to, Former Monsanto's chemical businesses, and have been indemnifying Pharmacia when liability has been imposed or settlement has been reached regarding such claims and litigation."
+     },
+     {
+      "heading": true,
+      "ord": 81,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 82,
+      "subheading": "Environmental Matters",
+      "text": "In 2009, we submitted to the U.S. Environmental Protection Agency (EPA) a corrective measures study report with regard to Pharmacia's discontinued industrial chemical facility in North Haven, Connecticut. In September 2010, our corrective measures study report was approved by the EPA, and we commenced construction of the site remedy in late 2011 under an Updated Administrative Order on Consent with the EPA. In September 2019, the EPA acknowledged that construction of the site remedy has been completed."
+     },
+     {
+      "heading": false,
+      "ord": 83,
+      "subheading": "Environmental Matters",
+      "text": "Also in 2009, we submitted a revised site-wide feasibility study with regard to Wyeth Holdings Corporation's (formerly, American Cyanamid Company) discontinued industrial chemical facility in Bound Brook, New Jersey. In July 2011, Wyeth Holdings Corporation executed an Administrative Settlement Agreement and Order on Consent for Removal Action (the 2011 Administrative Settlement Agreement) with the EPA with regard to the Bound Brook facility. In accordance with the 2011 Administrative Settlement Agreement, we completed construction of an interim remedy to address the discharge of impacted groundwater from the facility to the Raritan River. In September 2012, the EPA issued a final remediation plan for the Bound Brook facility's main plant area, which is generally in accordance with one of the remedies evaluated in our revised site-wide feasibility study. In March 2013, Wyeth Holdings Corporation (now Wyeth Holdings LLC) entered into an Administrative Settlement Agreement and Order on Consent with the EPA to allow us to undertake detailed engineering design of the remedy for the main plant area and to perform a focused feasibility study for two adjacent lagoons. In September 2015, the U.S., on behalf of the EPA, filed a complaint and consent decree with the federal District Court for the District of New Jersey that allows Wyeth Holdings LLC to complete the design and to implement the remedy for the main plant area. The consent decree (which supersedes the 2011 Administrative Settlement Agreement) was entered by the District Court in December 2015. In September 2018, the EPA issued a final remediation plan for the two adjacent lagoons, which is generally in accordance with one of the remedies evaluated in our focused feasibility study, and, in September 2019, Wyeth Holdings LLC entered into an Administrative Settlement Agreement and Order on Consent with the EPA to allow us to undertake detailed engineering design of the remedy for the lagoons."
+     },
+     {
+      "heading": false,
+      "ord": 84,
+      "subheading": "Environmental Matters",
+      "text": "We have accrued for the estimated costs of the site remedies for the North Haven and Bound Brook facilities."
+     },
+     {
+      "heading": false,
+      "ord": 85,
+      "subheading": "Environmental Matters",
+      "text": "We are a party to a number of other proceedings brought under the Comprehensive Environmental Response, Compensation, and Liability Act of 1980, as amended, and other state, local or foreign laws in which the primary relief sought is the cost of past and/or future remediation."
+     },
+     {
+      "heading": true,
+      "ord": 86,
+      "text": "Contracts with Iraqi Ministry of Health"
+     },
+     {
+      "heading": false,
+      "ord": 87,
+      "subheading": "Contracts with Iraqi Ministry of Health",
+      "text": "In October 2017, a number of U.S. service members, civilians, and their families brought a complaint in the U.S. District Court for the District of Columbia against a number of pharmaceutical and medical devices companies, including Pfizer and certain of its subsidiaries, alleging that the defendants violated the U.S. Anti-Terrorism Act. The complaint alleges that the defendants provided funding for terrorist organizations through their sales practices pursuant to pharmaceutical and medical device contracts with the Iraqi Ministry of Health, and seeks monetary relief. In July 2020, the District Court granted defendants' motions to dismiss and dismissed all of plaintiffs' claims. The plaintiffs are appealing the District Court's decision."
+     },
+     {
+      "heading": true,
+      "ord": 88,
+      "text": "Allergan Complaint for Indemnity"
+     },
+     {
+      "heading": false,
+      "ord": 89,
+      "subheading": "Allergan Complaint for Indemnity",
+      "text": "In August 2018, Pfizer was named as a defendant in a third-party complaint for indemnity, along with King, filed by Allergan Finance LLC (Allergan) in a Multi-District Litigation (In re National Prescription Opiate Litigation MDL 2804) in the U.S. District Court for the Northern District of Ohio. The lawsuit asserted claims for indemnity related to Kadian, which was owned for a short period by King in 2008, prior to Pfizer's acquisition of King in 2010. In December 2018, the District Court dismissed the lawsuit. In February 2019, Allergan filed a similar complaint in the Supreme Court of the State of New York, asserting claims for indemnity related to Kadian. That suit was voluntarily discontinued without prejudice in January 2021."
+     },
+     {
+      "heading": true,
+      "ord": 90,
+      "text": "Breach of Contract--Xalkori/Lorbrena"
+     },
+     {
+      "heading": false,
+      "ord": 91,
+      "subheading": "Breach of Contract--Xalkori/Lorbrena",
+      "text": "We are a defendant in a breach of contract action brought by New York University (NYU) in the Supreme Court of the State of New York (Supreme Court). NYU alleges that it is entitled to royalties on Pfizer's sales of Xalkori under the terms of a Research and License Agreement between NYU and Sugen, Inc. Sugen, Inc. was acquired by Pharmacia in August 1999, and Pharmacia was acquired by Pfizer in 2003 and is a wholly owned subsidiary of Pfizer. The action was originally filed in 2013. In December 2015, the Supreme Court dismissed the action and, in May 2017, the New York State Appellate Division reversed the decision and remanded the proceedings to the Supreme Court. In January 2020, the Supreme Court denied both parties' summary judgment motions."
+     },
+     {
+      "heading": false,
+      "ord": 92,
+      "subheading": "Breach of Contract--Xalkori/Lorbrena",
+      "text": "In October 2020, NYU filed a separate breach of contract action against Pfizer alleging that it is entitled to royalties on sales of Lorbrena under the terms of the same NYU-Sugen, Inc. Research and Licensing Agreement."
+     },
+     {
+      "heading": true,
+      "ord": 93,
+      "text": "A4. Legal Proceedings--Government Investigations"
+     },
+     {
+      "heading": false,
+      "ord": 94,
+      "subheading": "A4. Legal Proceedings--Government Investigations",
+      "text": "We are subject to extensive regulation by government agencies in the U.S., other developed markets and multiple emerging markets in which we operate. Criminal charges, substantial fines and/or civil penalties, limitations on our ability to conduct business in applicable jurisdictions, corporate integrity or deferred prosecution agreements, as well as reputational harm and increased public interest in the matter could result from government investigations in the U.S. and other jurisdictions in which we do business. In addition, in a qui tam lawsuit in which the government declines to intervene, the relator may still pursue a suit for the recovery of civil damages and penalties on behalf of the government. Among the investigations by government agencies are the matters discussed below."
+     },
+     {
+      "heading": true,
+      "ord": 95,
+      "text": "Greenstone Investigations"
+     },
+     {
+      "heading": true,
+      "ord": 96,
+      "text": "*U.S. Department of Justice Antitrust Division Investigation"
+     },
+     {
+      "heading": false,
+      "ord": 97,
+      "subheading": "U.S. Department of Justice Antitrust Division Investigation",
+      "text": "Since July 2017, the U.S. Department of Justice's Antitrust Division has been investigating our former Greenstone generics business. We believe this is related to an ongoing broader antitrust investigation of the generic pharmaceutical industry. The government has been obtaining information from Greenstone relating to this investigation."
+     },
+     {
+      "heading": true,
+      "ord": 98,
+      "text": "*State Attorneys General Generics Antitrust Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 99,
+      "subheading": "State Attorneys General Generics Antitrust Litigation",
+      "text": "In April 2018, Greenstone received requests for information from the Antitrust Department of the Connecticut Office of the Attorney General. In May 2019, Attorneys General of more than 40 states plus the District of Columbia and Puerto Rico filed a complaint against a number of pharmaceutical companies, including Greenstone and Pfizer. The matter has been consolidated with a Multi-District Litigation (In re: Generic Pharmaceuticals Pricing Antitrust Litigation MDL No. 2724) in the Eastern District of Pennsylvania. As to Greenstone and Pfizer, the complaint alleges anticompetitive conduct in violation of federal and state antitrust laws and state consumer protection laws. In June 2020, the State Attorneys General filed a new complaint against a large number of companies, including Greenstone and Pfizer, making similar allegations, but concerning a new set of drugs. This complaint was transferred to the Multi-District Litigation in July 2020."
+     },
+     {
+      "heading": true,
+      "ord": 100,
+      "text": "Subpoena relating to Manufacturing of Quillivant XR"
+     },
+     {
+      "heading": false,
+      "ord": 101,
+      "subheading": "Subpoena relating to Manufacturing of Quillivant XR",
+      "text": "In October 2018, we received a subpoena from the U.S. Attorney's Office for the Southern District of New York (SDNY) seeking records relating to our relationship with another drug manufacturer and its production and manufacturing of drugs including, but not limited to, Quillivant XR. We have produced records pursuant to the subpoena."
+     },
+     {
+      "heading": true,
+      "ord": 102,
+      "text": "Government Inquiries relating to Meridian Medical Technologies"
+     },
+     {
+      "heading": false,
+      "ord": 103,
+      "subheading": "Government Inquiries relating to Meridian Medical Technologies",
+      "text": "In February 2019, we received a civil investigative demand from the U.S. Attorney's Office for the SDNY. The civil investigative demand seeks records and information related to alleged quality issues involving the manufacture of auto-injectors at our Meridian site. In August 2019, we received a HIPAA subpoena from the U.S. Attorney's Office for the Eastern District of Missouri seeking similar records and information. We are producing records in response to these requests."
+     },
+     {
+      "heading": true,
+      "ord": 104,
+      "text": "U.S. Department of Justice/SEC Inquiry relating to Russian Operations"
+     },
+     {
+      "heading": false,
+      "ord": 105,
+      "subheading": "U.S. Department of Justice/SEC Inquiry relating to Russian Operations",
+      "text": "In June 2019, we received an informal request from the U.S. Department of Justice's Foreign Corrupt Practices Act (FCPA) Unit seeking documents relating to our operations in Russia. In September 2019, we received a similar request from the SEC's FCPA Unit. We have produced records pursuant to these requests."
+     },
+     {
+      "heading": true,
+      "ord": 106,
+      "text": "Docetaxel--Mississippi Attorney General Government Investigation"
+     },
+     {
+      "heading": false,
+      "ord": 107,
+      "subheading": "Docetaxel--Mississippi Attorney General Government Investigation",
+      "text": "See Note 16A2. Contingencies and Certain Commitments: Legal Proceedings--Product Litigation--Docetaxel--Mississippi Attorney General Government Investigation above for information regarding a government investigation related to Docetaxel marketing practices."
+     },
+     {
+      "heading": true,
+      "ord": 108,
+      "text": "U.S. Department of Justice Inquiries relating to India Operations"
+     },
+     {
+      "heading": false,
+      "ord": 109,
+      "subheading": "U.S. Department of Justice Inquiries relating to India Operations",
+      "text": "In March 2020, we received an informal request from the U.S. Department of Justice's Consumer Protection Branch seeking documents relating to our manufacturing operations in India, including at our former facility located at Irrungattukottai in India. In April 2020, we received a similar request from the U.S. Attorney's Office for the SDNY regarding a civil investigation concerning operations at our facilities in India. We are producing records pursuant to these requests."
+     },
+     {
+      "heading": true,
+      "ord": 110,
+      "text": "U.S. Department of Justice/SEC Inquiry relating to China Operations"
+     },
+     {
+      "heading": false,
+      "ord": 111,
+      "subheading": "U.S. Department of Justice/SEC Inquiry relating to China Operations",
+      "text": "In June 2020, we received an informal request from the U.S. Department of Justice's FCPA Unit seeking documents relating to our operations in China. In August 2020, we received a similar request from the SEC's FCPA Unit. We are producing records pursuant to these requests."
+     },
+     {
+      "heading": true,
+      "ord": 112,
+      "text": "Zantac--State of New Mexico Civil Action"
+     },
+     {
+      "heading": false,
+      "ord": 113,
+      "subheading": "Zantac--State of New Mexico Civil Action",
+      "text": "See Note 16A2. Contingencies and Certain Commitments: Legal Proceedings--Product Litigation--Zantac above for information regarding a civil action filed by the State of New Mexico alleging various state statutory and common law claims in connection with the defendants' alleged sale of Zantac in New Mexico."
+     },
+     {
+      "heading": true,
+      "ord": 114,
+      "text": "A5. Legal Proceedings--Matters Resolved During 2020"
+     },
+     {
+      "heading": false,
+      "ord": 115,
+      "subheading": "A5. Legal Proceedings--Matters Resolved During 2020",
+      "text": "During the full-year 2020, certain matters, including the matter discussed below, were resolved or became the subject of definitive settlement agreements or settlement agreements-in-principle."
+     },
+     {
+      "heading": true,
+      "ord": 116,
+      "text": "Hormone Therapy Consumer Class Action"
+     },
+     {
+      "heading": false,
+      "ord": 117,
+      "subheading": "Hormone Therapy Consumer Class Action",
+      "text": "A certified consumer class action was pending against Wyeth in the U.S. District Court for the Southern District of California based on the alleged off-label marketing of its hormone therapy products. The case was originally filed in December 2003. The class consisted of California consumers who purchased Wyeth's hormone-replacement products between January 1995 and January 2003 and who did not seek personal injury damages therefrom. The class sought compensatory and punitive damages, including a full refund of the purchase price. In March 2020, the parties reached an agreement, and obtained preliminary court approval, to resolve this matter for $200 million, which was paid in full in the second quarter of 2020."
+     },
+     {
+      "heading": true,
+      "ord": 118,
+      "text": "B. Guarantees and Indemnifications"
+     },
+     {
+      "heading": false,
+      "ord": 119,
+      "subheading": "B. Guarantees and Indemnifications",
+      "text": "In the ordinary course of business and in connection with the sale of assets and businesses and other transactions, we often indemnify our counterparties against certain liabilities that may arise in connection with the transaction or that are related to events and activities prior to or following a transaction. If the indemnified party were to make a successful claim pursuant to the terms of the indemnification, we may be required to reimburse the loss. These indemnifications are generally subject to various restrictions and limitations. Historically, we have not paid significant amounts under these provisions and, as of December 31, 2020, the estimated fair value of these indemnification obligations was not significant."
+     },
+     {
+      "heading": false,
+      "ord": 120,
+      "subheading": "B. Guarantees and Indemnifications",
+      "text": "In addition, in connection with our entry into certain agreements and other transactions, our counterparties may agree to indemnify us. For example, our collaboration agreement with EMD Serono, Inc. to co-promote Rebif in the U.S. expired at the end of 2015 and included certain indemnity provisions. Patent litigation brought by Biogen Idec MA Inc. against EMD Serono Inc. and Pfizer is pending in the U.S. District Court for the District of New Jersey and the United States Court of Appeals for the Federal Circuit. EMD Serono Inc. has acknowledged that it is obligated to satisfy any award of damages."
+     },
+     {
+      "heading": false,
+      "ord": 121,
+      "subheading": "B. Guarantees and Indemnifications",
+      "text": "We have also guaranteed the long-term debt of certain companies that we acquired and that now are subsidiaries of Pfizer. See Note 7D."
+     },
+     {
+      "heading": true,
+      "ord": 122,
+      "text": "C. Certain Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 123,
+      "subheading": "C. Certain Commitments",
+      "text": "*As of December 31, 2020, we had agreements totaling $3.8 billion to purchase goods and services that are enforceable and legally binding and include amounts relating to advertising, information technology services, employee benefit administration services, and potential milestone payments deemed reasonably likely to occur."
+     },
+     {
+      "heading": false,
+      "ord": 124,
+      "subheading": "C. Certain Commitments",
+      "text": "*See Note 5A for information on the TCJA repatriation tax liability."
+     },
+     {
+      "heading": true,
+      "ord": 125,
+      "text": "D. Contingent Consideration for Acquisitions"
+     },
+     {
+      "heading": false,
+      "ord": 126,
+      "subheading": "D. Contingent Consideration for Acquisitions",
+      "text": "We may be required to make payments to sellers for certain prior business combinations that are contingent upon future events or outcomes. See Note 1D. The estimated fair value of contingent consideration as of December 31, 2020 is $689 million, of which $123 million is recorded in Other current liabilities and $566 million in Other noncurrent liabilities and $711 million, of which $160 million is recorded in Other current liabilities and $551 million in Other noncurrent liabilities as of December 31, 2019. The decrease in the contingent consideration balance from December 31, 2019 is primarily due to payments made upon the achievement of certain sales-based milestones, partially offset by fair value adjustments."
+     },
+     {
+      "heading": true,
+      "ord": 127,
+      "text": "E. Insurance"
+     },
+     {
+      "heading": false,
+      "ord": 128,
+      "subheading": "E. Insurance",
+      "text": "Our insurance coverage reflects market conditions (including cost and availability) existing at the time it is written, and our decision to obtain insurance coverage or to self-insure varies accordingly. Depending upon the cost and availability of insurance and the nature of the risk involved, the amount of self-insurance may be significant. The cost and availability of coverage have resulted in self-insuring certain exposures, including product liability. If we incur substantial liabilities that are not covered by insurance or substantially exceed insurance coverage and that are in excess of existing accruals, there could be a material adverse effect on our cash flows or results of operations in the period in which the amounts are paid and/or accrued."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800321000038/pfe-20201231.htm"
+ },
+ "terms_not_found": [
+  "tribunal"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "UK CMA",
+  "filings_with_mention": 13,
+  "first_mention": {
+   "accession": "0000078003-16-000096",
+   "filed_date": "2016-05-12",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "In August 2015, the CMA issued a Statement of Objections alleging that Pfizer and Pfizer Limited, a U.K. subsidiary, engaged in conduct that violates U.K. and EU antitrust laws.",
+   "paragraph_id": "par_e44085e8938f47b3",
+   "paragraph_text": "In 2012, Pfizer sold the UK Marketing Authorisation for phenytoin sodium capsules to a third party, but retained the right to supply the finished product to that third party. In May 2013, the U.K. Competition & Markets Authority (CMA) informed us that it had launched an investigation into the supply of phenytoin sodium capsules in the U.K. market. In August 2015, the CMA issued a Statement of Objections alleging that Pfizer and Pfizer Limited, a U.K. subsidiary, engaged in conduct that violates U.K. and EU antitrust laws.",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800316000096/pfe-4032016x10q.htm"
+  },
+  "id": "inq_a21f9e1bf9dbaa3f",
+  "last_mention": [
+   {
+    "accession": "0000078003-20-000037",
+    "filed_date": "2020-05-07",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In May 2013, the U.K. Competition & Markets Authority (CMA) informed us that it had launched an investigation into the supply of phenytoin sodium capsules in the U.K. market and in 2015 the CMA issued a Statement of Objections alleging that Pfizer and Pfizer Limited, a U.K. subsidiary, engaged in conduct that violates U.K. and EU antitrust laws. In 2016, the CMA imposed a £84.2 million fine on Pfizer and Pfizer Limited. Pfizer appealed the CMA decision to The Competition Appeal Tribunal (the Tribunal) in February 2017 and in June 2018, the Tribunal overturned the CMA decision as well as the associated fine. The CMA appealed the judgment to the Court of Appeal. In March 2020, the Court of Appeal affirmed the Tribunal's decision.",
+    "paragraph_id": "par_bdb2e387cf086e4a",
+    "paragraph_text": "In 2012, Pfizer sold the U.K. Marketing Authorisation for phenytoin sodium capsules to a third party, but retained the right to supply the finished product to that third party. In May 2013, the U.K. Competition & Markets Authority (CMA) informed us that it had launched an investigation into the supply of phenytoin sodium capsules in the U.K. market and in 2015 the CMA issued a Statement of Objections alleging that Pfizer and Pfizer Limited, a U.K. subsidiary, engaged in conduct that violates U.K. and EU antitrust laws. In 2016, the CMA imposed a £84.2 million fine on Pfizer and Pfizer Limited. Pfizer appealed the CMA decision to The Competition Appeal Tribunal (the Tribunal) in February 2017 and in June 2018, the Tribunal overturned the CMA decision as well as the associated fine. The CMA appealed the judgment to the Court of Appeal. In March 2020, the Court of Appeal affirmed the Tribunal's decision.",
+    "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800320000037/pfe-03292020x10q.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 13,
+  "merged_from": [
+   "inq_6be630826a94d6b9"
+  ],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "UK CMA: phenytoin sodium capsules investigation"
+ },
+ "ticker": "PFE",
+ "truncated": false,
+ "verify_version": "1"
+}

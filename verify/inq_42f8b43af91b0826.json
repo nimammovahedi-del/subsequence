@@ -1,0 +1,302 @@
+{
+ "cik": "0001402057",
+ "company_name": "CDW Corp",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "oems"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "agreements"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The Company is cooperating with the DOJ and, at this stage in the investigation, is unable to assess the probability of any outcome or the range of possible loss, if any."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "assess"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The Company received a Civil Investigative Demand, issued by Department of Justice (\"DOJ\") on June 11, 2024 in connection with a False Claims Act investigation."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "civil"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "dated"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The Company received a Civil Investigative Demand, issued by Department of Justice (\"DOJ\") on June 11, 2024 in connection with a False Claims Act investigation."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "demand"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "early"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "equipment"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The Company received a Civil Investigative Demand, issued by Department of Justice (\"DOJ\") on June 11, 2024 in connection with a False Claims Act investigation."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "false"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "given"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The Company received a Civil Investigative Demand, issued by Department of Justice (\"DOJ\") on June 11, 2024 in connection with a False Claims Act investigation."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "investigative"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "manufacturers"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "original"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The Company is cooperating with the DOJ and, at this stage in the investigation, is unable to assess the probability of any outcome or the range of possible loss, if any."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "probability"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The Company is cooperating with the DOJ and, at this stage in the investigation, is unable to assess the probability of any outcome or the range of possible loss, if any."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "range"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The Company is cooperating with the DOJ and, at this stage in the investigation, is unable to assess the probability of any outcome or the range of possible loss, if any."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "stage"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "subsidiary"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "teaming"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The Company is cooperating with the DOJ and, at this stage in the investigation, is unable to assess the probability of any outcome or the range of possible loss, if any."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "unable"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001402057-25-000018",
+  "filed_date": "2025-02-21",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 348,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We are party to various legal proceedings that arise in the ordinary course of our business, which include commercial, intellectual property, employment, tort and other litigation matters. For additional information regarding legal proceedings, refer to Note 16 (Commitments and Contingencies) to the accompanying Consolidated Financial Statements."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 16"
+   },
+   {
+    "characters": 1950,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 4,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The Company is party to various legal proceedings that arise in the ordinary course of its business, which include commercial, intellectual property, employment, tort and other litigation matters. The Company is also subject to audit by federal, state, international, national, provincial and local authorities, and by various partners, group purchasing organizations and customers, including government agencies, relating to purchases and sales under various contracts."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "In addition, the Company is subject to indemnification claims under various contracts. From time to time, certain customers of the Company file voluntary petitions for reorganization or liquidation under the US bankruptcy laws or similar laws of the jurisdictions for the Company's business activities outside of the US. In such cases, certain pre-petition payments received by the Company could be considered preference items and subject to return to the bankruptcy administrator."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "As of December 31, 2024, the Company does not believe that there is a reasonable possibility that any material loss exceeding the amounts already recognized for these proceedings and matters, if any, has been incurred. However, the ultimate resolutions of these proceedings and matters are inherently unpredictable. As such, the Company's Consolidated Financial Statements could be adversely affected in any particular period by the unfavorable resolution of one or more of these proceedings or matters."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "The Company received a Civil Investigative Demand, issued by Department of Justice (\"DOJ\") on June 11, 2024 in connection with a False Claims Act investigation. The DOJ requested information relating to bids the Company submitted for contracts funded in whole or in part by the Schools and Libraries Program (E-Rate Program). The Company is cooperating with the DOJ and, at this stage in the investigation, is unable to assess the probability of any outcome or the range of possible loss, if any."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1402057/000140205725000018/cdw-20241231.htm"
+ },
+ "terms_not_found": [
+  "oems",
+  "agreements",
+  "dated",
+  "early",
+  "equipment",
+  "given",
+  "manufacturers",
+  "original",
+  "subsidiary",
+  "teaming"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "DOJ",
+  "filings_with_mention": 11,
+  "first_mention": {
+   "accession": "0001402057-21-000153",
+   "filed_date": "2021-11-03",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "A subsidiary of the Company received a Civil Investigative Demand dated September 20, 2021 from the US Department of Justice (\"DOJ\") in connection with a False Claims Act investigation. The DOJ has requested information related to teaming agreements with original equipment manufacturers (\"OEMs\"). The Company is cooperating with the request and, given the early stage of the matter, the Company is currently unable to assess the probability of any outcome or the range of possible loss, if any.",
+   "paragraph_id": "par_768d3653ca3f9941",
+   "paragraph_text": "A subsidiary of the Company received a Civil Investigative Demand dated September 20, 2021 from the US Department of Justice (\"DOJ\") in connection with a False Claims Act investigation. The DOJ has requested information related to teaming agreements with original equipment manufacturers (\"OEMs\"). The Company is cooperating with the request and, given the early stage of the matter, the Company is currently unable to assess the probability of any outcome or the range of possible loss, if any.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1402057/000140205721000153/cdw-20210930.htm"
+  },
+  "id": "inq_42f8b43af91b0826",
+  "last_mention": [
+   {
+    "accession": "0001402057-24-000088",
+    "filed_date": "2024-05-01",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "A subsidiary of the Company received a Civil Investigative Demand dated September 20, 2021 from the US Department of Justice (\"DOJ\") in connection with a False Claims Act investigation. The DOJ requested information related to teaming agreements with original equipment manufacturers, and the Company is cooperating with the DOJ.",
+    "paragraph_id": "par_d47cb2eba6adb983",
+    "paragraph_text": "A subsidiary of the Company received a Civil Investigative Demand dated September 20, 2021 from the US Department of Justice (\"DOJ\") in connection with a False Claims Act investigation. The DOJ requested information related to teaming agreements with original equipment manufacturers, and the Company is cooperating with the DOJ.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1402057/000140205724000088/cdw-20240331.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 11,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "DOJ: False Claims Act CID on OEM teaming agreements"
+ },
+ "ticker": "CDW",
+ "truncated": false,
+ "verify_version": "1"
+}

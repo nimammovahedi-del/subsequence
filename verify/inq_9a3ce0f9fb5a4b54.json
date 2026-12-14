@@ -1,0 +1,685 @@
+{
+ "cik": "0001090727",
+ "company_name": "UNITED PARCEL SERVICE INC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "freight"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "The plaintiff in this matter alleges that UPS violated the Uniformed Services Employment and Reemployment Rights Act."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "In August 2016, Spain's National Markets and Competition Commission (\"CNMC\") announced an investigation into 10 companies in the commercial delivery and parcel industry, including UPS, related to alleged nonaggression agreements to allocate customers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "In March 2018, the CNMC adopted a final decision, finding an infringement and imposing an immaterial fine on UPS."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "ups"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "accrual"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "admitting"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "agreed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "already"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "analyses"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "analysis"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "balance"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "changes"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "charge"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "civil"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "For matters as to which we are not able to estimate a possible loss or range of losses, we are not able to determine whether any such loss will have a material impact on our operations or financial condition."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "We do not believe that any loss associated with any such matter will have a material impact on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of loss that may result from this matter or to determine whether such loss, if any, would have a material adverse effect on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of loss that may result from this matter or to determine whether such loss, if any, would have a material adverse effect on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "We do not believe that any loss from this matter would have a material impact on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of losses that may result from these disputes or to determine whether such losses, if any, would have a material impact on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "At this time, we do not believe the financial impact will be material to our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "We do not believe that the eventual resolution of any other matters (either individually or in the aggregate), including any reasonably possible losses in excess of current accruals, will have a material impact on our operations or financial condition."
+    }
+   ],
+   "sentences_with_term": 8,
+   "term": "condition"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "See note 10 to the audited, consolidated financial statements for a discussion of judicial proceedings and other matters arising from the conduct of our business activities."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "consolidated"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "controls"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "denying"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "disagreed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "disclosed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "discussing"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "divestiture"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of loss that may result from this matter or to determine whether such loss, if any, would have a material adverse effect on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of loss that may result from this matter or to determine whether such loss, if any, would have a material adverse effect on our financial condition, results of operations or liquidity."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "effect"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "For matters as to which we are not able to estimate a possible loss or range of losses, we are not able to determine whether any such loss will have a material impact on our operations or financial condition."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "For these matters, we have described the reasons that we are unable to estimate a possible loss or range of losses."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of loss that may result from this matter or to determine whether such loss, if any, would have a material adverse effect on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of loss that may result from this matter or to determine whether such loss, if any, would have a material adverse effect on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of losses that may result from these disputes or to determine whether such losses, if any, would have a material impact on our financial condition, results of operations or liquidity."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "estimate"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "See note 10 to the audited, consolidated financial statements for a discussion of judicial proceedings and other matters arising from the conduct of our business activities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "For matters as to which we are not able to estimate a possible loss or range of losses, we are not able to determine whether any such loss will have a material impact on our operations or financial condition."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "We do not believe that any loss associated with any such matter will have a material impact on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of loss that may result from this matter or to determine whether such loss, if any, would have a material adverse effect on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of loss that may result from this matter or to determine whether such loss, if any, would have a material adverse effect on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "We do not believe that any loss from this matter would have a material impact on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of losses that may result from these disputes or to determine whether such losses, if any, would have a material impact on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "At this time, we do not believe the financial impact will be material to our financial condition, results of operations or liquidity."
+    }
+   ],
+   "sentences_with_term": 9,
+   "term": "financial"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "findings"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "goodwill"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "For matters as to which we are not able to estimate a possible loss or range of losses, we are not able to determine whether any such loss will have a material impact on our operations or financial condition."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "We do not believe that any loss associated with any such matter will have a material impact on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "We do not believe that any loss from this matter would have a material impact on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of losses that may result from these disputes or to determine whether such losses, if any, would have a material impact on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "At this time, we do not believe the financial impact will be material to our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "We do not believe that the eventual resolution of any other matters (either individually or in the aggregate), including any reasonably possible losses in excess of current accruals, will have a material impact on our operations or financial condition."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "impact"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "impairment"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "implemented"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "included"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "informed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "investigated"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "investigating"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "We do not believe that any loss associated with any such matter will have a material impact on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of loss that may result from this matter or to determine whether such loss, if any, would have a material adverse effect on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of loss that may result from this matter or to determine whether such loss, if any, would have a material adverse effect on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "We do not believe that any loss from this matter would have a material impact on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of losses that may result from these disputes or to determine whether such losses, if any, would have a material impact on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "At this time, we do not believe the financial impact will be material to our financial condition, results of operations or liquidity."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "liquidity"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "For matters as to which we are not able to estimate a possible loss or range of losses, we are not able to determine whether any such loss will have a material impact on our operations or financial condition."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "We do not believe that any loss associated with any such matter will have a material impact on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of loss that may result from this matter or to determine whether such loss, if any, would have a material adverse effect on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of loss that may result from this matter or to determine whether such loss, if any, would have a material adverse effect on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "We do not believe that any loss from this matter would have a material impact on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Accordingly, we are not able to estimate a possible loss or range of losses that may result from these disputes or to determine whether such losses, if any, would have a material impact on our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "At this time, we do not believe the financial impact will be material to our financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "We do not believe that the eventual resolution of any other matters (either individually or in the aggregate), including any reasonably possible losses in excess of current accruals, will have a material impact on our operations or financial condition."
+    }
+   ],
+   "sentences_with_term": 8,
+   "term": "material"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "negotiated"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "non-cash"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "penalty"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "possibility"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "practices"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "previously"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001628280-26-008432",
+  "filed_date": "2026-02-17",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 173,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "See note 10 to the audited, consolidated financial statements for a discussion of judicial proceedings and other matters arising from the conduct of our business activities."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 10"
+   },
+   {
+    "characters": 5121,
+    "kind": "contingencies",
+    "method": "ixbrl:LegalMattersAndContingenciesTextBlock",
+    "paragraph_count": 12,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We are involved in a number of judicial proceedings and other matters arising from the conduct of our business."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Although there can be no assurances as to the ultimate outcome, we have generally denied, or believe we have meritorious defenses and will deny, liability in pending matters, including (except as may be otherwise noted herein) the matters described below, and we intend to vigorously defend each matter. We accrue amounts associated with judicial proceedings and other contingencies when and to the extent a loss becomes probable and can be reasonably estimated. The actual costs of resolving legal proceedings may be substantially higher or lower than the amounts accrued on those claims."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "For matters as to which we are not able to estimate a possible loss or range of losses, we are not able to determine whether any such loss will have a material impact on our operations or financial condition. For these matters, we have described the reasons that we are unable to estimate a possible loss or range of losses."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Judicial Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Judicial Proceedings",
+      "text": "We are a defendant in a number of lawsuits filed in state and federal courts containing various class action allegations under state wage-and-hour laws. We do not believe that any loss associated with any such matter will have a material impact on our financial condition, results of operations or liquidity."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Judicial Proceedings",
+      "text": "In July 2023, Baker v. United Parcel Service, Inc. (DE) and United Parcel Service, Inc. (OH) was certified as a class action in federal court in the Eastern District of Washington. The plaintiff in this matter alleges that UPS violated the Uniformed Services Employment and Reemployment Rights Act. We are vigorously defending ourselves in this matter and believe that we have a number of meritorious defenses, and there are unresolved questions of law and fact that could be important to the ultimate resolution of this matter. Accordingly, we are not able to estimate a possible loss or range of loss that may result from this matter or to determine whether such loss, if any, would have a material adverse effect on our financial condition, results of operations or liquidity."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Judicial Proceedings",
+      "text": "In December 2025, Malone et al. v. United Parcel Service Inc. (OH) was certified as a class action in federal court in the Eastern District of Pennsylvania. The plaintiffs filed this action alleging entitlement to overtime under the Pennsylvania Minimum Wage Act, seeking allegedly unpaid wages. We are vigorously defending ourselves in this matter. We believe that we have meritorious defenses, and there are unresolved questions of law and fact that could be important to the ultimate resolution of this matter. Accordingly, we are not able to estimate a possible loss or range of loss that may result from this matter or to determine whether such loss, if any, would have a material adverse effect on our financial condition, results of operations or liquidity."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Other Matters",
+      "text": "In August 2016, Spain's National Markets and Competition Commission (\"CNMC\") announced an investigation into 10 companies in the commercial delivery and parcel industry, including UPS, related to alleged nonaggression agreements to allocate customers. In May 2017, we received a Statement of Objections issued by the CNMC. In July 2017, we received a Proposed Decision from the CNMC. In March 2018, the CNMC adopted a final decision, finding an infringement and imposing an immaterial fine on UPS. We appealed the decision. In December 2022, a trial court ruled against us. We have filed an appeal before the Spanish Supreme Court. We are vigorously defending ourselves and believe that we have a number of meritorious defenses. There are also unresolved questions of law that could be important to the ultimate resolution of this matter. We do not believe that any loss from this matter would have a material impact on our financial condition, results of operations or liquidity."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Other Matters",
+      "text": "We are a party to various other matters that arose in the normal course of business. These include disputes with government authorities in various jurisdictions over the imposition of duties, fines, taxes and assessments from time to time. We are vigorously defending ourselves and believe that we have a number of meritorious defenses in these disputes. There are also unresolved questions of law that could be important to the ultimate resolution of these disputes. Accordingly, we are not able to estimate a possible loss or range of losses that may result from these disputes or to determine whether such losses, if any, would have a material impact on our financial condition, results of operations or liquidity."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Other Matters",
+      "text": "On November 4, 2025, one of our MD-11 cargo aircraft was involved in an accident at Louisville Muhammad Ali International Airport. At this time, we do not believe the financial impact will be material to our financial condition, results of operations or liquidity."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Other Matters",
+      "text": "We do not believe that the eventual resolution of any other matters (either individually or in the aggregate), including any reasonably possible losses in excess of current accruals, will have a material impact on our operations or financial condition."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026008432/ups-20251231.htm"
+ },
+ "terms_not_found": [
+  "freight",
+  "accrual",
+  "admitting",
+  "agreed",
+  "already",
+  "analyses",
+  "analysis",
+  "balance",
+  "changes",
+  "charge",
+  "civil",
+  "controls",
+  "denying",
+  "disagreed",
+  "disclosed",
+  "discussing",
+  "divestiture",
+  "findings",
+  "goodwill",
+  "impairment",
+  "implemented",
+  "included",
+  "informed",
+  "investigated",
+  "investigating",
+  "negotiated",
+  "non-cash",
+  "penalty",
+  "possibility",
+  "practices",
+  "previously"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "SEC",
+  "filings_with_mention": 4,
+  "first_mention": {
+   "accession": "0001090727-24-000028",
+   "filed_date": "2024-05-03",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "The Securities and Exchange Commission (the \"SEC\") has been investigating our controls and practices surrounding impairment analyses in connection with the sale of UPS Freight in April 2021. Such analysis led to a non-cash goodwill impairment charge being recorded during the quarter ended December 31, 2020. Since March 2024, when the SEC staff informed the Company that it disagreed with the timing of the impairment, the Company has been discussing with the SEC staff the possibility of reaching a negotiated resolution. Although the Company cannot predict the ultimate outcome of the investigation with certainty, it believes the resolution of the SEC investigation will not have a material effect on the Company's financial condition, results of operations or liquidity. An accrual representing our best estimate of the impact of this regulatory matter is included in our consolidated balance sheet at March 31, 2024.",
+   "paragraph_id": "par_fa2ecf9f5db0011a",
+   "paragraph_text": "The Securities and Exchange Commission (the \"SEC\") has been investigating our controls and practices surrounding impairment analyses in connection with the sale of UPS Freight in April 2021. Such analysis led to a non-cash goodwill impairment charge being recorded during the quarter ended December 31, 2020. Since March 2024, when the SEC staff informed the Company that it disagreed with the timing of the impairment, the Company has been discussing with the SEC staff the possibility of reaching a negotiated resolution. Although the Company cannot predict the ultimate outcome of the investigation with certainty, it believes the resolution of the SEC investigation will not have a material effect on the Company's financial condition, results of operations or liquidity. An accrual representing our best estimate of the impact of this regulatory matter is included in our consolidated balance sheet at March 31, 2024.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072724000028/ups-20240331.htm"
+  },
+  "id": "inq_9a3ce0f9fb5a4b54",
+  "last_mention": [
+   {
+    "accession": "0001090727-25-000019",
+    "filed_date": "2025-02-18",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "As previously disclosed, the Securities and Exchange Commission (the \"SEC\") had investigated our controls and practices surrounding impairment analyses in connection with the divestiture of UPS Freight in April 2021. Such analysis led to a non-cash goodwill impairment charge being recorded during the quarter ended December 31, 2020. In March 2024, the SEC staff informed the Company that it disagreed with the timing of the impairment. The Company reached a negotiated resolution with the SEC, without admitting or denying the SEC's findings. In connection therewith, the Company agreed to pay a civil penalty, and agreed to remedial actions, training and process changes, many of which have already been implemented. The resolution did not have a material effect on the Company's financial condition, results of operations or liquidity.",
+    "paragraph_id": "par_a644b590d561803c",
+    "paragraph_text": "As previously disclosed, the Securities and Exchange Commission (the \"SEC\") had investigated our controls and practices surrounding impairment analyses in connection with the divestiture of UPS Freight in April 2021. Such analysis led to a non-cash goodwill impairment charge being recorded during the quarter ended December 31, 2020. In March 2024, the SEC staff informed the Company that it disagreed with the timing of the impairment. The Company reached a negotiated resolution with the SEC, without admitting or denying the SEC's findings. In connection therewith, the Company agreed to pay a civil penalty, and agreed to remedial actions, training and process changes, many of which have already been implemented. The resolution did not have a material effect on the Company's financial condition, results of operations or liquidity.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072725000019/ups-20241231.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 4,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "SEC: goodwill impairment controls after UPS Freight sale"
+ },
+ "ticker": "UPS",
+ "truncated": false,
+ "verify_version": "1"
+}

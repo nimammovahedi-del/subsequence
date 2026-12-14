@@ -1,0 +1,384 @@
+{
+ "cik": "0001534701",
+ "company_name": "Phillips 66",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$300000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "300"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "artesia"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "confer"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "dcp"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "eunice"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "gas"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "mexico"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "natural"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "During the fourth quarter of 2025, there were no new matters and two material developments with respect to matters previously reported."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "On August 25, 2025, Phillips 66 Company filed three post-trial motions requesting that the Propel Court render judgment in favor of Phillips 66 Company, grant a new trial, and/or reduce the damages award."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "As we learn new facts concerning contingencies, we reassess our position both with respect to accrued liabilities and other potential exposures."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Based on professional judgment and experience in using these litigation management tools and available information about current developments in all our cases, our legal organization regularly assesses the adequacy of current accruals and determines if adjustment of existing accruals, or establishment of new accruals, is required."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "On August 25, 2025, Phillips 66 Company filed three post-trial motions requesting that the Propel Court render judgment in favor of Phillips 66 Company, grant a new trial, and/or reduce the damages award."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "new"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "nov"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "ooooa"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "opportunity"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "plants"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "We have contingent liabilities resulting from throughput agreements with pipeline and processing companies not associated with financing arrangements."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "processing"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "subpart"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "violation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$1.9m"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001534701-26-000006",
+  "filed_date": "2026-02-20",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 5334,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 8,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "From time to time, we may be involved in litigation and claims arising out of our operations in the normal course of business. Additionally, we have elected a $1 million threshold to disclose certain proceedings arising under federal, state or local environmental laws when a governmental authority is a party to the proceedings. Except as previously reported, we do not believe we are subject to any matters, individually or in the aggregate, that would have a material adverse effect on our business, financial condition, results of operations or cash flows. During the fourth quarter of 2025, there were no new matters and two material developments with respect to matters previously reported."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Further, our U.S. refineries are implementing two separate consent decrees, regarding alleged violations of the Federal Clean Air Act, with the EPA, five states and one local air pollution agency. Some of the requirements and limitations contained in the decrees provide for stipulated penalties for violations. Stipulated penalties under the decrees are not automatic, but must be requested by one of the agency signatories. As part of periodic reports under the decrees or other reports required by permits or regulations, we occasionally report matters that could be subject to a request for stipulated penalties. If a specific request for stipulated penalties meeting the reporting threshold set forth in SEC rules is made pursuant to these decrees based on a given reported exceedance, we will separately report that matter and the amount of the proposed penalty."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Matters Previously Reported (unresolved or resolved since the quarterly report on Form 10-Q for the quarterly period ended September 30, 2025)"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "In November 2024, Phillips 66 Company received an indictment from a federal grand jury in the United States District Court for the Central District of California alleging two counts of negligently violating the Clean Water Act and four counts of knowingly violating the Clean Water Act at the Carson portion of its Los Angeles Refinery. The matter relates to alleged wastewater permit violations. On January 20, 2026, a Deferred Prosecution Agreement was entered obligating Phillips 66 to pay an $8 million penalty to the U.S. Government and $28,572 in restitution to the Los Angeles County Sanitation Districts, update certain policies and training related to Clean Water Act compliance, and conduct auditing relating to Clean Water Act compliance at two operating facilities."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "As described further in the \"Legal Proceedings\" section of Note 18-Contingencies and Commitments, in the Notes to Consolidated Financial Statements, on February 17, 2022, Propel Fuels, Inc. (Propel Fuels) filed a lawsuit in the Superior Court of California, County of Alameda (the Propel Court), alleging that Phillips 66 Company misappropriated trade secrets related to Propel Fuels' renewable fuels business during and after due diligence. On October 16, 2024, a jury returned a verdict against Phillips 66 Company for $604.9 million in compensatory damages and issued a willfulness finding. Based on the willfulness finding, Propel Fuels asked the Propel Court to award $1.2 billion in exemplary damages, and Phillips 66 Company filed a brief in opposition to that request. A hearing on exemplary damages was held on March 4, 2025, and the Propel Court awarded Propel Fuels $195 million in exemplary damages on July 30, 2025. On August 5, 2025, the Propel Court entered a final judgment against Phillips 66 Company in the amount of $833 million. The judgment includes the $604.9 million jury verdict, $195 million of exemplary damages, and $33.3 million of pre-judgment interest at 7%. Post-judgment interest of 10% is accruing from the date of the final judgment. On August 25, 2025, Phillips 66 Company filed three post-trial motions requesting that the Propel Court render judgment in favor of Phillips 66 Company, grant a new trial, and/or reduce the damages award. On October 20, 2025, the Propel Court denied Phillips 66 Company's motions. On November 14, 2025, Phillips 66 Company filed its Notice of Appeal, which has been assigned to Division Two of the First District Court of Appeal. Separately, on October 24, 2025, Propel Fuels filed additional motions with the Propel Court seeking attorney's fees and costs. Phillips 66 Company filed its opposition to that request on January 13, 2026, and once the record on this issue is complete, the Propel Court will rule on these motions. Phillips 66 Company denies any wrongdoing and intends to vigorously defend its position. While Phillips 66 Company believes the jury verdict is not legally or factually supported, there can be no assurances that such defense efforts will be successful. Until the final resolution of this matter, we may be exposed to losses in excess of the amount recorded, and such amounts may have a material adverse effect on our financial position."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Dakota Access, LLC (Dakota Access) and Energy Transfer Crude Oil Company, LLC (ETCO)"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Dakota Access, LLC (Dakota Access) and Energy Transfer Crude Oil Company, LLC (ETCO)",
+      "text": "See the \"Dakota Access, LLC (Dakota Access) and Energy Transfer Crude Oil Company, LLC (ETCO)\" section of Note 9-Investments, Loans and Long-Term Receivables."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Dakota Access, LLC (Dakota Access) and Energy Transfer Crude Oil Company, LLC (ETCO)",
+      "text": "See Note 18-Contingencies and Commitments, in the Notes to Consolidated Financial Statements for additional information regarding Legal Proceedings and other regulatory actions."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 11069,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 14,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "A number of lawsuits involving a variety of claims that arose in the ordinary course of business have been filed against us or are subject to indemnifications provided by us. We also may be required to remove or mitigate the effects on the environment of the placement, storage, disposal or release of certain chemical, mineral and petroleum substances at various active and inactive sites. We regularly assess the need for financial recognition or disclosure of these contingencies. In the case of all known contingencies (other than those related to income taxes), we accrue a liability when the loss is probable and the amount is reasonably estimable. If a range of amounts can be reasonably estimated and no amount within the range is a better estimate than any other amount, then the minimum of the range is accrued. We do not reduce these liabilities for potential insurance or third-party recoveries. If applicable, we accrue receivables for probable insurance or other third-party recoveries. In the case of income tax-related contingencies, we use a cumulative probability-weighted loss accrual in cases where sustaining a tax position is uncertain. See Note 25-Income Taxes for additional information about income-tax-related contingencies."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Other than with respect to the legal matters described herein, based on currently available information, we believe it is remote that future costs related to known contingent liability exposures will exceed current accruals by an amount that would have a material adverse impact on our consolidated financial statements. As we learn new facts concerning contingencies, we reassess our position both with respect to accrued liabilities and other potential exposures. Estimates particularly sensitive to future changes include contingent liabilities recorded for environmental remediation, tax and legal matters. Estimated future environmental remediation costs are subject to change due to such factors as the uncertain magnitude of cleanup costs, the unknown time and extent of such remedial actions that may be required, and the determination of our liability in proportion to that of other potentially responsible parties. Estimated future costs related to tax and legal matters are subject to change as events evolve and as additional information becomes available during the administrative and litigation processes."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Environmental"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Environmental",
+      "text": "We are subject to international, federal, state and local environmental laws and regulations. When we prepare our consolidated financial statements, we record accruals for environmental liabilities based on management's best estimates, using information available at the time. We measure estimates and base contingent liabilities on currently available facts, existing technology and presently enacted laws and regulations, taking into account stakeholder and business considerations. When measuring contingent environmental liabilities, we also consider our prior experience in remediation of contaminated sites, other companies' cleanup experience, and data released by the Environmental Protection Agency (EPA) or other organizations. We consider unasserted claims in our determination of environmental liabilities, and we accrue them in the period they are both probable and reasonably estimable."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Environmental",
+      "text": "Although liability for environmental remediation costs is generally joint and several for federal sites and frequently so for state sites, we are usually only one of many companies alleged to have liability at a particular site. Due to such joint and several liabilities, we could be responsible for all cleanup costs related to any site at which we have been designated as a potentially responsible party. We have been successful to date in sharing cleanup costs with other financially sound companies. Many of the sites for which we are potentially responsible are still under investigation by the EPA or the state agencies concerned. Prior to actual cleanup, those potentially responsible normally assess the site conditions, apportion responsibility and determine the appropriate remediation. In some instances, we may have no liability or may attain a settlement of liability. Where it appears that other potentially responsible parties may be financially unable to bear their proportional share, we consider this inability in estimating our potential liability, and we adjust our accruals accordingly. As a result of various acquisitions in the past, we assumed certain environmental obligations. Some of these environmental obligations are mitigated by indemnifications made by others for our benefit, although some of the indemnifications are subject to dollar and time limits."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Environmental",
+      "text": "We are currently participating in environmental assessments and cleanups at numerous federal Superfund and comparable state sites. After an assessment of environmental exposures for cleanup and other costs, we make accruals on an undiscounted basis (except those pertaining to sites acquired in a business combination, which we record on a discounted basis) for planned investigation and remediation activities for sites where it is probable future costs will be incurred and these costs can be reasonably estimated. We have not reduced these accruals for possible insurance recoveries. In the future, we may be involved in additional environmental assessments, cleanups and proceedings. See Note 13-Asset Retirement Obligations and Accrued Environmental Costs, for a summary of our accrued environmental liabilities."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Legal Proceedings",
+      "text": "Our legal organization applies its knowledge, experience and professional judgment to the specific characteristics of our cases, employing a litigation management process to manage and monitor the legal proceedings against us. Our process facilitates the early evaluation and quantification of potential exposures in individual cases and enables the tracking of those cases that have been scheduled for trial and/or mediation. Based on professional judgment and experience in using these litigation management tools and available information about current developments in all our cases, our legal organization regularly assesses the adequacy of current accruals and determines if adjustment of existing accruals, or establishment of new accruals, is required."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Legal Proceedings",
+      "text": "In late 2017, as part of Phillips 66 Company's evaluation of various opportunities in the renewable fuels business, Phillips 66 Company engaged with Propel Fuels, Inc. (Propel Fuels), a California company that distributes E85 and other alternative fuels through fueling kiosks. Ultimately, the parties were not able to reach an agreement, and negotiations were terminated in August 2018. On February 17, 2022, Propel Fuels filed a lawsuit in the Superior Court of California, County of Alameda (the Propel Court), alleging that Phillips 66 Company misappropriated trade secrets related to Propel Fuels' renewable fuels business during and after due diligence. On October 16, 2024, a jury returned a verdict against Phillips 66 Company for $604.9 million in compensatory damages and issued a willfulness finding. Based on the willfulness finding, Propel Fuels asked the Propel Court to award $1.2 billion in exemplary damages, and Phillips 66 Company filed a brief in opposition to that request. A hearing on exemplary damages was held on March 4, 2025, and the Propel Court awarded Propel Fuels $195 million in exemplary damages on July 30, 2025. On August 5, 2025, the Propel Court entered a final judgment against Phillips 66 Company in the amount of $833 million. The judgment includes the $604.9 million jury verdict, $195 million of exemplary damages, and $33.3 million of pre-judgment interest at 7%. Post-judgment interest of 10% is accruing from the date of the final judgment. On August 25, 2025, Phillips 66 Company filed three post-trial motions requesting that the Propel Court render judgment in favor of Phillips 66 Company, grant a new trial, and/or reduce the damages award. On October 20, 2025, the Propel Court denied Phillips 66 Company's motions. On November 14, 2025, Phillips 66 Company filed its Notice of Appeal, which has been assigned to Division Two of the First District Court of Appeal. Separately, on October 24, 2025, Propel Fuels filed additional motions with the Propel Court seeking attorney's fees and costs. Phillips 66 Company filed its opposition to that request on January 13, 2026, and once the record on this issue is complete, the Propel Court will rule on these motions. Phillips 66 Company denies any wrongdoing and intends to vigorously defend its position. As a result of the August 2025 final judgment and the October 2024 jury verdict, we recorded $262 million and $604.9 million of expense for the years ended December 31, 2025 and 2024, respectively, which are included within the \"Selling, general and administrative expenses\" line on our consolidated statement of income and reported in the M&S segment. Therefore, our recorded accruals totaling $867 million and $604.9 million as of December 31, 2025 and 2024, respectively, are reflected as \"Other liabilities and deferred credits\" on our consolidated balance sheet. However, it is reasonably possible that the estimate of the loss could change based on the progression of the case, including the appeals process. If information were to become available that would allow us to reasonably estimate a range of potential exposure in an amount higher or lower than the amount already accrued, we would adjust our accrued liabilities accordingly. While Phillips 66 Company believes the jury verdict is not legally or factually supported, there can be no assurances that such defense efforts will be successful. Until the final resolution of this matter, we may be exposed to losses in excess of the amount recorded, and such amounts may have a material adverse effect on our financial position."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Other Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Other Contingencies",
+      "text": "We have contingent liabilities resulting from throughput agreements with pipeline and processing companies not associated with financing arrangements. Under these agreements, we may be required to provide any such company with additional funds through advances and penalties for fees related to throughput capacity not utilized."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Other Contingencies",
+      "text": "At December 31, 2025, we had performance obligations secured by letters of credit and bank guarantees of $326 million related to various purchase and other commitments incident to the ordinary conduct of business."
+     },
+     {
+      "heading": true,
+      "ord": 12,
+      "text": "Long-Term Throughput Agreements and Take-or-Pay Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Long-Term Throughput Agreements and Take-or-Pay Agreements",
+      "text": "We have certain throughput agreements and take-or-pay agreements in support of third-party financing arrangements. The agreements typically provide for crude oil transportation to be used in the ordinary course of our business. At December 31, 2025, the estimated aggregate future payments under these agreements were on average $315 million per year for each year from 2026 through 2030 and $54 million in aggregate for all years after 2030. For the years ended December 31, 2025, 2024 and 2023, total payments under these agreements were $316 million, $319 million and $319 million, respectively."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000006/psx-20251231.htm"
+ },
+ "terms_not_found": [
+  "$300000",
+  "000",
+  "300",
+  "artesia",
+  "confer",
+  "dcp",
+  "eunice",
+  "gas",
+  "mexico",
+  "natural",
+  "nov",
+  "ooooa",
+  "opportunity",
+  "plants",
+  "subpart",
+  "violation",
+  "$1.9m"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0001534701-24-000166",
+   "filed_date": "2024-10-29",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "On May 12, 2023, the US Environmental Protection Agency (EPA), Region 6, sent DCP a Notice of Violation and Opportunity to Confer regarding alleged violations of 40 C.F.R. Part 60, Subpart OOOOa (NOV). The NOV alleges non-compliances at the Artesia and Eunice Natural Gas Processing Plants in New Mexico. In the third quarter of 2024, EPA proposed a settlement of the matter that would include injunctive relief with regards to implementation of Subpart OOOOa and an administrative penalty in excess of $300,000. The Parties remain in ongoing discussion of their respective understanding of the facts and the associated level of penalty. Resolution is anticipated by the first quarter of 2025.",
+   "paragraph_id": "par_b7d4ad54e892f283",
+   "paragraph_text": "On May 12, 2023, the US Environmental Protection Agency (EPA), Region 6, sent DCP a Notice of Violation and Opportunity to Confer regarding alleged violations of 40 C.F.R. Part 60, Subpart OOOOa (NOV). The NOV alleges non-compliances at the Artesia and Eunice Natural Gas Processing Plants in New Mexico. In the third quarter of 2024, EPA proposed a settlement of the matter that would include injunctive relief with regards to implementation of Subpart OOOOa and an administrative penalty in excess of $300,000. The Parties remain in ongoing discussion of their respective understanding of the facts and the associated level of penalty. Resolution is anticipated by the first quarter of 2025.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470124000166/psx-20240930.htm"
+  },
+  "id": "inq_94555aca23d9c526",
+  "last_mention": [
+   {
+    "accession": "0001534701-25-000074",
+    "filed_date": "2025-02-21",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "On May 12, 2023, the EPA, Region 6, sent DCP a Notice of Violation and Opportunity to Confer regarding alleged violations of 40 C.F.R. Part 60, Subpart OOOOa (NOV). The NOV alleged non-compliances at the Artesia and Eunice Natural Gas Processing Plants in New Mexico. This matter was resolved in the fourth quarter of 2024 with an agreement to implement scheduled corrective actions and pay a penalty of $1.9 million.",
+    "paragraph_id": "par_913a3fd31c32f68c",
+    "paragraph_text": "On May 12, 2023, the EPA, Region 6, sent DCP a Notice of Violation and Opportunity to Confer regarding alleged violations of 40 C.F.R. Part 60, Subpart OOOOa (NOV). The NOV alleged non-compliances at the Artesia and Eunice Natural Gas Processing Plants in New Mexico. This matter was resolved in the fourth quarter of 2024 with an agreement to implement scheduled corrective actions and pay a penalty of $1.9 million.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470125000074/psx-20241231.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA: New Mexico gas plants Subpart OOOOa notice of violation"
+ },
+ "ticker": "PSX",
+ "truncated": false,
+ "verify_version": "1"
+}

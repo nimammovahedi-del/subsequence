@@ -1,0 +1,192 @@
+{
+ "cik": "0000047111",
+ "company_name": "HERSHEY CO",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "canada"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "canadian"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "competition"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "hershey"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000047111-17-000005",
+  "filed_date": "2017-02-21",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 597,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The Company is subject to certain legal proceedings and claims arising out of the ordinary course of our business, which cover a wide range of matters including trade regulation, product liability, advertising, contracts, environmental issues, patent and trademark matters, labor and employment matters and tax. While it is not feasible to predict or determine the outcome of such proceedings and claims with certainty, in our opinion these matters, both individually and in the aggregate, are not expected to have a material effect on our financial condition, results of operations or cash flows."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 3623,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 11,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We enter into certain obligations for the purchase of raw materials. These obligations are primarily in the form of forward contracts for the purchase of raw materials from third-party brokers and dealers. These contracts minimize the effect of future price fluctuations by fixing the price of part or all of these purchase obligations. Total obligations consisted of fixed price contracts for the purchase of commodities and unpriced contracts that were valued using market prices as of December 31, 2016."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "The cost of commodities associated with the unpriced contracts is variable as market prices change over future periods. We mitigate the variability of these costs to the extent that we have entered into commodities futures contracts or other commodity derivative instruments to hedge our costs for those periods. Increases or decreases in market prices are offset by gains or losses on commodities futures contracts or other commodity derivative instruments. Taking delivery of and making payments for the specific commodities for use in the manufacture of finished goods satisfies our obligations under the forward purchase contracts. For each of the three years in the period ended December 31, 2016, we satisfied these obligations by taking delivery of and making payment for the specific commodities."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "As of December 31, 2016, we had entered into agreements for the purchase of raw materials with various suppliers. Subject to meeting our quality standards, the purchase obligations covered by these agreements were as follows as of December 31, 2016:"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "In millions of dollars | 2017 | 2018 | 2019 | 2020\nPurchase obligations | $ | 1,282.2 | $ | 240.5 | $ | 36.0 | $ | -"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "We also have commitments under various operating lease arrangements. Future minimum payments under lease arrangements with a remaining term in excess of one year were as follows as of December 31, 2016:"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "In millions of dollars | 2017 | 2018 | 2019 | 2020 | 2021 | Thereafter\nFuture minimum rental payments | $ | 11.7 | $ | 13.7 | $ | 12.4 | $ | 10.9 | $ | 10.8 | $ | 189.0"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "Future minimum rental payments reflect commitments under non-cancelable operating leases primarily for offices, retail stores, warehouse and distribution facilities. Total rent expense for the years ended December 31, 2016, 2015 and 2014 was $20,330, $19,754 and $21,423, respectively, including short-term rentals."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Environmental contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Environmental contingencies",
+      "text": "We have a number of facilities that contain varying amounts of asbestos in certain locations within the facilities. Our asbestos management program is compliant with current applicable regulations, which require that we handle or dispose of asbestos in a special manner if such facilities undergo major renovations or are demolished. We do not have sufficient information to estimate the fair value of any asset retirement obligations related to these facilities. We cannot specify the settlement date or range of potential settlement dates and, therefore, sufficient information is not available to apply an expected present value technique. We expect to maintain the facilities with repairs and maintenance activities that would not involve or require the removal of significant quantities of asbestos."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Legal contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Legal contingencies",
+      "text": "We are subject to various pending or threatened legal proceedings and claims that arise in the ordinary course of our business. While it is not feasible to predict or determine the outcome of such proceedings and claims with certainty, in our opinion these matters, both individually and in the aggregate, are not expected to have a material effect on our financial condition, results of operations or cash flows."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "13. COMMITMENTS AND CONTINGENCIES",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/47111/000004711117000005/a2016_formx10-kq4.htm"
+ },
+ "terms_not_found": [
+  "canada",
+  "canadian",
+  "competition",
+  "hershey"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "Competition Bureau of Canada; DOJ",
+  "filings_with_mention": 1,
+  "first_mention": {
+   "accession": "0000047111-16-000095",
+   "filed_date": "2016-02-26",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "In 2007, the Competition Bureau of Canada began an inquiry into alleged violations of the Canadian Competition Act in the sale and supply of chocolate products sold in Canada between 2002 and 2008 by members of the confectionery industry, including Hershey Canada, Inc. The U.S. Department of Justice also notified the Company in 2007 that it had opened an inquiry, but has not requested any information or documents.",
+   "paragraph_id": "par_4e27129b509906c3",
+   "paragraph_text": "In 2007, the Competition Bureau of Canada began an inquiry into alleged violations of the Canadian Competition Act in the sale and supply of chocolate products sold in Canada between 2002 and 2008 by members of the confectionery industry, including Hershey Canada, Inc. The U.S. Department of Justice also notified the Company in 2007 that it had opened an inquiry, but has not requested any information or documents.",
+   "url": "https://www.sec.gov/Archives/edgar/data/47111/000004711116000095/a2015_formx10-kq4.htm"
+  },
+  "id": "inq_09dbabb0685bdcb9",
+  "last_mention": [
+   {
+    "accession": "0000047111-16-000095",
+    "filed_date": "2016-02-26",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "In 2007, the Competition Bureau of Canada began an inquiry into alleged violations of the Canadian Competition Act in the sale and supply of chocolate products sold in Canada between 2002 and 2008 by members of the confectionery industry, including Hershey Canada, Inc. The U.S. Department of Justice also notified the Company in 2007 that it had opened an inquiry, but has not requested any information or documents.",
+    "paragraph_id": "par_4e27129b509906c3",
+    "paragraph_text": "In 2007, the Competition Bureau of Canada began an inquiry into alleged violations of the Canadian Competition Act in the sale and supply of chocolate products sold in Canada between 2002 and 2008 by members of the confectionery industry, including Hershey Canada, Inc. The U.S. Department of Justice also notified the Company in 2007 that it had opened an inquiry, but has not requested any information or documents.",
+    "url": "https://www.sec.gov/Archives/edgar/data/47111/000004711116000095/a2015_formx10-kq4.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 1,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Competition Bureau of Canada and DOJ: chocolate pricing inquiry"
+ },
+ "ticker": "HSY",
+ "truncated": false,
+ "verify_version": "1"
+}

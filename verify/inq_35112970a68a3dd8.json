@@ -1,0 +1,679 @@
+{
+ "cik": "0001140536",
+ "company_name": "WILLIS TOWERS WATSON PLC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 60,
+     "sentence": "Aviation Broking Competition Investigations"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 62,
+     "sentence": "In October 2017, the European Commission ('Commission') disclosed to us that it has initiated civil investigation proceedings in respect of a suspected infringement of E.U. competition rules involving several broking firms, including our principal U.K. broking subsidiary and one of its parent entities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 63,
+     "sentence": "When the Commission initiated these proceedings, the FCA closed its related competition investigation, but still retained jurisdiction over broking regulatory matters arising from this conduct."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 68,
+     "sentence": "In September 2017, the FCA announced that it would make a referral with respect to the investment consulting industry to the U.K. Competition & Markets Authority (the 'CMA')."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 69,
+     "sentence": "The CMA released its final report on December 12, 2018, finding that there is an adverse effect on competition."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "competition"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Guarantees issued by certain of Willis Towers Watson's subsidiaries with respect to the senior notes and credit facilities are discussed in Note 11 - Debt and Note 23 - Financial Information for Issuers and Other Guarantor Subsidiaries."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "We do not expect the impact of claims or demands not described below to be material to the Company's consolidated financial statements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "On the basis of current information, the Company does not expect that the actual claims, lawsuits and other proceedings to which it is subject, or potential claims, lawsuits, and other proceedings relating to matters of which it is aware, will ultimately have a material adverse effect on its financial condition, results of operations or liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "Stanford Financial Group"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "The Company has been named as a defendant in 15 similar lawsuits relating to the collapse of The Stanford Financial Group ('Stanford'), for which Willis of Colorado, Inc. acted as broker of record on certain lines of insurance."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 56,
+     "sentence": "The parties to the Settlement Agreement are Ralph S. Janvey (in his capacity as the Court-appointed receiver (the 'Receiver') for The Stanford Financial Group and its affiliated entities in receivership (collectively, 'Stanford')), the Official Stanford Investors Committee, Samuel Troice, Martha Diaz, Paula Gilly-Flores, Punga Punga Financial, Ltd., Manuel Canabal, Daniel Gomez Ferreiro and Promotora Villa Marina, C.A. (collectively, 'Plaintiffs'), on the one hand, and Willis Towers Watson Public Limited Company (formerly Willis Group Holdings Public Limited Company), Willis Limited, Willis North America Inc., Willis of Colorado, Inc. and the Willis associate referenced above (collectively, [TRUNCATED: 699 of 733 characters shown]"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 61,
+     "sentence": "In April 2017, the Financial Conduct Authority ('FCA') informed Willis Limited, our U.K. broking subsidiary, that it had opened a formal investigation into possible agreements/concerted practices in the aviation broking sector."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 69,
+     "sentence": "The costs associated with these remedies are not expected to have a material impact on the Company's consolidated financial statements."
+    }
+   ],
+   "sentences_with_term": 8,
+   "term": "financial"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "london"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 64,
+     "sentence": "The KFTC has since requested information related to, among other topics, the aviation and aerospace insurance brokerage market and exchanges of information between brokers about insurance policies."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "market"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 68,
+     "sentence": "In September 2017, the FCA announced that it would make a referral with respect to the investment consulting industry to the U.K. Competition & Markets Authority (the 'CMA')."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "markets"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "The disclosure called for by Item 3 regarding our legal proceedings is incorporated by reference herein from Note 15 - Commitments and Contingencies, within Item 8 in this Annual Report on Form 10-K."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "reference"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "study"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "The terms of this insurance vary by policy year."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 56,
+     "sentence": "On or about August 31, 2016, the parties to the settlement signed a formal Settlement Agreement memorializing the terms of the settlement as originally set forth in the Settlement Term Sheet."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 56,
+     "sentence": "Under the terms of the Settlement Agreement, the parties agreed to settle and dismiss the Janvey and Troice actions (collectively, the 'Actions') and all current or future claims arising from or related to Stanford in exchange for a one-time cash payment to the Receiver by the Company of $120 million to be distributed to all Stanford investors who have claims recognized by the Receiver pursuant to the distribution plan in place at the time the payment is made."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 57,
+     "sentence": "The terms of the bar orders therefore would prohibit all Stanford-related litigation described above, and not just the Actions, but including any pending matters and any actions that may be brought in the future."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 66,
+     "sentence": "Given the status of the investigations by the Commission and CADE, the Company is currently unable to assess the terms on which they will be resolved, or any other regulatory matter or civil claims emanating from the conduct being investigated, will be resolved, and thus is unable to provide an estimate of the reasonably possible loss or range of loss."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "terms"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "wholesale"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001564590-20-006736",
+  "filed_date": "2020-02-26",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 326,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "From time to time, we are party to various lawsuits, arbitrations or mediations that arise in the ordinary course of business. The disclosure called for by Item 3 regarding our legal proceedings is incorporated by reference herein from Note 15 - Commitments and Contingencies, within Item 8 in this Annual Report on Form 10-K."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 15"
+   },
+   {
+    "characters": 46098,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 70,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Guarantees",
+      "text": "Guarantees issued by certain of Willis Towers Watson's subsidiaries with respect to the senior notes and credit facilities are discussed in Note 11 - Debt and Note 23 - Financial Information for Issuers and Other Guarantor Subsidiaries."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Guarantees",
+      "text": "Certain of Willis Towers Watson's subsidiaries have given the landlords of some leasehold properties occupied by the Company in the U.K. and the U.S. guarantees with respect to the performance of the lease obligations of the subsidiary holding the lease. The operating lease obligations subject to such guarantees amounted to $536 million and $570 million at December 31, 2019 and 2018, respectively. The capital lease obligations subject to such guarantees amounted to $6 million and $7 million at December 31, 2019 and 2018, respectively."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Acquisition liabilities"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Acquisition liabilities",
+      "text": "The Company has deferred and contingent consideration due to be paid on existing acquisitions until 2021 totaling $38 million at December 31, 2019. Total deferred and contingent consideration paid during the year ended December 31, 2019 was $57 million."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Other contractual obligations"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Other contractual obligations",
+      "text": "For certain subsidiaries and associates, the Company has the right to purchase shares (a call option) from co-shareholders at various dates in the future. In addition, the co-shareholders of certain subsidiaries and associates have the right to sell their shares (a put option) to the Company at various dates in the future. Generally, the exercise price of such put options and call options is formula-based (using revenue and earnings) and is designed to reflect fair value. Based on current projections of profitability and exchange rates, and assuming the put options are exercised, the potential amount payable from these options is not expected to exceed $38 million."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Other contractual obligations",
+      "text": "Additionally, the Company has capital commitments with Trident V Parallel Fund, LP, an investment fund managed by Stone Point Capital, and Dowling Capital Partners I, LP. At December 31, 2019, the Company is obligated to make capital contributions of approximately $2 million, collectively, to these funds."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Indemnification Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Indemnification Agreements",
+      "text": "Willis Towers Watson has various agreements which provide that it may be obligated to indemnify the other party to the agreement with respect to certain matters. Generally, these indemnification provisions are included in contracts arising in the normal course of business and in connection with the purchase and sale of certain businesses. Although it is not possible to predict the maximum potential amount of future payments that may become due under these indemnification agreements because of the conditional nature of the Company's obligations and the unique facts of each particular agreement, we do not believe that any potential liability that may arise from such indemnity provisions is probable or material."
+     },
+     {
+      "heading": true,
+      "ord": 10,
+      "text": "Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Legal Proceedings",
+      "text": "In the ordinary course of business, the Company is subject to various actual and potential claims, lawsuits and other proceedings. Some of the claims, lawsuits and other proceedings seek damages in amounts which could, if assessed, be significant. We do not expect the impact of claims or demands not described below to be material to the Company's consolidated financial statements. The Company also receives subpoenas in the ordinary course of business and, from time to time, receives requests for information in connection with governmental investigations."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Legal Proceedings",
+      "text": "Errors and omissions claims, lawsuits, and other proceedings arising in the ordinary course of business are covered in part by professional indemnity or other appropriate insurance. The terms of this insurance vary by policy year. Regarding self-insured risks, the Company has established provisions which are believed to be adequate in light of current information and legal advice, or, in certain cases, where a range of loss exists, the Company accrues the minimum amount in the range if no amount within the range is a better estimate than any other amount. The Company adjusts such provisions from time to time according to developments. See Note 16 - Supplementary Information for Certain Balance Sheet Accounts for the amounts accrued at December 31, 2019 and 2018 in the consolidated balance sheets."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Legal Proceedings",
+      "text": "On the basis of current information, the Company does not expect that the actual claims, lawsuits and other proceedings to which it is subject, or potential claims, lawsuits, and other proceedings relating to matters of which it is aware, will ultimately have a material adverse effect on its financial condition, results of operations or liquidity. Nonetheless, given the large or indeterminate amounts sought in certain of these actions, and the inherent unpredictability of litigation and disputes with insurance companies, it is possible that an adverse outcome or settlement in certain matters could, from time to time, have a material adverse effect on the Company's results of operations or cash flows in particular quarterly or annual periods. In addition, given the early stages of some litigation or regulatory proceedings described below, it may not be possible to predict their outcomes or resolutions, and it is possible that any one or more of these events may have a material adverse effect on the Company."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Legal Proceedings",
+      "text": "The Company provides for contingent liabilities based on ASC 450, Contingencies, when it is determined that a liability, inclusive of defense costs, is probable and reasonably estimable. The contingent liabilities recorded are primarily developed actuarially. Litigation is subject to many factors which are difficult to predict so there can be no assurance that in the event of a material unfavorable result in one or more claims, we will not incur material costs."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "Merger-Related Securities Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Merger-Related Securities Litigation",
+      "text": "On November 21, 2017, a purported former stockholder of Legacy Towers Watson filed a putative class action complaint on behalf of a putative class consisting of all Legacy Towers Watson stockholders as of October 2, 2015 against the Company, Legacy Towers Watson, Legacy Willis, ValueAct Capital Management ('ValueAct'), and certain current and former directors and officers of Legacy Towers Watson and Legacy Willis (John Haley, Dominic Casserley, and Jeffrey Ubben), in the United States District Court for the Eastern District of Virginia. The complaint asserted claims against certain defendants under Section 14(a) of the Securities Exchange Act of 1934 (the 'Exchange Act') for allegedly false and misleading statements in the proxy statement for the Merger; and against other defendants under Section 20(a) of the Exchange Act for alleged 'control person' liability with respect to such allegedly false and misleading statements. The complaint further contended that the allegedly false and misleading statements caused stockholders of Legacy Towers Watson to accept inadequate Merger consideration. The complaint sought damages in an unspecified amount. On February 20, 2018, the court appointed the Regents of the University of California ('Regents') as Lead Plaintiff and Bernstein Litowitz Berger & Grossman LLP ('Bernstein') as Lead Counsel for the putative class, consolidated all subsequently filed, removed, or transferred actions, and captioned the consolidated action 'In re Willis Towers Watson plc Proxy Litigation,' Master File No. 1:17-cv-1338-AJT-JFA. On March 9, 2018, Lead Plaintiff filed an Amended Complaint. On April 13, 2018, the defendants filed motions to dismiss the Amended Complaint, and, on July 11, 2018, following briefing and argument, the court granted the motions and dismissed the Amended Complaint in its entirety. On July 30, 2018, Lead Plaintiff filed a notice of appeal from the court's July 11, 2018 dismissal order to the United States Court of Appeals for the Fourth Circuit, and, on December 6, 2018, the parties completed briefing on the appeal. On May 8, 2019, the parties argued the appeal, and on August 30, 2019, the Fourth Circuit vacated the dismissal order and remanded the case to the Eastern District of Virginia for further proceedings consistent with its decision. On September 13, 2019, the defendants filed a petition for rehearing by the Fourth Circuit en banc, which the Fourth Circuit denied on September 27, 2019. On November 8, 2019, the defendants filed renewed motions to dismiss in the Eastern District of Virginia based upon certain arguments that were advanced in their original motions to dismiss, but undecided by both the district court and the Fourth Circuit. On December 18, 2019, the parties completed briefing on the defendants' renewed motions, and, on December 20, 2019, the court heard argument on the motions. On January 31, 2020, the court denied the motions."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Merger-Related Securities Litigation",
+      "text": "On February 27, 2018 and March 8, 2018, two additional purported former stockholders of Legacy Towers Watson, City of Fort Myers General Employees' Pension Fund ('Fort Myers') and Alaska Laborers-Employers Retirement Trust ('Alaska'), filed putative class action complaints on behalf of a putative class of Legacy Towers Watson stockholders against the former members of the Legacy Towers Watson board of directors, Legacy Towers Watson, Legacy Willis and ValueAct, in the Delaware Court of Chancery, captioned City of Fort Myers General Employees' Pension Fund v. Towers Watson & Co., et al., C.A. No. 2018-0132, and Alaska Laborers-Employers Retirement Trust v. Victor F. Ganzi, et al., C.A. No. 2018-0155, respectively. Based on similar allegations as the Eastern District of Virginia action described above, the complaints assert claims against the former directors of Legacy Towers Watson for breach of fiduciary duty and against Legacy Willis and ValueAct for aiding and abetting breach of fiduciary duty."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Merger-Related Securities Litigation",
+      "text": "On March 9, 2018, Regents filed a putative class action complaint on behalf of a putative class of Legacy Towers Watson stockholders against the Company, Legacy Willis, ValueAct, and Messrs. Haley, Casserley, and Ubben, in the Delaware Court of Chancery, captioned The Regents of the University of California v. John J. Haley, et al., C.A. No. 2018-0166. Based on similar allegations as the Eastern District of Virginia action described above, the complaint asserts claims against Mr. Haley for breach of fiduciary duty and against all other defendants for aiding and abetting breach of fiduciary duty. Also on March 9, 2018, Regents filed a motion for consolidation of all pending and subsequently filed Delaware Court of Chancery actions, and for appointment as Lead Plaintiff and for the appointment of Bernstein as Lead Counsel for the putative class. On March 29, 2018, Fort Myers and Alaska responded to Regents' motion and cross-moved for appointment as Co-Lead Plaintiffs and for the appointment of their counsel, Grant & Eisenhofer P.A. and Kessler Topaz Meltzer & Check, LLP as Co-Lead Counsel. On April 2, 2018, the court consolidated the Delaware Court of Chancery actions and all related actions subsequently filed in or transferred to the Delaware Court of Chancery. On June 5, 2018, the court denied Regents' motion for appointment of Lead Plaintiff and Lead Counsel and granted Fort Myers' and Alaska's cross-motion. On June 20, 2018, Fort Myers and Alaska designated the complaint previously filed by Alaska (the 'Alaska Complaint') as the operative complaint in the consolidated action. On September 14, 2018, the defendants filed motions to dismiss the Alaska Complaint. On October 31, 2018, Fort Myers and Alaska filed an amended complaint, which, based on similar allegations, asserts claims against the former directors of legacy Towers Watson for breach of fiduciary duty and against ValueAct and Mr. Ubben for aiding and abetting breach of fiduciary duty. On January 11, 2019, the defendants filed motions to dismiss the amended complaint, and on March 29, 2019, the parties completed briefing on the motions. The court heard argument on the motions on April 11, 2019 and, on July 25, 2019, dismissed the amended complaint in its entirety. On August 22, 2019, Fort Myers and Alaska filed a notice of appeal from the court's July 25, 2019 dismissal order to the Supreme Court of the State of Delaware. On November 22, 2019, the parties completed briefing on the appeal, which will be argued during the Supreme Court's April 2020 Session."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Merger-Related Securities Litigation",
+      "text": "On October 18, 2018, three additional purported former stockholders of Legacy Towers Watson, Naya Master Fund LP, Naya 174 Fund Limited and Naya Lincoln Park Master Fund Limited (collectively, 'Naya'), filed a complaint against the Company, Legacy Towers Watson, Legacy Willis and John Haley, in the Supreme Court of the State of New York, County of New York, captioned Naya Master Fund LP, et al. v. John J. Haley, et al., Index No. 654968/2018. Based on similar allegations as the Eastern District of Virginia and Delaware actions described above, the complaint asserts claims for common law fraud and negligent misrepresentation. On December 18, 2018, the defendants filed a motion to dismiss the complaint, and on March 21, 2019, the parties completed briefing on the motion. On April 23, 2019, the parties filed a Stipulation and Proposed Order Voluntarily Discontinuing Action providing for the dismissal of the action with prejudice, which the court entered on April 29, 2019."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Merger-Related Securities Litigation",
+      "text": "The defendants dispute the allegations in these actions and intend to defend the lawsuits vigorously. Given the stage of the proceedings, the Company is unable to provide an estimate of the reasonably possible loss or range of loss in respect of the complaints."
+     },
+     {
+      "heading": true,
+      "ord": 21,
+      "text": "Stanford Financial Group"
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Stanford Financial Group",
+      "text": "The Company has been named as a defendant in 15 similar lawsuits relating to the collapse of The Stanford Financial Group ('Stanford'), for which Willis of Colorado, Inc. acted as broker of record on certain lines of insurance. The complaints in these actions generally allege that the defendants actively and materially aided Stanford's alleged fraud by providing Stanford with certain letters regarding coverage that they knew would be used to help retain or attract actual or prospective Stanford client investors. The complaints further allege that these letters, which contain statements about Stanford and the insurance policies that the defendants placed for Stanford, contained untruths and omitted material facts and were drafted in this manner to help Stanford promote and sell its allegedly fraudulent certificates of deposit."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Stanford Financial Group",
+      "text": "The 15 actions are as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Stanford Financial Group",
+      "text": "* Troice, et al. v. Willis of Colorado, Inc., et al., C.A. No. 3:9-CV-1274-N, was filed on July 2, 2009 in the U.S. District Court for the Northern District of Texas against Willis Group Holdings plc, Willis of Colorado, Inc. and a Willis associate, among others. On April 1, 2011, plaintiffs filed the operative Third Amended Class Action Complaint individually and on behalf of a putative, worldwide class of Stanford investors, adding Willis Limited as a defendant and alleging claims under Texas statutory and common law and seeking damages in excess of $1 billion, punitive damages and costs. On May 2, 2011, the defendants filed motions to dismiss the Third Amended Class Action Complaint, arguing, inter alia, that the plaintiffs' claims are precluded by the Securities Litigation Uniform Standards Act of 1998 ('SLUSA')."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Stanford Financial Group",
+      "text": "On May 10, 2011, the court presiding over the Stanford-related actions in the Northern District of Texas entered an order providing that it would consider the applicability of SLUSA to the Stanford-related actions based on the decision in a separate Stanford action not involving a Willis entity, Roland v. Green, Civil Action No. 3:10-CV-0224-N ('Roland'). On August 31, 2011, the court issued its decision in Roland, dismissing that action with prejudice under SLUSA."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Stanford Financial Group",
+      "text": "On October 27, 2011, the court in Troice entered an order (i) dismissing with prejudice those claims asserted in the Third Amended Class Action Complaint on a class basis on the grounds set forth in the Roland decision discussed above and (ii) dismissing without prejudice those claims asserted in the Third Amended Class Action Complaint on an individual basis. Also on October 27, 2011, the court entered a final judgment in the action."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Stanford Financial Group",
+      "text": "On October 28, 2011, the plaintiffs in Troice filed a notice of appeal to the U.S. Court of Appeals for the Fifth Circuit. Subsequently, Troice, Roland and a third action captioned Troice, et al. v. Proskauer Rose LLP, Civil Action No. 3:09-CV-01600-N, which also was dismissed on the grounds set forth in the Roland decision discussed above and on appeal to the U.S. Court of Appeals for the Fifth Circuit, were consolidated for purposes of briefing and oral argument. Following the completion of briefing and oral argument, on March 19, 2012, the Fifth Circuit reversed and remanded the actions. On April 2, 2012, the defendants-appellees filed petitions for rehearing en banc. On April 19, 2012, the petitions for rehearing en banc were denied. On July 18, 2012, defendants-appellees filed a petition for writ of certiorari with the United States Supreme Court regarding the Fifth Circuit's reversal in Troice. On January 18, 2013, the Supreme Court granted our petition. Opening briefs were filed on May 3, 2013 and the Supreme Court heard oral argument on October 7, 2013. On February 26, 2014, the Supreme Court affirmed the Fifth Circuit's decision."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Stanford Financial Group",
+      "text": "On March 19, 2014, the plaintiffs in Troice filed a Motion to Defer Resolution of Motions to Dismiss, to Compel Rule 26(f) Conference and For Entry of Scheduling Order."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Stanford Financial Group",
+      "text": "On March 25, 2014, the parties in Troice and the Janvey, et al. v. Willis of Colorado, Inc., et al. action discussed below stipulated to the consolidation of the two actions for pre-trial purposes under Rule 42(a) of the Federal Rules of Civil Procedure. On March 28, 2014, the Court 'so ordered' that stipulation and, thus, consolidated Troice and Janvey for pre-trial purposes under Rule 42(a)."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Stanford Financial Group",
+      "text": "On September 16, 2014, the court (a) denied the plaintiffs' request to defer resolution of the defendants' motions to dismiss, but granted the plaintiffs' request to enter a scheduling order; (b) requested the submission of supplemental briefing by all parties on the defendants' motions to dismiss, which the parties submitted on September 30, 2014; and (c) entered an order setting a schedule for briefing and discovery regarding plaintiffs' motion for class certification, which schedule, among other things, provided for the submission of the plaintiffs' motion for class certification (following the completion of briefing and discovery) on April 20, 2015."
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Stanford Financial Group",
+      "text": "On December 15, 2014, the court granted in part and denied in part the defendants' motions to dismiss. On January 30, 2015, the defendants except Willis Group Holdings plc answered the Third Amended Class Action Complaint."
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Stanford Financial Group",
+      "text": "On April 20, 2015, the plaintiffs filed their motion for class certification, the defendants filed their opposition to plaintiffs' motion, and the plaintiffs filed their reply in further support of the motion. Pursuant to an agreed stipulation also filed with the court on April 20, 2015, the defendants on June 4, 2015 filed sur-replies in further opposition to the motion. The Court has not yet scheduled a hearing on the motion."
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Stanford Financial Group",
+      "text": "On June 19, 2015, Willis Group Holdings plc filed a motion to dismiss the complaint for lack of personal jurisdiction. On November 17, 2015, Willis Group Holdings plc withdrew the motion."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Stanford Financial Group",
+      "text": "On March 31, 2016, the parties in the Troice and Janvey actions entered into a settlement in principle that is described in more detail below."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Stanford Financial Group",
+      "text": "* Ranni v. Willis of Colorado, Inc., et al., C.A. No. 9-22085, was filed on July 17, 2009 against Willis Group Holdings plc and Willis of Colorado, Inc. in the U.S. District Court for the Southern District of Florida. The complaint was filed on behalf of a putative class of Venezuelan and other South American Stanford investors and alleges claims under Section 10(b) of the Securities Exchange Act of 1934 (and Rule 10b-5 thereunder) and Florida statutory and common law and seeks damages in an amount to be determined at trial. On October 6, 2009, Ranni was transferred, for consolidation or coordination with other Stanford-related actions (including Troice), to the Northern District of Texas by the U.S. Judicial Panel on Multidistrict Litigation (the 'JPML'). The defendants have not yet responded to the complaint in Ranni. On August 26, 2014, the plaintiff filed a notice of voluntary dismissal of the action without prejudice."
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "Stanford Financial Group",
+      "text": "* Canabal, et al. v. Willis of Colorado, Inc., et al., C.A. No. 3:9-CV-1474-D, was filed on August 6, 2009 against Willis Group Holdings plc, Willis of Colorado, Inc. and the same Willis associate named as a defendant in Troice, among others, also in the Northern District of Texas. The complaint was filed individually and on behalf of a putative class of Venezuelan Stanford investors, alleged claims under Texas statutory and common law and sought damages in excess of $1 billion, punitive damages, attorneys' fees and costs. On December 18, 2009, the parties in Troice and Canabal stipulated to the consolidation of those actions (under the Troice civil action number), and, on December 31, 2009, the plaintiffs in Canabal filed a notice of dismissal, dismissing the action without prejudice."
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "Stanford Financial Group",
+      "text": "* Rupert, et al. v. Winter, et al., Case No. 2009C115137, was filed on September 14, 2009 on behalf of 97 Stanford investors against Willis Group Holdings plc, Willis of Colorado, Inc. and the same Willis associate, among others, in Texas state court (Bexar County). The complaint alleges claims under the Securities Act of 1933, Texas and Colorado statutory law and Texas common law and seeks special, consequential and treble damages of more than $300 million, attorneys' fees and costs. On October 20, 2009, certain defendants, including Willis of Colorado, Inc., (i) removed Rupert to the U.S. District Court for the Western District of Texas, (ii) notified the JPML of the pendency of this related action and (iii) moved to stay the action pending a determination by the JPML as to whether it should be transferred to the Northern District of Texas for consolidation or coordination with the other Stanford-related actions. On April 1, 2010, the JPML issued a final transfer order for the transfer of Rupert to the Northern District of Texas. On January 24, 2012, the court remanded Rupert to Texas state court (Bexar County), but stayed the action until further order of the court. On August 13, 2012, the plaintiffs filed a motion to lift the stay, which motion was denied by the court on September 16, 2014. On October 10, 2014, the plaintiffs appealed the court's denial of their motion to lift the stay to the U.S. Court of Appeals for the Fifth Circuit. On January 5, 2015, the Fifth Circuit consolidated the appeal with the appeal in the Rishmague, et ano. v. Winter, et al. action discussed below, and the consolidated appeal, was fully briefed as of March 24, 2015. Oral argument on the consolidated appeal was held on September 2, 2015. On September 16, 2015, the Fifth Circuit affirmed. The defendants have not yet responded to the complaint in Rupert."
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "Stanford Financial Group",
+      "text": "* Casanova, et al. v. Willis of Colorado, Inc., et al., C.A. No. 3:10-CV-1862-O, was filed on September 16, 2010 on behalf of seven Stanford investors against Willis Group Holdings plc, Willis Limited, Willis of Colorado, Inc. and the same Willis associate, among others, also in the Northern District of Texas. The complaint alleges claims under Texas statutory and common law and seeks actual damages in excess of $5 million, punitive damages, attorneys' fees and costs. On February 13, 2015, the parties filed an Agreed Motion for Partial Dismissal pursuant to which they agreed to the dismissal of certain claims pursuant to the motion to dismiss decisions in the Troice action discussed above and the Janvey action discussed below. Also on February 13, 2015, the defendants except Willis Group Holdings plc answered the complaint in the Casanova action. On June 19, 2015, Willis Group Holdings plc filed a motion to dismiss the complaint for lack of personal jurisdiction. Plaintiffs have not opposed the motion."
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Stanford Financial Group",
+      "text": "* Rishmague, et ano. v. Winter, et al., Case No. 2011CI2585, was filed on March 11, 2011 on behalf of two Stanford investors, individually and as representatives of certain trusts, against Willis Group Holdings plc, Willis of Colorado, Inc., Willis of Texas, Inc. and the same Willis associate, among others, in Texas state court (Bexar County). The complaint alleges claims under Texas and Colorado statutory law and Texas common law and seeks special, consequential and treble damages of more than $37 million and attorneys' fees and costs. On April 11, 2011, certain defendants, including Willis of Colorado, Inc., (i) removed Rishmague to the Western District of Texas, (ii) notified the JPML of the pendency of this related action and (iii) moved to stay the action pending a determination by the JPML as to whether it should be transferred to the Northern District of Texas for consolidation or coordination with the other Stanford-related actions. On August 8, 2011, the JPML issued a final transfer order for the transfer of Rishmague to the Northern District of Texas, where it is currently pending. On August 13, 2012, the plaintiffs joined with the plaintiffs in the Rupert action in their motion to lift the court's stay of the Rupert action. On September 9, 2014, the court remanded Rishmague to Texas state court (Bexar County), but stayed the action until further order of the court and denied the plaintiffs' motion to lift the stay. On October 10, 2014, the plaintiffs appealed the court's denial of their motion to lift the stay to the Fifth Circuit. On January 5, 2015, the Fifth Circuit consolidated the appeal with the appeal in the Rupert action, and the consolidated appeal was fully briefed as of March 24, 2015. Oral argument on the consolidated appeal was held on September 2, 2015. On September 16, 2015, the Fifth Circuit affirmed. The defendants have not yet responded to the complaint in Rishmague."
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "Stanford Financial Group",
+      "text": "* MacArthur v. Winter, et al., Case No. 2013-07840, was filed on February 8, 2013 on behalf of two Stanford investors against Willis Group Holdings plc, Willis of Colorado, Inc., Willis of Texas, Inc. and the same Willis associate, among others, in Texas state court (Harris County). The complaint alleges claims under Texas and Colorado statutory law and Texas common law and seeks actual, special, consequential and treble damages of approximately $4 million and attorneys' fees and costs. On March 29, 2013, Willis of Colorado, Inc. and Willis of Texas, Inc. (i) removed MacArthur to the U.S. District Court for the Southern District of Texas and (ii) notified the JPML of the pendency of this related action. On April 2, 2013, Willis of Colorado, Inc. and Willis of Texas, Inc. filed a motion in the Southern District of Texas to stay the action pending a determination by the JPML as to whether it should be transferred to the Northern District of Texas for consolidation or coordination with the other Stanford-related actions. Also on April 2, 2013, the court presiding over MacArthur in the Southern District of Texas transferred the action to the Northern District of Texas for consolidation or coordination with the other Stanford-related actions. On September 29, 2014, the parties stipulated to the remand (to Texas state court (Harris County)) and stay of MacArthur until further order of the court (in accordance with the court's September 9, 2014 decision in Rishmague (discussed above)), which stipulation was 'so ordered' by the court on October 14, 2014. The defendants have not yet responded to the complaint in MacArthur."
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "Stanford Financial Group",
+      "text": "* Florida suits: On February 14, 2013, five lawsuits were filed against Willis Group Holdings plc, Willis Limited and Willis of Colorado, Inc. in Florida state court (Miami-Dade County), alleging violations of Florida common law. The five suits are: (1) Barbar, et al. v. Willis Group Holdings Public Limited Company, et al., Case No. 13-05666CA27, filed on behalf of 35 Stanford investors seeking compensatory damages in excess of $30 million; (2) de Gadala-Maria, et al. v. Willis Group Holdings Public Limited Company, et al., Case No. 13-05669CA30, filed on behalf of 64 Stanford investors seeking compensatory damages in excess of $83.5 million; (3) Ranni, et ano. v. Willis Group Holdings Public Limited Company, et al., Case No. 13-05673CA06, filed on behalf of two Stanford investors seeking compensatory damages in excess of $3 million; (4) Tisminesky, et al. v. Willis Group Holdings Public Limited Company, et al., Case No. 13-05676CA09, filed on behalf of 11 Stanford investors seeking compensatory damages in excess of $6.5 million; and (5) Zacarias, et al. v. Willis Group Holdings Public Limited Company, et al., Case No. 13-05678CA11, filed on behalf of 10 Stanford investors seeking compensatory damages in excess of $12.5 million. On June 3, 2013, Willis of Colorado, Inc. removed all five cases to the Southern District of Florida and, on June 4, 2013, notified the JPML of the pendency of these related actions. On June 10, 2013, the court in Tisminesky issued an order sua sponte staying and administratively closing that action pending a determination by the JPML as to whether it should be transferred to the Northern District of Texas for consolidation and coordination with the other Stanford-related actions. On June 11, 2013, Willis of Colorado, Inc. moved to stay the other four actions pending the JPML's transfer decision. On June 20, 2013, the JPML issued a conditional transfer order for the transfer of the five actions to the Northern District of Texas, the transmittal of which was stayed for seven days to allow for any opposition to be filed. On June 28, 2013, with no opposition having been filed, the JPML lifted the stay, enabling the transfer to go forward."
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "Stanford Financial Group",
+      "text": "On September 30, 2014, the court denied the plaintiffs' motion to remand in Zacarias, and, on October 3, 2014, the court denied the plaintiffs' motions to remand in Tisminesky and de Gadala Maria. On December 3, 2014 and March 3, 2015, the court granted the plaintiffs' motions to remand in Barbar and Ranni, respectively, remanded both actions to Florida state court (Miami-Dade County) and stayed both actions until further order of the court. On January 2, 2015 and April 1, 2015, the plaintiffs in Barbar and Ranni, respectively, appealed the court's December 3, 2014 and March 3, 2015 decisions to the Fifth Circuit. On April 22, 2015 and July 22, 2015, respectively, the Fifth Circuit dismissed the Barbar and Ranni appeals sua sponte for lack of jurisdiction. The defendants have not yet responded to the complaints in Ranni or Barbar."
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "Stanford Financial Group",
+      "text": "On April 1, 2015, the defendants except Willis Group Holdings plc filed motions to dismiss the complaints in Zacarias, Tisminesky and de Gadala-Maria. On June 19, 2015, Willis Group Holdings plc filed motions to dismiss the complaints in Zacarias, Tisminesky and de Gadala-Maria for lack of personal jurisdiction. On July 15, 2015, the court dismissed the complaint in Zacarias in its entirety with leave to replead within 21 days. On July 21, 2015, the court dismissed the complaints in Tisminesky and de Gadala-Maria in their entirety with leave to replead within 21 days. On August 6, 2015, the plaintiffs in Zacarias, Tisminesky and de Gadala-Maria filed amended complaints (in which, among other things, Willis Group Holdings plc was no longer named as a defendant). On September 11, 2015, the defendants filed motions to dismiss the amended complaints. The motions await disposition by the court."
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "Stanford Financial Group",
+      "text": "* Janvey, et al. v. Willis of Colorado, Inc., et al., Case No. 3:13-CV-03980-D, was filed on October 1, 2013 also in the Northern District of Texas against Willis Group Holdings plc, Willis Limited, Willis North America Inc., Willis of Colorado, Inc. and the same Willis associate. The complaint was filed (i) by Ralph S. Janvey, in his capacity as Court-Appointed Receiver for the Stanford Receivership Estate, and the Official Stanford Investors Committee (the 'OSIC') against all defendants and (ii) on behalf of a putative, worldwide class of Stanford investors against Willis North America Inc. Plaintiffs Janvey and the OSIC allege claims under Texas common law and the court's Amended Order Appointing Receiver, and the putative class plaintiffs allege claims under Texas statutory and common law. Plaintiffs seek actual damages in excess of $1 billion, punitive damages and costs. As alleged by the Stanford Receiver, the total amount of collective losses allegedly sustained by all investors in Stanford certificates of deposit is approximately $4.6 billion."
+     },
+     {
+      "heading": false,
+      "ord": 45,
+      "subheading": "Stanford Financial Group",
+      "text": "On November 15, 2013, plaintiffs in Janvey filed the operative First Amended Complaint, which added certain defendants unaffiliated with Willis. On February 28, 2014, the defendants filed motions to dismiss the First Amended Complaint, which motions, other than with respect to Willis Group Holding plc's motion to dismiss for lack of personal jurisdiction, were granted in part and denied in part by the court on December 5, 2014. On December 22, 2014, Willis filed a motion to amend the court's December 5 order to certify an interlocutory appeal to the Fifth Circuit, and, on December 23, 2014, Willis filed a motion to amend and, to the extent necessary, reconsider the court's December 5 order. On January 16, 2015, the defendants answered the First Amended Complaint. On January 28, 2015, the court denied Willis's motion to amend the court's December 5 order to certify an interlocutory appeal to the Fifth Circuit. On February 4, 2015, the court granted Willis's motion to amend and, to the extent necessary, reconsider the December 5 order."
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "Stanford Financial Group",
+      "text": "As discussed above, on March 25, 2014, the parties in Troice and Janvey stipulated to the consolidation of the two actions for pre-trial purposes under Rule 42(a) of the Federal Rules of Civil Procedure. On March 28, 2014, the Court 'so ordered' that stipulation and, thus, consolidated Troice and Janvey for pre-trial purposes under Rule 42(a)."
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "Stanford Financial Group",
+      "text": "On January 26, 2015, the court entered an order setting a schedule for briefing and discovery regarding the plaintiffs' motion for class certification, which schedule, among other things, provided for the submission of the plaintiffs' motion for class certification (following the completion of briefing and discovery) on July 20, 2015. By letter dated March 4, 2015, the parties requested that the court consolidate the scheduling orders entered in Troice and Janvey to provide for a class certification submission date of April 20, 2015 in both cases. On March 6, 2015, the court entered an order consolidating the scheduling orders in Troice and Janvey, providing for a class certification submission date of April 20, 2015 in both cases, and vacating the July 20, 2015 class certification submission date in the original Janvey scheduling order."
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "Stanford Financial Group",
+      "text": "On November 17, 2015, Willis Group Holdings plc withdrew its motion to dismiss for lack of personal jurisdiction."
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "Stanford Financial Group",
+      "text": "On March 31, 2016, the parties in the Troice and Janvey actions entered into a settlement in principle that is described in more detail below."
+     },
+     {
+      "heading": false,
+      "ord": 50,
+      "subheading": "Stanford Financial Group",
+      "text": "* Martin v. Willis of Colorado, Inc., et al., Case No. 201652115, was filed on August 5, 2016, on behalf of one Stanford investor against Willis Group Holdings plc, Willis Limited, Willis of Colorado, Inc. and the same Willis associate in Texas state court (Harris County). The complaint alleges claims under Texas statutory and common law and seeks actual damages of less than $100,000, exemplary damages, attorneys' fees and costs. On September 12, 2016, the plaintiff filed an amended complaint, which added five more Stanford investors as plaintiffs and seeks damages in excess of $1 million. The defendants have not yet responded to the amended complaint in Martin."
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "Stanford Financial Group",
+      "text": "* Abel, et al. v. Willis of Colorado, Inc., et al., C.A. No. 3:16-cv-2601, was filed on September 12, 2016, on behalf of more than 300 Stanford investors against Willis Group Holdings plc, Willis Limited, Willis of Colorado, Inc. and the same Willis associate, also in the Northern District of Texas. The complaint alleges claims under Texas statutory and common law and seeks actual damages in excess of $135 million, exemplary damages, attorneys' fees and costs. On November 10, 2016, the plaintiffs filed an amended complaint, which, among other things, added several more Stanford investors as plaintiffs. The defendants have not yet responded to the complaint in Abel."
+     },
+     {
+      "heading": false,
+      "ord": 52,
+      "subheading": "Stanford Financial Group",
+      "text": "The plaintiffs in Janvey and Troice and the other actions above seek overlapping damages, representing either the entirety or a portion of the total alleged collective losses incurred by investors in Stanford certificates of deposit, notwithstanding the fact that Legacy Willis acted as broker of record for only a portion of time that Stanford issued certificates of deposit. In the fourth quarter of 2015, the Company recognized a $70 million litigation provision for loss contingencies relating to the Stanford matters based on its ongoing review of a variety of factors as required by accounting standards."
+     },
+     {
+      "heading": false,
+      "ord": 53,
+      "subheading": "Stanford Financial Group",
+      "text": "On March 31, 2016, the Company entered into a settlement in principle for $120 million relating to this litigation, and increased its provisions by $50 million during that quarter. Further details on this settlement in principle are given below."
+     },
+     {
+      "heading": false,
+      "ord": 54,
+      "subheading": "Stanford Financial Group",
+      "text": "The settlement is contingent on a number of conditions, including court approval of the settlement and a bar order prohibiting any continued or future litigation against Willis related to Stanford, which may not be given. Therefore, the ultimate resolution of these matters may differ from the amount provided for. The Company continues to dispute the allegations and, to the extent litigation proceeds, to defend the lawsuits vigorously."
+     },
+     {
+      "heading": false,
+      "ord": 55,
+      "subheading": "Stanford Financial Group",
+      "text": "Settlement. On March 31, 2016, the Company entered into a settlement in principle, as reflected in a Settlement Term Sheet, relating to the Stanford litigation matter. The Company agreed to the Settlement Term Sheet to eliminate the distraction, burden, expense and uncertainty of further litigation. In particular, the settlement and the related bar orders described below, if upheld through any appeals, would enable the Company (a newly-combined firm) to conduct itself with the bar orders' protection from the continued overhang of matters alleged to have occurred approximately a decade ago. Further, the Settlement Term Sheet provided that the parties understood and agreed that there is no admission of liability or wrongdoing by the Company. The Company expressly denies any liability or wrongdoing with respect to the matters alleged in the Stanford litigation."
+     },
+     {
+      "heading": false,
+      "ord": 56,
+      "subheading": "Stanford Financial Group",
+      "text": "On or about August 31, 2016, the parties to the settlement signed a formal Settlement Agreement memorializing the terms of the settlement as originally set forth in the Settlement Term Sheet. The parties to the Settlement Agreement are Ralph S. Janvey (in his capacity as the Court-appointed receiver (the 'Receiver') for The Stanford Financial Group and its affiliated entities in receivership (collectively, 'Stanford')), the Official Stanford Investors Committee, Samuel Troice, Martha Diaz, Paula Gilly-Flores, Punga Punga Financial, Ltd., Manuel Canabal, Daniel Gomez Ferreiro and Promotora Villa Marina, C.A. (collectively, 'Plaintiffs'), on the one hand, and Willis Towers Watson Public Limited Company (formerly Willis Group Holdings Public Limited Company), Willis Limited, Willis North America Inc., Willis of Colorado, Inc. and the Willis associate referenced above (collectively, 'Defendants'), on the other hand. Under the terms of the Settlement Agreement, the parties agreed to settle and dismiss the Janvey and Troice actions (collectively, the 'Actions') and all current or future claims arising from or related to Stanford in exchange for a one-time cash payment to the Receiver by the Company of $120 million to be distributed to all Stanford investors who have claims recognized by the Receiver pursuant to the distribution plan in place at the time the payment is made."
+     },
+     {
+      "heading": false,
+      "ord": 57,
+      "subheading": "Stanford Financial Group",
+      "text": "The Settlement Agreement also provides the parties' agreement to seek the Court's entry of bar orders prohibiting any continued or future litigation against the Defendants and their related parties of claims relating to Stanford, whether asserted to date or not. The terms of the bar orders therefore would prohibit all Stanford-related litigation described above, and not just the Actions, but including any pending matters and any actions that may be brought in the future. Final Court approval of these bar orders is a condition of the settlement."
+     },
+     {
+      "heading": false,
+      "ord": 58,
+      "subheading": "Stanford Financial Group",
+      "text": "On September 7, 2016, Plaintiffs filed with the Court a motion to approve the settlement. On October 19, 2016, the Court preliminarily approved the settlement. Several of the plaintiffs in the other actions above objected to the settlement, and a hearing to consider final approval of the settlement was held on January 20, 2017, after which the Court reserved decision. On August 23, 2017, the Court approved the settlement, including the bar orders. Several of the objectors appealed the settlement approval and bar orders to the Fifth Circuit. Oral argument on the appeals was heard on December 3, 2018, and, on July 22, 2019, the Fifth Circuit affirmed the approval of the settlement, including the bar orders. On August 5, 2019, certain of the plaintiff-appellants filed a petition for rehearing by the Fifth Circuit en banc (the 'Petition'). On August 19, 2019, the Fifth Circuit requested a response to the Petition. On August 29, 2019, the Receiver filed a response to the Petition. On December 19, 2019, the Fifth Circuit granted the Petition (treating it as a petition for panel rehearing), withdrew its July 22, 2019 opinion, and substituted a new opinion that also affirmed the approval of the settlement, including the bar orders. On January 2, 2020, certain of the plaintiff-appellants filed another petition for rehearing by the Fifth Circuit en banc (the 'Second Petition'), in which the other plaintiff-appellants joined. On January 21, 2020, the Fifth Circuit denied the Second Petition."
+     },
+     {
+      "heading": false,
+      "ord": 59,
+      "subheading": "Stanford Financial Group",
+      "text": "The Company will not make the $120 million settlement payment until the settlement is not subject to any further appeal."
+     },
+     {
+      "heading": true,
+      "ord": 60,
+      "text": "Aviation Broking Competition Investigations"
+     },
+     {
+      "heading": false,
+      "ord": 61,
+      "subheading": "Aviation Broking Competition Investigations",
+      "text": "In April 2017, the Financial Conduct Authority ('FCA') informed Willis Limited, our U.K. broking subsidiary, that it had opened a formal investigation into possible agreements/concerted practices in the aviation broking sector."
+     },
+     {
+      "heading": false,
+      "ord": 62,
+      "subheading": "Aviation Broking Competition Investigations",
+      "text": "In October 2017, the European Commission ('Commission') disclosed to us that it has initiated civil investigation proceedings in respect of a suspected infringement of E.U. competition rules involving several broking firms, including our principal U.K. broking subsidiary and one of its parent entities. In particular, the Commission has stated that the civil proceedings concern the exchange of commercially sensitive information between competitors in relation to aviation and aerospace insurance and reinsurance broking products and services in the European Economic Area, as well as possible coordination between competitors. The initiation of proceedings does not mean there has been a finding of infringement, merely that the Commission will investigate the case. We are providing information to the Commission as requested."
+     },
+     {
+      "heading": false,
+      "ord": 63,
+      "subheading": "Aviation Broking Competition Investigations",
+      "text": "When the Commission initiated these proceedings, the FCA closed its related competition investigation, but still retained jurisdiction over broking regulatory matters arising from this conduct. In early 2018, the FCA advised that it will not be taking enforcement action against Willis Limited in connection with any such broking regulatory matters."
+     },
+     {
+      "heading": false,
+      "ord": 64,
+      "subheading": "Aviation Broking Competition Investigations",
+      "text": "In May 2018, the Korea Fair Trade Commission ('KFTC') disclosed to us that it is investigating alleged cartels in the insurance broking industry. The KFTC has since requested information related to, among other topics, the aviation and aerospace insurance brokerage market and exchanges of information between brokers about insurance policies. In January 2020, the KFTC advised us that it has decided to conclude the examination procedure for the case (subject to being re-opened if additional evidence is identified later)."
+     },
+     {
+      "heading": false,
+      "ord": 65,
+      "subheading": "Aviation Broking Competition Investigations",
+      "text": "In January 2019, the Brazil Conselho Administrativo de Defesa Economica ('CADE') launched an administrative proceeding to investigate alleged sharing of competitive and commercially sensitive information in the insurance and reinsurance brokerage industry for aviation and aerospace and related ancillary services. The CADE identified 11 entities under investigation, including Willis Group Limited, one of our U.K. subsidiaries."
+     },
+     {
+      "heading": false,
+      "ord": 66,
+      "subheading": "Aviation Broking Competition Investigations",
+      "text": "Given the status of the investigations by the Commission and CADE, the Company is currently unable to assess the terms on which they will be resolved, or any other regulatory matter or civil claims emanating from the conduct being investigated, will be resolved, and thus is unable to provide an estimate of the reasonably possible loss or range of loss."
+     },
+     {
+      "heading": true,
+      "ord": 67,
+      "text": "U.K. Investment Consulting Investigation"
+     },
+     {
+      "heading": false,
+      "ord": 68,
+      "subheading": "U.K. Investment Consulting Investigation",
+      "text": "In September 2017, the FCA announced that it would make a referral with respect to the investment consulting industry to the U.K. Competition & Markets Authority (the 'CMA')."
+     },
+     {
+      "heading": false,
+      "ord": 69,
+      "subheading": "U.K. Investment Consulting Investigation",
+      "text": "The CMA released its final report on December 12, 2018, finding that there is an adverse effect on competition. To address these findings, the CMA has set out certain remedies, including mandatory tendering when trustees first purchase fiduciary management services, the reporting of investment performance to customers using a set of common standards, transparency in reporting of fees in fiduciary management and the expansion of the FCA's regulatory perimeter to include the main activities of investment consultancy and fiduciary management providers. The Company is generally supportive of these proposed remedies. The CMA issued its final order setting out these remedies on June 10, 2019. The Company is now in the process of implementing these remedies. The costs associated with these remedies are not expected to have a material impact on the Company's consolidated financial statements."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1140536/000156459020006736/wltw-10k_20191231.htm"
+ },
+ "terms_not_found": [
+  "london",
+  "study",
+  "wholesale"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "UK FCA",
+  "filings_with_mention": 5,
+  "first_mention": {
+   "accession": "0001140536-18-000008",
+   "filed_date": "2018-02-28",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "In November 2017, the FCA published its Terms of Reference for its Market Study into insurance broking activities in the London Wholesale Market including market power, conflicts of interest and broker conduct. This is an industry-wide inquiry and not particular to the Company. The FCA is using its powers under the UK Financial Services and Markets Act 2000 and will collate information and aims to issue an interim report in or about the fourth quarter of 2018. The Study is expected to take 2 years to conclude. Extensive data requests have been received by two of the Company's subsidiaries with phased response times from March to April 2018. It is possible that outcomes of the Study could include new rules, changes to market practices, referral to the U.K. Competition & Markets Authority for a market investigation, and/or individual firm investigations on specific issues. Given the early stage of the Study, the Company is currently unable to assess whether the FCA will find that competition in the sector is working in the interests of clients or not, and, if the FCA does find that competition in the sector is not working in the interests of clients, what remedies it may impose on the industry or on any industry participants. Given this, the Company is unable to provide an estimate of the reasonably possible loss or range of loss.",
+   "paragraph_id": "par_a8e5b0d3c877bd79",
+   "paragraph_text": "In November 2017, the FCA published its Terms of Reference for its Market Study into insurance broking activities in the London Wholesale Market including market power, conflicts of interest and broker conduct. This is an industry-wide inquiry and not particular to the Company. The FCA is using its powers under the UK Financial Services and Markets Act 2000 and will collate information and aims to issue an interim report in or about the fourth quarter of 2018. The Study is expected to take 2 years to conclude. Extensive data requests have been received by two of the Company's subsidiaries with phased response times from March to April 2018. It is possible that outcomes of the Study could include new rules, changes to market practices, referral to the U.K. Competition & Markets Authority for a market investigation, and/or individual firm investigations on specific issues. Given the early stage of the Study, the Company is currently unable to assess whether the FCA will find that competition in the sector is working in the interests of clients or not, and, if the FCA does find that competition in the sector is not working in the interests of clients, what remedies it may impose on the industry or on any industry participants. Given this, the Company is unable to provide an estimate of the reasonably possible loss or range of loss.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1140536/000114053618000008/wtw-10k_2017.htm"
+  },
+  "id": "inq_35112970a68a3dd8",
+  "last_mention": [
+   {
+    "accession": "0001564590-19-004912",
+    "filed_date": "2019-02-27",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "In November 2017, the FCA published its Terms of Reference for its Market Study into insurance broking activities in the London Wholesale Market including market power, conflicts of interest and broker conduct. This was an industry-wide inquiry and not particular to the Company. The FCA used its powers under the UK Financial Services and Markets Act 2000 to collate information and originally aimed to issue an interim report in or about the first quarter of 2019. The Study had been expected to take two years to conclude. Two of the Company's subsidiaries responded to extensive data requests which had phased response times through May 2018. It was possible that outcomes of the Study could include new rules, changes to market practices, referral to the U.K. Competition & Markets Authority for a market investigation, and/or individual firm investigations on specific issues. On February 20, 2019, the FCA published its report in final form and closed its study, finding amongst other things that it had 'not found evidence of significant levels of harm to competition that require intrusive remedies'. The FCA also said it planned to continue to monitor the market as part of its normal supervision function, including in relation to broker business models and the effectiveness of competition. It also said it planned to engage with individual firms on a number of related issues and would continue to assess specific firms' compliance with regulatory obligations, including conflict of interest, as part of its normal supervisory function.",
+    "paragraph_id": "par_cf4e143c485c67f6",
+    "paragraph_text": "In November 2017, the FCA published its Terms of Reference for its Market Study into insurance broking activities in the London Wholesale Market including market power, conflicts of interest and broker conduct. This was an industry-wide inquiry and not particular to the Company. The FCA used its powers under the UK Financial Services and Markets Act 2000 to collate information and originally aimed to issue an interim report in or about the first quarter of 2019. The Study had been expected to take two years to conclude. Two of the Company's subsidiaries responded to extensive data requests which had phased response times through May 2018. It was possible that outcomes of the Study could include new rules, changes to market practices, referral to the U.K. Competition & Markets Authority for a market investigation, and/or individual firm investigations on specific issues. On February 20, 2019, the FCA published its report in final form and closed its study, finding amongst other things that it had 'not found evidence of significant levels of harm to competition that require intrusive remedies'. The FCA also said it planned to continue to monitor the market as part of its normal supervision function, including in relation to broker business models and the effectiveness of competition. It also said it planned to engage with individual firms on a number of related issues and would continue to assess specific firms' compliance with regulatory obligations, including conflict of interest, as part of its normal supervisory function.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1140536/000156459019004912/wltw-10k_20181231.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 5,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "UK FCA: London wholesale insurance broking market study"
+ },
+ "ticker": "WTW",
+ "truncated": false,
+ "verify_version": "1"
+}

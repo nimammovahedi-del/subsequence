@@ -1,0 +1,287 @@
+{
+ "cik": "0000034088",
+ "company_name": "EXXON MOBIL CORP",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$5.0m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "butler"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "energy"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "new"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "nsps"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "pennsylvania"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "The Corporation and certain of its consolidated subsidiaries were contingently liable at December 31, 2025, for guarantees relating to notes, loans and performance under contracts."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Where it is not possible to make a reasonable estimation of the maximum potential amount of future payments, future performance is expected to be either immaterial or have only a remote chance of occurrence."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "performance"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "source"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "standards"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "title"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "violation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "xto"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$4.0m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "d:western pennsylvania"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "ExxonMobil has elected to use a $1 million threshold for disclosing environmental proceedings."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Where guarantees for environmental remediation and other similar matters do not include a stated cap, the amounts reflect management's estimate of the maximum potential exposure."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "environmental"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "form"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "protection"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000034088-26-000045",
+  "filed_date": "2026-02-18",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 223,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 2,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "ExxonMobil has elected to use a $1 million threshold for disclosing environmental proceedings."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Refer to the relevant portions of Note 7 of the Financial Section of this report for additional information on legal proceedings."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 7"
+   },
+   {
+    "characters": 3687,
+    "kind": "contingencies",
+    "method": "ixbrl:LegalMattersAndContingenciesTextBlock",
+    "paragraph_count": 7,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Litigation. A variety of claims have been made against ExxonMobil and certain of its consolidated subsidiaries in a number of pending lawsuits. Management has regular litigation reviews, including updates from corporate and outside counsel, to assess the need for accounting recognition or disclosure of these contingencies. The Corporation accrues an undiscounted liability for those contingencies where the incurrence of a loss is probable and the amount can be reasonably estimated. If a range of amounts can be reasonably estimated and no amount within the range is a better estimate than any other amount, then the minimum of the range is accrued. The Corporation does not record liabilities when the likelihood that the liability has been incurred is probable but the amount cannot be reasonably estimated or when the liability is believed to be only reasonably possible or remote. For contingencies where an unfavorable outcome is reasonably possible and which are significant, the Corporation discloses the nature of the contingency and, where feasible, an estimate of the possible loss. For purposes of our contingency disclosures, \"significant\" includes material matters, as well as other matters, which management believes should be disclosed."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "State and local governments and other entities in various jurisdictions across the United States and its territories have filed a number of legal proceedings against several oil and gas companies, including ExxonMobil, requesting unprecedented legal and equitable relief for various alleged injuries purportedly connected to climate change. These lawsuits assert a variety of novel, untested claims under statutory and common law. Additional such lawsuits may be filed. We believe the legal and factual theories set forth in these proceedings are meritless and represent an inappropriate attempt to use the court system to usurp the proper role of policymakers in addressing the societal challenges of climate change."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Local governments in Louisiana have filed unprecedented legal proceedings against a number of oil and gas companies, including ExxonMobil, requesting compensation for the restoration of coastal marsh erosion in the state. We believe the factual and legal theories set forth in these proceedings are meritless."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "While the outcome of any litigation can be unpredictable, we believe the likelihood is remote that the ultimate outcomes of these lawsuits will have a material adverse effect on the Corporation's operations, financial condition, or financial statements taken as a whole. We will continue to defend vigorously against these claims."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "Other Contingencies. The Corporation and certain of its consolidated subsidiaries were contingently liable at December 31, 2025, for guarantees relating to notes, loans and performance under contracts. Where guarantees for environmental remediation and other similar matters do not include a stated cap, the amounts reflect management's estimate of the maximum potential exposure. Where it is not possible to make a reasonable estimation of the maximum potential amount of future payments, future performance is expected to be either immaterial or have only a remote chance of occurrence."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "December 31, 2025\n(millions of dollars) | Equity Company Obligations (1) | Other Third-Party Obligations | Total\nGuarantees\nNon-debt-related | 667 | 6,185 | 6,852\nTotal | 667 | 6,185 | 6,852\n(1) ExxonMobil share."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "Additionally, the Corporation and its affiliates have numerous long-term sales and purchase commitments in their various business activities, all of which are expected to be fulfilled with no adverse consequences material to the Corporation's operations or financial condition."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/xom-20251231.htm"
+ },
+ "terms_not_found": [
+  "$5.0m",
+  "butler",
+  "energy",
+  "new",
+  "nsps",
+  "pennsylvania",
+  "source",
+  "standards",
+  "title",
+  "violation",
+  "xto",
+  "$4.0m",
+  "d:western pennsylvania",
+  "form",
+  "protection"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA; DOJ",
+  "filings_with_mention": 3,
+  "first_mention": {
+   "accession": "0000034088-24-000050",
+   "filed_date": "2024-08-05",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "On March 9, 2022, XTO Energy, Inc. (XTO) received a Notice of Violation from the United States Environmental Protection Agency (EPA) against XTO regarding certain well pad production facility sites in Butler County, Pennsylvania. The letter did not quantify an associated civil penalty. The EPA alleged violations of certain federal New Source Performance Standards (NSPS) and Pennsylvania's Title V operating permit regulations. The Department of Justice (DOJ) has proposed a consent decree but a civil action has not been filed. In May 2024, the DOJ demanded a penalty of approximately $5.0 million. XTO is continuing to assess the factual basis of the allegations and proposed penalty and strongly disagrees with the DOJ's position.",
+   "paragraph_id": "par_5a168eb538d745eb",
+   "paragraph_text": "On March 9, 2022, XTO Energy, Inc. (XTO) received a Notice of Violation from the United States Environmental Protection Agency (EPA) against XTO regarding certain well pad production facility sites in Butler County, Pennsylvania. The letter did not quantify an associated civil penalty. The EPA alleged violations of certain federal New Source Performance Standards (NSPS) and Pennsylvania's Title V operating permit regulations. The Department of Justice (DOJ) has proposed a consent decree but a civil action has not been filed. In May 2024, the DOJ demanded a penalty of approximately $5.0 million. XTO is continuing to assess the factual basis of the allegations and proposed penalty and strongly disagrees with the DOJ's position.",
+   "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408824000050/xom-20240630.htm"
+  },
+  "id": "inq_d3063a7d8bef21a9",
+  "last_mention": [
+   {
+    "accession": "0000034088-25-000010",
+    "filed_date": "2025-02-19",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "As reported in the Corporation's Form 10-Q for the third quarter of 2024, XTO Energy, Inc. (XTO) received a Notice of Violation from the United States Environmental Protection Agency (EPA) on March 9, 2022 regarding certain well pad production facility sites in Butler County, Pennsylvania, alleging violations of certain federal New Source Performance Standards (NSPS) and Pennsylvania's Title V operating permit regulations. In October 2024, XTO entered into a consent decree with the Department of Justice (DOJ) and the Department of Environmental Protection of Pennsylvania to resolve these alleged violations upon payment of a $4.0 million penalty. On December 13, 2024, the United States District Court for the Western District of Pennsylvania entered the consent decree, and XTO paid the civil penalty of $4.0 million.",
+    "paragraph_id": "par_99446a671f735919",
+    "paragraph_text": "As reported in the Corporation's Form 10-Q for the third quarter of 2024, XTO Energy, Inc. (XTO) received a Notice of Violation from the United States Environmental Protection Agency (EPA) on March 9, 2022 regarding certain well pad production facility sites in Butler County, Pennsylvania, alleging violations of certain federal New Source Performance Standards (NSPS) and Pennsylvania's Title V operating permit regulations. In October 2024, XTO entered into a consent decree with the Department of Justice (DOJ) and the Department of Environmental Protection of Pennsylvania to resolve these alleged violations upon payment of a $4.0 million penalty. On December 13, 2024, the United States District Court for the Western District of Pennsylvania entered the consent decree, and XTO paid the civil penalty of $4.0 million.",
+    "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408825000010/xom-20241231.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 3,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA and DOJ: XTO Butler County Pennsylvania well pad violations"
+ },
+ "ticker": "",
+ "truncated": false,
+ "verify_version": "1"
+}

@@ -1,0 +1,332 @@
+{
+ "cik": "0000202058",
+ "company_name": "L3HARRIS TECHNOLOGIES, INC. /DE/",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$0.4b"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$1.7b"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$3.2b"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "alaska"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "environment"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "exelis"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "natural"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "passaic"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "resources"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "In addition to issued federal and state orders to clean up groundwater, soil and soil vapor, we are subject to a Partial Consent Decree (\"PCD\") related to this site which requires us, among other things, to conduct a Remedial Investigation and Feasibility Studies to determine the nature and extent of impacts due to the release of chemicals from the Sacramento, California site, monitor the American River and offsite public water supply wells, operate groundwater extraction and treatment facilities that collect groundwater at the site perimeter, and pay certain government oversight costs."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "river"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$1.38b"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$441m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "100"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "441"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "jersey"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "lower"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "U.S. Government regulations also provide that certain findings against a contractor may lead to suspension or debarment from eligibility for awards of new U.S. Government contracts for a period of time to be determined by the U.S. Government."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "new"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000202058-24-000029",
+  "filed_date": "2024-02-20",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 134,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "See Note 15: Legal Proceedings, Commitments and Contingencies included in our Notes for information relating to our legal proceedings."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS.",
+    "xref": "Note 15"
+   },
+   {
+    "characters": 13483,
+    "kind": "contingencies",
+    "method": "ixbrl:LegalMattersAndContingenciesTextBlock",
+    "paragraph_count": 18,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "From time to time, as a normal incident of the nature and kind of businesses in which we are or were engaged, various claims or charges are asserted and litigation or arbitration is commenced by or against us arising from or related to matters, including but not limited to: product liability; personal injury; patents, trademarks, trade secrets or other intellectual property; labor and employee disputes; commercial or contractual disputes; strategic acquisitions or divestitures; the prior sale or use of former products allegedly containing asbestos or other restricted materials; breach of warranty; or environmental matters. Claimed amounts against us may be substantial, but may not bear any reasonable relationship to the merits of the claim or the extent of any real risk of court or arbitral awards. We record accruals for losses related to those matters against us that we consider to be probable and that can be reasonably estimated (for example, we recorded an additional $31 million charge related to a pre-merger legal contingency during the quarter ended September 30, 2022). Gain contingencies, if any, are recognized when they are realized and legal costs generally are expensed when incurred. At December 29, 2023, our accrual for the potential resolution of lawsuits, claims or proceedings that we consider probable of being decided unfavorably to us was not material. We cannot at this time estimate the reasonably possible loss or range of loss in excess of our accrual due to the inherent uncertainties and speculative nature of contested proceedings. Although it is not feasible to predict the outcome of these matters with certainty, based on available information, in the opinion of management, settlements, arbitration awards and final judgments, if any, that are considered probable of being rendered against us in litigation or arbitration in existence at December 29, 2023 are reserved against or would not have a material adverse effect on our financial condition, results of operations, cash flows or equity."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Tax Audits"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Tax Audits",
+      "text": "Our tax filings are subject to audit by taxing authorities in jurisdictions where we conduct or conducted business. These audits may result in assessments of additional taxes that are subsequently resolved with the authorities or ultimately through legal proceedings. We believe we have adequately accrued for any ultimate amounts that are likely to result from these audits; however, final assessments, if any, could be different from the amounts recorded in our Consolidated Financial Statements. Additional information regarding audits and examinations by taxing authorities of our tax filings is set forth in Note 7: Income Taxes in these Notes."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "U.S. Government Business"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "U.S. Government Business",
+      "text": "We are engaged in supplying products and services to various departments and agencies of the U.S. Government. We are therefore dependent on Congressional appropriations and administrative allotment of funds and may be affected by changes in U.S. Government policies. U.S. Government development and production contracts typically involve long lead times for design and development, are subject to significant changes in contract scheduling and may be unilaterally modified or canceled by the U.S. Government. Often these contracts call for successful design and production of complex and technologically advanced products or systems. We may participate in supplying products and services to the U.S. Government as either a prime contractor or as a subcontractor to a prime contractor. Disputes may arise between the prime contractor and the U.S. Government or between the prime contractor and its subcontractors and may result in litigation or arbitration between the contracting parties."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "U.S. Government Business",
+      "text": "Generally, U.S. Government contracts are subject to procurement laws and regulations, including the FAR, which outline uniform policies and procedures for acquiring products and services by the U.S. Government, and specific agency acquisition regulations that implement or supplement the FAR, such as the Defense Federal Acquisition Regulation Supplement. As a U.S. Government contractor, our contract costs are audited and reviewed on a continuing basis by the Defense Contract Audit Agency (\"DCAA\"). The DCAA also reviews the adequacy of, and a U.S. Government contractor's compliance with, the contractor's business systems and policies, including the contractor's property, estimating, compensation and management information systems. In addition to these routine audits, from time to time, we may, either individually or in conjunction with other U.S. Government contractors, be the subject of audits and investigations by other agencies of the U.S. Government. These audits and investigations are conducted to determine if our performance and administration of our U.S. Government contracts are compliant with applicable contractual requirements and procurement and other applicable federal laws and regulations, including ITAR and FCPA. These investigations may be conducted with or without our knowledge or cooperation. We are unable to predict the outcome of such investigations or to estimate the amounts of resulting claims or other actions that could be instituted against us or our officers or employees. Under present U.S. Government procurement laws and regulations, if indicted or adjudged in violation of procurement or other federal laws, a contractor, such as us, or one or more of our operating divisions or subdivisions, could be subject to fines, penalties, repayments, or compensatory or treble damages. U.S. Government regulations also provide that certain findings against a contractor may lead to suspension or debarment from eligibility for awards of new U.S. Government contracts for a period of time to be determined by the U.S. Government. Suspension or debarment would have a material adverse effect on us because of our reliance on U.S. Government contracts. In addition, our export privileges could be suspended or revoked, which also would have a material adverse effect on us. For further discussion of risks relating to U.S. Government contracts, see \"Item 1A. Risk Factors\" of this Report."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "International"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "International",
+      "text": "As an international company, we are, from time to time, the subject of investigations relating to our international operations, including under U.S. export control laws (such as ITAR), the FCPA and other similar U.S. and international laws."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Commercial Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Commercial Commitments",
+      "text": "We have entered into commercial commitments in the normal course of business including surety bonds, standby letter of credit agreements and other arrangements with financial institutions and customers primarily relating to the guarantee of future performance on certain contracts to provide products and services to customers or to obtain insurance policies with our insurance carriers. At December 29, 2023, we had commercial commitments on outstanding surety bonds, standby letters of credit and other arrangements, as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Commercial Commitments",
+      "text": "(In millions) | Commercial Commitment Total | Commitments expiring within 1 Year\nSurety bonds used for:\nPerformance | $ | 536 | $ | 396\nTotal surety bonds | 536 | 396\nStandby letters of credit used for:\nAdvance payments | 304 | 120\nPerformance | 347 | 137\nFinancial | 72 | 68\nTotal standby letters of credit | 723 | 325\nTotal commitments | $ | 1,259 | $ | 721"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Commercial Commitments",
+      "text": "The surety bonds and standby letters of credit used for performance are primarily related to our Public Safety business sector. As is customary in bidding for and completing network infrastructure projects for public safety systems, contractors are required to procure surety bonds and/or standby letters of credit for bids, performance, warranty and other purposes (collectively, \"Performance Bonds\"). Such Performance Bonds normally have maturities of up to three years and are standard in the industry as a way to provide customers a mechanism to seek redress if a contractor does not satisfy performance requirements under a contract."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Commercial Commitments",
+      "text": "Typically, a customer is permitted to draw on a Performance Bond if we do not fulfill all terms of a project contract. In such an event, we would be obligated to reimburse the financial institution that issued the Performance Bond for the amounts paid. It has been rare for our Public Safety business sector to have a Performance Bond drawn upon. In addition, pursuant to the terms under which we procure Performance Bonds, if our credit ratings are lowered to below \"investment grade,\" we may be required to provide collateral to support a portion of the outstanding amount of Performance Bonds. Such a downgrade could increase the cost of the issuance of Performance Bonds and could make it more difficult to procure Performance Bonds, which would adversely impact our ability to compete for contract awards. Such collateral requirements could also result in less liquidity for other operational needs or corporate purposes. In addition, any future disruptions, uncertainty or volatility in financial and insurance markets could also adversely affect our ability to obtain Performance Bonds and may result in higher funding costs."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Environmental Matters",
+      "text": "We are subject to numerous U.S. federal, state, local and international environmental laws and regulatory requirements and are involved from time to time in investigations or litigation of various potential environmental issues. We or companies we have acquired, including AJRD, are responsible, or alleged to be responsible, for environmental investigation and/or remediation of multiple sites, including sites owned by us and third party sites. These sites are in various stages of investigation and/or remediation, and in some cases our liability is considered de minimis. Notices from the U.S. Environmental Protection Agency or equivalent state or international environmental agencies allege that several sites formerly or currently owned and/or operated by us or companies we have acquired, and other properties or water supplies that may be or have been impacted from those operations, contain disposed or recycled materials or wastes and require environmental investigation and/or remediation. These sites include instances of being identified as a potentially responsible party (\"PRP\") under the Comprehensive Environmental Response, Compensation and Liability Act (commonly known as the \"Superfund Act\"), the Resource Conservation Recovery Act and/or equivalent state and international laws, and in some instances, our liability and proportionate share of costs that may be shared among other PRPs have not been determined largely due to uncertainties as to the nature and extent of site conditions and our involvement."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Environmental Matters",
+      "text": "As of December 29, 2023, we were named, and continue to be named, as a potentially responsible party at 113 sites where future liabilities could exist. These sites included 14 sites owned by us, 72 sites associated with our former and current locations or operations and 27 hazardous waste treatment, storage or disposal facility sites not owned by us that contain hazardous substances allegedly attributable to us from past operations."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Environmental Matters",
+      "text": "Based on an assessment of relevant factors, we estimated that our liability under applicable environmental statutes and regulations for identified sites was $613 million. The current portion of our estimated environmental liability is included in the \"Other accrued items\" line item and the non-current portion is included in the \"Other long-term liabilities\" line item in our Consolidated Balance Sheet. Some of these environmental costs are eligible for future recovery in the pricing of our products and services to the U.S. government and under existing third party agreements. We consider the recovery probable based on U.S. government contracting regulations and existing third party agreements. As of December 29, 2023 we had an asset for the recoverable portion of these reserves of $432 million. The current and non-current portion of the recoverable costs are included as a component of the \"Other current assets\" and \"Other non-current assets\" line items, respectively, in our Consolidated Balance Sheet."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Environmental Matters",
+      "text": "The largest environmental matter is the Sacramento, California site. In addition to issued federal and state orders to clean up groundwater, soil and soil vapor, we are subject to a Partial Consent Decree (\"PCD\") related to this site which requires us, among other things, to conduct a Remedial Investigation and Feasibility Studies to determine the nature and extent of impacts due to the release of chemicals from the Sacramento, California site, monitor the American River and offsite public water supply wells, operate groundwater extraction and treatment facilities that collect groundwater at the site perimeter, and pay certain government oversight costs. The PCD required a guarantee up to $75 million (in addition to a prior $20 million guarantee) to assure that the Sacramento remediation activities are fully funded. Obligations under the $75 million aggregate guarantee are limited to $10 million in any year. Both the $75 million aggregate guarantee and the $10 million annual limitation are subject to adjustment annually for inflation. As of December 29, 2023, the estimated range of anticipated costs for the Sacramento, California site related to the PCD and other federal and state orders was $266 million to $399 million and the accrued amount was $266 million included as a component of the \"Other accrued items\" and \"Other long-term liabilities\" line item in our Consolidated Balance Sheet."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000029/hrs-20231229.htm"
+ },
+ "terms_not_found": [
+  "$0.4b",
+  "$1.7b",
+  "$3.2b",
+  "alaska",
+  "environment",
+  "exelis",
+  "natural",
+  "passaic",
+  "resources",
+  "$1.38b",
+  "$441m",
+  "100",
+  "441",
+  "jersey",
+  "lower"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "DOJ; EPA",
+  "filings_with_mention": 30,
+  "first_mention": {
+   "accession": "0001193125-16-449408",
+   "filed_date": "2016-02-03",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "For example, Exelis received notice in June 2014 from the Department of Justice, Environment and Natural Resources Division, that it may be potentially responsible for contribution to the environmental investigation and remediation of multiple locations in Alaska. In addition, the EPA issued on April 11, 2014 a proposed plan for remedial alternatives to address the cleanup of the lower eight mile stretch of the Passaic River. The EPA estimates the cost for the alternatives will range from $0.4 billion to $3.2 billion. The EPA's preferred alternative would involve dredging the river bank to bank and installing an engineered cap at an estimated cost of $1.7 billion. The EPA is currently evaluating input from a public comment period that ended in August 2014 before it makes its final record of decision, which is expected in our fiscal 2016. Therefore, the ultimate remedial approach and associated costs and the parties who will participate in funding the remediation and their respective allocations have not been determined. We have found no evidence that Exelis contributed any of the primary contaminants of concern to the Passaic River. We intend to vigorously defend ourselves in this matter and we believe our ultimate costs will not be material. Although it is not feasible to predict the outcome of these environmental claims, based on available information, in the opinion of our management, any payments we may be required to make as a result of environmental claims in existence at January 1, 2016 are reserved against, covered by insurance or would not have a material adverse effect on our financial condition, results of operations or cash flows.",
+   "paragraph_id": "par_bce4a52427cbf7f3",
+   "paragraph_text": "We are subject to numerous U.S. Federal, state, local and international environmental laws and regulatory requirements and are involved from time to time in investigations or litigation of various potential environmental issues. We are responsible, or are alleged to be responsible, for ongoing environmental investigation and remediation of multiple sites, including as a result of our acquisition of Exelis. These sites are in various stages of investigation and/or remediation and in some of these proceedings our liability is considered de minimis. We have received notices from the U.S. Environmental Protection Agency (the \"EPA\") or equivalent state or international environmental agencies that a number of sites formerly or currently owned and/or operated by us or companies we have acquired, and other properties or water supplies that may be or have been impacted from those operations, contain disposed or recycled materials or wastes and require environmental investigation and/or remediation. These sites include instances where we have been identified as a potentially responsible party under the Comprehensive Environmental Response, Compensation and Liability Act (commonly known as the \"Superfund Act\") and/or equivalent state and international laws. For example, Exelis received notice in June 2014 from the Department of Justice, Environment and Natural Resources Division, that it may be potentially responsible for contribution to the environmental investigation and remediation of multiple locations in Alaska. In addition, the EPA issued on April 11, 2014 a proposed plan for remedial alternatives to address the cleanup of the lower eight mile stretch of the Passaic River. The EPA estimates the cost for the alternatives will range from $0.4 billion to $3.2 billion. The EPA's preferred alternative would involve dredging the river bank to bank and installing an engineered cap at an estimated cost of $1.7 billion. The EPA is currently evaluating input from a public comment period that ended in August 2014 before it makes its final record of decision, which is expected in our fiscal 2016. Therefore, the ultimate remedial approach and associated costs and the parties who will participate in funding the remediation and their respective allocations have not been determined. We have found no evidence that Exelis contributed any of the primary contaminants of concern to the Passaic River. We intend to vigorously defend ourselves in this matter and we believe our ultimate costs will not be material. Although it is not feasible to predict the outcome of these environmental claims, based on available information, in the opinion of our management, any payments we may be required to make as a result of environmental claims in existence at January 1, 2016 are reserved against, covered by insurance or would not have a material adverse effect on our financial condition, results of operations or cash flows.",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000119312516449408/d117812d10q.htm"
+  },
+  "id": "inq_a6303455457ee77c",
+  "last_mention": [
+   {
+    "accession": "0000202058-23-000047",
+    "filed_date": "2023-07-26",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "For example, in June 2014, the U.S. Department of Justice, Environment and Natural Resources Division, notified several potentially responsible parties, including Exelis, Inc. (\"Exelis\"), which we acquired in 2015, of potential responsibility for contribution to the environmental investigation and remediation of multiple locations in Alaska. In addition, in March 2016, the EPA notified over 100 potentially responsible parties, including Exelis, of potential liability for the cost of remediation for the 8.3-mile stretch of the Lower Passaic River in New Jersey, estimated by the EPA to be $1.38 billion. During the fourth quarter of fiscal 2021, the EPA further announced an interim plan to remediate sediment in the upper nine miles of the of the Lower Passaic River with an estimated cost of $441 million. The potential responsible parties' respective allocations for the Lower Passaic River remediation have not been determined. Although it is not feasible to predict the outcome of these environmental claims made against us, based on available information, in the opinion of our management, any payments we may be required to make as a result of environmental claims made against us in existence at June 30, 2023 are reserved against, covered by insurance or would not have a material adverse effect on our financial condition, results of operations, cash flows or equity.",
+    "paragraph_id": "par_e507bd5745b80641",
+    "paragraph_text": "We are subject to numerous U.S. Federal, state, local and international environmental laws and regulatory requirements and are involved from time to time in investigations or litigation of various potential environmental issues. We or companies we have acquired are responsible, or alleged to be responsible, for environmental investigation and/or remediation of multiple sites. These sites are in various stages of investigation and/or remediation and in some cases our liability is considered de minimis. Notices from the U.S. Environmental Protection Agency (\"EPA\") or equivalent state or international environmental agencies allege that several sites formerly or currently owned and/or operated by us or companies we have acquired, and other properties or water supplies that may be or have been impacted from those operations, contain disposed or recycled materials or wastes and require environmental investigation and/or remediation. These sites include instances of being identified as a potentially responsible party under the Comprehensive Environmental Response, Compensation and Liability Act (commonly known as the \"Superfund Act\") and/or equivalent state and international laws. For example, in June 2014, the U.S. Department of Justice, Environment and Natural Resources Division, notified several potentially responsible parties, including Exelis, Inc. (\"Exelis\"), which we acquired in 2015, of potential responsibility for contribution to the environmental investigation and remediation of multiple locations in Alaska. In addition, in March 2016, the EPA notified over 100 potentially responsible parties, including Exelis, of potential liability for the cost of remediation for the 8.3-mile stretch of the Lower Passaic River in New Jersey, estimated by the EPA to be $1.38 billion. During the fourth quarter of fiscal 2021, the EPA further announced an interim plan to remediate sediment in the upper nine miles of the of the Lower Passaic River with an estimated cost of $441 million. The potential responsible parties' respective allocations for the Lower Passaic River remediation have not been determined. Although it is not feasible to predict the outcome of these environmental claims made against us, based on available information, in the opinion of our management, any payments we may be required to make as a result of environmental claims made against us in existence at June 30, 2023 are reserved against, covered by insurance or would not have a material adverse effect on our financial condition, results of operations, cash flows or equity.",
+    "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205823000047/hrs-20230630.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 36,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "DOJ and EPA: Alaska and Lower Passaic River remediation notices"
+ },
+ "ticker": "LHX",
+ "truncated": false,
+ "verify_version": "1"
+}

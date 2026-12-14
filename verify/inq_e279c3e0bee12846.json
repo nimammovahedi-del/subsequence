@@ -1,0 +1,328 @@
+{
+ "cik": "0000822818",
+ "company_name": "CLEAN HARBORS INC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "baton"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "coc"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cocs"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "concern"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "These proceedings typically involve allegations that the solvent used in Safety-Kleen's parts cleaning equipment contains contaminants and/or that Safety-Kleen's recycling process does not effectively remove the contaminants that become entrained in the solvent during their use."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "contaminants"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "devil"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "east"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "facility"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "lake"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "list"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "louisiana"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "parish"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "priorities"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "rouge"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "In connection with each site, the Company has estimated the extent, if any, to which it may be subject, either directly or as a result of any indemnification obligations, for cleanup and remediation costs, related legal and consulting costs associated with PRP investigations, settlements, and related legal and administrative proceedings."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "site"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "swamp"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000822818-23-000015",
+  "filed_date": "2023-03-01",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 160,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "See Note 18, \"Commitments and Contingencies,\" to our consolidated financial statements included in Item 8 of this report for a description of legal proceedings."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 18"
+   },
+   {
+    "characters": 10645,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 18,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "(18) COMMITMENTS AND CONTINGENCIES"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "(18) COMMITMENTS AND CONTINGENCIES",
+      "text": "The Company and its subsidiaries are subject to legal proceedings and claims arising in the ordinary course of business. Actions filed against the Company arise from commercial and employment-related claims including alleged class actions related to sales practices and wage and hour claims. The plaintiffs in these actions may be seeking damages or injunctive relief or both. These actions are in various jurisdictions and stages of proceedings, and some are covered in part by insurance. In addition, the Company's waste management services operations are regulated by federal, state, provincial and local laws enacted to regulate discharge of materials into the environment, remediation of contaminated soil and groundwater or otherwise protect the environment. This ongoing regulation results in the Company frequently becoming a party to legal or administrative proceedings involving all levels of government authorities and other interested parties. The issues involved in such proceedings generally relate to alleged violations of existing permits and licenses or alleged responsibility under federal or state Superfund laws to remediate contamination at properties owned either by the Company or by other parties (\"third-party sites\") to which either the Company or the prior owners of certain of the Company's facilities shipped waste."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "(18) COMMITMENTS AND CONTINGENCIES",
+      "text": "At December 31, 2022 and 2021, the Company had recorded reserves of $37.1 million and $36.1 million, respectively, for actual or probable liabilities related to the legal and administrative proceedings in which the Company was then involved, the principal of which are described below. As of December 31, 2022 and 2021, the $37.1 million and $36.1 million, respectively, of reserves consisted of (i) $24.1 million in both periods, related to pending legal or administrative proceedings, including Superfund liabilities, which were included in remedial liabilities on the consolidated balance sheets, and (ii) $13.0 million and $12.0 million, respectively, primarily related to federal, state and provincial enforcement actions, which were included in accrued expenses on the consolidated balance sheets."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "(18) COMMITMENTS AND CONTINGENCIES",
+      "text": "In management's opinion, it is not reasonably possible that the potential liability beyond what has been recorded, if any, that may result from these actions, either individually or collectively, will have a material effect on the Company's financial position, results of operations or cash flows. The Company periodically adjusts the aggregate amount of these reserves when actual or probable liabilities are paid or otherwise discharged, new claims arise, or additional relevant information about existing or probable claims becomes available."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "Legal or Administrative Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Legal or Administrative Proceedings",
+      "text": "As of December 31, 2022, the principal legal and administrative proceedings in which the Company was involved, or which had been terminated during 2022, mainly relate to Safety-Kleen product liability cases and Superfund proceedings."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Legal or Administrative Proceedings",
+      "text": "Safety-Kleen Product Liability Cases: Safety-Kleen, Inc. (\"Safety-Kleen\"), which is a legal entity acquired by the Company in 2012, has been named as a defendant in certain product liability cases that are currently pending in various courts and jurisdictions throughout the United States. As of December 31, 2022, there were approximately 54 proceedings (excluding cases which have been settled but not formally dismissed) wherein persons claim personal injury resulting from the use of Safety-Kleen's parts cleaning equipment or cleaning products. These proceedings typically involve allegations that the solvent used in Safety-Kleen's parts cleaning equipment contains contaminants and/or that Safety-Kleen's recycling process does not effectively remove the contaminants that become entrained in the solvent during their use. In addition, certain claimants assert that Safety-Kleen failed to warn adequately the product user of potential risks, including a historic failure to warn that solvent contains trace amounts of toxic or hazardous substances such as benzene."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Legal or Administrative Proceedings",
+      "text": "The Company maintains insurance that it believes will provide coverage for these product liability claims (over amounts accrued for self-insured retentions and deductibles in certain limited cases), except for punitive damages to the extent not insurable under state law or excluded from insurance coverage. The Company also believes that these claims lack merit and has historically vigorously defended, and intends to continue to vigorously defend, itself and the safety of its products against all of these claims. Such matters are subject to many uncertainties and outcomes are not predictable with assurance. Consequently, the Company is unable to ascertain the ultimate aggregate amount of monetary liability or financial impact with respect to these matters as of December 31, 2022. From January 1, 2022 to December 31, 2022, 20 product liability claims were settled or dismissed. Due to the nature of these claims and the related insurance, the Company did not incur any expense as insurance provided coverage in full for all such claims. Safety-Kleen may be named in similar, additional lawsuits in the future, including claims for which insurance coverage may not be available."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Legal or Administrative Proceedings",
+      "text": "Superfund Proceedings: The Company has been notified that either the Company (which, since December 28, 2012, has included Safety-Kleen) or the prior owners of certain of the Company's facilities for which the Company may have certain indemnification obligations have been identified as PRPs or potential PRPs in connection with 131 sites which are subject to or are proposed to become subject to proceedings under federal or state Superfund laws. Of the 131 Superfund related sites, six involve facilities that are now owned or leased by the Company and 125 involve third-party sites to which either the Company or the prior owners of certain of the Company's facilities shipped waste. Of the 125 third-party sites, 30 are now settled, 16 are currently requiring expenditures on remediation and 79 are not currently requiring expenditures on remediation."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Legal or Administrative Proceedings",
+      "text": "In connection with each site, the Company has estimated the extent, if any, to which it may be subject, either directly or as a result of any indemnification obligations, for cleanup and remediation costs, related legal and consulting costs associated with PRP investigations, settlements, and related legal and administrative proceedings. The amount of such actual and potential liability is inherently difficult to estimate because of, among other relevant factors, uncertainties as to the legal liability (if any) of the Company or the prior owners of certain of the Company's facilities to contribute a portion of the cleanup costs, the assumptions that must be made in calculating the estimated cost and timing of remediation, the identification of other PRPs and their respective capability and obligation to contribute to remediation efforts, and the existence and legal standing of indemnification agreements (if any) with prior owners, which may either benefit the Company or subject the Company to potential indemnification obligations. The Company believes its potential monetary liability could exceed $1.0 million at three of the 131 Superfund related sites."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Legal or Administrative Proceedings",
+      "text": "Of the 125 third-party sites at which the Company has been notified it is a PRP or potential PRP or may have indemnification obligations, the Company has an indemnification agreements at a total of 17 sites. These agreements indemnify the Company (which now includes Safety-Kleen) with respect to any liability at the 17 sites for waste disposed prior to the Company's (or Safety-Kleen's) acquisition of the former subsidiaries of Waste Management and McKesson which had shipped waste to those sites. Accordingly, the indemnifying parties are paying all costs of defending those subsidiaries in those 17 cases, including legal fees and settlement costs. However, there can be no guarantee that the Company's ultimate liabilities for those sites will not exceed the amount recorded or that indemnities applicable to any of these sites will be available to pay all or a portion of related costs. Except for those indemnification agreements discussed, the Company does not have an indemnity agreement with respect to any of the 125 third-party sites discussed above."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "Federal, State and Provincial Enforcement Actions"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Federal, State and Provincial Enforcement Actions",
+      "text": "From time to time, the Company pays fines or penalties in regulatory proceedings relating primarily to waste treatment, storage or disposal facilities. As of December 31, 2022, there was one proceeding for which the Company believes it is possible that the sanctions could equal or exceed $1.0 million. The Company believes that the fines or other penalties in this or any of the other regulatory proceedings will, individually or in the aggregate, not have a material effect on its financial condition, results of operations or cash flows."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Self-Insurance Liabilities"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Self-Insurance Liabilities",
+      "text": "Under the Company's insurance programs, coverage is obtained for catastrophic exposures, as well as those risks required to be insured by law or contract. The Company's policy is to retain a significant portion of certain expected losses related to workers' compensation, employee medical, comprehensive general liability and vehicle liability. A portion of these self-insured liabilities are managed through its wholly-owned captive insurance subsidiary."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Self-Insurance Liabilities",
+      "text": "Provisions for losses expected under these programs are recorded based upon the Company's estimates of the aggregate liability for claims. The current deductible per participant per year for the employee medical insurance policy is $0.9 million. The current deductible per occurrence for workers' compensation is $1.0 million, general liability is $2.0 million and vehicle liability is $2.0 million. The retention per claim for the environmental impairment policy is $1.0 million. At December 31, 2022 and 2021, the Company had accrued $74.9 million and $82.8 million, respectively, for its self-insurance liabilities (exclusive of employee medical insurance) using a risk-free discount rate of 4.36% and 0.97%, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Self-Insurance Liabilities",
+      "text": "Anticipated payments for contingencies related to workers' compensation, comprehensive general liability and vehicle liability related claims at December 31, 2022 for each of the next five years and thereafter were as follows (in thousands):"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Self-Insurance Liabilities",
+      "text": "Years ending December 31,\n2023 | $ | 26,736\n2024 | 16,317\n2025 | 12,172\n2026 | 8,170\n2027 | 6,318\nThereafter | 10,631\nUndiscounted self-insurance liabilities | 80,344\nLess: Discount | (5,452)\nTotal self-insurance liabilities (included in accrued expenses) | $ | 74,892"
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/822818/000082281823000015/clh-20221231.htm"
+ },
+ "terms_not_found": [
+  "baton",
+  "coc",
+  "cocs",
+  "concern",
+  "devil",
+  "east",
+  "facility",
+  "lake",
+  "list",
+  "louisiana",
+  "parish",
+  "priorities",
+  "rouge",
+  "swamp"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "EPA; Louisiana DEQ",
+  "filings_with_mention": 14,
+  "first_mention": {
+   "accession": "0000822818-19-000035",
+   "filed_date": "2019-07-31",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "BR Facility. The Company acquired in 2002 a former hazardous waste incinerator and landfill in Baton Rouge (the \"BR Facility\"), for which operations had been previously discontinued by the prior owner. In September 2007, the U.S. Environmental Protection Agency (\"EPA\")\" issued a special notice letter to the Company related to the Devil's Swamp Lake Site (\"Devil's Swamp\") in East Baton Rouge Parish, Louisiana. Devil's Swamp includes a lake located downstream of an outfall ditch where wastewater and storm water have been discharged, and Devil's Swamp is proposed to be included on the National Priorities List due to the presence of Contaminants of Concern (\"COC\") cited by the EPA. These COCs include substances of the kind found in wastewater and storm water discharged from the BR Facility in past operations. The EPA originally requested COC generators to submit a good faith offer to conduct a remedial investigation feasibility study directed towards the eventual remediation of the site.",
+   "paragraph_id": "par_cba9e2fabc8e64a3",
+   "paragraph_text": "BR Facility. The Company acquired in 2002 a former hazardous waste incinerator and landfill in Baton Rouge (the \"BR Facility\"), for which operations had been previously discontinued by the prior owner. In September 2007, the U.S. Environmental Protection Agency (\"EPA\")\" issued a special notice letter to the Company related to the Devil's Swamp Lake Site (\"Devil's Swamp\") in East Baton Rouge Parish, Louisiana. Devil's Swamp includes a lake located downstream of an outfall ditch where wastewater and storm water have been discharged, and Devil's Swamp is proposed to be included on the National Priorities List due to the presence of Contaminants of Concern (\"COC\") cited by the EPA. These COCs include substances of the kind found in wastewater and storm water discharged from the BR Facility in past operations. The EPA originally requested COC generators to submit a good faith offer to conduct a remedial investigation feasibility study directed towards the eventual remediation of the site. In 2018 the Company completed performing corrective actions at the BR Facility under an order issued by the Louisiana Department of Environmental Quality and has also completed conducting the remedial investigation and feasibility study for Devil's Swamp under an order issued by the EPA. The Company cannot presently estimate the potential additional liability for the Devil's Swamp cleanup until a final remedy is selected by the EPA with issuance of a Record of Decision.",
+   "url": "https://www.sec.gov/Archives/edgar/data/822818/000082281819000035/clh-6302019xq2.htm"
+  },
+  "id": "inq_e279c3e0bee12846",
+  "last_mention": [
+   {
+    "accession": "0000822818-22-000047",
+    "filed_date": "2022-11-02",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "BR Facility. The Company acquired in 2002 a former hazardous waste incinerator and landfill in Baton Rouge (the \"BR Facility\"), for which operations had been previously discontinued by the prior owner. In September 2007, the U.S. Environmental Protection Agency (\"EPA\") issued a special notice letter to the Company related to the Devil's Swamp Lake Site (\"Devil's Swamp\") in East Baton Rouge Parish, Louisiana. Devil's Swamp includes a lake located downstream of an outfall ditch where wastewater and storm water have been discharged, and Devil's Swamp is proposed to be included on the National Priorities List due to the presence of Contaminants of Concern (\"COC\") cited by the EPA. These COCs include substances of the kind found in wastewater and storm water discharged from the BR Facility in past operations. The EPA originally requested COC generators to submit a good faith offer to conduct a remedial investigation feasibility study directed towards the eventual remediation of the site.",
+    "paragraph_id": "par_148e7777f713e912",
+    "paragraph_text": "BR Facility. The Company acquired in 2002 a former hazardous waste incinerator and landfill in Baton Rouge (the \"BR Facility\"), for which operations had been previously discontinued by the prior owner. In September 2007, the U.S. Environmental Protection Agency (\"EPA\") issued a special notice letter to the Company related to the Devil's Swamp Lake Site (\"Devil's Swamp\") in East Baton Rouge Parish, Louisiana. Devil's Swamp includes a lake located downstream of an outfall ditch where wastewater and storm water have been discharged, and Devil's Swamp is proposed to be included on the National Priorities List due to the presence of Contaminants of Concern (\"COC\") cited by the EPA. These COCs include substances of the kind found in wastewater and storm water discharged from the BR Facility in past operations. The EPA originally requested COC generators to submit a good faith offer to conduct a remedial investigation feasibility study directed towards the eventual remediation of the site. In 2018, the Company completed performing corrective actions at the BR Facility under an order issued by the Louisiana Department of Environmental Quality and has also completed conducting the remedial investigation feasibility study for Devil's Swamp under the order issued by the EPA at which point the feasibility study, with several remedial alternatives, was submitted to the EPA for review. During 2020, the EPA signed a Record of Decision which defined the remediation alternative selected and approved by the EPA and in return, the Company increased the estimated remedial liability for this inactive site by $3.3 million. Changes in the natural landscape and/or new information identified during the remediation could impact this estimate; however, any such changes are not expected to have a future material effect on the Company's financial position, liquidity or results of operation.",
+    "url": "https://www.sec.gov/Archives/edgar/data/822818/000082281822000047/clh-20220930.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 14,
+  "merged_from": [
+   "inq_e36cce07364bd089"
+  ],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA: Devil's Swamp Lake Site Baton Rouge"
+ },
+ "ticker": "CLH",
+ "truncated": false,
+ "verify_version": "1"
+}

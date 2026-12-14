@@ -1,0 +1,351 @@
+{
+ "cik": "0000875045",
+ "company_name": "BIOGEN INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "ADUHELM Securities Litigation"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "We and certain current and former officers are defendants in two actions related to ADUHELM filed in the United States District Court for the District of Massachusetts (the District Court)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "In October 2023 the United States Court of Appeals for the First Circuit reversed in part and affirmed in part the dismissal of the shareholder action related to ADUHELM that was filed in November 2020."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "The Company has received subpoenas from the SEC seeking information relating to ADUHELM and its launch."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "aduhelm"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "commerce"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "committees"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "energy"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "oversight"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "reform"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "representatives"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000875045-24-000009",
+  "filed_date": "2024-02-14",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 208,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "For a discussion of legal matters as of December 31, 2023, please read Note 21, Litigation, to our consolidated financial statements included in this report, which is incorporated into this item by reference."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 21"
+   },
+   {
+    "characters": 8846,
+    "kind": "contingencies",
+    "method": "ixbrl:LegalMattersAndContingenciesTextBlock",
+    "paragraph_count": 33,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We are currently involved in various claims, investigations and legal proceedings, including the matters described below. For information as to our accounting policies relating to claims and legal proceedings, including use of estimates and contingencies, please read Note 1, Summary of Significant Accounting Policies, to these consolidated financial statements."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "With respect to some loss contingencies, an estimate of the possible loss or range of loss cannot be made until management has further information, including, for example, (i) which claims, if any, will survive dispositive motion practice; (ii) information to be obtained through discovery; (iii) information as to the parties' damages claims and supporting evidence; (iv) the parties' legal theories; and (v) the parties' settlement positions. If an estimate of the possible loss or range of loss can be made at this time, it is included in the potential loss contingency description below."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "The claims and legal proceedings in which we are involved also include challenges to the scope, validity or enforceability of the patents relating to our products, pipeline or processes and challenges to the scope, validity or enforceability of the patents held by others. These include claims by third-parties that we infringe their patents. An adverse outcome in any of these proceedings could result in one or more of the following and have a material impact on our business or consolidated results of operations and financial position: (i) loss of patent protection; (ii) inability to continue to engage in certain activities; and (iii) payment of significant damages, royalties, penalties and/or license fees to third parties."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Loss Contingencies"
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "ADUHELM Securities Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "ADUHELM Securities Litigation",
+      "text": "We and certain current and former officers are defendants in two actions related to ADUHELM filed in the United States District Court for the District of Massachusetts (the District Court). Both actions allege violations of federal securities laws under 15 U.S.C. §78j(b) and §78t(a) and 17 C.F.R. §240.10b-5 and seek declarations of the actions as class actions and monetary relief. In October 2023 the United States Court of Appeals for the First Circuit reversed in part and affirmed in part the dismissal of the shareholder action related to ADUHELM that was filed in November 2020. In March 2023 the District Court dismissed the shareholder action that was filed in February 2022. In May 2023 the plaintiff filed a motion to alter the judgment and amend the complaint, which is pending."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Derivative Actions"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Derivative Actions",
+      "text": "We and members of the Board of Directors are named as defendants in derivative actions filed by shareholders in February and July 2022, in the U.S. District Court for the District of Massachusetts. The actions allege violations of federal securities laws under 15 U.S.C. §78n(a) and 17 C.F.R. §240 14.a-9, and breaches of fiduciary duties and waste of corporate assets, and seek declaratory and injunctive relief, monetary relief payable to Biogen, and attorneys' fees and costs payable to the plaintiffs. The Court has stayed both cases."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "IMRALDI Patent Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "IMRALDI Patent Litigation",
+      "text": "In June 2022 Fresenius Kabi Deutschland GmbH (Fresenius Kabi) filed a claim for damages and injunctive relief against Biogen France SAS in the Tribunal de Grande Instance de Paris, alleging that IMRALDI, the adalimumab biosimilar product of Samsung Bioepis that Biogen commercializes in Europe, infringes the French counterpart of European Patent 3 145 488 (the EP '488 Patent), which expires in May 2035. In August 2022 Fresenius Kabi filed a claim for damages and injunctive relief against Biogen GmbH in the Düsseldorf Regional Court, alleging infringement of the German counterpart of the EP '488 Patent. A hearing in the Düsseldorf Regional Court was held in December 2023 and a decision is pending. The EP '488 Patent is the subject of opposition proceedings in the EPO Technical Boards of Appeal."
+     },
+     {
+      "heading": true,
+      "ord": 10,
+      "text": "Litigation with Former Convergence Shareholders"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Litigation with Former Convergence Shareholders",
+      "text": "In 2015 Biogen acquired Convergence, a U.K. company. In 2019 Shareholder Representative Services LLC, on behalf of the former shareholders of Convergence, asserted claims of $200.0 million for alleged breaches of the contract pursuant to which we acquired Convergence. In June 2023 Shareholder Representative Services LLC and 24 former shareholders filed suit against us in the High Court of Justice of England and Wales on one of the previously asserted claims, seeking payment of $49.9 million, interest and costs."
+     },
+     {
+      "heading": true,
+      "ord": 12,
+      "text": "ERISA Class Action Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "ERISA Class Action Litigation",
+      "text": "In 2020 participants in the Biogen 401(k) Savings Plan filed actions against us in the U.S. District Court for the District of Massachusetts alleging breach of fiduciary duty under ERISA and seeking a declaration of the actions as class actions and monetary and other relief. In January 2024 the Court granted final approval of a settlement under which we agreed to pay $9.75 million without any admission of liability and dismissed the actions with prejudice."
+     },
+     {
+      "heading": true,
+      "ord": 14,
+      "text": "Humana Patient Assistance Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Humana Patient Assistance Litigation",
+      "text": "In March 2023 the U.S. District Court for the District of Massachusetts dismissed the previously disclosed action filed against us by Humana in September 2020. Humana had alleged damages related to our providing MS patients with free medications and making charitable contributions to non-profit organizations that assist MS patients and had alleged violations of the federal RICO Act and state laws. In December 2023 Humana appealed to the United States Court of Appeals for the First Circuit and the appeal is pending."
+     },
+     {
+      "heading": true,
+      "ord": 16,
+      "text": "Genentech Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Genentech Litigation",
+      "text": "In February 2023 Genentech, Inc. filed suit against us in the U.S. District Court for the Northern District of California, alleging that it is owed royalties on sales of TYSABRI that occurred after the expiration of a patent licensed by Genentech to Biogen, together with interest and costs. The Company estimates that the royalties claimed total approximately $88.3 million."
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "Bardoxolone Securities Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Bardoxolone Securities Litigation",
+      "text": "In 2021 and 2022 putative stockholders of Reata (later acquired by Biogen) filed litigation in the United States District Court for the Eastern District of Texas alleging violations of the federal securities laws by Reata, certain former officers and directors and certain underwriters under 15 U.S.C. §78j(b) and §78t(a), 17 C.F.R. §240.10b-5, and 15 U.S.C. §§77k, 77l(a)(2) and 77o in connection with Reata's asset bardoxolone. Plaintiffs seek declaration of the actions as a class actions and monetary relief. In October 2023 the parties reached a settlement providing for payment by Reata of $45.0 million without any admission of liability. The Court preliminarily approved the settlement in November 2023 and has set a final fairness hearing for March 2024. We expect a portion of the payment to be reimbursed under Reata's insurance coverage."
+     },
+     {
+      "heading": true,
+      "ord": 20,
+      "text": "Lender Dispute"
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Lender Dispute",
+      "text": "One of Reata's lenders claims that approximately $23.3 million is owing under a loan agreement with Reata."
+     },
+     {
+      "heading": true,
+      "ord": 22,
+      "text": "Other Matters"
+     },
+     {
+      "heading": true,
+      "ord": 23,
+      "text": "Government Investigations"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Government Investigations",
+      "text": "The Company has received subpoenas from the SEC seeking information relating to ADUHELM and its launch. The Company has received a subpoena from the DOJ seeking information relating to our business operations in several foreign countries. The Company is also providing information relating to our business operations in several foreign countries to the SEC."
+     },
+     {
+      "heading": true,
+      "ord": 25,
+      "text": "TYSABRI Biosimilar Patent Matter"
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "TYSABRI Biosimilar Patent Matter",
+      "text": "In September 2022 we filed an action in the U.S. District Court for the District of Delaware against Sandoz Inc., other Sandoz entities and Polpharma Biologics S.A. under the Biologics Price Competition and Innovation Act, 42 U.S.C. §262, seeking a declaratory judgment of patent infringement."
+     },
+     {
+      "heading": true,
+      "ord": 27,
+      "text": "Annulment Proceedings in the General Court of the European Union relating to TECFIDERA"
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Annulment Proceedings in the General Court of the European Union relating to TECFIDERA",
+      "text": "In November 2020 Mylan Ireland filed an action in the General Court of the European Union to annul the EMA's decision not to validate its applications to market generic versions of TECFIDERA on the grounds that TECFIDERA benefits from regulatory data protection."
+     },
+     {
+      "heading": true,
+      "ord": 29,
+      "text": "Hatch-Waxman Act Litigation relating to VUMERITY Orange-Book Listed Patents"
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Hatch-Waxman Act Litigation relating to VUMERITY Orange-Book Listed Patents",
+      "text": "In July 2023 Biogen and Alkermes Pharma Ireland Limited filed patent infringement proceedings relating to VUMERITY Orange-Book listed patents (U.S. Patent Nos. 8,669,281, 9,090,558 and 10,080,733) pursuant to the Drug Price Competition and Patent Term Restoration Act of 1984 (the Hatch-Waxman Act) in the U.S. District Court for the District of Delaware against Zydus Worldwide DMCC."
+     },
+     {
+      "heading": true,
+      "ord": 31,
+      "text": "Product Liability and Other Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Product Liability and Other Legal Proceedings",
+      "text": "We are also involved in product liability claims and other legal proceedings generally incidental to our normal business activities. While the outcome of any of these proceedings cannot be accurately predicted, we do not believe the ultimate resolution of any of these existing matters would have a material adverse effect on our business or financial condition."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504524000009/biib-20231231.htm"
+ },
+ "terms_not_found": [
+  "commerce",
+  "committees",
+  "energy",
+  "oversight",
+  "reform",
+  "representatives"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "US House Committees; HHS-OIG",
+  "filings_with_mention": 5,
+  "first_mention": {
+   "accession": "0000875045-22-000007",
+   "filed_date": "2022-02-03",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "The U.S. House of Representatives Committees on Oversight and Reform and Energy and Commerce and the Office of Inspector General of the U.S. Department of Health and Human Services have announced investigations relating to ADUHELM.",
+   "paragraph_id": "par_d05467fb3a36d27d",
+   "paragraph_text": "The U.S. House of Representatives Committees on Oversight and Reform and Energy and Commerce and the Office of Inspector General of the U.S. Department of Health and Human Services have announced investigations relating to ADUHELM. In addition, the Company has received a civil investigative demand from the Federal Trade Commission and an inquiry from the Securities and Exchange Commission seeking information relating to ADUHELM, including healthcare sites, ADUHELM's approval and ADUHELM's marketing.",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504522000007/biib-20211231.htm"
+  },
+  "id": "inq_fdf961577b8a2e90",
+  "last_mention": [
+   {
+    "accession": "0000875045-23-000009",
+    "filed_date": "2023-02-15",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "In 2021 the U.S. House of Representatives Committees on Oversight and Reform and Energy (House Committees) and the Office of Inspector General (OIG) each announced investigations related to ADUHELM. In December 2022 the House Committees issued a report on their investigation.",
+    "paragraph_id": "par_378fd5cac04028ad",
+    "paragraph_text": "The company has received subpoenas from the Securities and Exchange Commission seeking information relating to ADUHELM, including healthcare sites and ADUHELM's approval. In 2021 the U.S. House of Representatives Committees on Oversight and Reform and Energy (House Committees) and the Office of Inspector General (OIG) each announced investigations related to ADUHELM. In December 2022 the House Committees issued a report on their investigation.",
+    "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504523000009/biib-20221231.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 5,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "House committees and HHS-OIG: ADUHELM investigations"
+ },
+ "ticker": "BIIB",
+ "truncated": false,
+ "verify_version": "1"
+}

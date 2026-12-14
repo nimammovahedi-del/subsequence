@@ -1,0 +1,679 @@
+{
+ "cik": "0000059478",
+ "company_name": "ELI LILLY & Co",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "d:southern new york"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Several companies submitted Abbreviated New Drug Applications seeking approval to market generic versions of Jardiance prior to the expiration of the relevant patents, alleging certain patents, including in some allegations the compound patent, are invalid or would not be infringed."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "The plaintiffs, purporting to represent a class of persons who purchased and/or paid for Cymbalta, asserted claims under the consumer protection statutes of California, Massachusetts, Missouri, and New York, and sought declaratory, injunctive, and monetary relief for various alleged economic injuries arising from their purchases."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "Insulin Pricing Litigation, in the U.S. District Court of New Jersey relating to insulin pricing."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "Also, in the same court, we, along with Sanofi and Novo Nordisk, had been named as defendants in a purported class action lawsuit, Prof'l Drug Co., Inc. & FWK Holdings, LLC v. Novo Nordisk Inc. et al., seeking damages under the federal and New Jersey RICO Acts."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 33,
+     "sentence": "The Minnesota Attorney General's Office filed a complaint against us, Sanofi, and Novo Nordisk, State of Minnesota v. Sanofi-Aventis U.S. LLC et al., in the U.S. District Court of New Jersey, alleging unjust enrichment, and violations of various Minnesota state consumer protection laws and the federal RICO Act."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 36,
+     "sentence": "We have received a subpoena from the New York Attorney General's Office and civil investigative demands from the Washington, New Mexico, and Colorado Attorney General Offices relating to the pricing and sale of our insulin products."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "new"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "The plaintiffs, purporting to represent a class of persons who purchased and/or paid for Cymbalta, asserted claims under the consumer protection statutes of California, Massachusetts, Missouri, and New York, and sought declaratory, injunctive, and monetary relief for various alleged economic injuries arising from their purchases."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 36,
+     "sentence": "We have received a subpoena from the New York Attorney General's Office and civil investigative demands from the Washington, New Mexico, and Colorado Attorney General Offices relating to the pricing and sale of our insulin products."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "york"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "benefit"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 33,
+     "sentence": "Harris County also alleges common law claims such as, fraud, unjust enrichment, and civil conspiracy."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 36,
+     "sentence": "We have received a subpoena from the New York Attorney General's Office and civil investigative demands from the Washington, New Mexico, and Colorado Attorney General Offices relating to the pricing and sale of our insulin products."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "civil"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "contracts"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "The JPO rejected a demand for invalidation by Sawai Pharmaceutical Co., Ltd., which was affirmed on appeal in 2017."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "In November 2019, the IP High Court in Tokyo affirmed the dismissal of Nipro's demand for invalidation."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "demand"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 10,
+     "sentence": "Approximately 500 of the lawsuits, covering about 510 plaintiffs, are filed in federal court, the majority of which are coordinated in a multi-district litigation (MDL) in the U.S. District Court for the Southern District of California."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 10,
+     "sentence": "In November 2017, the U.S. Court of Appeals for the Ninth Circuit reversed the U.S. District Court's grant of summary judgment based on that court's discovery rulings and remanded the cases for further proceedings."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 11,
+     "sentence": "All of these lawsuits have been consolidated in a federal MDL in the U.S. District Court for the Northern District of Illinois."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 11,
+     "sentence": "We have also been engaged in litigation with Medical Mutual of Ohio (MMO), which filed a class action complaint against multiple manufacturers of testosterone products, including Lilly, in the U.S. District Court for the Northern District of Illinois, on behalf of third-party payers who paid for those products and is seeking damages under the Federal Racketeer Influenced and Corrupt Organizations Act."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 11,
+     "sentence": "MMO's motion for class certification was denied, and in February 2019, the District Court granted summary judgment in favor of defendants, dismissing MMO's lawsuit with prejudice."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 11,
+     "sentence": "In November 2019, the U.S. Court of Appeals for the Seventh Circuit affirmed the District Court's ruling, concluding this case."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 12,
+     "sentence": "In December 2016, the Judicial Panel on Multidistrict Litigation (JPML) granted the plaintiffs' petition to have filed cases and an unspecified number of future cases coordinated into a federal MDL in the U.S. District Court for the Northern District of California, alongside an existing coordinated proceeding involving Viagra®."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 16,
+     "sentence": "We are named as a defendant in litigation filed by Research Corporation Technologies, Inc. (RCT) in the U.S. District Court for the District of Arizona."
+    }
+   ],
+   "sentences_with_term": 29,
+   "term": "district"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 36,
+     "sentence": "We have received a subpoena from the New York Attorney General's Office and civil investigative demands from the Washington, New Mexico, and Colorado Attorney General Offices relating to the pricing and sale of our insulin products."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "investigative"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "managers"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "payments"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "performed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "pharmacy"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "services"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 10,
+     "sentence": "Approximately 500 of the lawsuits, covering about 510 plaintiffs, are filed in federal court, the majority of which are coordinated in a multi-district litigation (MDL) in the U.S. District Court for the Southern District of California."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In June 2018, the U.S. District Court for the Southern District of Indiana ruled in our favor in two similar cases, finding Dr. Reddy's Laboratories' (Dr. Reddy) and Hospira, Inc.'s (Hospira) proposed products would infringe our method of use patent under the doctrine of equivalents."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "In December 2019, the U.S. District Court for the Southern District of Indiana granted our motion for summary judgment of infringement under the doctrine of equivalents and denied Apotex's motion."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "We have been named as a defendant in litigation filed by Genentech, Inc. in the U.S. District Court for the Southern District of California seeking a ruling that Genentech's patent would be infringed by our continued sales of Taltz."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "The litigation in the U.S. District Court for the Southern District of California has been stayed pending the outcome of the PGR."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 33,
+     "sentence": "Harris County in Texas filed a complaint against us, Sanofi, Novo Nordisk, Express Scripts, CVS, Optum, and Aetna, County of Harris Texas v. Eli Lilly & Co., et al., in federal court in the Southern District of Texas, alleging violations of the federal RICO Act and RICO conspiracy, federal and state anti-trust law, and the state deceptive trade practices-consumer protection act."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "southern"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000059478-20-000057",
+  "filed_date": "2020-02-19",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 9435,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 22,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We are a party to various currently pending legal actions, government investigations, and environmental proceedings, and we anticipate that such actions could be brought against us in the future. The most significant of these matters are described below or, as noted, in Item 8, \"Financial Statements and Supplementary Data - Note 16, Contingencies.\" While it is not possible to determine the outcome of the legal actions, investigations, and proceedings brought against us, we believe that, except as otherwise specifically noted in Item 8, \"Financial Statements and Supplementary Data - Note 16, Contingencies,\" the resolution of all such matters will not have a material adverse effect on our consolidated financial position or liquidity, but could be material to our consolidated results of operations in any one reporting period."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Legal Proceedings Described in Note 16 to the Consolidated Financial Statements"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Legal Proceedings Described in Note 16 to the Consolidated Financial Statements",
+      "text": "See Item 8, \"Financial Statements and Supplementary Data - Note 16, Contingencies,\" for information on various legal proceedings, including but not limited to:"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Legal Proceedings Described in Note 16 to the Consolidated Financial Statements",
+      "text": "* | The patent litigation and administrative proceedings involving Alimta, Jardiance, Taltz, and Emgality;"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Legal Proceedings Described in Note 16 to the Consolidated Financial Statements",
+      "text": "* | The product liability litigation involving Cymbalta;"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Legal Proceedings Described in Note 16 to the Consolidated Financial Statements",
+      "text": "* | The litigation related to the Cosmopolis facility in Brazil; and"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Legal Proceedings Described in Note 16 to the Consolidated Financial Statements",
+      "text": "* | Pricing litigation, investigations, and inquiries."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Legal Proceedings Described in Note 16 to the Consolidated Financial Statements",
+      "text": "That information is incorporated into this Item by reference."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Other Product Liability Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Other Product Liability Litigation",
+      "text": "We are named along with Takeda Chemical Industries, Ltd. and Takeda affiliates (collectively, Takeda) as a defendant in four purported product liability class actions in Canada related to Actos, which we commercialized with Takeda in Canada until 2009, including one in Ontario (Casseres et al. v. Takeda Pharmaceutical North America, Inc., et al.), one in Quebec (Whyte et al. v. Eli Lilly et al.), one in Saskatchewan (Weiler v. Takeda Canada Inc. et al.), and one in Alberta (Epp v. Takeda Canada Inc. et al.). In general, plaintiffs in these actions alleged that Actos caused or contributed to their bladder cancer. We believe these lawsuits are without merit, and we and Takeda are defending against them vigorously."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Other Product Liability Litigation",
+      "text": "We are named as a defendant in approximately 565 Byetta product liability lawsuits in the U.S. involving approximately 815 plaintiffs. Approximately 60 of these lawsuits, covering about 305 plaintiffs, are filed in California state court and coordinated in a Los Angeles Superior Court. Approximately 500 of the lawsuits, covering about 510 plaintiffs, are filed in federal court, the majority of which are coordinated in a multi-district litigation (MDL) in the U.S. District Court for the Southern District of California. Three lawsuits, representing approximately four plaintiffs, have also been filed in various state courts. Approximately 555 of the lawsuits, involving approximately 790 plaintiffs, contain allegations that Byetta caused or contributed to the plaintiffs' cancer (primarily pancreatic cancer or thyroid cancer); most others allege Byetta caused or contributed to pancreatitis. In addition, two suits involving approximately nine plaintiffs allege that Byetta caused or contributed to renal injuries and one case alleges that Byetta caused or contributed to ampullary cancer. The federal and state trial courts granted summary judgment in favor of us and our co-defendants on the claims alleging pancreatic cancer. The plaintiffs appealed those rulings. In November 2017, the U.S. Court of Appeals for the Ninth Circuit reversed the U.S. District Court's grant of summary judgment based on that court's discovery rulings and remanded the cases for further proceedings. In November 2018, the California Court of Appeal reversed the state court's grant of summary judgment based on that court's discovery rulings and remanded for further proceedings. We are aware of approximately 20 additional claimants who have not yet filed suit. These additional claims allege damages for pancreatic cancer or thyroid cancer. We believe these lawsuits are without merit and are defending against them vigorously."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Other Product Liability Litigation",
+      "text": "We are named as a defendant in approximately 50 Axiron personal injury/product liability lawsuits in the U.S. involving approximately 50 plaintiffs. In some of the cases, other manufacturers of testosterone are named as co-defendants. All of these lawsuits have been consolidated in a federal MDL in the U.S. District Court for the Northern District of Illinois. The cases generally allege cardiovascular and related injuries. We have reached agreement on a settlement framework that provides for a comprehensive resolution of all of these personal injury claims alleging cardiovascular and related injuries from Axiron treatment. We have also been engaged in litigation with Medical Mutual of Ohio (MMO), which filed a class action complaint against multiple manufacturers of testosterone products, including Lilly, in the U.S. District Court for the Northern District of Illinois, on behalf of third-party payers who paid for those products and is seeking damages under the Federal Racketeer Influenced and Corrupt Organizations Act. MMO's motion for class certification was denied, and in February 2019, the District Court granted summary judgment in favor of defendants, dismissing MMO's lawsuit with prejudice. In November 2019, the U.S. Court of Appeals for the Seventh Circuit affirmed the District Court's ruling, concluding this case."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Other Product Liability Litigation",
+      "text": "We are named as a defendant in approximately 350 Cialis product liability lawsuits in the U.S. These cases, many of which were originally filed in various federal courts, contain allegations that Cialis caused or contributed to the plaintiffs' cancer (melanoma). In December 2016, the Judicial Panel on Multidistrict Litigation (JPML) granted the plaintiffs' petition to have filed cases and an unspecified number of future cases coordinated into a federal MDL in the U.S. District Court for the Northern District of California, alongside an existing coordinated proceeding involving Viagra®. The JPML ordered the transfer of the existing cases to the now-renamed multidistrict litigation In re: Viagra (Sildenafil Citrate) and Cialis (Tadalafil) Products Liability Litigation. We believe these lawsuits are without merit and are defending against them vigorously."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Other Patent Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Other Patent Litigation",
+      "text": "In Canada, several generic companies previously challenged the validity of our Zyprexa compound patent. In 2012, the Canadian Federal Court of Appeals denied appeal of the lower court's decision that certain patent claims were invalid for lack of utility. In 2013, our petition for leave to appeal the decision to the Supreme Court of Canada was denied. Apotex Inc. and Apotex Pharmachem Inc. (collectively, Apotex) pursued claims for damages arising from our enforcement of the patent under Canadian regulations. Apotex's claims seek compensation based on novel legal theories under the Statute of Monopolies, Trade-Mark Act, and common law. We believe these claims are without merit and are defending against them vigorously. Trial is scheduled to begin in April 2021."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Other Matters",
+      "text": "We are named as a defendant in litigation filed by Research Corporation Technologies, Inc. (RCT) in the U.S. District Court for the District of Arizona. RCT is seeking damages for breach of contract, unjust enrichment, and conversion related to processes used to manufacture certain products, including Humalog and Humulin. A trial date has not been set. We believe this lawsuit is without merit and are defending against it vigorously."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Other Matters",
+      "text": "We are named as a defendant in a lawsuit in the U.S. District Court for the Eastern District of Texas seeking damages under the federal anti-kickback statute and state and federal false claims acts for certain patient support programs related to our products Humalog, Humulin, and Forteo. In September 2019, the U.S. District Court granted the DOJ's motion to dismiss the relator's second amended complaint. In January 2020, the relator appealed the District Court's dismissal to the U.S. Court of Appeals for the Fifth Circuit. We believe this lawsuit is without merit and are defending against it vigorously."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Other Matters",
+      "text": "The competition authority in China has investigated our distributor pricing practices in China in connection with a broader inquiry into pharmaceutical industry pricing. We have cooperated with this investigation."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Other Matters",
+      "text": "We, along with another pharmaceutical manufacturer, are named as co-defendants in United States et al. ex rel. Streck v. Takeda Pharm. Am., Inc., et al., which was unsealed in the U.S. District Court for the Northern District of Illinois. The complaint alleges that the defendants should have treated certain credits from distributors as retroactive price increases and included such increases in calculating Average Manufacturer Prices. We believe these claims are without merit and are defending against them vigorously."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Other Matters",
+      "text": "Under the Comprehensive Environmental Response, Compensation, and Liability Act, commonly known as \"Superfund,\" we have been designated as one of several potentially responsible parties with respect to the cleanup of fewer than 10 sites. Under Superfund, each responsible party may be jointly and severally liable for the entire amount of the cleanup."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Other Matters",
+      "text": "We are also a defendant in other litigation and investigations, including product liability, patent, employment, and premises liability litigation, of a character we regard as normal to our business."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   },
+   {
+    "characters": 17568,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 39,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We are a party to various legal actions and government investigations. The most significant of these are described below. It is not possible to determine the outcome of these matters, and we cannot reasonably estimate the maximum potential exposure or the range of possible loss in excess of amounts accrued for any of these matters; however, we believe that, except as noted below with respect to the Alimta patent litigation and administrative proceedings, the resolution of all such matters will not have a material adverse effect on our consolidated financial position or liquidity, but could possibly be material to our consolidated results of operations in any one accounting period."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Litigation accruals, environmental liabilities, and the related estimated insurance recoverables are reflected on a gross basis as liabilities and assets, respectively, on our consolidated balance sheets. With respect to the product liability claims currently asserted against us, we have accrued for our estimated exposures to the extent they are both probable and reasonably estimable based on the information available to us. We accrue for certain product liability claims incurred but not filed to the extent we can formulate a reasonable estimate of their costs. We estimate these expenses based primarily on historical claims experience and data regarding product usage. Legal defense costs expected to be incurred in connection with significant product liability loss contingencies are accrued when both probable and reasonably estimable."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Patent Litigation"
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Alimta Patent Litigation and Administrative Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Alimta Patent Litigation and Administrative Proceedings",
+      "text": "A number of manufacturers are seeking approvals in the U.S., a number of countries in Europe, and Japan to market generic forms of Alimta prior to the expiration of our vitamin regimen patents, alleging that those patents are invalid, not infringed, or both. We believe our Alimta vitamin regimen patents are valid and enforceable against these generic manufacturers. However, it is not possible to determine the ultimate outcome of the proceedings, and accordingly, we can provide no assurance that we will prevail. An unfavorable outcome in the U.S. could have a material adverse impact on our future consolidated results of operations, liquidity, and financial position. We expect that a loss of exclusivity for Alimta in any of the below jurisdictions would result in a rapid and severe decline in future revenue for the product in the relevant market."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "U.S. Patent Litigation and Administrative Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "U.S. Patent Litigation and Administrative Proceedings",
+      "text": "We filed a lawsuit in the U.S. District Court for the District of Delaware against Eagle Pharmaceuticals, Inc. (Eagle) in response to its application to market a product using an alternative form of pemetrexed (the active ingredient in Alimta). In December 2019, we and Eagle reached an agreement to settle all pending litigation, allowing Eagle a limited initial entry into the market with its product starting February 2022 (up to an approximate three-week supply) and subsequent unlimited entry starting April 2022. Alimta is protected by a vitamin regimen patent (2021) plus pediatric exclusivity through May 2022."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "U.S. Patent Litigation and Administrative Proceedings",
+      "text": "In June 2018, the U.S. District Court for the Southern District of Indiana ruled in our favor in two similar cases, finding Dr. Reddy's Laboratories' (Dr. Reddy) and Hospira, Inc.'s (Hospira) proposed products would infringe our method of use patent under the doctrine of equivalents. The district court also ruled that the use of Hospira's proposed product would literally infringe our method of use patent. In August 2019, the U.S. Court of Appeals for the Federal Circuit affirmed the district court's ruling that the use of Dr. Reddy's and Hospira's proposed products would infringe our patent under the doctrine of equivalents but reversed the finding of literal infringement with respect to Hospira's product. In November 2019, the court denied Dr. Reddy and Hospira's petition for rehearing of the court's doctrine of equivalents ruling. Dr. Reddy and Hospira have petitioned the U.S. Supreme Court to review the case."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "U.S. Patent Litigation and Administrative Proceedings",
+      "text": "We have lawsuits pending alleging infringement against Actavis LLC (Actavis) and Apotex Inc. (Apotex) in response to their applications to market products using alternative forms of pemetrexed. In December 2019, the U.S. District Court for the Southern District of Indiana granted our motion for summary judgment of infringement under the doctrine of equivalents and denied Apotex's motion. Apotex has appealed. The lawsuit against Actavis has been stayed, pending the conclusion of the Dr. Reddy and Hospira appeals (described above)."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "European Patent Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "European Patent Litigation",
+      "text": "Legal proceedings are ongoing in various national courts throughout Europe. We are aware that several companies have received approval to market generic versions of pemetrexed in major European markets (including generics currently on the market at risk in France, Germany, and the Netherlands) and that additional generic competitors may choose to launch at risk. We will continue to seek to remove any generic pemetrexed products launched at risk in European markets and seek damages with respect to such launches, and defend our patents against validity challenges."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "Japanese Administrative Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Japanese Administrative Proceedings",
+      "text": "Three separate sets of demands for invalidation of our two Japanese vitamin regimen patents, involving several companies, have been filed with the Japanese Patent Office (JPO). The JPO rejected a demand for invalidation by Sawai Pharmaceutical Co., Ltd., which was affirmed on appeal in 2017. In July 2018, the JPO issued written decisions dismissing demands brought by Nipro Corporation (Nipro) for invalidation of our two Japanese vitamin regimen patents. In November 2019, the IP High Court in Tokyo affirmed the dismissal of Nipro's demand for invalidation. The JPO scheduled a hearing in March 2020 concerning the demands brought by Hospira. If upheld through all challenges, these patents would provide intellectual property protection for Alimta until June 2021. Notwithstanding our patents, generic versions of Alimta received regulatory approval in Japan starting in February 2016. We do not currently anticipate that generic versions of Alimta will proceed to pricing approval."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Jardiance Patent Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Jardiance Patent Litigation",
+      "text": "Boehringer Ingelheim, our partner in marketing and development of Jardiance, initiated U.S. patent litigation in the U.S. District Court of Delaware involving Jardiance, Glyxambi, and Synjardy in accordance with the procedures set out in the Drug Price Competition and Patent Term Restoration Act of 1984 (the Hatch-Waxman Act). Several companies submitted Abbreviated New Drug Applications seeking approval to market generic versions of Jardiance prior to the expiration of the relevant patents, alleging certain patents, including in some allegations the compound patent, are invalid or would not be infringed. Trial is scheduled in April 2021."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "Taltz Patent Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Taltz Patent Litigation",
+      "text": "We have been named as a defendant in litigation filed by Genentech, Inc. in the U.S. District Court for the Southern District of California seeking a ruling that Genentech's patent would be infringed by our continued sales of Taltz. Separately, the U.S. Patent and Trademark Office (USPTO) has granted our request to initiate a post grant review (PGR) to examine the validity of Genentech's patent asserted against us in the litigation. We expect USPTO's decision on the merits in the fourth quarter of 2020. The litigation in the U.S. District Court for the Southern District of California has been stayed pending the outcome of the PGR. We have also been named as defendant in litigation filed by Genentech in Germany asserting infringement of a related Genentech patent and seeking a similar ruling of patent infringement by sales of Taltz in Germany. We expect a trial to assess Genentech's infringement claims could take place in late 2020 or early 2021. We have ongoing litigation in the U.K. in which Genentech has asserted similar claims regarding Genentech's corresponding U.K. patent. We believe all of these lawsuits are without merit and we are vigorously defending against them."
+     },
+     {
+      "heading": true,
+      "ord": 17,
+      "text": "Emgality Patent Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Emgality Patent Litigation",
+      "text": "We have been named as a defendant in litigation filed by Teva Pharmaceuticals International GMBH and Teva Pharmaceuticals USA, Inc. (collectively, Teva) in the U.S. District Court for the District of Massachusetts seeking a ruling that various claims in nine different Teva patents would be infringed by our launch and continued sales of Emgality for the prevention of migraine in adults. We believe this lawsuit is without merit and are defending against it vigorously. Separately, the USPTO granted our request to initiate an inter partes review (IPR) to reexamine the validity of the nine Teva patents asserted against us in the litigation. In February 2020, the USPTO ruled in our favor and found that all claims asserted against us in six of Teva's nine patents were invalid. We expect the USPTO to issue a decision on the remaining three Teva patents in the second quarter of 2020. The litigation in the U.S. District Court for the District of Massachusetts has been stayed pending the outcome of the USPTO's decision on all nine of Teva's patents."
+     },
+     {
+      "heading": true,
+      "ord": 19,
+      "text": "Product Liability Litigation"
+     },
+     {
+      "heading": true,
+      "ord": 20,
+      "text": "Cymbalta Product Liability Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Cymbalta Product Liability Litigation",
+      "text": "We were named as a defendant in a purported class-action lawsuit in the U.S. District Court for the Central District of California (now called Strafford et al. v. Eli Lilly and Company) involving Cymbalta. The plaintiffs, purporting to represent a class of persons who purchased and/or paid for Cymbalta, asserted claims under the consumer protection statutes of California, Massachusetts, Missouri, and New York, and sought declaratory, injunctive, and monetary relief for various alleged economic injuries arising from their purchases."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Cymbalta Product Liability Litigation",
+      "text": "After the district court denied the plaintiffs' motions for class certification, plaintiffs voluntarily dismissed their claims. The plaintiffs subsequently appealed to the U.S. Court of Appeals for the Ninth Circuit. In November 2017, the U.S. Court of Appeals for the Ninth Circuit dismissed the appeal for lack of jurisdiction. In July 2018, the U.S. District Court for the Central District of California denied the plaintiffs' motion to reopen the case. The plaintiffs appealed this denial to the U.S. Court of Appeals for the Ninth Circuit and in January 2020, the Ninth Circuit affirmed the district court's decision. The plaintiffs have filed a petition for rehearing before the Ninth Circuit."
+     },
+     {
+      "heading": true,
+      "ord": 23,
+      "text": "Brazil Litigation - Cosmopolis Facility"
+     },
+     {
+      "heading": true,
+      "ord": 24,
+      "text": "Labor Attorney Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Labor Attorney Litigation",
+      "text": "Our subsidiary in Brazil, Eli Lilly do Brasil Limitada (Lilly Brasil), is named in a lawsuit brought by the Labor Attorney for the 15th Region in the Labor Court of Paulinia, State of Sao Paulo, Brazil, alleging possible harm to employees and former employees caused by exposure to heavy metals at a former Lilly Brasil manufacturing facility in Cosmopolis, Brazil, operated by the company between 1977 and 2003. In May 2014, the labor court judge ruled against Lilly Brasil, ordering it to undertake several actions of unspecified financial impact, including paying lifetime health coverage for the employees and contractors who worked at the Cosmopolis facility more than six months during the affected years and their children born during and after this period. We appealed this decision. In July 2018, the appeals court affirmed the labor court's ruling with the total financial impact of the ruling estimated to be approximately 500 million Brazilian real (approximately $125 million as of December 31, 2019). The appeals court restricted the broad health coverage awarded by the labor court to health problems that claimants could show arose from exposure to the alleged contamination. In August 2019, Lilly Brasil filed an appeal to the superior labor court. In September 2019, the appeals court stayed a number of elements of its prior decision, including the obligation to provide health coverage for contractors, their children, and children of employees who worked at the Cosmopolis facility, pending the determination of Lilly Brasil's appeal to the superior labor court."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Labor Attorney Litigation",
+      "text": "In June 2019, the Labor Attorney filed an application in the labor court for enforcement of the healthcare coverage granted by the appeals court in its July 2018 ruling and requested restrictions on Lilly Brasil's assets in Brazil. In July 2019, the labor court issued a ruling requiring either a freeze of Lilly Brasil's immovable property or, alternatively, a security deposit of 500 million Brazilian real (approximately $125 million as of December 31, 2019). Lilly Brasil filed a writ of mandamus challenging this ruling, but the court has stayed its decision on this writ and instead directed the parties to attend conciliation hearings, a process which is ongoing. The labor court also stayed the Labor Attorney's application to enforce the previous healthcare coverage ruling until after the appeals court ruled on the various motions pending before it. If the conciliation hearings are unsuccessful, once concluded, we intend to file a motion to strike the Labor Attorney's application to enforce the previous healthcare coverage given the appeals court's stay in September 2019 of a number of elements of its prior decision described above."
+     },
+     {
+      "heading": true,
+      "ord": 27,
+      "text": "Individual Former Employee Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Individual Former Employee Litigation",
+      "text": "We are also named in approximately 30 lawsuits filed in the same labor court by individual former employees making similar claims. These lawsuits are each at various stages in the litigation process, with judgments being handed down in approximately half of the lawsuits, nearly all of which are on appeal in the labor courts."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Individual Former Employee Litigation",
+      "text": "We believe all of these lawsuits are without merit and are defending against them vigorously."
+     },
+     {
+      "heading": true,
+      "ord": 30,
+      "text": "Pricing Litigation, Investigations, and Inquiries"
+     },
+     {
+      "heading": true,
+      "ord": 31,
+      "text": "Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Litigation",
+      "text": "We, along with Sanofi and Novo Nordisk, are named as defendants in a consolidated purported class action lawsuit, In re. Insulin Pricing Litigation, in the U.S. District Court of New Jersey relating to insulin pricing. Plaintiffs seek damages under various state consumer protection laws and the Federal Racketeer Influenced and Corrupt Organization Act (federal RICO Act). Separately, we, along with Sanofi and Novo Nordisk, are named as defendants in MSP Recovery Claims, Series, LLC et al. v. Sanofi Aventis U.S. LLC et al., in the same court, seeking damages under various state consumer protection laws, common law fraud, unjust enrichment, and the federal RICO Act. Also, in the same court, we, along with Sanofi and Novo Nordisk, had been named as defendants in a purported class action lawsuit, Prof'l Drug Co., Inc. & FWK Holdings, LLC v. Novo Nordisk Inc. et al., seeking damages under the federal and New Jersey RICO Acts. Plaintiffs in that matter voluntarily dismissed their lawsuit in January 2020."
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Litigation",
+      "text": "The Minnesota Attorney General's Office filed a complaint against us, Sanofi, and Novo Nordisk, State of Minnesota v. Sanofi-Aventis U.S. LLC et al., in the U.S. District Court of New Jersey, alleging unjust enrichment, and violations of various Minnesota state consumer protection laws and the federal RICO Act. Additionally, the Kentucky Attorney General's Office filed a complaint against us, Sanofi, and Novo Nordisk, Commonwealth of Kentucky v. Novo Nordisk, Inc. et al., in Kentucky state court, alleging violations of the Kentucky consumer protection law, false advertising, and unjust enrichment. Harris County in Texas filed a complaint against us, Sanofi, Novo Nordisk, Express Scripts, CVS, Optum, and Aetna, County of Harris Texas v. Eli Lilly & Co., et al., in federal court in the Southern District of Texas, alleging violations of the federal RICO Act and RICO conspiracy, federal and state anti-trust law, and the state deceptive trade practices-consumer protection act. Harris County also alleges common law claims such as, fraud, unjust enrichment, and civil conspiracy. This lawsuit relates to our insulins as well as Trulicity."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Litigation",
+      "text": "We believe all of these claims are without merit and are defending against them vigorously."
+     },
+     {
+      "heading": true,
+      "ord": 35,
+      "text": "Investigations, Subpoenas, and Inquiries"
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "Investigations, Subpoenas, and Inquiries",
+      "text": "We have received a subpoena from the New York Attorney General's Office and civil investigative demands from the Washington, New Mexico, and Colorado Attorney General Offices relating to the pricing and sale of our insulin products. The Offices of the Attorney General in Mississippi, Washington D.C., California, Florida, Hawaii, and Nevada have requested information relating to the pricing and sale of our insulin products. We also received interrogatories from the California Attorney General's Office regarding our competition in the long-acting insulin market. We received two requests from the House of Representatives' Committee on Energy and Commerce and a request from the Senate's Committee on Health, Education, Labor, and Pensions, seeking certain information related to the pricing of insulin products, among other issues. We also received requests from the House of Representatives' Committee on Oversight and Reform and the Senate's Committee on Finance, which seek detailed commercial information and business records. We are cooperating with all of these aforementioned requests and investigations."
+     },
+     {
+      "heading": true,
+      "ord": 37,
+      "text": "Product Liability Insurance"
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "Product Liability Insurance",
+      "text": "Because of the nature of pharmaceutical products, it is possible that we could become subject to large numbers of additional product liability and related claims in the future. Due to a very restrictive market for product liability insurance, we are self-insured for product liability losses for all our currently and previously marketed products."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947820000057/lly-20191231x10xk.htm"
+ },
+ "terms_not_found": [
+  "d:southern new york",
+  "benefit",
+  "contracts",
+  "managers",
+  "payments",
+  "performed",
+  "pharmacy",
+  "services"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "DOJ; U.S. Attorney S.D.N.Y.",
+  "filings_with_mention": 5,
+  "first_mention": {
+   "accession": "0000059478-16-000399",
+   "filed_date": "2016-07-28",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "We have received a civil investigative demand from the U.S. Attorney's Office for the Southern District of New York requesting documents and information relating to our contracts with, services performed by and payments to pharmacy benefit managers. We are cooperating with this investigation.",
+   "paragraph_id": "par_01f12b3eca7670e1",
+   "paragraph_text": "We have received a civil investigative demand from the U.S. Attorney's Office for the Southern District of New York requesting documents and information relating to our contracts with, services performed by and payments to pharmacy benefit managers. We are cooperating with this investigation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947816000399/lly-6302016x10q.htm"
+  },
+  "id": "inq_cbe4fe7eac3493e2",
+  "last_mention": [
+   {
+    "accession": "0000059478-19-000082",
+    "filed_date": "2019-02-19",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "We have received a civil investigative demand from the U.S. Attorney's Office for the Southern District of New York requesting documents and information relating to our contracts with, services performed by, and payments to pharmacy benefit managers. We are cooperating with this investigation.",
+    "paragraph_id": "par_0014d37d0b1fa3f7",
+    "paragraph_text": "We have received a civil investigative demand from the U.S. Attorney's Office for the Southern District of New York requesting documents and information relating to our contracts with, services performed by, and payments to pharmacy benefit managers. We are cooperating with this investigation.",
+    "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947819000082/lly-20181231x10xk.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 5,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "U.S. Attorney S.D.N.Y.: civil investigative demand on PBM contracts"
+ },
+ "ticker": "LLY",
+ "truncated": false,
+ "verify_version": "1"
+}

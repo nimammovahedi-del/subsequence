@@ -1,0 +1,352 @@
+{
+ "cik": "0001489393",
+ "company_name": "LyondellBasell Industries N.V.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "In June 2018, Houston Refining, LP and TAGO agreed to a settlement involving $680,000 in penalties, plus attorneys' fees and certain injunctive relief."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "To effectuate the settlement, the TAGO filed a complaint along with the proposed agreed final judgment in Travis County Court."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "The court entered the Agreed Final Judgment in October 2018 and the penalty has been paid in full."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 6,
+     "sentence": "In June 2018, the parties agreed to resolve the matter for a penalty of $125,000, and in August 2018, a consent order requiring the same was entered in Grundy County Court."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "agreed"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Environmental Matters"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "From time to time we and our joint ventures receive notices or inquiries from government entities regarding alleged violations of environmental laws and regulations pertaining to, among other things, the disposal, emission and storage of chemical and petroleum substances, including hazardous wastes."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Item 103 of the SEC's Regulation S-K requires disclosure of certain environmental matters when a governmental authority is a party to the proceedings and the proceedings involve potential monetary sanctions that we reasonably believe could exceed $100,000."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "In September 2013, the Environmental Protection Agency (\"EPA\") Region V issued a Notice and Finding of Violation alleging violations at our Morris, Illinois facility related to flaring activity."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "In January 2018, Houston Refining, LP learned that the Texas Commission on Environmental Quality had referred an environmental matter to the Texas Attorney General's office (\"TAGO\") for enforcement."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "The environmental matter referred to TAGO for enforcement stems from air emissions events sustained at the refinery."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 6,
+     "sentence": "In March 2018, the Morris facility learned that the Illinois EPA referred an environmental matter to the Illinois Attorney General's Office."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Environmental Remediation-Our accrued liability for future environmental remediation costs at current and former plant sites and other remediation sites totaled $90 million and $102 million as of December 31, 2018 and 2017, respectively."
+    }
+   ],
+   "sentences_with_term": 11,
+   "term": "environmental"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "In January 2018, Houston Refining, LP learned that the Texas Commission on Environmental Quality had referred an environmental matter to the Texas Attorney General's office (\"TAGO\") for enforcement."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "In June 2018, Houston Refining, LP and TAGO agreed to a settlement involving $680,000 in penalties, plus attorneys' fees and certain injunctive relief."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "houston"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "In January 2018, Houston Refining, LP learned that the Texas Commission on Environmental Quality had referred an environmental matter to the Texas Attorney General's office (\"TAGO\") for enforcement."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "quality"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "In January 2018, Houston Refining, LP learned that the Texas Commission on Environmental Quality had referred an environmental matter to the Texas Attorney General's office (\"TAGO\") for enforcement."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "In June 2018, Houston Refining, LP and TAGO agreed to a settlement involving $680,000 in penalties, plus attorneys' fees and certain injunctive relief."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "refining"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "tceq"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "In January 2018, Houston Refining, LP learned that the Texas Commission on Environmental Quality had referred an environmental matter to the Texas Attorney General's office (\"TAGO\") for enforcement."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "At December 31, 2018, capital expenditure commitments were in incurred in our normal course of business, including commitments of approximately $685 million primarily related to building our new Hyperzone high-density polyethylene plant in La Porte, Texas and a world-scale PO/TBA plant on the Texas Gulf Coast."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "texas"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$77626"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "626"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001489393-19-000011",
+  "filed_date": "2019-02-21",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 3925,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 10,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Environmental Matters",
+      "text": "From time to time we and our joint ventures receive notices or inquiries from government entities regarding alleged violations of environmental laws and regulations pertaining to, among other things, the disposal, emission and storage of chemical and petroleum substances, including hazardous wastes. Item 103 of the SEC's Regulation S-K requires disclosure of certain environmental matters when a governmental authority is a party to the proceedings and the proceedings involve potential monetary sanctions that we reasonably believe could exceed $100,000. The matters below are disclosed solely pursuant to that requirement."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Environmental Matters",
+      "text": "In September 2013, the Environmental Protection Agency (\"EPA\") Region V issued a Notice and Finding of Violation alleging violations at our Morris, Illinois facility related to flaring activity. The notice generally alleges failures to monitor steam usage and improper flare operations. Region V indicated at a December 2017 meeting that it intends to issue an administrative enforcement order in 2018. We reasonably believe that EPA Region V may assert a penalty demand in excess of $100,000. A Tolling Agreement was signed in November 2018."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Environmental Matters",
+      "text": "In June 2014, EPA Region V issued a Notice and Finding of Violation alleging violations at our Tuscola, Illinois facility related to flaring activity. The notice generally alleges failure to conduct a valid performance test and improper flare operations. In June 2018, Region V issued a draft administrative consent order that requires the completion of certain activities. We are currently engaged in discussions with Region V regarding a proposed penalty. We reasonably believe that the penalty may exceed $100,000. A Tolling Agreement was signed in November 2018."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Environmental Matters",
+      "text": "The EPA has been conducting an enforcement initiative regarding flare emissions at petrochemical plants. In July 2014, we received Clean Air Act section 114 information request regarding flares at four U.S. facilities. In response to the information we provided and subsequent discussions, the EPA and Department of Justice (the \"DOJ\") have indicated that they are seeking a consent decree that would require certain corrective measures. We reasonably believe that resolution of this matter will involve payment of a monetary sanction in excess of $100,000. We continue to work with the EPA and DOJ to resolve this matter."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Environmental Matters",
+      "text": "In January 2018, Houston Refining, LP learned that the Texas Commission on Environmental Quality had referred an environmental matter to the Texas Attorney General's office (\"TAGO\") for enforcement. The environmental matter referred to TAGO for enforcement stems from air emissions events sustained at the refinery. In June 2018, Houston Refining, LP and TAGO agreed to a settlement involving $680,000 in penalties, plus attorneys' fees and certain injunctive relief. To effectuate the settlement, the TAGO filed a complaint along with the proposed agreed final judgment in Travis County Court. The court entered the Agreed Final Judgment in October 2018 and the penalty has been paid in full."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Environmental Matters",
+      "text": "In March 2018, the Morris facility learned that the Illinois EPA referred an environmental matter to the Illinois Attorney General's Office. The matters referred for enforcement relate to air emission events at the facility. In June 2018, the parties agreed to resolve the matter for a penalty of $125,000, and in August 2018, a consent order requiring the same was entered in Grundy County Court."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Environmental Matters",
+      "text": "On March 21, 2018, the Cologne, Germany local court issued a regulatory fine notice of €1,800,000 arising from a pipeline leak in our Wesseling, Germany facility. We expect the Cologne prosecutor to issue a corresponding payment request, which will resolve the matter."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Litigation and Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Litigation and Other Matters",
+      "text": "Information regarding our litigation and other legal proceedings can be found in Note 19, Commitments and Contingencies, to the Consolidated Financial Statements."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": null
+   },
+   {
+    "characters": 4028,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 7,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Commitments-We have various purchase commitments for materials, supplies and services incident to the ordinary conduct of business, generally for quantities required for our businesses and at prevailing market prices. These commitments are designed to assure sources of supply and are not expected to be in excess of normal requirements. At December 31, 2018, capital expenditure commitments were in incurred in our normal course of business, including commitments of approximately $685 million primarily related to building our new Hyperzone high-density polyethylene plant in La Porte, Texas and a world-scale PO/TBA plant on the Texas Gulf Coast."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Financial Assurance Instruments-We have obtained letters of credit, performance and surety bonds and have issued financial and performance guarantees to support trade payables, potential liabilities and other obligations. Considering the frequency of claims made against the financial instruments we use to support our obligations, and the magnitude of those financial instruments in light of our current financial position, management does not expect that any claims against or draws on these instruments would have a material adverse effect on our Consolidated Financial Statements. We have not experienced any unmanageable difficulty in obtaining the required financial assurance instruments for our current operations."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Environmental Remediation-Our accrued liability for future environmental remediation costs at current and former plant sites and other remediation sites totaled $90 million and $102 million as of December 31, 2018 and 2017, respectively. At December 31, 2018, the accrued liabilities for individual sites range from less than $1 million to $17 million. The remediation expenditures are expected to occur over a number of years, and not to be concentrated in any single year. In our opinion, it is reasonably possible that losses in excess of the liabilities recorded may have been incurred. However, we cannot estimate any amount or range of such possible additional losses. New information about sites, new technology or future developments such as involvement in investigations by regulatory agencies, could require us to reassess our potential exposure related to environmental matters."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "The following table summarizes the activity in our accrued environmental liability included in \"Accrued liabilities\" and \"Other liabilities:\""
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "Year Ended December 31,\nMillions of dollars | 2018 | 2017\nBeginning balance | $ | 102 | $ | 95\nAdditional provisions | - | -\nChanges in estimates | 4 | 11\nAmounts paid | (13 | ) | (13 | )\nForeign exchange effects | (3 | ) | 9\nEnding balance | $ | 90 | $ | 102"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "Indemnification-We are parties to various indemnification arrangements, including arrangements entered into in connection with acquisitions, divestitures and the formation and dissolution of joint ventures. Pursuant to these arrangements, we provide indemnification to and/or receive indemnification from other parties in connection with liabilities that may arise in connection with the transactions and in connection with activities prior to completion of the transactions. These indemnification arrangements typically include provisions pertaining to third party claims relating to environmental and tax matters and various types of litigation. As of December 31, 2018, we had not accrued any significant amounts for our indemnification obligations, and we are not aware of other circumstances that would likely lead to significant future indemnification obligations. We cannot determine with certainty the potential amount of future payments under the indemnification arrangements until events arise that would trigger a liability under the arrangements."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "As part of our technology licensing contracts, we give indemnifications to our licensees for liabilities arising from possible patent infringement claims with respect to certain proprietary licensed technologies. Such indemnifications have a stated maximum amount and generally cover a period of 5 to 10 years."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "19. Commitments and Contingencies",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1489393/000148939319000011/a2018q410k.htm"
+ },
+ "terms_not_found": [
+  "tceq",
+  "$77626",
+  "626"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "Texas Commission on Environmental Quality",
+  "filings_with_mention": 4,
+  "first_mention": {
+   "accession": "0001193125-17-147241",
+   "filed_date": "2017-04-28",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "In March 2017, the Texas Commission on Environmental Quality (the \"TCEQ\") issued a proposed Agreed Order to Houston Refining LP. The proposed Agreed Order stems from agency record reviews conducted May-July 2016 and September-October 2016 and an agency investigation conducted in April 2016.",
+   "paragraph_id": "par_ea52758cda44c1c6",
+   "paragraph_text": "In March 2017, the Texas Commission on Environmental Quality (the \"TCEQ\") issued a proposed Agreed Order to Houston Refining LP. The proposed Agreed Order stems from agency record reviews conducted May-July 2016 and September-October 2016 and an agency investigation conducted in April 2016.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1489393/000119312517147241/d320490d10q.htm"
+  },
+  "id": "inq_3b6a8aa5fdd1eb0e",
+  "last_mention": [
+   {
+    "accession": "0001193125-18-054181",
+    "filed_date": "2018-02-22",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "In March 2017, the TCEQ issued a proposed Agreed Order to Houston Refining LP. The proposed Agreed Order stems from agency record reviews conducted from May to July 2016 and September to October 2016 and an agency investigation conducted in April 2016. In June 2017, TCEQ issued a revised Agreed Order that carries a total administrative penalty of $77,626. The Agreed Order is currently awaiting final TCEQ approval.",
+    "paragraph_id": "par_2962b3288fce4b93",
+    "paragraph_text": "In March 2017, the TCEQ issued a proposed Agreed Order to Houston Refining LP. The proposed Agreed Order stems from agency record reviews conducted from May to July 2016 and September to October 2016 and an agency investigation conducted in April 2016. In June 2017, TCEQ issued a revised Agreed Order that carries a total administrative penalty of $77,626. The Agreed Order is currently awaiting final TCEQ approval.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1489393/000119312518054181/d533271d10k.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 4,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "TCEQ: Houston Refining proposed agreed order"
+ },
+ "ticker": "LYB",
+ "truncated": false,
+ "verify_version": "1"
+}

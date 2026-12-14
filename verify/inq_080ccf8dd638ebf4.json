@@ -1,0 +1,424 @@
+{
+ "cik": "0000740260",
+ "company_name": "Ventas, Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "ernst"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "llp"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "young"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "accounting"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "advise"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "assess"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "audit"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "audits"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "contacted"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cooperated"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "determination"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "disclosed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "engagement"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "The information contained in \"NOTE 14-COMMITMENTS AND CONTINGENCIES\" of the Notes to Consolidated Financial Statements included in Part II, Item 8 of this Annual Report on Form 10-K is incorporated by reference into this Item 3."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Even though we generally are not party to these proceedings, the unfavorable resolution of any such actions, investigations or claims could, individually or in the aggregate, materially adversely affect such tenants', operators' or managers' liquidity, financial condition or results of operations and their ability to satisfy their respective obligations to us, which, in turn, could have a Material Adverse Effect on us."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "The unfavorable resolution of any such actions, investigations or claims could, individually or in the aggregate, materially adversely affect our tenants' or other obligated third parties' liquidity, financial condition or results of operations and their ability to satisfy their respective obligations to us, which, in turn, could have a Material Adverse Effect on us."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "However, regardless of their merits, we may be forced to expend significant financial resources to defend and resolve these matters."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "financial"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "inappropriate"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "independent"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "individual"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "ongoing"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "oversight"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "partner"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "personal"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "previously"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "public"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "quarterly"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "reasonably"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "registered"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "relationship"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "reporting"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "review"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "solely"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "timing"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "until"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "voluntarily"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000740260-17-000056",
+  "filed_date": "2017-02-14",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 363,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The information contained in \"NOTE 14-COMMITMENTS AND CONTINGENCIES\" of the Notes to Consolidated Financial Statements included in Part II, Item 8 of this Annual Report on Form 10-K is incorporated by reference into this Item 3. Except as set forth therein, we are not a party to, nor is any of our property the subject of, any material pending legal proceedings."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 14"
+   },
+   {
+    "characters": 5537,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 13,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Litigation"
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Proceedings against Tenants, Operators and Managers"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Proceedings against Tenants, Operators and Managers",
+      "text": "From time to time, Brookdale Senior Living, Kindred, Atria, Sunrise and our other tenants, operators and managers are parties to certain legal actions, regulatory investigations and claims arising in the conduct of their business and operations. Even though we generally are not party to these proceedings, the unfavorable resolution of any such actions, investigations or claims could, individually or in the aggregate, materially adversely affect such tenants', operators' or managers' liquidity, financial condition or results of operations and their ability to satisfy their respective obligations to us, which, in turn, could have a Material Adverse Effect on us."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Proceedings Indemnified and Defended by Third Parties"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Proceedings Indemnified and Defended by Third Parties",
+      "text": "From time to time, we are party to certain legal actions, regulatory investigations and claims for which third parties are contractually obligated to indemnify, defend and hold us harmless. The tenants of our triple-net leased properties and, in some cases, their affiliates are required by the terms of their leases and other agreements with us to indemnify, defend and hold us harmless against certain actions, investigations and claims arising in the course of their business and related to the operations of our triple-net leased properties. In addition, third parties from whom we acquired certain of our assets and, in some cases, their affiliates are required by the terms of the related conveyance documents to indemnify, defend and hold us harmless against certain actions, investigations and claims related to the acquired assets and arising prior to our ownership or related to excluded assets and liabilities. In some cases, a portion of the purchase price consideration is held in escrow for a specified period of time as collateral for these indemnification obligations. We are presently being defended by certain tenants and other obligated third parties in these types of matters. We cannot assure you that our tenants, their affiliates or other obligated third parties will continue to defend us in these matters, that our tenants, their affiliates or other obligated third parties will have sufficient assets, income and access to financing to enable them to satisfy their defense and indemnification obligations to us or that any purchase price consideration held in escrow will be sufficient to satisfy claims for which we are entitled to indemnification. The unfavorable resolution of any such actions, investigations or claims could, individually or in the aggregate, materially adversely affect our tenants' or other obligated third parties' liquidity, financial condition or results of operations and their ability to satisfy their respective obligations to us, which, in turn, could have a Material Adverse Effect on us."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Proceedings Indemnified and Defended by Third Parties",
+      "text": "Proceedings Arising in Connection with Senior Living and Office Operations; Other Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Proceedings Indemnified and Defended by Third Parties",
+      "text": "From time to time, we are party to various legal actions, regulatory investigations and claims (some of which may not be insured and some of which may allege large damage amounts) arising in connection with our senior living and office operations or otherwise in the course of our business. In limited circumstances, the manager of the applicable seniors housing community, MOB or life science innovation center, may be contractually obligated to indemnify, defend and hold us harmless against such actions, investigations and claims. It is the opinion of management that, except as otherwise set forth in this Note 14, the disposition of any such actions, investigations and claims that are currently pending will not, individually or in the aggregate, have a Material Adverse Effect on us. However, regardless of their merits, we may be forced to expend significant financial resources to defend and resolve these matters. We are unable to predict the ultimate outcome of these actions, investigations and claims, and if management's assessment of our liability with respect thereto is incorrect, such actions, investigations and claims could have a Material Adverse Effect on us."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Certain Obligations, Liabilities and Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Certain Obligations, Liabilities and Litigation",
+      "text": "We may be subject to various obligations, liabilities and litigation assumed in connection with or arising out of our acquisitions or otherwise arising in connection with our business, some of which may be indemnifiable by third parties. If these liabilities are greater than expected or were not known to us at the time of acquisition, if we are not entitled to indemnification, or if the responsible third party fails to indemnify us, such obligations, liabilities and litigation could have a Material Adverse Effect on us. In addition, in connection with the sale or leasing of our properties, we may incur various obligations and liabilities, including indemnification obligations to the buyer or tenant, relating to the operations of those properties, which could have a Material Adverse Effect on us."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Other"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Other",
+      "text": "With respect to certain of our properties, we are subject to operating and ground lease obligations that generally require fixed monthly or annual rent payments and may include escalation clauses and renewal options. These leases have terms that expire during the next 85 years, excluding extension options."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Other",
+      "text": "As of December 31, 2016, our future minimum lease obligations under non-cancelable operating and ground leases were as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Other",
+      "text": "Lease Payments\n(In thousands)\n2017 | $ | 28,146\n2018 | 24,814\n2019 | 21,593\n2020 | 20,766\n2021 | 20,105\nThereafter | 628,571\nTotal | $ | 743,995"
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "NOTE 14-COMMITMENTS AND CONTINGENCIES",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/740260/000074026017000056/vtr-20161231x10k.htm"
+ },
+ "terms_not_found": [
+  "ernst",
+  "llp",
+  "young",
+  "accounting",
+  "advise",
+  "assess",
+  "audit",
+  "audits",
+  "contacted",
+  "cooperated",
+  "determination",
+  "disclosed",
+  "engagement",
+  "inappropriate",
+  "independent",
+  "individual",
+  "ongoing",
+  "oversight",
+  "partner",
+  "personal",
+  "previously",
+  "public",
+  "quarterly",
+  "reasonably",
+  "registered",
+  "relationship",
+  "reporting",
+  "review",
+  "solely",
+  "timing",
+  "until",
+  "voluntarily"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "SEC",
+  "filings_with_mention": 1,
+  "first_mention": {
+   "accession": "0000740260-16-000201",
+   "filed_date": "2016-02-12",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "As previously disclosed, in July 2014, we voluntarily contacted the SEC to advise it of the determination by our former registered public accounting firm, Ernst & Young LLP (\"EY\"), that it was not independent of us due solely to an inappropriate personal relationship between an EY partner, who until June 30, 2014 was the lead audit partner on our 2014 audit and quarterly review and was previously an audit engagement partner on our 2013 and 2012 audits, and an individual in a financial reporting oversight role at our company. We have cooperated with the SEC and intend to continue to do so with respect to its inquiries related to this matter. At this time, the matter is ongoing and we cannot reasonably assess its timing or outcome.",
+   "paragraph_id": "par_e48cf4bb43246780",
+   "paragraph_text": "As previously disclosed, in July 2014, we voluntarily contacted the SEC to advise it of the determination by our former registered public accounting firm, Ernst & Young LLP (\"EY\"), that it was not independent of us due solely to an inappropriate personal relationship between an EY partner, who until June 30, 2014 was the lead audit partner on our 2014 audit and quarterly review and was previously an audit engagement partner on our 2013 and 2012 audits, and an individual in a financial reporting oversight role at our company. We have cooperated with the SEC and intend to continue to do so with respect to its inquiries related to this matter. At this time, the matter is ongoing and we cannot reasonably assess its timing or outcome.",
+   "url": "https://www.sec.gov/Archives/edgar/data/740260/000074026016000201/vtr-20151231x10k.htm"
+  },
+  "id": "inq_080ccf8dd638ebf4",
+  "last_mention": [
+   {
+    "accession": "0000740260-16-000201",
+    "filed_date": "2016-02-12",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "As previously disclosed, in July 2014, we voluntarily contacted the SEC to advise it of the determination by our former registered public accounting firm, Ernst & Young LLP (\"EY\"), that it was not independent of us due solely to an inappropriate personal relationship between an EY partner, who until June 30, 2014 was the lead audit partner on our 2014 audit and quarterly review and was previously an audit engagement partner on our 2013 and 2012 audits, and an individual in a financial reporting oversight role at our company. We have cooperated with the SEC and intend to continue to do so with respect to its inquiries related to this matter. At this time, the matter is ongoing and we cannot reasonably assess its timing or outcome.",
+    "paragraph_id": "par_e48cf4bb43246780",
+    "paragraph_text": "As previously disclosed, in July 2014, we voluntarily contacted the SEC to advise it of the determination by our former registered public accounting firm, Ernst & Young LLP (\"EY\"), that it was not independent of us due solely to an inappropriate personal relationship between an EY partner, who until June 30, 2014 was the lead audit partner on our 2014 audit and quarterly review and was previously an audit engagement partner on our 2013 and 2012 audits, and an individual in a financial reporting oversight role at our company. We have cooperated with the SEC and intend to continue to do so with respect to its inquiries related to this matter. At this time, the matter is ongoing and we cannot reasonably assess its timing or outcome.",
+    "url": "https://www.sec.gov/Archives/edgar/data/740260/000074026016000201/vtr-20151231x10k.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 1,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "SEC: former auditor independence inquiry"
+ },
+ "ticker": "VTR",
+ "truncated": false,
+ "verify_version": "1"
+}

@@ -1,0 +1,320 @@
+{
+ "cik": "0001018963",
+ "company_name": "ATI INC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "In August 2024, the Company received notice that it and certain of its affiliates are parties to two lawsuits captioned (1) William L. Schoen, Mary J. Nesbit, Robin L. Rosewicz, George E. Poole and James E. Swartz, Jr., individually and as representatives of a class of participants and beneficiaries of the Allegheny Technologies Incorporated Pension Plan v. ATI Inc., The Allegheny Technologies Incorporated Pension Plan Administrative Committee, State Street Global Advisors Trust Co., and John Does 1-5 (Case No. 2:24-cv-01109) and (2) John Souza and Karen Souza, individually and as representatives on behalf of a class of similarly situated persons v. ATI Inc. and State Street Global Advisors [TRUNCATED: 699 of 827 characters shown]"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Therefore, future developments, administrative actions or liabilities relating to environmental matters could have a material adverse effect on the Company's consolidated financial condition or results of operations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "In August 2024, the Company received notice that it and certain of its affiliates are parties to two lawsuits captioned (1) William L. Schoen, Mary J. Nesbit, Robin L. Rosewicz, George E. Poole and James E. Swartz, Jr., individually and as representatives of a class of participants and beneficiaries of the Allegheny Technologies Incorporated Pension Plan v. ATI Inc., The Allegheny Technologies Incorporated Pension Plan Administrative Committee, State Street Global Advisors Trust Co., and John Does 1-5 (Case No. 2:24-cv-01109) and (2) John Souza and Karen Souza, individually and as representatives on behalf of a class of similarly situated persons v. ATI Inc. and State Street Global Advisors [TRUNCATED: 699 of 827 characters shown]"
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "administrative"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "air"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "In August 2024, the Company received notice that it and certain of its affiliates are parties to two lawsuits captioned (1) William L. Schoen, Mary J. Nesbit, Robin L. Rosewicz, George E. Poole and James E. Swartz, Jr., individually and as representatives of a class of participants and beneficiaries of the Allegheny Technologies Incorporated Pension Plan v. ATI Inc., The Allegheny Technologies Incorporated Pension Plan Administrative Committee, State Street Global Advisors Trust Co., and John Does 1-5 (Case No. 2:24-cv-01109) and (2) John Souza and Karen Souza, individually and as representatives on behalf of a class of similarly situated persons v. ATI Inc. and State Street Global Advisors [TRUNCATED: 699 of 827 characters shown]"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "In August 2024, the Company received notice that it and certain of its affiliates are parties to two lawsuits captioned (1) William L. Schoen, Mary J. Nesbit, Robin L. Rosewicz, George E. Poole and James E. Swartz, Jr., individually and as representatives of a class of participants and beneficiaries of the Allegheny Technologies Incorporated Pension Plan v. ATI Inc., The Allegheny Technologies Incorporated Pension Plan Administrative Committee, State Street Global Advisors Trust Co., and John Does 1-5 (Case No. 2:24-cv-01109) and (2) John Souza and Karen Souza, individually and as representatives on behalf of a class of similarly situated persons v. ATI Inc. and State Street Global Advisors [TRUNCATED: 699 of 827 characters shown]"
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "ati"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "atism"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "bcaa"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "benton"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "clean"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "correction"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "hearth"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "The Company is subject to various domestic and international environmental laws and regulations that govern the discharge of pollutants and disposal of wastes, and which may require that it investigate and remediate the effects of the release or disposal of materials at sites associated with past and present operations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Future investigation or remediation activities may result in the discovery of additional hazardous materials, potentially higher levels of contamination than discovered during prior investigation, and may impact costs associated with the success or lack thereof in remedial solutions."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "materials"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "melting"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "nov"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "richland"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "specialty"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "violation"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "wac"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "washington"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001628280-26-010140",
+  "filed_date": "2026-02-20",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 2842,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 3,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "From time to time, we become involved in various lawsuits, claims and proceedings relating to the conduct of our current and formerly owned businesses, including those pertaining to product liability, environmental, health and safety matters and occupational disease (including as each relates to alleged asbestos exposure), as well as patent infringement, commercial, government contracting, construction, employment, employee and retiree benefits, taxes, environmental, and stockholder and corporate governance matters. While we cannot predict the outcome of any lawsuit, claim or proceeding, our management believes that the disposition of any pending matters is not likely to have a material adverse effect on our financial condition or liquidity. The resolution in any reporting period of one or more of these matters, including those described above, however, could have a material adverse effect on our results of operations for that period."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "In August 2024, the Company received notice that it and certain of its affiliates are parties to two lawsuits captioned (1) William L. Schoen, Mary J. Nesbit, Robin L. Rosewicz, George E. Poole and James E. Swartz, Jr., individually and as representatives of a class of participants and beneficiaries of the Allegheny Technologies Incorporated Pension Plan v. ATI Inc., The Allegheny Technologies Incorporated Pension Plan Administrative Committee, State Street Global Advisors Trust Co., and John Does 1-5 (Case No. 2:24-cv-01109) and (2) John Souza and Karen Souza, individually and as representatives on behalf of a class of similarly situated persons v. ATI Inc. and State Street Global Advisors Trust Co. (Case No. 2:24-cv-01214), both of which are filed in federal district court for the Western District of Pennsylvania. These lawsuits, which were consolidated in late 2024, assert various claims associated with the Company's October 2023 purchase of group annuity contracts to transfer a portion of its U.S. qualified defined benefit pension plan obligations to Athene Annuity and Life Company and Athene Annuity & Life Assurance of New York. We filed a Motion to Dismiss the consolidated claims in January 2025. Following an August 2025 hearing on the Motion to Dismiss, the magistrate judge covering the Motion issued a report recommending that all the plaintiffs' claims be dismissed for lack of standing. The recommendation remains subject to review and disposition by the presiding judge. We dispute and intend to vigorously defend against these claims, but given the preliminary nature of these matters, cannot predict their outcome or estimate any range of reasonably possible loss at this time."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Information relating to legal proceedings is included in Note 21. Commitments and Contingencies of the Notes to Consolidated Financial Statements and incorporated herein by reference."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   },
+   {
+    "characters": 7475,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 9,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Future minimum rental commitments under leases are disclosed in Note 11. Commitments for expenditures on property, plant and equipment at December 28, 2025 were approximately $247.4 million."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "The Company is subject to various domestic and international environmental laws and regulations that govern the discharge of pollutants and disposal of wastes, and which may require that it investigate and remediate the effects of the release or disposal of materials at sites associated with past and present operations. The Company could incur substantial cleanup costs, fines, and civil or criminal sanctions, third party property damage or personal injury claims as a result of violations or liabilities under these laws or noncompliance with environmental permits required at its facilities. The Company is currently involved in the investigation and remediation of a number of its current and former sites, as well as third party sites."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Environmental liabilities are recorded when the Company's liability is probable and the costs are reasonably estimable. In many cases, however, the Company is not able to determine whether it is liable or, if liability is probable, to reasonably estimate the loss or range of loss. Estimates of the Company's liability remain subject to additional uncertainties, including the nature and extent of site contamination, available remediation alternatives, the extent of corrective actions that may be required, and the number, participation, and financial condition of other potentially responsible parties (PRPs). The Company adjusts its accruals to reflect new information as appropriate. Future adjustments could have a material adverse effect on the Company's consolidated results of operations in a given period, but the Company cannot reliably predict the amounts of such future adjustments."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "At December 28, 2025, the Company's reserves for environmental remediation obligations totaled approximately $15.0 million, of which $7.0 million was included in other current liabilities. The reserve includes estimated probable future costs of $2.0 million for federal Superfund and comparable state-managed sites; $7.0 million for formerly owned or operated sites for which the Company has remediation or indemnification obligations; and $6.0 million for owned or controlled sites at which Company operations have been or plan to be discontinued. The Company continues to evaluate whether it may be able to recover a portion of future costs for environmental liabilities from third parties and to pursue such recoveries where appropriate."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "Based on currently available information, it is reasonably possible that the costs for active matters may exceed the Company's recorded reserves by as much as $16.0 million. Future investigation or remediation activities may result in the discovery of additional hazardous materials, potentially higher levels of contamination than discovered during prior investigation, and may impact costs associated with the success or lack thereof in remedial solutions. Therefore, future developments, administrative actions or liabilities relating to environmental matters could have a material adverse effect on the Company's consolidated financial condition or results of operations."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "The timing of expenditures depends on a number of factors that vary by site. The Company expects that it will expend present accruals over many years and that remediation of all sites with which it has been identified will be completed within thirty years."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "A number of other lawsuits, claims and proceedings have been or may be asserted against the Company relating to the conduct of its currently and formerly owned businesses, including those pertaining to product liability, environmental, health and safety matters and occupational disease (including as each relates to alleged asbestos exposure), as well as patent infringement, commercial, government contracting, construction, employment, employee and retiree benefits, taxes, environmental, and stockholder and corporate governance matters. While the outcome of litigation cannot be predicted with certainty, and some of these lawsuits, claims or proceedings may be determined adversely to the Company, management does not believe that the disposition of any such pending matters is likely to have a material adverse effect on the Company's financial condition or liquidity, although the resolution in any reporting period of one or more of these matters could have a material adverse effect on the Company's consolidated results of operations for that period."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "Beginning in 2020, the U.S. government enacted various relief packages in response to the COVID-19 pandemic, one of which was the Coronavirus Aid, Relief, and Economic Security Act (CARES Act). The CARES Act included, among other items, provisions relating to refundable employee retention payroll tax credits. The Company applied for these employee retention tax credits and recognized a portion of the benefit from these credits as they were received in the statement of operations in the fiscal year ended December 31, 2022 (see Noe 18). Due to the complex nature of the employee retention credit computations, the Company deferred recognition of a portion of the tax credits pending the completion of any potential audit or examination, or the expiration of the related statute of limitations. During the fiscal year ended December 28, 2025, the Company recognized a benefit of $7.2 million in cost of sales on the consolidated statement of operations due to the expiration of the statute of limitations for a portion of these credits. As of December 28, 2025, the Company has approximately $5.0 million of remaining deferred retention tax credits, of which the statute of limitations expires in 2028."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "",
+      "text": "In August 2024, the Company received notice that it and certain of its affiliates are parties to two lawsuits captioned (1) William L. Schoen, Mary J. Nesbit, Robin L. Rosewicz, George E. Poole and James E. Swartz, Jr., individually and as representatives of a class of participants and beneficiaries of the Allegheny Technologies Incorporated Pension Plan v. ATI Inc., The Allegheny Technologies Incorporated Pension Plan Administrative Committee, State Street Global Advisors Trust Co., and John Does 1-5 (Case No. 2:24-cv-01109) and (2) John Souza and Karen Souza, individually and as representatives on behalf of a class of similarly situated persons v. ATI Inc. and State Street Global Advisors Trust Co. (Case No. 2:24-cv-01214), both of which are filed in federal district court for the Western District of Pennsylvania. These lawsuits, which were consolidated in late 2024, assert various claims associated with the Company's October 2023 purchase of group annuity contracts to transfer a portion of its U.S. qualified defined benefit pension plan obligations to Athene Annuity and Life Company and Athene Annuity & Life Assurance of New York. We filed a Motion to Dismiss the consolidated claims in January 2025. Following an August 2025 hearing on the Motion to Dismiss, the magistrate judge covering the Motion issued a report recommending that all the plaintiffs' claims be dismissed for lack of standing. The recommendation remains subject to review and disposition by the presiding judge. We dispute and intend to vigorously defend against these claims, but given the preliminary nature of these matters, cannot predict their outcome or estimate any range of reasonably possible loss at this time."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm"
+ },
+ "terms_not_found": [
+  "air",
+  "atism",
+  "bcaa",
+  "benton",
+  "clean",
+  "correction",
+  "hearth",
+  "melting",
+  "nov",
+  "richland",
+  "specialty",
+  "violation",
+  "wac",
+  "washington"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "Benton Clean Air Agency",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0001628280-25-021463",
+   "filed_date": "2025-05-01",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "In late 2024, Benton Clean Air Agency (\"BCAA\") issued a Notice of Violation (\"NOV\") to our subsidiary, International Hearth Melting, LLC d/b/a ATI Specialty Materials (\"ATISM\") for failure to identify and quantify air pollutants in the original 1997 permit application for the Richland, Washington (\"Richland\") electron beam furnace, which was purchased by ATISM in 1998, in alleged violation of certain provisions of the Washington Administrative Code (\"WAC\"). BCAA also issued an Order of Correction directing ATI to submit an application for installation of a pollution control device for the existing furnace and to install the approved pollution control device. On March 26, 2025, BCAA issued a second NOV to ATISM for failure to obtain an order of approval prior to construction of a second electron beam furnace, in alleged violation of the WAC. A permit approving the construction of the second furnace was issued March 17, 2025. On April 8, 2025, the Company received a draft settlement offer from BCAA to resolve these matters. The Company is currently engaged in discussions with BCAA. While the possibility exists that any such resolution may require ATISM to make additional investments in the Richland facility and/or pay a penalty to resolve allegations regarding its alleged WAC violations, the Company does not currently anticipate such investment and/or penalty, if any, will be material to its business or consolidated financial performance.",
+   "paragraph_id": "par_058f730f1141a309",
+   "paragraph_text": "Richland Operations Local Air Permitting. In late 2024, Benton Clean Air Agency (\"BCAA\") issued a Notice of Violation (\"NOV\") to our subsidiary, International Hearth Melting, LLC d/b/a ATI Specialty Materials (\"ATISM\") for failure to identify and quantify air pollutants in the original 1997 permit application for the Richland, Washington (\"Richland\") electron beam furnace, which was purchased by ATISM in 1998, in alleged violation of certain provisions of the Washington Administrative Code (\"WAC\"). BCAA also issued an Order of Correction directing ATI to submit an application for installation of a pollution control device for the existing furnace and to install the approved pollution control device. On March 26, 2025, BCAA issued a second NOV to ATISM for failure to obtain an order of approval prior to construction of a second electron beam furnace, in alleged violation of the WAC. A permit approving the construction of the second furnace was issued March 17, 2025. On April 8, 2025, the Company received a draft settlement offer from BCAA to resolve these matters. The Company is currently engaged in discussions with BCAA. While the possibility exists that any such resolution may require ATISM to make additional investments in the Richland facility and/or pay a penalty to resolve allegations regarding its alleged WAC violations, the Company does not currently anticipate such investment and/or penalty, if any, will be material to its business or consolidated financial performance.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018963/000162828025021463/ati-20250330.htm"
+  },
+  "id": "inq_707cbdc8947b7c27",
+  "last_mention": [
+   {
+    "accession": "0001628280-25-036963",
+    "filed_date": "2025-07-31",
+    "form": "10-Q",
+    "kind": "legal_proceedings",
+    "matter_text": "In late 2024, Benton Clean Air Agency (\"BCAA\") issued a Notice of Violation (\"NOV\") to our subsidiary, International Hearth Melting, LLC d/b/a ATI Specialty Materials (\"ATISM\") for failure to identify and quantify air pollutants in the original 1997 permit application for the Richland, Washington (\"Richland\") electron beam furnace, which was purchased by ATISM in 1998, in alleged violation of certain provisions of the Washington Administrative Code (\"WAC\"). BCAA also issued an Order of Correction directing ATI to submit an application for installation of a pollution control device for the existing furnace and to install the approved pollution control device. On March 26, 2025, BCAA issued a second NOV to ATISM for failure to obtain an order of approval prior to construction of a second electron beam furnace, in alleged violation of the WAC. A permit approving the construction of the second furnace was issued March 17, 2025. On June 3, 2025, the Company submitted the application for installation of a pollution control device for the existing furnace. On July 21, 2025, the Company entered into a settlement agreement and agreed order with BCAA to resolve these matters, pursuant to which the Company agreed to pay an immaterial penalty.",
+    "paragraph_id": "par_7fd0efc78b94a7ee",
+    "paragraph_text": "Richland Operations Local Air Permitting. In late 2024, Benton Clean Air Agency (\"BCAA\") issued a Notice of Violation (\"NOV\") to our subsidiary, International Hearth Melting, LLC d/b/a ATI Specialty Materials (\"ATISM\") for failure to identify and quantify air pollutants in the original 1997 permit application for the Richland, Washington (\"Richland\") electron beam furnace, which was purchased by ATISM in 1998, in alleged violation of certain provisions of the Washington Administrative Code (\"WAC\"). BCAA also issued an Order of Correction directing ATI to submit an application for installation of a pollution control device for the existing furnace and to install the approved pollution control device. On March 26, 2025, BCAA issued a second NOV to ATISM for failure to obtain an order of approval prior to construction of a second electron beam furnace, in alleged violation of the WAC. A permit approving the construction of the second furnace was issued March 17, 2025. On June 3, 2025, the Company submitted the application for installation of a pollution control device for the existing furnace. On July 21, 2025, the Company entered into a settlement agreement and agreed order with BCAA to resolve these matters, pursuant to which the Company agreed to pay an immaterial penalty.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018963/000162828025036963/ati-20250629.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Benton Clean Air Agency: Richland furnace notices of violation"
+ },
+ "ticker": "ATI",
+ "truncated": false,
+ "verify_version": "1"
+}

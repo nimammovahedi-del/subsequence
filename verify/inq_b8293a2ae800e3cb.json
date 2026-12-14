@@ -1,0 +1,605 @@
+{
+ "cik": "0001552000",
+ "company_name": "MPLX LP",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$0.9m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$3.3m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "air"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 6,
+     "sentence": "MPL responded to a Clean Water Act request for information from the EPA in furtherance of its investigation of possible violations arising from the April 17, 2016 pipeline release."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "clean"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The lawsuits relate to disputes regarding construction work performed by Westcon at the Bluestone, Mobley and Cadiz processing complexes in Pennsylvania, West Virginia and Ohio, respectively, and the Hopedale fractionation complex in Ohio."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "With respect to work performed by Westcon at the Mobley and Bluestone processing complexes, one or more of the MPLX Parties have asserted breach of contract, fraud, and with respect to work performed at the Mobley processing complex, MarkWest Liberty Midstream has also asserted negligent misrepresentation claims against Westcon."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "The lawsuits relate to disputes regarding construction work performed by Westcon at the Bluestone, Mobley and Cadiz processing complexes in Pennsylvania, West Virginia and Ohio, respectively, and the Hopedale fractionation complex in Ohio."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "With respect to work performed by Westcon at the Mobley and Bluestone processing complexes, one or more of the MPLX Parties have asserted breach of contract, fraud, and with respect to work performed at the Mobley processing complex, MarkWest Liberty Midstream has also asserted negligent misrepresentation claims against Westcon."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "complex"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The Partnership, MarkWest, MarkWest Liberty Midstream, MarkWest Liberty Bluestone, L.L.C., Ohio Fractionation and MarkWest Utica EMG (collectively, the \"MPLX Parties\") are parties to various lawsuits with Bilfinger Westcon, Inc. (\"Westcon\") that were instituted in 2016 and 2017 in the Court of Common Pleas in Butler County, Pennsylvania, the Circuit Court in Wetzel County, West Virginia, and the Court of Common Pleas in Harrison County, Ohio."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Other Lawsuits - The Partnership, MarkWest, MarkWest Liberty Midstream, MarkWest Liberty Bluestone, L.L.C., Ohio Fractionation and MarkWest Utica EMG (collectively, the \"MPLX Parties\") are parties to various lawsuits with Bilfinger Westcon, Inc. (\"Westcon\") that were instituted in 2016 and 2017 in the Court of Common Pleas in Butler County, Pennsylvania, the Circuit Court in Wetzel County, West Virginia, and the Court of Common Pleas in Harrison County, Ohio."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "emg"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The Partnership, MarkWest, MarkWest Liberty Midstream, MarkWest Liberty Bluestone, L.L.C., Ohio Fractionation and MarkWest Utica EMG (collectively, the \"MPLX Parties\") are parties to various lawsuits with Bilfinger Westcon, Inc. (\"Westcon\") that were instituted in 2016 and 2017 in the Court of Common Pleas in Butler County, Pennsylvania, the Circuit Court in Wetzel County, West Virginia, and the Court of Common Pleas in Harrison County, Ohio."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The lawsuits relate to disputes regarding construction work performed by Westcon at the Bluestone, Mobley and Cadiz processing complexes in Pennsylvania, West Virginia and Ohio, respectively, and the Hopedale fractionation complex in Ohio."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Other Lawsuits - The Partnership, MarkWest, MarkWest Liberty Midstream, MarkWest Liberty Bluestone, L.L.C., Ohio Fractionation and MarkWest Utica EMG (collectively, the \"MPLX Parties\") are parties to various lawsuits with Bilfinger Westcon, Inc. (\"Westcon\") that were instituted in 2016 and 2017 in the Court of Common Pleas in Butler County, Pennsylvania, the Circuit Court in Wetzel County, West Virginia, and the Court of Common Pleas in Harrison County, Ohio."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "The lawsuits relate to disputes regarding construction work performed by Westcon at the Bluestone, Mobley and Cadiz processing complexes in Pennsylvania, West Virginia and Ohio, respectively, and the Hopedale fractionation complex in Ohio."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "fractionation"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The lawsuits relate to disputes regarding construction work performed by Westcon at the Bluestone, Mobley and Cadiz processing complexes in Pennsylvania, West Virginia and Ohio, respectively, and the Hopedale fractionation complex in Ohio."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "The lawsuits relate to disputes regarding construction work performed by Westcon at the Bluestone, Mobley and Cadiz processing complexes in Pennsylvania, West Virginia and Ohio, respectively, and the Hopedale fractionation complex in Ohio."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "hopedale"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "houston"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The Partnership, MarkWest, MarkWest Liberty Midstream, MarkWest Liberty Bluestone, L.L.C., Ohio Fractionation and MarkWest Utica EMG (collectively, the \"MPLX Parties\") are parties to various lawsuits with Bilfinger Westcon, Inc. (\"Westcon\") that were instituted in 2016 and 2017 in the Court of Common Pleas in Butler County, Pennsylvania, the Circuit Court in Wetzel County, West Virginia, and the Court of Common Pleas in Harrison County, Ohio."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "With respect to work performed by Westcon at the Mobley and Bluestone processing complexes, one or more of the MPLX Parties have asserted breach of contract, fraud, and with respect to work performed at the Mobley processing complex, MarkWest Liberty Midstream has also asserted negligent misrepresentation claims against Westcon."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "In July 2015, representatives from the EPA and the United States Department of Justice conducted a search at a MarkWest Liberty Midstream pipeline launcher/receiver site utilized for pipeline maintenance operations in Washington County, Pennsylvania pursuant to a search warrant."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "The criminal investigation ended without any charges against MarkWest Liberty Midstream."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "With respect to the civil enforcement allegations associated with permitting or other related regulatory obligations for its launcher/receiver and compressor station facilities in the region, MarkWest Liberty Midstream and its affiliates have agreed in principle to pay a cash penalty of approximately $0.6 million and to undertake certain supplemental environmental projects with an estimated cost of approximately $2.4 million."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "In July 2015, representatives from the EPA and the United States Department of Justice conducted a search at a MarkWest Liberty Midstream pipeline launcher/receiver site utilized for pipeline maintenance operations in Washington County, Pennsylvania pursuant to a search warrant."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The criminal investigation ended without any charges against MarkWest Liberty Midstream."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "With respect to the civil enforcement allegations associated with permitting or other related regulatory obligations for its launcher/receiver and compressor station facilities in the region, MarkWest Liberty Midstream and its affiliates have agreed in principle to pay a cash penalty of approximately $0.6 million and to undertake certain supplemental environmental projects with an estimated cost of approximately $2.4 million."
+    }
+   ],
+   "sentences_with_term": 10,
+   "term": "liberty"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The Partnership, MarkWest, MarkWest Liberty Midstream, MarkWest Liberty Bluestone, L.L.C., Ohio Fractionation and MarkWest Utica EMG (collectively, the \"MPLX Parties\") are parties to various lawsuits with Bilfinger Westcon, Inc. (\"Westcon\") that were instituted in 2016 and 2017 in the Court of Common Pleas in Butler County, Pennsylvania, the Circuit Court in Wetzel County, West Virginia, and the Court of Common Pleas in Harrison County, Ohio."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "With respect to work performed by Westcon at the Mobley and Bluestone processing complexes, one or more of the MPLX Parties have asserted breach of contract, fraud, and with respect to work performed at the Mobley processing complex, MarkWest Liberty Midstream has also asserted negligent misrepresentation claims against Westcon."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "In July 2015, representatives from the EPA and the United States Department of Justice conducted a search at a MarkWest Liberty Midstream pipeline launcher/receiver site utilized for pipeline maintenance operations in Washington County, Pennsylvania pursuant to a search warrant."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "The criminal investigation ended without any charges against MarkWest Liberty Midstream."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "With respect to the civil enforcement allegations associated with permitting or other related regulatory obligations for its launcher/receiver and compressor station facilities in the region, MarkWest Liberty Midstream and its affiliates have agreed in principle to pay a cash penalty of approximately $0.6 million and to undertake certain supplemental environmental projects with an estimated cost of approximately $2.4 million."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "In July 2015, representatives from the EPA and the United States Department of Justice conducted a search at a MarkWest Liberty Midstream pipeline launcher/receiver site utilized for pipeline maintenance operations in Washington County, Pennsylvania pursuant to a search warrant."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The criminal investigation ended without any charges against MarkWest Liberty Midstream."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "With respect to the civil enforcement allegations associated with permitting or other related regulatory obligations for its launcher/receiver and compressor station facilities in the region, MarkWest Liberty Midstream and its affiliates have agreed in principle to pay a cash penalty of approximately $0.6 million and to undertake certain supplemental environmental projects with an estimated cost of approximately $2.4 million."
+    }
+   ],
+   "sentences_with_term": 11,
+   "term": "markwest"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The Partnership, MarkWest, MarkWest Liberty Midstream, MarkWest Liberty Bluestone, L.L.C., Ohio Fractionation and MarkWest Utica EMG (collectively, the \"MPLX Parties\") are parties to various lawsuits with Bilfinger Westcon, Inc. (\"Westcon\") that were instituted in 2016 and 2017 in the Court of Common Pleas in Butler County, Pennsylvania, the Circuit Court in Wetzel County, West Virginia, and the Court of Common Pleas in Harrison County, Ohio."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "With respect to work performed by Westcon at the Mobley and Bluestone processing complexes, one or more of the MPLX Parties have asserted breach of contract, fraud, and with respect to work performed at the Mobley processing complex, MarkWest Liberty Midstream has also asserted negligent misrepresentation claims against Westcon."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "In July 2015, representatives from the EPA and the United States Department of Justice conducted a search at a MarkWest Liberty Midstream pipeline launcher/receiver site utilized for pipeline maintenance operations in Washington County, Pennsylvania pursuant to a search warrant."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "The criminal investigation ended without any charges against MarkWest Liberty Midstream."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "With respect to the civil enforcement allegations associated with permitting or other related regulatory obligations for its launcher/receiver and compressor station facilities in the region, MarkWest Liberty Midstream and its affiliates have agreed in principle to pay a cash penalty of approximately $0.6 million and to undertake certain supplemental environmental projects with an estimated cost of approximately $2.4 million."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "In July 2015, representatives from the EPA and the United States Department of Justice conducted a search at a MarkWest Liberty Midstream pipeline launcher/receiver site utilized for pipeline maintenance operations in Washington County, Pennsylvania pursuant to a search warrant."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The criminal investigation ended without any charges against MarkWest Liberty Midstream."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "With respect to the civil enforcement allegations associated with permitting or other related regulatory obligations for its launcher/receiver and compressor station facilities in the region, MarkWest Liberty Midstream and its affiliates have agreed in principle to pay a cash penalty of approximately $0.6 million and to undertake certain supplemental environmental projects with an estimated cost of approximately $2.4 million."
+    }
+   ],
+   "sentences_with_term": 10,
+   "term": "midstream"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The Partnership, MarkWest, MarkWest Liberty Midstream, MarkWest Liberty Bluestone, L.L.C., Ohio Fractionation and MarkWest Utica EMG (collectively, the \"MPLX Parties\") are parties to various lawsuits with Bilfinger Westcon, Inc. (\"Westcon\") that were instituted in 2016 and 2017 in the Court of Common Pleas in Butler County, Pennsylvania, the Circuit Court in Wetzel County, West Virginia, and the Court of Common Pleas in Harrison County, Ohio."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The lawsuits relate to disputes regarding construction work performed by Westcon at the Bluestone, Mobley and Cadiz processing complexes in Pennsylvania, West Virginia and Ohio, respectively, and the Hopedale fractionation complex in Ohio."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Other Lawsuits - The Partnership, MarkWest, MarkWest Liberty Midstream, MarkWest Liberty Bluestone, L.L.C., Ohio Fractionation and MarkWest Utica EMG (collectively, the \"MPLX Parties\") are parties to various lawsuits with Bilfinger Westcon, Inc. (\"Westcon\") that were instituted in 2016 and 2017 in the Court of Common Pleas in Butler County, Pennsylvania, the Circuit Court in Wetzel County, West Virginia, and the Court of Common Pleas in Harrison County, Ohio."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "The lawsuits relate to disputes regarding construction work performed by Westcon at the Bluestone, Mobley and Cadiz processing complexes in Pennsylvania, West Virginia and Ohio, respectively, and the Hopedale fractionation complex in Ohio."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "ohio"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The Partnership, MarkWest, MarkWest Liberty Midstream, MarkWest Liberty Bluestone, L.L.C., Ohio Fractionation and MarkWest Utica EMG (collectively, the \"MPLX Parties\") are parties to various lawsuits with Bilfinger Westcon, Inc. (\"Westcon\") that were instituted in 2016 and 2017 in the Court of Common Pleas in Butler County, Pennsylvania, the Circuit Court in Wetzel County, West Virginia, and the Court of Common Pleas in Harrison County, Ohio."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The lawsuits relate to disputes regarding construction work performed by Westcon at the Bluestone, Mobley and Cadiz processing complexes in Pennsylvania, West Virginia and Ohio, respectively, and the Hopedale fractionation complex in Ohio."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "In July 2015, representatives from the EPA and the United States Department of Justice conducted a search at a MarkWest Liberty Midstream pipeline launcher/receiver site utilized for pipeline maintenance operations in Washington County, Pennsylvania pursuant to a search warrant."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "In July 2015, representatives from the EPA and the United States Department of Justice conducted a search at a MarkWest Liberty Midstream pipeline launcher/receiver site utilized for pipeline maintenance operations in Washington County, Pennsylvania pursuant to a search warrant."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Other Lawsuits - The Partnership, MarkWest, MarkWest Liberty Midstream, MarkWest Liberty Bluestone, L.L.C., Ohio Fractionation and MarkWest Utica EMG (collectively, the \"MPLX Parties\") are parties to various lawsuits with Bilfinger Westcon, Inc. (\"Westcon\") that were instituted in 2016 and 2017 in the Court of Common Pleas in Butler County, Pennsylvania, the Circuit Court in Wetzel County, West Virginia, and the Court of Common Pleas in Harrison County, Ohio."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "The lawsuits relate to disputes regarding construction work performed by Westcon at the Bluestone, Mobley and Cadiz processing complexes in Pennsylvania, West Virginia and Ohio, respectively, and the Hopedale fractionation complex in Ohio."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "pennsylvania"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "seneca"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The Partnership, MarkWest, MarkWest Liberty Midstream, MarkWest Liberty Bluestone, L.L.C., Ohio Fractionation and MarkWest Utica EMG (collectively, the \"MPLX Parties\") are parties to various lawsuits with Bilfinger Westcon, Inc. (\"Westcon\") that were instituted in 2016 and 2017 in the Court of Common Pleas in Butler County, Pennsylvania, the Circuit Court in Wetzel County, West Virginia, and the Court of Common Pleas in Harrison County, Ohio."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Other Lawsuits - The Partnership, MarkWest, MarkWest Liberty Midstream, MarkWest Liberty Bluestone, L.L.C., Ohio Fractionation and MarkWest Utica EMG (collectively, the \"MPLX Parties\") are parties to various lawsuits with Bilfinger Westcon, Inc. (\"Westcon\") that were instituted in 2016 and 2017 in the Court of Common Pleas in Butler County, Pennsylvania, the Circuit Court in Wetzel County, West Virginia, and the Court of Common Pleas in Harrison County, Ohio."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "utica"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001552000-18-000020",
+  "filed_date": "2018-02-28",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 6443,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 9,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We are the subject of, or a party to, a number of pending or threatened legal actions, contingencies and commitments involving a variety of matters, including laws and regulations relating to the environment. Some of these matters are discussed below."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Litigation",
+      "text": "We are a party to a number of lawsuits and other proceedings and cannot predict the outcome of every such matter with certainty. While it is possible that an adverse result in one or more of the lawsuits or proceedings in which we are a defendant could be material to us, based upon current information and our experience as a defendant in other matters, we believe that these lawsuits and proceedings, individually or in the aggregate, will not have a material adverse effect on our consolidated results of operations, financial position or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Litigation",
+      "text": "The Partnership, MarkWest, MarkWest Liberty Midstream, MarkWest Liberty Bluestone, L.L.C., Ohio Fractionation and MarkWest Utica EMG (collectively, the \"MPLX Parties\") are parties to various lawsuits with Bilfinger Westcon, Inc. (\"Westcon\") that were instituted in 2016 and 2017 in the Court of Common Pleas in Butler County, Pennsylvania, the Circuit Court in Wetzel County, West Virginia, and the Court of Common Pleas in Harrison County, Ohio. The lawsuits relate to disputes regarding construction work performed by Westcon at the Bluestone, Mobley and Cadiz processing complexes in Pennsylvania, West Virginia and Ohio, respectively, and the Hopedale fractionation complex in Ohio. With respect to work performed by Westcon at the Mobley and Bluestone processing complexes, one or more of the MPLX Parties have asserted breach of contract, fraud, and with respect to work performed at the Mobley processing complex, MarkWest Liberty Midstream has also asserted negligent misrepresentation claims against Westcon. Westcon has also asserted claims against one or more of the MPLX Parties regarding these construction projects for breach of contract, unjust enrichment, promissory estoppel, fraud and constructive fraud, tortious interference with contractual relations, and civil conspiracy. The MPLX Parties seek in excess of $10 million, plus an unspecified amount of punitive damages. Westcon seeks in excess of $40 million, plus an unspecified amount of punitive damages. It is possible that, in connection with these lawsuits, the MPLX Parties will incur material amounts of damages. While the ultimate outcome and impact to the Partnership cannot be predicted with certainty, and the Partnership is not able to provide a reasonable estimate of the potential loss (or range of loss), if any, for these claims, the Partnership believes the resolution of these claims will not have a material adverse effect on its consolidated financial position, results of operations, or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Litigation",
+      "text": "In 2003, the State of Illinois brought an action against the Premcor Refining Group, Inc. (\"Premcor\") and Apex Refining Company (\"Apex\") asserting claims for environmental cleanup related to the refinery owned by these entities in the Hartford/Wood River, Illinois area. In 2006, Premcor and Apex filed third-party complaints against numerous owners and operators of petroleum products facilities in the Hartford/Wood River, Illinois area, including MPL. These complaints, which have been amended since filing, assert claims of common law nuisance and contribution under the Illinois Contribution Act and other laws for environmental cleanup costs that may be imposed on Premcor and Apex by the State of Illinois. On September 6, 2016, the trial court approved a settlement between Apex and the State of Illinois whereby Apex agreed to settle all claims against it for a $10 million payment. Premcor has objected to this ruling and is seeking an appeal. There are several third-party defendants in the litigation and MPL has asserted cross-claims in contribution against the various third-party defendants. This litigation is currently pending in the Third Judicial Circuit Court, Madison County, Illinois. The State's case against Premcor is currently scheduled to commence trial on June 25, 2018 and Premcor's claims against third-party defendants, including MPL, is currently scheduled to commence August 13, 2018. While the ultimate outcome of these litigated matters remains uncertain, neither the likelihood of an unfavorable outcome nor the ultimate liability, if any, with respect to this matter can be determined at this time and the Partnership is unable to estimate a reasonably possible loss (or range of loss) for this litigation. Under the omnibus agreement, MPC will indemnify the Partnership for the full cost of any losses should MPL be deemed responsible for any damages in this lawsuit."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Environmental Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Environmental Proceedings",
+      "text": "The Illinois Environmental Protection Agency (\"IEPA\") initiated an enforcement action against MPL, in connection with an April 17, 2016 pipeline release to the Wabash River near Crawleyville, Indiana. MPL responded to a Clean Water Act request for information from the EPA in furtherance of its investigation of possible violations arising from the April 17, 2016 pipeline release. MPL has entered into joint settlement negotiations with the IEPA and the EPA and reached a settlement in principle for payment of a total civil penalty of $335,000."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Environmental Proceedings",
+      "text": "In July 2015, representatives from the EPA and the United States Department of Justice conducted a search at a MarkWest Liberty Midstream pipeline launcher/receiver site utilized for pipeline maintenance operations in Washington County, Pennsylvania pursuant to a search warrant. The criminal investigation ended without any charges against MarkWest Liberty Midstream. With respect to the civil enforcement allegations associated with permitting or other related regulatory obligations for its launcher/receiver and compressor station facilities in the region, MarkWest Liberty Midstream and its affiliates have agreed in principle to pay a cash penalty of approximately $0.6 million and to undertake certain supplemental environmental projects with an estimated cost of approximately $2.4 million."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Environmental Proceedings",
+      "text": "We are involved in a number of other environmental proceedings arising in the ordinary course of business. While the ultimate outcome and impact on us cannot be predicted with certainty, we believe the resolution of these environmental proceedings will not have a material adverse effect on our consolidated results of operations, financial position or cash flows."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   },
+   {
+    "characters": 11775,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 17,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The Partnership is the subject of, or a party to, a number of pending or threatened legal actions, contingencies and commitments involving a variety of matters, including laws and regulations relating to the environment. Some of these matters are discussed below. For matters for which the Partnership has not recorded an accrued liability, the Partnership is unable to estimate a range of possible losses for the reasons discussed in more detail below. However, the ultimate resolution of some of these contingencies could, individually or in the aggregate, be material."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Environmental Matters - The Partnership is subject to federal, state and local laws and regulations relating to the environment. These laws generally provide for control of pollutants released into the environment and require responsible parties to undertake remediation of hazardous waste disposal sites. Penalties may be imposed for non-compliance."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "At December 31, 2017 and 2016, accrued liabilities for remediation totaled $13 million and $3 million, respectively. However, it is not presently possible to estimate the ultimate amount of all remediation costs that might be incurred or the penalties, if any, which may be imposed. At December 31, 2016, there was less than $1 million in receivables from MPC for indemnification of environmental costs related to incidents occurring prior to the Initial Offering. At December 31, 2017, there was less than $1 million in payables to MPC for these costs."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "In July 2015, representatives from the EPA and the United States Department of Justice conducted a search at a MarkWest Liberty Midstream pipeline launcher/receiver site utilized for pipeline maintenance operations in Washington County, Pennsylvania pursuant to a search warrant. The criminal investigation ended without any charges against MarkWest Liberty Midstream. With respect to the civil enforcement allegations associated with permitting or other related regulatory obligations for its launcher/receiver and compressor station facilities in the region, MarkWest Liberty Midstream and its affiliates have agreed in principle to pay a cash penalty of approximately $0.6 million and to undertake certain supplemental environmental projects with an estimated cost of approximately $2.4 million."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "The Partnership is involved in a number of other environmental enforcement matters arising in the ordinary course of business. While the outcome and impact on MPLX LP cannot be predicted with certainty, management believes the resolution of these environmental matters will not, individually or collectively, have a material adverse effect on its consolidated results of operations, financial position or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "Other Lawsuits - The Partnership, MarkWest, MarkWest Liberty Midstream, MarkWest Liberty Bluestone, L.L.C., Ohio Fractionation and MarkWest Utica EMG (collectively, the \"MPLX Parties\") are parties to various lawsuits with Bilfinger Westcon, Inc. (\"Westcon\") that were instituted in 2016 and 2017 in the Court of Common Pleas in Butler County, Pennsylvania, the Circuit Court in Wetzel County, West Virginia, and the Court of Common Pleas in Harrison County, Ohio. The lawsuits relate to disputes regarding construction work performed by Westcon at the Bluestone, Mobley and Cadiz processing complexes in Pennsylvania, West Virginia and Ohio, respectively, and the Hopedale fractionation complex in Ohio. With respect to work performed by Westcon at the Mobley and Bluestone processing complexes, one or more of the MPLX Parties have asserted breach of contract, fraud, and with respect to work performed at the Mobley processing complex, MarkWest Liberty Midstream has also asserted negligent misrepresentation claims against Westcon. Weston has also asserted claims against one or more of the MPLX Parties regarding these construction projects for breach of contract, unjust enrichment, promissory estoppel, fraud and constructive fraud, tortious interference with contractual relations, and civil conspiracy. The MPLX Parties seek in excess of $10 million, plus an unspecified amount of punitive damages. Westcon seeks in excess of $40 million, plus an unspecified amount of punitive damages. It is possible that, in connection with these lawsuits, the MPLX Parties will incur material amounts of damages. While the ultimate outcome and impact to the Partnership cannot be predicted with certainty, and the Partnership is not able to provide a reasonable estimate of the potential loss (or range of loss), if any, for these claims, the Partnership believes the resolution of these claims will not have a material adverse effect on its consolidated financial position, results of operations, or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "In 2003, the State of Illinois brought an action against the Premcor Refining Group, Inc. (\"Premcor\") and Apex Refining Company (\"Apex\") asserting claims for environmental cleanup related to the refinery owned by these entities in the Hartford/Wood River, Illinois area. In 2006, Premcor and Apex filed third-party complaints against numerous owners and operators of petroleum products facilities in the Hartford/Wood River, Illinois area, including Marathon Pipe Line LLC (\"MPL\"). These complaints, which have been amended since filing, assert claims of common law nuisance and contribution under the Illinois Contribution Act and other laws for environmental cleanup costs that may be imposed on Premcor and Apex by the State of Illinois. On September 6, 2016, the trial court approved a settlement between Apex and the State of Illinois whereby Apex agreed to settle all claims against it for a $10 million payment. Premcor has objected to this ruling and is seeking an appeal. There are several third-party defendants in the litigation and MPL has asserted cross-claims in contribution against the various third-party defendants. This litigation is currently pending in the Third Judicial Circuit Court, Madison County, Illinois. The State's case against Premcor is currently scheduled to commence trial on June 25, 2018, and Premcor's claims against third-party defendants, including MPL, is currently scheduled to commence August 13, 2018. While the ultimate outcome of these litigated matters remains uncertain, neither the likelihood of an unfavorable outcome nor the ultimate liability, if any, with respect to this matter can be determined at this time and the Partnership is unable to estimate a reasonably possible loss (or range of loss) for this litigation. Under the omnibus agreement, MPC will indemnify the Partnership for the full cost of any losses should MPL be deemed responsible for any damages in this lawsuit. The Partnership is also a party to a number of other lawsuits and other proceedings arising in the ordinary course of business. While the ultimate outcome and impact to the Partnership cannot be predicted with certainty, the Partnership believes the resolution of these other lawsuits and proceedings will not have a material adverse effect on its consolidated financial position, results of operations or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "Guarantees - Over the years, the Partnership has sold various assets in the normal course of its business. Certain of the related agreements contain performance and general guarantees, including guarantees regarding inaccuracies in representations, warranties, covenants and agreements, and environmental and general indemnifications that require the Partnership to perform upon the occurrence of a triggering event or condition. These guarantees and indemnifications are part of the normal course of selling assets. The Partnership is typically not able to calculate the maximum potential amount of future payments that could be made under such contractual provisions because of the variability inherent in the guarantees and indemnities. Most often, the nature of the guarantees and indemnities is such that there is no appropriate method for quantifying the exposure because the underlying triggering event has little or no past experience upon which a reasonable prediction of the outcome can be based."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "",
+      "text": "Contractual Commitments and Contingencies - At December 31, 2017, the Partnership's contractual commitments to acquire property, plant and equipment totaled $355 million. These commitments were primarily related to plant expansion projects for the Marcellus and Southwest Operations. In addition, from time to time and in the ordinary course of business, the Partnership and its affiliates provide guarantees of the Partnership's subsidiaries payment and performance obligations in the G&P segment. Certain natural gas processing and gathering arrangements require the Partnership to construct new natural gas processing plants, natural gas gathering pipelines and NGL pipelines and contain certain fees and charges if specified construction milestones are not achieved for reasons other than force majeure. In certain cases, certain producers may have the right to cancel the processing arrangements if there are significant delays that are not due to force majeure. As of December 31, 2017, management does not believe there are any indications that the Partnership will not be able to meet the construction milestones, that force majeure does not apply or that such fees and charges will otherwise be triggered."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "",
+      "text": "Lease and Other Contractual Obligations - The Partnership executed transportation and terminalling agreements that obligate us to minimum volume, throughput or payment commitments over the terms of the agreements, which range from three to ten years. After the minimum volume commitments are met in the transportation and terminalling agreements, the Partnership pays additional amounts based on throughput. There are escalation clauses in the transportation and terminalling agreements, which are based on CPI adjustments. The minimum future payments under these agreements as of December 31, 2017 are as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "",
+      "text": "(In millions)\n2018 | $ | 52\n2019 | 61\n2020 | 62\n2021 | 62\n2022 | 62\n2023 and thereafter | 275\nTotal | $ | 574"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "",
+      "text": "The Partnership has various non-cancellable operating lease agreements and a long-term propane storage agreement expiring at various times through fiscal year 2040. Most of these leases include renewal options. The Partnership also leases certain pipelines under a capital lease that has a fixed price purchase option in 2020. Future minimum commitments as of December 31, 2017, for capital lease obligations and for operating lease obligations having initial or remaining non-cancellable lease terms in excess of one year are as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "",
+      "text": "(In millions) | Capital Lease Obligations | Operating Lease Obligations\n2018 | $ | 1 | $ | 54\n2019 | 2 | 42\n2020 | 5 | 37\n2021 | - | 34\n2022 | - | 28\nLater years | - | 54\nTotal minimum lease payments | 8 | $ | 249\nLess: imputed interest costs | 1\nPresent value of net minimum lease payments | $ | 7"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "",
+      "text": "Operating lease rental expense was:"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "",
+      "text": "(In millions) | 2017 | 2016 | 2015\nMinimum rental expense | $ | 64 | $ | 57 | $ | 21"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "",
+      "text": "SMR Transaction - On September 1, 2009, MarkWest entered into a product supply agreement creating a long-term contractual obligation for the payment of processing fees in exchange for the entire product processed by the SMR. See Note 17 for additional discussion. The product received under this agreement is sold to a refinery customer pursuant to a corresponding long-term agreement. The minimum amounts payable annually under the product supply agreement, excluding the potential impact of inflation adjustments per the agreement, are as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "",
+      "text": "(In millions)\n2018 | $ | 17\n2019 | 17\n2020 | 17\n2021 | 17\n2022 | 17\n2023 and thereafter | 126\nTotal minimum payments | 211\nLess: Services element | 80\nLess: Interest | 40\nTotal SMR liability | 91\nLess: Current portion of SMR liability | 5\nLong-term portion of SMR liability | $ | 86"
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "23. Commitments and Contingencies",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1552000/000155200018000020/mplx-20171231x10k.htm"
+ },
+ "terms_not_found": [
+  "$0.9m",
+  "$3.3m",
+  "air",
+  "houston",
+  "seneca"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA",
+  "filings_with_mention": 1,
+  "first_mention": {
+   "accession": "0001552000-17-000012",
+   "filed_date": "2017-02-24",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "MarkWest Liberty Midstream, MarkWest Ohio Fractionation Company, L.L.C. (\"Ohio Fractionation\") and MarkWest Utica EMG are in settlement discussions with the EPA relating to certain notices of violation alleging claims regarding fugitive emissions and violations of the Clean Air Act at our Hopedale Complex, a fractionation facility located in Ohio (issued October 7, 2015 and June 27, 2016), our Houston Complex, a gas processing facility located in Pennsylvania (issued April 5, 2016) and our Seneca Complex, a gas processing facility located in Ohio (issued September 9, 2016). In connection with a proposed global settlement which would cover nineteen gas processing and fractionation sites, MarkWest Liberty Midstream, Ohio Fractionation and MarkWest Utica EMG, together with other MarkWest affiliates, have agreed in principle to pay a penalty of approximately $0.9 million, undertake certain monitoring and emission reduction projects at certain facilities with an estimated cost of approximately $3.3 million, and implement certain process enhancements for its and its affiliates' leak detection and repair programs at the nineteen gas processing and fractionation sites.",
+   "paragraph_id": "par_0b8a564c1165da35",
+   "paragraph_text": "MarkWest Liberty Midstream, MarkWest Ohio Fractionation Company, L.L.C. (\"Ohio Fractionation\") and MarkWest Utica EMG are in settlement discussions with the EPA relating to certain notices of violation alleging claims regarding fugitive emissions and violations of the Clean Air Act at our Hopedale Complex, a fractionation facility located in Ohio (issued October 7, 2015 and June 27, 2016), our Houston Complex, a gas processing facility located in Pennsylvania (issued April 5, 2016) and our Seneca Complex, a gas processing facility located in Ohio (issued September 9, 2016). In connection with a proposed global settlement which would cover nineteen gas processing and fractionation sites, MarkWest Liberty Midstream, Ohio Fractionation and MarkWest Utica EMG, together with other MarkWest affiliates, have agreed in principle to pay a penalty of approximately $0.9 million, undertake certain monitoring and emission reduction projects at certain facilities with an estimated cost of approximately $3.3 million, and implement certain process enhancements for its and its affiliates' leak detection and repair programs at the nineteen gas processing and fractionation sites.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1552000/000155200017000012/mplx-20161231x10k.htm"
+  },
+  "id": "inq_b8293a2ae800e3cb",
+  "last_mention": [
+   {
+    "accession": "0001552000-17-000012",
+    "filed_date": "2017-02-24",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "MarkWest Liberty Midstream, MarkWest Ohio Fractionation Company, L.L.C. (\"Ohio Fractionation\") and MarkWest Utica EMG are in settlement discussions with the EPA relating to certain notices of violation alleging claims regarding fugitive emissions and violations of the Clean Air Act at our Hopedale Complex, a fractionation facility located in Ohio (issued October 7, 2015 and June 27, 2016), our Houston Complex, a gas processing facility located in Pennsylvania (issued April 5, 2016) and our Seneca Complex, a gas processing facility located in Ohio (issued September 9, 2016). In connection with a proposed global settlement which would cover nineteen gas processing and fractionation sites, MarkWest Liberty Midstream, Ohio Fractionation and MarkWest Utica EMG, together with other MarkWest affiliates, have agreed in principle to pay a penalty of approximately $0.9 million, undertake certain monitoring and emission reduction projects at certain facilities with an estimated cost of approximately $3.3 million, and implement certain process enhancements for its and its affiliates' leak detection and repair programs at the nineteen gas processing and fractionation sites.",
+    "paragraph_id": "par_0b8a564c1165da35",
+    "paragraph_text": "MarkWest Liberty Midstream, MarkWest Ohio Fractionation Company, L.L.C. (\"Ohio Fractionation\") and MarkWest Utica EMG are in settlement discussions with the EPA relating to certain notices of violation alleging claims regarding fugitive emissions and violations of the Clean Air Act at our Hopedale Complex, a fractionation facility located in Ohio (issued October 7, 2015 and June 27, 2016), our Houston Complex, a gas processing facility located in Pennsylvania (issued April 5, 2016) and our Seneca Complex, a gas processing facility located in Ohio (issued September 9, 2016). In connection with a proposed global settlement which would cover nineteen gas processing and fractionation sites, MarkWest Liberty Midstream, Ohio Fractionation and MarkWest Utica EMG, together with other MarkWest affiliates, have agreed in principle to pay a penalty of approximately $0.9 million, undertake certain monitoring and emission reduction projects at certain facilities with an estimated cost of approximately $3.3 million, and implement certain process enhancements for its and its affiliates' leak detection and repair programs at the nineteen gas processing and fractionation sites.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1552000/000155200017000012/mplx-20161231x10k.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 1,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA: MarkWest Clean Air Act notices of violation"
+ },
+ "ticker": "MPLX",
+ "truncated": false,
+ "verify_version": "1"
+}

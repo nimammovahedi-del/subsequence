@@ -1,0 +1,655 @@
+{
+ "cik": "0001002910",
+ "company_name": "AMEREN CORP",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "(e) | NEIL provides $2.71 billion in property damage, decontamination, and premature decommissioning insurance for radiation events."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "NEIL provides $2.3 billion in property damage for nonradiation events."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "(g) European Mutual Association for Nuclear Insurance provides $450 million in excess of the $2.71 billion and $2.3 billion property coverage for radiation and nonradiation events, respectively, provided by NEIL."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "The annual obligations of $3 million, $2 million, and $1 million for Ameren, Ameren Missouri, and Ameren Illinois for these items are included in the 2017 through 2021 columns, respectively."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 57,
+     "sentence": "As of December 31, 2016, and December 31, 2015, Ameren Missouri estimated its obligation related to Sauget Area 2 at $1 million to $2.5 million."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "$2m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$5m"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "* | the unanimous stipulation and agreement between Ameren Missouri, the MoPSC staff, the MoOPC, and all intervenors, which is subject to MoPSC approval, that settles the July 2016 electric rate case;"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "* | litigation against Ameren Missouri related to the EPA Clean Air Act;"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 6,
+     "sentence": "* | remediation matters associated with former MGP and waste disposal sites of the Ameren Companies; and"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "* | the class action lawsuit against Ameren Missouri relating to municipal taxes."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The following table presents insurance coverage at Ameren Missouri's Callaway energy center at December 31, 2016."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "If losses from a nuclear incident at the Callaway energy center exceed the limits of or are not covered by insurance, or if insurance coverage is unavailable, Ameren Missouri is at risk for any uninsured losses."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "If a serious nuclear incident were to occur, it could have a material adverse effect on Ameren's and Ameren Missouri's results of operations, financial position, and liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "2017 | 2018 | 2019 | 2020 | 2021 | After 5 Years | Total\nAmeren:(a)\nMinimum capital lease payments(b) | $ | 33 | $ | 32 | $ | 32 | $ | 32 | $ | 32 | $ | 297 | $ | 458\nLess amount representing interest | 27 | 26 | 25 | 25 | 25 | 48 | 176\nPresent value of minimum capital lease payments | $ | 6 | $ | 6 | $ | 7 | $ | 7 | $ | 7 | $ | 249 | $ | 282\nOperating leases(c) | 13 | 12 | 12 | 11 | 10 | 23 | 81\nTotal lease obligations | $ | 19 | $ | 18 | $ | 19 | $ | 18 | $ | 17 | $ | 272 | $ | 363\nAmeren Missouri:\nMinimum capital lease payments(b) | $ | 33 | $ | 32 | $ | 32 | $ | 32 | $ | 32 | $ | 297 | $ | 458\nLess amount representing interest | 27 | 26 | 25 | 25 | 25 | 48 | 176\nPresent value of minimum [TRUNCATED: 699 of 1018 characters shown]"
+    }
+   ],
+   "sentences_with_term": 68,
+   "term": "ameren"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "koppers"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 61,
+     "sentence": "The cities of Creve Coeur and Winchester, Missouri, on behalf of themselves and other municipalities in Ameren Missouri's service area, filed a class action lawsuit in November 2011 against Ameren Missouri in the Circuit Court of St. Louis County, Missouri."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "louis"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "* | the unanimous stipulation and agreement between Ameren Missouri, the MoPSC staff, the MoOPC, and all intervenors, which is subject to MoPSC approval, that settles the July 2016 electric rate case;"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "* ATXI's lawsuits filed in October 2016 in the circuit courts of each of Adair, Knox, Marion, Schuyler, and Shelby counties in Missouri to obtain assents for road crossings in the counties where the Mark Twain transmission project will be constructed;"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "* | litigation against Ameren Missouri related to the EPA Clean Air Act;"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "* | the class action lawsuit against Ameren Missouri relating to municipal taxes."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "The following table presents insurance coverage at Ameren Missouri's Callaway energy center at December 31, 2016."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "If losses from a nuclear incident at the Callaway energy center exceed the limits of or are not covered by insurance, or if insurance coverage is unavailable, Ameren Missouri is at risk for any uninsured losses."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "If a serious nuclear incident were to occur, it could have a material adverse effect on Ameren's and Ameren Missouri's results of operations, financial position, and liquidity."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "2017 | 2018 | 2019 | 2020 | 2021 | After 5 Years | Total\nAmeren:(a)\nMinimum capital lease payments(b) | $ | 33 | $ | 32 | $ | 32 | $ | 32 | $ | 32 | $ | 297 | $ | 458\nLess amount representing interest | 27 | 26 | 25 | 25 | 25 | 48 | 176\nPresent value of minimum capital lease payments | $ | 6 | $ | 6 | $ | 7 | $ | 7 | $ | 7 | $ | 249 | $ | 282\nOperating leases(c) | 13 | 12 | 12 | 11 | 10 | 23 | 81\nTotal lease obligations | $ | 19 | $ | 18 | $ | 19 | $ | 18 | $ | 17 | $ | 272 | $ | 363\nAmeren Missouri:\nMinimum capital lease payments(b) | $ | 33 | $ | 32 | $ | 32 | $ | 32 | $ | 32 | $ | 297 | $ | 458\nLess amount representing interest | 27 | 26 | 25 | 25 | 25 | 48 | 176\nPresent value of minimum [TRUNCATED: 699 of 1018 characters shown]"
+    }
+   ],
+   "sentences_with_term": 55,
+   "term": "missouri"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001002910-17-000054",
+  "filed_date": "2017-02-28",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 1740,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 8,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We are involved in legal and administrative proceedings before various courts and agencies with respect to matters that"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "arise in the ordinary course of business, some of which involve substantial amounts of money. We believe that the final disposition of these proceedings, except as otherwise disclosed in this report, will not have a material adverse effect on our results of operations, financial position, or liquidity. Risk of loss is mitigated, in some cases, by insurance or contractual or statutory indemnification. We believe that we have established appropriate reserves for potential losses. Material legal and administrative proceedings, which are discussed in Note 2 - Rate and Regulatory Matters, Note 10 - Callaway Energy Center and Note 15 - Commitments and Contingencies under Part II, Item 8, of this report and are incorporated herein by reference, include the following:"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "* | the unanimous stipulation and agreement between Ameren Missouri, the MoPSC staff, the MoOPC, and all intervenors, which is subject to MoPSC approval, that settles the July 2016 electric rate case;"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "* ATXI's lawsuits filed in October 2016 in the circuit courts of each of Adair, Knox, Marion, Schuyler, and Shelby counties in Missouri to obtain assents for road crossings in the counties where the Mark Twain transmission project will be constructed;"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "* | the February 2015 complaint case filed with the FERC seeking a reduction in the allowed base return on common equity under the MISO tariff;"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "* | litigation against Ameren Missouri related to the EPA Clean Air Act;"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "* | remediation matters associated with former MGP and waste disposal sites of the Ameren Companies; and"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "* | the class action lawsuit against Ameren Missouri relating to municipal taxes."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 26605,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 62,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We are involved in legal, tax, and regulatory proceedings before various courts, regulatory commissions, authorities, and governmental agencies with respect to matters that arise in the ordinary course of business, some of which involve substantial amounts of money. We believe that the final disposition of these proceedings, except as otherwise disclosed in these notes to our financial statements, will not have a material adverse effect on our results of operations, financial position, or liquidity."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "See also Note 1 - Summary of Significant Accounting Policies, Note 2 - Rate and Regulatory Matters, Note 10 - Callaway Energy Center, and Note 14 - Related Party Transactions in this report."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Callaway Energy Center"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Callaway Energy Center",
+      "text": "The following table presents insurance coverage at Ameren Missouri's Callaway energy center at December 31, 2016. The property coverage and the nuclear liability coverage renewal dates are April 1 and January 1, respectively, of each year."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Callaway Energy Center",
+      "text": "Type and Source of Coverage | Maximum Coverages | Maximum Assessments\nPublic liability and nuclear worker liability:\nAmerican Nuclear Insurers | $ | 375 | (a) | $ | -\nPool participation | 12,986 | (b) | 127 | (c)\n$ | 13,361 | (d) | $ | 127\nProperty damage:\nNuclear Electric Insurance Limited | $ | 2,710 | (e) | $ | 30 | (f)\nEuropean Mutual Association for Nuclear Insurance | 450 | (g) | -\n$ | 3,160 | $ | 30\nReplacement power:\nNuclear Electric Insurance Limited | $ | 490 | (h) | $ | 7 | (f)"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Callaway Energy Center",
+      "text": "(a) | Effective January 1, 2017, limit was increased to $450 million."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Callaway Energy Center",
+      "text": "(b) | Provided through mandatory participation in an industrywide retrospective premium assessment program."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Callaway Energy Center",
+      "text": "(c) Retrospective premium under the Price-Anderson Act. This is subject to retrospective assessment with respect to a covered loss in excess of $375 million in the event of an incident at any licensed United States commercial reactor, payable at $19 million per year."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Callaway Energy Center",
+      "text": "(d) Limit of liability for each incident under the Price-Anderson liability provisions of the Atomic Energy Act of 1954, as amended. A company could be assessed up to $127 million per incident for each licensed reactor it operates, with a maximum of $19 million per incident to be paid in a calendar year for each reactor. This limit is subject to change to account for the effects of inflation and changes in the number of licensed reactors."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Callaway Energy Center",
+      "text": "(e) | NEIL provides $2.71 billion in property damage, decontamination, and premature decommissioning insurance for radiation events. NEIL provides $2.3 billion in property damage for nonradiation events."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Callaway Energy Center",
+      "text": "(f) | All NEIL-insured plants could be subject to assessments should losses exceed the accumulated funds from NEIL."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Callaway Energy Center",
+      "text": "(g) European Mutual Association for Nuclear Insurance provides $450 million in excess of the $2.71 billion and $2.3 billion property coverage for radiation and nonradiation events, respectively, provided by NEIL."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Callaway Energy Center",
+      "text": "(h) Provides replacement power cost insurance in the event of a prolonged accidental outage. Weekly indemnity is up to $4.5 million for 52 weeks, which commences after the first 12 weeks of an outage, plus up to $3.6 million per week for a minimum of 71 weeks thereafter, for a total not exceeding the policy limit of $490 million. Nonradiation events are sub-limited to $328 million."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Callaway Energy Center",
+      "text": "The Price-Anderson Act is a federal law that limits the liability for claims from an incident involving any licensed United States commercial nuclear energy center. The limit is based on the number of licensed reactors. The limit of liability and the maximum potential annual payments are adjusted at least every five years for inflation to reflect changes in the Consumer Price Index. The most recent five-year inflationary adjustment became effective in September 2013. Owners of a nuclear reactor cover this exposure through a combination of private insurance and mandatory participation in a financial protection pool, as established by the Price-Anderson Act."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Callaway Energy Center",
+      "text": "Losses resulting from terrorist attacks on nuclear facilities are covered under NEIL's insurance policies, subject to an industrywide aggregate policy coverage limit of $3.24 billion within a 12-month period, or $1.83 billion for events not involving radiation contamination."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Callaway Energy Center",
+      "text": "If losses from a nuclear incident at the Callaway energy center exceed the limits of or are not covered by insurance, or if insurance coverage is unavailable, Ameren Missouri is at risk for any uninsured losses. If a serious nuclear incident were to occur, it could have a material adverse effect on Ameren's and Ameren Missouri's results of operations, financial position, and liquidity."
+     },
+     {
+      "heading": true,
+      "ord": 16,
+      "text": "Leases"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Leases",
+      "text": "We lease various facilities, office equipment, plant equipment, and rail cars under capital and operating leases. The following table presents our lease obligations at December 31, 2016:"
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Leases",
+      "text": "2017 | 2018 | 2019 | 2020 | 2021 | After 5 Years | Total\nAmeren:(a)\nMinimum capital lease payments(b) | $ | 33 | $ | 32 | $ | 32 | $ | 32 | $ | 32 | $ | 297 | $ | 458\nLess amount representing interest | 27 | 26 | 25 | 25 | 25 | 48 | 176\nPresent value of minimum capital lease payments | $ | 6 | $ | 6 | $ | 7 | $ | 7 | $ | 7 | $ | 249 | $ | 282\nOperating leases(c) | 13 | 12 | 12 | 11 | 10 | 23 | 81\nTotal lease obligations | $ | 19 | $ | 18 | $ | 19 | $ | 18 | $ | 17 | $ | 272 | $ | 363\nAmeren Missouri:\nMinimum capital lease payments(b) | $ | 33 | $ | 32 | $ | 32 | $ | 32 | $ | 32 | $ | 297 | $ | 458\nLess amount representing interest | 27 | 26 | 25 | 25 | 25 | 48 | 176\nPresent value of minimum capital lease payments | $ | 6 | $ | 6 | $ | 7 | $ | 7 | $ | 7 | $ | 249 | $ | 282\nOperating leases(c) | 11 | 11 | 11 | 10 | 9 | 21 | 73\nTotal lease obligations | $ | 17 | $ | 17 | $ | 18 | $ | 17 | $ | 16 | $ | 270 | $ | 355\nAmeren Illinois:\nOperating leases(c) | $ | 1 | $ | 1 | $ | 1 | $ | 1 | $ | 1 | $ | 1 | $ | 6"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Leases",
+      "text": "(a) | Includes amounts for Ameren registrant and nonregistrant subsidiaries and intercompany eliminations."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Leases",
+      "text": "(b) | See Properties under Part I, Item 2, and Note 3 - Property, Plant, and Equipment, Net, of this report for additional information."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Leases",
+      "text": "(c) Amounts related to certain land-related leases have indefinite payment periods. The annual obligations of $3 million, $2 million, and $1 million for Ameren, Ameren Missouri, and Ameren Illinois for these items are included in the 2017 through 2021 columns, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Leases",
+      "text": "The following table presents total rental expense included in operating expenses for the years ended December 31, 2016, 2015, and 2014:"
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Leases",
+      "text": "2016 | 2015 | 2014\nAmeren(a) | $ | 38 | $ | 36 | $ | 37\nAmeren Missouri | 34 | 34 | 32\nAmeren Illinois | 30 | 28 | 25"
+     },
+     {
+      "heading": true,
+      "ord": 24,
+      "text": "Other Obligations"
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Other Obligations",
+      "text": "To supply a portion of the fuel requirements of our energy centers, we have entered into various long-term commitments for the procurement of coal, natural gas, nuclear fuel, and methane gas. We also have entered into various long-term commitments for purchased power and natural gas for distribution. The table below presents our estimated fuel, purchased power, and other commitments for fuel at December 31, 2016. Ameren's and Ameren Missouri's purchased power commitments include a 102-megawatt power purchase agreement with a wind farm operator, which expires in 2024. Ameren's and Ameren Illinois' purchased power commitments include the Ameren Illinois power purchase agreements entered into as part of the IPA-administered power procurement process. Included in the Other column are minimum purchase commitments under contracts for equipment, design and construction, and meter reading services at December 31, 2016."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Other Obligations",
+      "text": "Coal | Natural Gas(a) | Nuclear Fuel | Purchased Power(b) | Methane Gas | Other | Total\nAmeren:(c)\n2017 | $ | 599 | $ | 238 | $ | 45 | $ | 255 | $ | 3 | $ | 118 | $ | 1,258\n2018 | 371 | 167 | 70 | 156 | 4 | 60 | 828\n2019 | 311 | 99 | 27 | 79 | 4 | 60 | 580\n2020 | 27 | 45 | 38 | 58 | 5 | 56 | 229\n2021 | - | 12 | 44 | 58 | 5 | 29 | 148\nThereafter | - | 43 | 45 | 478 | 65 | 198 | 829\nTotal | $ | 1,308 | $ | 604 | $ | 269 | $ | 1,084 | $ | 86 | $ | 521 | $ | 3,872\nAmeren Missouri:\n2017 | $ | 599 | $ | 43 | $ | 45 | $ | 22 | $ | 3 | $ | 39 | $ | 751\n2018 | 371 | 29 | 70 | 22 | 4 | 29 | 525\n2019 | 311 | 15 | 27 | 22 | 4 | 29 | 408\n2020 | 27 | 10 | 38 | 22 | 5 | 29 | 131\n2021 | - | 5 | 44 | 22 | 5 | 28 | 104\nThereafter | - | 18 | 45 | 59 | 65 | 183 | 370\nTotal | $ | 1,308 | $ | 120 | $ | 269 | $ | 169 | $ | 86 | $ | 337 | $ | 2,289\nAmeren Illinois:\n2017 | $ | - | $ | 195 | $ | - | $ | 233 | $ | - | $ | 36 | $ | 464\n2018 | - | 138 | - | 134 | - | 24 | 296\n2019 | - | 83 | - | 57 | - | 27 | 167\n2020 | - | 35 | - | 36 | - | 27 | 98\n2021 | - | 8 | - | 36 | - | - | 44\nThereafter | - | 25 | - | 419 | - | - | 444\nTotal | $ | - | $ | 484 | $ | - | $ | 915 | $ | - | $ | 114 | $ | 1,513"
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Other Obligations",
+      "text": "(a) | Includes amounts for generation and for distribution."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Other Obligations",
+      "text": "(b) The purchased power amounts for Ameren and Ameren Illinois include agreements through 2032 for renewable energy credits with various renewable energy suppliers. The agreements contain a provision that allows Ameren Illinois to reduce the quantity purchased in the event that Ameren Illinois would not be able to recover the costs associated with the renewable energy credits."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Other Obligations",
+      "text": "(c) | Includes amounts for Ameren registrant and nonregistrant subsidiaries."
+     },
+     {
+      "heading": true,
+      "ord": 30,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Environmental Matters",
+      "text": "We are subject to various environmental laws and regulations enforced by federal, state, and local authorities. The development and operation of electric generation, transmission, and distribution facilities and natural gas storage, transmission, and distribution facilities, can trigger compliance with diverse environmental laws and regulations. These laws and regulations address emissions, discharges to water, water usage, impacts to air, land, and water, and chemical and waste handling. Complex and lengthy processes are required to obtain and renew approvals, permits, and licenses for new, existing or modified facilities. Additionally, the use and handling of various chemicals or hazardous materials require release prevention plans and emergency response procedures."
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Environmental Matters",
+      "text": "The EPA has promulgated environmental regulations that have a significant impact on the electric utility industry. Over time,"
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Environmental Matters",
+      "text": "compliance with these regulations could be costly for Ameren Missouri, which operates coal-fired power plants. As of December 31, 2016, Ameren Missouri's fossil-fueled energy centers represented 18% and 34% of Ameren's and Ameren Missouri's rate base, respectively. Regulations impacting the electric utility industry include the regulation of CO2 emissions from existing power plants through the Clean Power Plan and from new power plants through the revised NSPS; the CSAPR, which requires further reductions of SO2 emissions and NOx emissions from power plants; a regulation governing management and storage of CCR; the MATS, which requires reduction of emissions of mercury, toxic metals, and acid gases from power plants; revised NSPS for particulate matter, SO2, and NOx emissions from new sources; effluent standards applicable to wastewater discharges from power plants; and regulations under the Clean Water Act that could require significant capital expenditures, such as modifications to water intake structures at Ameren Missouri's energy centers. The EPA also periodically reviews and revises national ambient air quality standards, including those standards associated with emissions from power plants, such as particulate matter, ozone, SO2 and NOx. Certain of these regulations are being or are likely to be challenged through litigation, so their ultimate implementation, as well as the timing of any such implementation, is uncertain. Although many details of future regulations are unknown, the individual or combined effects of recent environmental regulations could result in significant capital expenditures and increased operating costs for Ameren and Ameren Missouri. Compliance with these environmental laws and regulations could be prohibitively expensive, result in the closure or alteration of the operation of some of Ameren Missouri's energy centers, or require further capital investment. Ameren and Ameren Missouri expect that these costs would be recoverable through rates, subject to MoPSC prudence review, but the nature and timing of costs and their recovery could result in regulatory lag."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Environmental Matters",
+      "text": "Ameren Missouri's current plan for compliance with existing environmental regulations for air emissions includes burning ultra-low-sulfur coal and installing new or optimizing existing pollution control equipment. Ameren and Ameren Missouri estimate that they will need to make capital expenditures of $425 million to $525 million in the aggregate from 2017 through 2021 in order to comply with existing environmental regulations. Ameren Missouri may be required to install additional air emissions controls beyond 2021. This estimate of capital expenditures includes expenditures required for the CCR regulations, the Clean Water Act rule applicable to cooling water intake structures at existing power plants, and the Clean Water Act effluent limitation guidelines applicable to steam electric generating units, all of which are discussed below. This estimate does not include the potential impacts of the Clean Power Plan discussed below. The actual amount of capital expenditures required to comply with existing environmental regulations may vary substantially from the above estimate because of uncertainty as to the precise compliance strategies that will be used and their ultimate cost, among other things."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Environmental Matters",
+      "text": "The following sections describe the more significant recent environmental laws and rules and environmental enforcement and remediation matters that affect or could affect our operations."
+     },
+     {
+      "heading": true,
+      "ord": 36,
+      "text": "Clean Air Act"
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "Clean Air Act",
+      "text": "Federal and state laws require significant reductions in SO2 and NOx through either emission source reductions or the use and retirement of emission allowances. The first phase of the CSAPR emission reduction requirements became effective in 2015. The second phase of emission reduction requirements, which were revised by the EPA in 2016, will become effective in 2017; additional emission reduction requirements may apply in subsequent years. To achieve compliance with the CSAPR, Ameren Missouri burns ultra-low-sulfur coal, operates two scrubbers at its Sioux energy center, and optimizes other existing pollution control equipment. Ameren Missouri does not expect to make additional capital investments to comply with the 2017 CSAPR requirements. However, Ameren Missouri expects to"
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "Clean Air Act",
+      "text": "incur additional costs to lower its emissions at one or more of its energy centers to comply with the CSAPR in future years. These higher costs are expected to be recovered from customers through the FAC or higher base rates."
+     },
+     {
+      "heading": true,
+      "ord": 39,
+      "text": "CO2 Emissions Standards"
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "CO2 Emissions Standards",
+      "text": "In 2015, the EPA issued final regulations that set CO2 emissions standards for new power plants. These new standards establish separate emissions limits for new natural-gas-fired combined cycle plants and new coal-fired plants.The Clean Power Plan sets forth CO2 emissions standards applicable to existing power plants. The rule was stayed by the United States Supreme Court in February 2016, pending the outcome of various legal challenges."
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "CO2 Emissions Standards",
+      "text": "If upheld and implemented, the Clean Power Plan would require Missouri and Illinois to reduce CO2 emissions from power plants within their states significantly below 2005 levels by 2030. The rule contains interim compliance periods commencing in 2022 that would require each state to demonstrate progress in achieving its CO2 emissions reduction target. Ameren continues to evaluate the Clean Power Plan's potential impacts to its operations, including those related to electric system reliability, and to its level of investment in customer energy efficiency programs, renewable energy, and other forms of generation. Significant uncertainty exists regarding the impact of the Clean Power Plan as its implementation will depend upon plans to be developed by the states. Numerous legal challenges are pending, which could result in the rule being declared invalid or the nature and timing of CO2 emissions reductions being revised. All implementation requirements are deferred until such time as these legal challenges are concluded. A decision by the District of Columbia Circuit Court of Appeals is expected to be issued in 2017, and subsequent appeals to the United States Supreme Court are likely. We cannot predict the outcome of such legal challenges or their impact on our results of operations, financial position, or liquidity. If the rule is ultimately upheld and not rescinded or altered significantly by the new federal administration, compliance measures could result in the closure or alteration of the operation of some of Ameren Missouri's coal and natural-gas-fired energy centers, which could in turn result in increased operating costs and require Ameren Missouri to make unplanned or accelerated capital expenditures. Ameren Missouri expects substantially all of these increased costs to be recoverable, subject to MoPSC prudence review, through higher rates to customers, which could be significant."
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "CO2 Emissions Standards",
+      "text": "Federal and state legislation or regulations that mandate limits on the emission of CO2 may result in significant increases in capital expenditures and operating costs, which could lead to increased liquidity needs and higher financing costs. Mandatory limits on the emission of CO2 could increase costs for Ameren Missouri's customers or have a material adverse effect on Ameren's and Ameren Missouri's results of operations, financial position, and liquidity if regulators delay or deny recovery in rates of these compliance costs. The cost of Ameren Illinois' purchased power and natural gas purchased for resale could increase. However, Ameren Illinois expects these costs would be recovered from customers with no material adverse effect on its results of operations, financial position, or liquidity. Ameren's and Ameren Missouri's earnings might benefit from increased investment to comply with CO2 emission limitations to the extent that the investments are reflected and recovered on a timely basis in rates charged to customers."
+     },
+     {
+      "heading": true,
+      "ord": 43,
+      "text": "NSR and Clean Air Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "NSR and Clean Air Litigation",
+      "text": "In January 2011, the Department of Justice, on behalf of the EPA, filed a complaint against Ameren Missouri in the United States District Court for the Eastern District of Missouri. The complaint, as amended in October 2013, alleged that in performing projects at its Rush Island coal-fired energy center in 2007 and 2010, Ameren Missouri violated provisions of the Clean Air Act and Missouri law. The litigation has been divided into two phases: liability and remedy. In January 2017, the district court issued a liability ruling that the projects violated provisions of the Clean Air Act and Missouri law. The case will now proceed to the second phase to determine the actions required to remedy the violations found in the liability phase of the litigation. The EPA previously withdrew all claims for penalties and fines. At the conclusion of both phases of the litigation, Ameren Missouri intends to appeal the liability ruling to the United States Circuit Court of Appeals for the Eighth Circuit. A decision by the district court regarding the remedy phase of the litigation could occur in 2018."
+     },
+     {
+      "heading": false,
+      "ord": 45,
+      "subheading": "NSR and Clean Air Litigation",
+      "text": "The ultimate resolution of this matter could have a material adverse effect on the results of operations, financial position, and liquidity of Ameren and Ameren Missouri. Among other things and subject to economic and regulatory considerations, resolution of this matter could result in increased capital expenditures for the installation of pollution control equipment, as well as increased operations and maintenance expenses. We are unable to predict the ultimate resolution of this matter or the costs that might be incurred."
+     },
+     {
+      "heading": true,
+      "ord": 46,
+      "text": "Clean Water Act"
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "Clean Water Act",
+      "text": "In 2014, the EPA issued its final rule applicable to cooling water intake structures at existing power plants. The rule requires a case-by-case evaluation and plan for reducing aquatic organisms impinged on the facility's intake screens or entrained through the plant's cooling water system. Additionally, in 2015, the EPA issued its final rule to revise the effluent limitation guidelines applicable to steam electric generating units. Effluent limitation guidelines are national standards for water discharges that are based on the effectiveness of available control technology. The EPA's 2015 rule prohibits effluent discharges of certain waste streams and imposes more stringent limitations on certain components in water discharges from power plants. All of Ameren Missouri's coal-fired and nuclear energy centers are subject to the cooling water intake structures rule. All of Ameren Missouri's coal-fired energy centers are subject to the effluent limitations rule. Implementation of both rules will occur during the renewal process of each energy center's water discharge permit, which will occur between 2018 and 2023. The rules could have an adverse effect on Ameren's and Ameren Missouri's results of"
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "Clean Water Act",
+      "text": "operations, financial position, and liquidity if their implementation requires extensive modifications to the cooling water systems and water discharge systems at Ameren Missouri's energy centers and if those investments are not recovered on a timely basis in electric rates charged to Ameren Missouri's customers."
+     },
+     {
+      "heading": true,
+      "ord": 49,
+      "text": "Ash Management"
+     },
+     {
+      "heading": false,
+      "ord": 50,
+      "subheading": "Ash Management",
+      "text": "In 2015, the EPA issued regulations regarding the management and disposal of CCR from coal fired energy centers. These regulations affect CCR disposal and handling costs at Ameren Missouri's energy centers. They require closure of impoundments if performance criteria relating to groundwater impacts and location restrictions are not achieved. During 2015, Ameren and Ameren Missouri recorded an increase to their AROs associated with CCR storage facilities and accelerated the closure of certain CCR storage facilities at its energy centers as a result of the new regulations. Ameren plans to close these CCR storage facilities between 2018 and 2023. See Note 1 - Summary of Significant Accounting Policies in this report for additional information."
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "Ash Management",
+      "text": "Ameren Missouri's capital expenditure plan includes the cost of constructing landfills as part of its environmental compliance plan."
+     },
+     {
+      "heading": true,
+      "ord": 52,
+      "text": "Remediation"
+     },
+     {
+      "heading": false,
+      "ord": 53,
+      "subheading": "Remediation",
+      "text": "The Ameren Companies are involved in a number of remediation actions to clean up sites affected by the use or disposal of materials containing hazardous substances. Federal and state laws can require responsible parties to fund remediation actions regardless of their degree of fault, the legality of original disposal, or the ownership of a disposal site. Ameren Missouri and Ameren Illinois have each been identified by federal or state governments as a potentially responsible party at several contaminated sites."
+     },
+     {
+      "heading": false,
+      "ord": 54,
+      "subheading": "Remediation",
+      "text": "As of December 31, 2016, Ameren Illinois owned or was otherwise responsible for 44 former MGP sites in Illinois, which are in various stages of investigation, evaluation, remediation, and closure. Ameren Illinois estimates it could substantially conclude remediation efforts by 2023. The ICC allows Ameren Illinois to recover remediation and litigation costs associated with its former MGP sites from its electric and natural gas utility customers through environmental cost riders. Costs are subject to annual prudence review by the ICC. As of December 31, 2016, Ameren Illinois estimated the obligation related to these former MGP sites at $200 million to $268 million. Ameren and Ameren Illinois recorded a liability of $200 million to represent the estimated minimum obligation for these sites, as no other amount within the range was a better estimate."
+     },
+     {
+      "heading": false,
+      "ord": 55,
+      "subheading": "Remediation",
+      "text": "The scope of the remediation activities at these former MGP sites may increase as remediation efforts continue. Considerable uncertainty remains in these estimates because many site-specific factors can influence the ultimate actual costs, including unanticipated underground structures, the degree to which groundwater is encountered, regulatory changes, local ordinances, and site accessibility. The actual costs may vary substantially from these estimates."
+     },
+     {
+      "heading": false,
+      "ord": 56,
+      "subheading": "Remediation",
+      "text": "Ameren Missouri participated in the investigation of various sites known as Sauget Area 2 located in Sauget, Illinois. In 2000, the EPA notified Ameren Missouri and numerous other companies that former landfills and lagoons at those sites may contain soil and groundwater contamination. From about 1926 until 1976, Ameren Missouri operated an energy center adjacent to Sauget Area 2. Ameren Missouri currently owns a parcel of property at Sauget Area 2 that was once used by others as a landfill."
+     },
+     {
+      "heading": false,
+      "ord": 57,
+      "subheading": "Remediation",
+      "text": "In December 2013, the EPA issued its record of decision for Sauget Area 2 approving the investigation and the remediation actions recommended by the potentially responsible parties. Further negotiation among the potentially responsible parties will determine how to fund the implementation of the EPA-approved cleanup remedies. As of December 31, 2016, and December 31, 2015, Ameren Missouri estimated its obligation related to Sauget Area 2 at $1 million to $2.5 million. Ameren Missouri recorded a liability of $1 million to represent its estimated minimum obligation, as no other amount within the range was a better estimate."
+     },
+     {
+      "heading": false,
+      "ord": 58,
+      "subheading": "Remediation",
+      "text": "Our operations or those of our predecessor companies involve the use of, disposal of, and in appropriate circumstances,"
+     },
+     {
+      "heading": false,
+      "ord": 59,
+      "subheading": "Remediation",
+      "text": "the cleanup of substances regulated under environmental laws. We are unable to determine whether such practices will result in future environmental commitments or will affect our results of operations, financial position, or liquidity."
+     },
+     {
+      "heading": true,
+      "ord": 60,
+      "text": "Ameren Missouri Municipal Taxes"
+     },
+     {
+      "heading": false,
+      "ord": 61,
+      "subheading": "Ameren Missouri Municipal Taxes",
+      "text": "The cities of Creve Coeur and Winchester, Missouri, on behalf of themselves and other municipalities in Ameren Missouri's service area, filed a class action lawsuit in November 2011 against Ameren Missouri in the Circuit Court of St. Louis County, Missouri. The lawsuit alleges that Ameren Missouri failed to collect and pay gross receipts taxes or license fees on certain revenues, including revenues from wholesale power and interchange sales. Ameren and Ameren Missouri recorded immaterial liabilities on their respective balance sheets as of December 31, 2016, and December 31, 2015, representing their estimate of the probable loss due as a result of this lawsuit. Ameren and Ameren Missouri believe there is a remote possibility that a liability relating to this lawsuit could be material to Ameren's and Ameren Missouri's results of operations, financial position, and liquidity. Ameren Missouri believes its defenses are meritorious and is defending itself vigorously. However, there can be no assurances that Ameren Missouri will be successful in its efforts."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "NOTE 15 - COMMITMENTS AND CONTINGENCIES",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1002910/000100291017000054/aee201610-k.htm"
+ },
+ "terms_not_found": [
+  "$5m",
+  "koppers"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA",
+  "filings_with_mention": 3,
+  "first_mention": {
+   "accession": "0001002910-16-000205",
+   "filed_date": "2016-02-26",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "In 2008, the EPA issued an administrative order to Ameren Missouri pertaining to a former coal tar distillery in St. Louis, Missouri, operated by Koppers Company or its predecessor and successor companies. While Ameren Missouri is the current owner of the site, it did not conduct any of the manufacturing operations involving coal tar or its byproducts. Ameren Missouri, along with two other potentially responsible parties, have completed site investigation activities and have submitted their findings to the EPA. As of December 31, 2015, Ameren Missouri estimated its obligation at $2 million to $5 million. Ameren Missouri recorded a liability of $2 million to represent its estimated minimum obligation, as no other amount within the range was a better estimate.",
+   "paragraph_id": "par_d9d64fecf4d5fd92",
+   "paragraph_text": "In 2008, the EPA issued an administrative order to Ameren Missouri pertaining to a former coal tar distillery in St. Louis, Missouri, operated by Koppers Company or its predecessor and successor companies. While Ameren Missouri is the current owner of the site, it did not conduct any of the manufacturing operations involving coal tar or its byproducts. Ameren Missouri, along with two other potentially responsible parties, have completed site investigation activities and have submitted their findings to the EPA. As of December 31, 2015, Ameren Missouri estimated its obligation at $2 million to $5 million. Ameren Missouri recorded a liability of $2 million to represent its estimated minimum obligation, as no other amount within the range was a better estimate.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002910/000100291016000205/aee201510-k.htm"
+  },
+  "id": "inq_c31f732635406768",
+  "last_mention": [
+   {
+    "accession": "0001002910-16-000276",
+    "filed_date": "2016-08-05",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In 2008, the EPA issued an administrative order to three companies, including Ameren Missouri, to conduct a site investigation at a former coal tar distillery in St. Louis, Missouri. While Ameren Missouri is the current owner of the site, it did not conduct any of the manufacturing operations involving coal tar or its byproducts. Site investigation activities and studies are complete, and reports have been submitted to the EPA for review. Based upon the results of those studies, it is unlikely that further remediation will be required. Accordingly, as of June 30, 2016, Ameren Missouri did not record a liability for remediation at this site.",
+    "paragraph_id": "par_ec921d0ef00e2d28",
+    "paragraph_text": "In 2008, the EPA issued an administrative order to three companies, including Ameren Missouri, to conduct a site investigation at a former coal tar distillery in St. Louis, Missouri. While Ameren Missouri is the current owner of the site, it did not conduct any of the manufacturing operations involving coal tar or its byproducts. Site investigation activities and studies are complete, and reports have been submitted to the EPA for review. Based upon the results of those studies, it is unlikely that further remediation will be required. Accordingly, as of June 30, 2016, Ameren Missouri did not record a liability for remediation at this site.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1002910/000100291016000276/aee-2016q2.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 3,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA: St. Louis former coal tar distillery administrative order"
+ },
+ "ticker": "AEE",
+ "truncated": false,
+ "verify_version": "1"
+}

@@ -1,0 +1,260 @@
+{
+ "cik": "0001099800",
+ "company_name": "Edwards Lifesciences Corp",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "On April 12, 2023, Edwards entered into an intellectual property agreement (the \"Intellectual Property Agreement\") with Medtronic, Inc. (\"Medtronic\") pursuant to which the parties agreed to a 15-year global covenant not to sue (\"CNS\") for infringement of certain patents in the structural heart space owned or controlled by each other."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "In consideration for the global CNS and related mutual access to certain intellectual property rights, Edwards paid to Medtronic a one-time, lump sum payment of $300.0 million and is making annual royalty payments that are tied to net sales of certain Edwards products."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "edwards"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "anti-copycat"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "committed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "competition"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "european"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Please see Note 20 to our Consolidated Financial Statements in this Annual Report for a description of our legal proceedings, which is incorporated by reference herein."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "While it is difficult to quantify the potential impact of continuing compliance with environmental protection laws, management believes that such compliance will not have a material impact on our financial results."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "financial"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "healthy"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "While it is difficult to quantify the potential impact of continuing compliance with environmental protection laws, management believes that such compliance will not have a material impact on our financial results."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "impact"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "investigating"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "patent"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "policy"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "practices"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "pro-innovation"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Please see Note 20 to our Consolidated Financial Statements in this Annual Report for a description of our legal proceedings, which is incorporated by reference herein."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "statements"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "support"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "unilateral"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001099800-26-000009",
+  "filed_date": "2026-02-25",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 841,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 2,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Please see Note 20 to our Consolidated Financial Statements in this Annual Report for a description of our legal proceedings, which is incorporated by reference herein."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "We are subject to various environmental laws and regulations both within and outside of the United States. Our operations, like those of other medical device companies, involve the use of substances regulated under environmental laws, primarily in manufacturing and sterilization processes. While it is difficult to quantify the potential impact of continuing compliance with environmental protection laws, management believes that such compliance will not have a material impact on our financial results. Our threshold for disclosing material environmental legal proceedings involving a governmental authority where potential monetary sanctions are involved is $1 million."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 20"
+   },
+   {
+    "characters": 1762,
+    "kind": "contingencies",
+    "method": "ixbrl:LegalMattersAndContingenciesTextBlock",
+    "paragraph_count": 2,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The Company incurred intellectual property litigation expenses, settlements, and external legal costs of $325.4 million, $40.4 million and $203.5 million during 2025, 2024 and 2023, respectively. For further information, see Note 9 and Note 20."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "On April 12, 2023, Edwards entered into an intellectual property agreement (the \"Intellectual Property Agreement\") with Medtronic, Inc. (\"Medtronic\") pursuant to which the parties agreed to a 15-year global covenant not to sue (\"CNS\") for infringement of certain patents in the structural heart space owned or controlled by each other. In consideration for the global CNS and related mutual access to certain intellectual property rights, Edwards paid to Medtronic a one-time, lump sum payment of $300.0 million and is making annual royalty payments that are tied to net sales of certain Edwards products. Based upon the terms of the Intellectual Property Agreement, the Company identified the relevant elements for accounting purposes and allocated the $300.0 million upfront payment based on their respective fair values. The Company recorded a $37.0 million pre-tax charge in Certain Litigation Expenses in March 2023 primarily related to prior commercial sales incurred through March 31, 2023. The Company recorded a prepaid royalty asset of $124.0 million in April 2023 related to future commercial sales, which is amortized to expense over the term of the Intellectual Property Agreement. Separately, the Company recorded a $139.0 million pre-tax charge in Certain Litigation Expenses in April 2023 related to products currently in development. As of December 31, 2025 and 2024, the prepaid royalty asset balance was $101.6 million and $109.9 million, respectively, included in Prepaid Expenses and Other Assets."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1099800/000109980026000009/ew-20251231.htm"
+ },
+ "terms_not_found": [
+  "anti-copycat",
+  "committed",
+  "competition",
+  "european",
+  "healthy",
+  "investigating",
+  "patent",
+  "policy",
+  "practices",
+  "pro-innovation",
+  "support",
+  "unilateral"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "EC",
+  "filings_with_mention": 4,
+  "first_mention": {
+   "accession": "0001099800-24-000004",
+   "filed_date": "2024-02-12",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "The European Commission (the \"Commission\") is investigating certain business practices of Edwards including its unilateral pro-innovation (anti-copycat) policy and patent practices. We are committed to healthy competition and are cooperating with the Commission. We cannot predict the outcome of the investigation or the potential impact on its financial statements.",
+   "paragraph_id": "par_5000b9a522c51ac0",
+   "paragraph_text": "The European Commission (the \"Commission\") is investigating certain business practices of Edwards including its unilateral pro-innovation (anti-copycat) policy and patent practices. We are committed to healthy competition and are cooperating with the Commission. We cannot predict the outcome of the investigation or the potential impact on its financial statements.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099800/000109980024000004/ew-20231231.htm"
+  },
+  "id": "inq_985b3884e64d2bb4",
+  "last_mention": [
+   {
+    "accession": "0001099800-25-000062",
+    "filed_date": "2025-11-05",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "The European Commission (the \"Commission\") is investigating certain business practices of Edwards, including its unilateral pro-innovation (anti-copycat) policy and patent practices. The Company is cooperating with the Commission and believes its business practices support healthy competition. The Company cannot predict the outcome of the investigation or the potential impact on its financial statements.",
+    "paragraph_id": "par_18b318949b6ab38b",
+    "paragraph_text": "The European Commission (the \"Commission\") is investigating certain business practices of Edwards, including its unilateral pro-innovation (anti-copycat) policy and patent practices. The Company is cooperating with the Commission and believes its business practices support healthy competition. The Company cannot predict the outcome of the investigation or the potential impact on its financial statements.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099800/000109980025000062/ew-20250930.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 4,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EC: pro-innovation policy and patent practices"
+ },
+ "ticker": "EW",
+ "truncated": false,
+ "verify_version": "1"
+}

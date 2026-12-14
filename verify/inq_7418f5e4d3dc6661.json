@@ -1,0 +1,307 @@
+{
+ "cik": "0001123360",
+ "company_name": "GLOBAL PAYMENTS INC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "heartland"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "acquisition"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "agreement"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "(1) Future minimum lease payments include approximately $70 million for operating lease agreements not commenced at December 31, 2018."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "commenced"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "concerns"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "condition"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "disclosures"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "expect"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "In our opinion, the liabilities, if any, which may ultimately result from the outcome of such matters, individually or in the aggregate, are not expected to have a material adverse effect on our financial position, liquidity, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "In our opinion, the liabilities, if any, which may ultimately result from the outcome of such matters, individually or in the aggregate, are not expected to have a material adverse effect on our financial position, liquidity, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "Certain of these agreements contain financial covenants, and we were in compliance with all such covenants as of December 31, 2018."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "financial"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "immaterial"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "management"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "non-financial"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "preliminary"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "prior"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "reached"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "resolution"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "resolve"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001123360-19-000008",
+  "filed_date": "2019-02-21",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 338,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We are party to a number of claims and lawsuits incidental to our business. In our opinion, the liabilities, if any, which may ultimately result from the outcome of such matters, individually or in the aggregate, are not expected to have a material adverse effect on our financial position, liquidity, results of operations or cash flows."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 3167,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 12,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Leases and Purchase Obligations"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Leases and Purchase Obligations",
+      "text": "We conduct a major part of our operations using leased facilities and equipment. Many of our operating leases include escalating rental payments, renewal options and purchase options. Certain of the agreements provide that we pay the cost of property taxes, insurance and maintenance. Rent expense on all operating leases for the years ended December 31, 2018 and 2017, the 2016 fiscal transition period and the year ended May 31, 2016 was $47.1 million, $44.7 million, $19.2 million and $19.7 million, respectively. We also have contractual obligations related to service arrangements with suppliers for fixed or minimum amounts."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Leases and Purchase Obligations",
+      "text": "In May 2017, we sold our operating facility in Jeffersonville, Indiana for $37.5 million and simultaneously leased the property back for an initial term of 20 years, followed by four optional renewal terms of 5 years. The arrangement met the criteria to be treated as a sale for accounting purposes, and as a result, we derecognized the associated property. There was no resulting gain or loss on the sale because the proceeds received were equal to the carrying amount of the property. We are accounting for the lease as an operating lease."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Leases and Purchase Obligations",
+      "text": "Future minimum payments at December 31, 2018 for noncancelable operating leases and purchase obligations were as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Leases and Purchase Obligations",
+      "text": "Operating Leases | Purchase Obligations\n(in thousands)\nYears ending December 31:\n2019 | $ | 50,095 | $ | 88,022\n2020 | 47,700 | 69,878\n2021 | 40,035 | 62,234\n2022 | 37,055 | 25,420\n2023 | 33,298 | 22,909\nThereafter | 225,225 | 33,538\nTotal future minimum payments(1) | $ | 433,408 | $ | 302,001"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Leases and Purchase Obligations",
+      "text": "(1) Future minimum lease payments include approximately $70 million for operating lease agreements not commenced at December 31, 2018."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Legal"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Legal",
+      "text": "We are party to a number of claims and lawsuits incidental to our business. In our opinion, the liabilities, if any, which may ultimately result from the outcome of such matters, individually or in the aggregate, are not expected to have a material adverse effect on our financial position, liquidity, results of operations or cash flows."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Operating Taxes"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Operating Taxes",
+      "text": "We are subject to certain taxes that are not derived based on earnings (e.g., sales, gross receipts, property, value-added and other business taxes). During the course of operations, we must interpret the meaning of various operating tax regulations in the United States and in the foreign jurisdictions in which we do business. Taxing authorities in those various jurisdictions may arrive at different interpretations of applicable tax laws and regulations which could result in the payment of additional taxes in those jurisdictions."
+     },
+     {
+      "heading": true,
+      "ord": 10,
+      "text": "BIN/ICA Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "BIN/ICA Agreements",
+      "text": "We have entered into sponsorship or depository and processing agreements with certain banks. These agreements allow us to use the banks' identification numbers, referred to as Bank Identification Number (\"BIN\") for Visa transactions and an Interbank Card Association (\"ICA\") number for Mastercard transactions, to clear credit card transactions through Visa and Mastercard. Certain of these agreements contain financial covenants, and we were in compliance with all such covenants as of December 31, 2018."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "NOTE 17-COMMITMENTS AND CONTINGENCIES",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1123360/000112336019000008/gpn20181231-10k.htm"
+ },
+ "terms_not_found": [
+  "heartland",
+  "acquisition",
+  "agreement",
+  "concerns",
+  "condition",
+  "disclosures",
+  "expect",
+  "immaterial",
+  "management",
+  "non-financial",
+  "preliminary",
+  "prior",
+  "reached",
+  "resolution",
+  "resolve"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "SEC",
+  "filings_with_mention": 1,
+  "first_mention": {
+   "accession": "0001123360-18-000007",
+   "filed_date": "2018-02-23",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "We have reached preliminary agreement to resolve an SEC investigation against Heartland, which commenced prior to the acquisition of Heartland by us and concerns certain non-financial disclosures made by prior Heartland management between 2013 and 2015. We expect the final resolution of the investigation to be immaterial to our business, financial condition and results of operations.",
+   "paragraph_id": "par_ec1bd8ae5c569c27",
+   "paragraph_text": "We have reached preliminary agreement to resolve an SEC investigation against Heartland, which commenced prior to the acquisition of Heartland by us and concerns certain non-financial disclosures made by prior Heartland management between 2013 and 2015. We expect the final resolution of the investigation to be immaterial to our business, financial condition and results of operations.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1123360/000112336018000007/gpn20171231-10k.htm"
+  },
+  "id": "inq_7418f5e4d3dc6661",
+  "last_mention": [
+   {
+    "accession": "0001123360-18-000007",
+    "filed_date": "2018-02-23",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "We have reached preliminary agreement to resolve an SEC investigation against Heartland, which commenced prior to the acquisition of Heartland by us and concerns certain non-financial disclosures made by prior Heartland management between 2013 and 2015. We expect the final resolution of the investigation to be immaterial to our business, financial condition and results of operations.",
+    "paragraph_id": "par_ec1bd8ae5c569c27",
+    "paragraph_text": "We have reached preliminary agreement to resolve an SEC investigation against Heartland, which commenced prior to the acquisition of Heartland by us and concerns certain non-financial disclosures made by prior Heartland management between 2013 and 2015. We expect the final resolution of the investigation to be immaterial to our business, financial condition and results of operations.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1123360/000112336018000007/gpn20171231-10k.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 1,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "SEC: Heartland non-financial disclosures investigation"
+ },
+ "ticker": "GPN",
+ "truncated": false,
+ "verify_version": "1"
+}
