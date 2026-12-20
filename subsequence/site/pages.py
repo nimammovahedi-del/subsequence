@@ -55,9 +55,9 @@ _TICKS = "".join(f'<i style="left:{x}%"></i>' for x in (0, 9, 18, 27, 36, 45, 54
 FOOTER = f"""<footer class="sfoot"><div class="wrap">
 <div class="sf-grid">
 <div class="sf-about"><p>Subsequence reports what companies wrote in their own SEC filings. “No longer mentioned” means the text stopped appearing in the filings; it is not a statement about the status of the matter. Nothing here is legal or investment advice. Subsequence is independent and not affiliated with the SEC.</p></div>
-<nav aria-label="Explore"><h4>Explore</h4><a href="/inquiries/">Investigations</a><a href="/went-quiet/">Went quiet</a><a href="/changes/">Text changes</a><a href="/flags/">Events</a><a href="/plans/">Insider plans</a><a href="/companies/">All companies</a></nav>
-<nav aria-label="Sources"><h4>Sources</h4><a href="https://www.sec.gov/search-filings" rel="noopener">SEC EDGAR filings</a><a href="https://www.sec.gov/files/form10-k.pdf" rel="noopener">Form 10-K</a><a href="https://www.sec.gov/files/form10-q.pdf" rel="noopener">Form 10-Q</a><a href="https://www.sec.gov/files/form8-k.pdf" rel="noopener">Form 8-K</a></nav>
-<nav aria-label="About"><h4>About</h4><a href="/how-it-works/">Method</a><a href="/how-it-works/#corrections">Corrections</a><a href="/data/">Data downloads</a><a href="/legal/">Legal</a></nav>
+<nav aria-label="Explore"><h2 class="sf-h">Explore</h2><a href="/inquiries/">Investigations</a><a href="/went-quiet/">Went quiet</a><a href="/changes/">Text changes</a><a href="/flags/">Events</a><a href="/plans/">Insider plans</a><a href="/companies/">All companies</a></nav>
+<nav aria-label="Sources"><h2 class="sf-h">Sources</h2><a href="https://www.sec.gov/search-filings" rel="noopener">SEC EDGAR filings</a><a href="https://www.sec.gov/files/form10-k.pdf" rel="noopener">Form 10-K</a><a href="https://www.sec.gov/files/form10-q.pdf" rel="noopener">Form 10-Q</a><a href="https://www.sec.gov/files/form8-k.pdf" rel="noopener">Form 8-K</a></nav>
+<nav aria-label="About"><h2 class="sf-h">About</h2><a href="/how-it-works/">Method</a><a href="/how-it-works/#corrections">Corrections</a><a href="/data/">Data downloads</a><a href="/legal/">Legal</a></nav>
 </div>
 <div class="sf-line" aria-hidden="true">{_TICKS}<b></b><span></span></div>
 <div class="sf-key" aria-hidden="true"><span>First mention</span><span>Last mention</span><span>No longer mentioned</span></div>
@@ -149,6 +149,7 @@ class Layout:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f1b33">
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -193,7 +194,7 @@ def search_form(idp: str, autofocus: bool = False, examples: list[tuple[str, str
         tr = '<div class="try">Try ' + "".join(f'<a href="{esc(h)}">{esc(n)}</a>' for n, h in examples) + "</div>"
     return f"""<form class="search" action="/companies/" method="get" role="search" data-search>
 <label class="vh" for="{idp}-q">Company name, ticker or CIK</label>
-<input id="{idp}-q" name="q" type="search" placeholder="Company name or ticker" autocomplete="off" spellcheck="false"{af} aria-autocomplete="list" aria-controls="{idp}-r">
+<input id="{idp}-q" name="q" type="search" placeholder="Company name or ticker…" autocomplete="off" spellcheck="false"{af} aria-autocomplete="list" aria-controls="{idp}-r">
 <button type="submit">Search {ARROW}</button>
 <ul class="results" id="{idp}-r" role="listbox" hidden></ul>
 </form>{tr}"""
@@ -414,7 +415,7 @@ def companies_page(L: Layout) -> str:
         rows.append(
             f'<tr data-name="{esc(display_name(c["name"]).lower())} {esc((c.get("ticker") or "").lower())} {esc(cik)}">'
             f'<td data-label="Company" class="c"><a href="/company/{esc(cik)}/">{esc(display_name(c["name"]))}</a></td>'
-            f'<td data-label="Ticker">{esc(c.get("ticker") or "")}</td><td data-label="CIK" class="mono xm">{esc(cik)}</td>'
+            f'<td data-label="Ticker">{esc(c.get("ticker") or "")}</td><td data-label="CIK" class="mono xm" translate="no">{esc(cik)}</td>'
             f'<td data-label="Filings read" class="n xm">{num(c["filings"])}</td>'
             f'<td data-label="Inquiries" class="n">{num(c["inquiries"])}</td>'
             f'<td data-label="Went quiet" class="n">{num(nq)}</td>'
@@ -746,10 +747,10 @@ def company_page(L: Layout, cik: str) -> str:
     trades = sum(1 for p in plans if p["event"] == "trade_under_plan")
 
     asks = f"""<div class="asks">
-<a class="ask" href="#inquiries"><div class="cap">Inquiries</div><h3>Who is asking {esc(short)} questions, and what happened next?</h3><div class="viz">{charts.agency_bars(d, inqs, 3) or big3([("0", "inquiries described", False)])}</div><div class="go">See {plural(len(inqs), "inquiry", "inquiries")} {ARROW}</div></a>
-<a class="ask" href="#changes"><div class="cap">Changes</div><h3>What did the latest filing change in the legal text?</h3><div class="viz">{big3([(num(lc.get("added", 0)), "added", False), (num(lc.get("modified", 0)), "reworded", False), (num(lc.get("removed", 0)), "removed", True)])}</div><div class="go">{lname or "No comparison yet"} {ARROW}</div></a>
-<a class="ask" href="#flags"><div class="cap">Flags</div><h3>Any leadership, auditor or reporting events?</h3><div class="viz">{big3([(num(len(year_flags)), "in the last 12 months", False), (num(len(shown_flags)), f"since {y0}", False)])}</div><div class="go">See the timeline {ARROW}</div></a>
-<a class="ask" href="#plans"><div class="cap">Plans</div><h3>Are insiders selling under preset trading plans?</h3><div class="viz">{big3([(num(adopted), "plans adopted", False), (num(trades), "trades reported", False)])}</div><div class="go">See the records {ARROW}</div></a></div>"""
+<a class="ask" href="#inquiries"><div class="cap">Inquiries</div><h2>Who is asking {esc(short)} questions, and what happened next?</h2><div class="viz">{charts.agency_bars(d, inqs, 3) or big3([("0", "inquiries described", False)])}</div><div class="go">See {plural(len(inqs), "inquiry", "inquiries")} {ARROW}</div></a>
+<a class="ask" href="#changes"><div class="cap">Changes</div><h2>What did the latest filing change in the legal text?</h2><div class="viz">{big3([(num(lc.get("added", 0)), "added", False), (num(lc.get("modified", 0)), "reworded", False), (num(lc.get("removed", 0)), "removed", True)])}</div><div class="go">{lname or "No comparison yet"} {ARROW}</div></a>
+<a class="ask" href="#flags"><div class="cap">Flags</div><h2>Any leadership, auditor or reporting events?</h2><div class="viz">{big3([(num(len(year_flags)), "in the last 12 months", False), (num(len(shown_flags)), f"since {y0}", False)])}</div><div class="go">See the timeline {ARROW}</div></a>
+<a class="ask" href="#plans"><div class="cap">Plans</div><h2>Are insiders selling under preset trading plans?</h2><div class="viz">{big3([(num(adopted), "plans adopted", False), (num(trades), "trades reported", False)])}</div><div class="go">See the records {ARROW}</div></a></div>"""
 
     head = f"""<section class="pagehead co"><div class="wrap"><div class="crumb"><a href="/companies/">Companies</a> / {esc(name)}</div>
 <h1>{esc(name)}</h1><div class="meta">{"".join(f"<span>{m}</span>" for m in meta)}</div></div></section>
