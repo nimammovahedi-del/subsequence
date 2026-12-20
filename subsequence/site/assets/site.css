@@ -28,7 +28,13 @@ html{-webkit-text-size-adjust:100%}
 body{font-family:var(--sans);color:var(--ink);background:var(--page);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;font-feature-settings:"calt" 1}
 a{color:inherit;text-decoration:none}
 main a:not(.btn):not(.tile):not(.co):not(.grow):not(.f):not(.tr):not(.dot):not(.mini){color:var(--co-text);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--co-text);outline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--co-text);outline-offset:2px}
+.sfoot a:focus-visible,.hero a:focus-visible,.hero button:focus-visible,.hero input:focus-visible{outline-color:#fff}
+html{scroll-padding-top:24px}
+[id]{scroll-margin-top:24px}
+h1,h2,h3{text-wrap:balance}
+p,li,figcaption{text-wrap:pretty}
+td.n,.tbl td,.num,time{font-variant-numeric:tabular-nums}
 img,svg{display:block}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:8px 12px;z-index:20}
@@ -520,7 +526,7 @@ a.dot:hover{transform:scale(1.35);opacity:1}
 .ask{background:var(--bg);border-top:8px solid var(--ink);padding:18px 20px 16px;display:flex;flex-direction:column;min-height:230px;color:var(--ink)!important;text-decoration:none!important;transition:background .2s}
 .ask:hover{background:#e4e4df}
 .ask .cap{color:var(--mut);margin-bottom:10px}
-.ask h3{font:500 20px/1.25 "Inter Display",var(--sans);letter-spacing:-.015em}
+.ask h2{font:500 20px/1.25 "Inter Display",var(--sans);letter-spacing:-.015em}
 .ask .viz{margin:auto 0 12px;padding-top:16px}
 .ask .go{font:400 12px var(--mono);text-transform:uppercase;letter-spacing:.04em;border-top:1px solid #cfcfc9;padding-top:12px;display:flex;justify-content:space-between;gap:12px;align-items:center}
 .ask:hover .arr{transform:translateX(4px)}.ask .arr{transition:transform .25s ease;flex:none}
@@ -643,7 +649,7 @@ a.br{color:var(--ink)!important;text-decoration:none!important}a.br:hover .bl{co
 .sfoot{background:var(--hero);color:#fff;overflow:hidden;padding-top:64px;margin-top:56px}
 .sf-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
 .sf-about p{max-width:34em;color:rgba(255,255,255,.72);font-size:14px;line-height:1.6;margin:0}
-.sfoot h4{font:11.5px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.5);margin:0 0 14px;font-weight:400}
+.sfoot .sf-h{font:11.5px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.5);margin:0 0 14px;font-weight:400}
 .sfoot nav a{display:block;color:#fff;text-decoration:none;font-size:15.5px;line-height:1.85}
 .sfoot nav a:hover{color:var(--em)}
 .sf-line{position:relative;height:22px;margin-top:64px}
@@ -950,4 +956,15 @@ tr.pg{display:none!important}
   table.stack.compact td[data-label="Inquiry"]{margin-bottom:0}
   .try a{padding:12px 4px;margin:0 8px 0 0;min-height:44px}
   .tl .yrs span,.qc .yrs span{font-size:11px;letter-spacing:0;padding-left:2px}
+}
+
+/* ---------- phone tap targets, second pass ---------- */
+@media (max-width:759px){
+  .cta{min-height:44px;height:44px}
+  .sfoot nav a{line-height:1.4;padding:11px 0;min-height:44px}
+  /* larger touch area without moving the text or its underline */
+  .crumb a,table.stack a.co,table.stack a.f,.links a.f,.cn a.co{position:relative}
+  .crumb a::after,table.stack a.co::after,table.stack a.f::after,.links a.f::after,.cn a.co::after{content:"";position:absolute;left:0;right:0;top:50%;height:44px;transform:translateY(-50%)}
+  table.stack.compact tr{row-gap:10px}
+  .bars a.br{min-height:44px}
 }

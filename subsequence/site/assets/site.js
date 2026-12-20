@@ -159,7 +159,21 @@
       if (count) count.textContent = shown + " of " + rows.length + " match";
       paginate(table, true);
     }
-    selects.forEach(function (s) { s.addEventListener("change", apply); });
+    var qs = new URLSearchParams(location.search);
+    selects.forEach(function (s) {
+      var k = s.getAttribute("data-key"), v = qs.get(k);
+      if (v && $$("option", s).some(function (o) { return o.value === v; })) {
+        s.value = v;
+        var d = table.closest("details"); if (d) d.open = true;
+      }
+      s.addEventListener("change", function () {
+        var q = new URLSearchParams(location.search);
+        if (s.value) q.set(k, s.value); else q.delete(k);
+        var str = q.toString();
+        history.replaceState(null, "", location.pathname + (str ? "?" + str : "") + location.hash);
+        apply();
+      });
+    });
     apply();
   });
   $$(".filters[data-filter-feed]").forEach(function (box) {
