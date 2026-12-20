@@ -1,0 +1,242 @@
+{
+ "cik": "0000001800",
+ "company_name": "ABBOTT LABORATORIES",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Abbott is involved in various claims, legal proceedings and investigations, including (as of January 31, 2018) those described below."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "While it is not feasible to predict the outcome of such pending claims, proceedings and investigations with certainty, management is of the opinion that their ultimate resolution should not have a material adverse effect on Abbott's financial position, cash flows, or results of operations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "Abbott has been identified as a potentially responsible party for investigation and cleanup costs at a number of locations in the United States and Puerto Rico under federal and state remediation laws and is investigating potential contamination at a number of company-owned locations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "Abbott has recorded an estimated cleanup cost for each site for which management believes Abbott has a probable loss exposure."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Abbott is involved in various claims and legal proceedings, and Abbott estimates the range of possible loss for its legal proceedings and environmental exposures to be from approximately $115 million to $160 million."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Within the next year, legal proceedings may occur that may result in a change in the estimated loss accrued by Abbott."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "While it is not feasible to predict the outcome of all such proceedings and exposures with certainty, management believes that their ultimate disposition should not have a material adverse effect on Abbott's financial position, cash flows, or results of operations."
+    }
+   ],
+   "sentences_with_term": 7,
+   "term": "abbott"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "anti"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cosmetic"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "d:maryland"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "drug"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "food"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "kickback"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "maryland"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "medicaid"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "medicare"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "statute"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "In March 2017, the U.S. Environmental Protection Agency (EPA) issued a letter to Alere Toxicology Services, Inc.'s Austin, Texas facility identifying potential violations of the Resources Conservation and Recovery Act and associated regulations."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "texas"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001047469-18-000856",
+  "filed_date": "2018-02-16",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 800,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 2,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Abbott is involved in various claims, legal proceedings and investigations, including (as of January 31, 2018) those described below. While it is not feasible to predict the outcome of such pending claims, proceedings and investigations with certainty, management is of the opinion that their ultimate resolution should not have a material adverse effect on Abbott's financial position, cash flows, or results of operations."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "In March 2017, the U.S. Environmental Protection Agency (EPA) issued a letter to Alere Toxicology Services, Inc.'s Austin, Texas facility identifying potential violations of the Resources Conservation and Recovery Act and associated regulations. In November 2017, Alere Toxicology Services, Inc. reached an agreement with the EPA and agreed to pay a civil penalty of $186,225."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 1393,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 2,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Abbott has been identified as a potentially responsible party for investigation and cleanup costs at a number of locations in the United States and Puerto Rico under federal and state remediation laws and is investigating potential contamination at a number of company-owned locations. Abbott has recorded an estimated cleanup cost for each site for which management believes Abbott has a probable loss exposure. No individual site cleanup exposure is expected to exceed $4 million, and the aggregate cleanup exposure is not expected to exceed $10 million."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Abbott is involved in various claims and legal proceedings, and Abbott estimates the range of possible loss for its legal proceedings and environmental exposures to be from approximately $115 million to $160 million. The recorded accrual balance at December 31, 2017 for these proceedings and exposures was approximately $135 million. This accrual represents management's best estimate of probable loss, as defined by FASB ASC No. 450, \"Contingencies.\" Within the next year, legal proceedings may occur that may result in a change in the estimated loss accrued by Abbott. While it is not feasible to predict the outcome of all such proceedings and exposures with certainty, management believes that their ultimate disposition should not have a material adverse effect on Abbott's financial position, cash flows, or results of operations."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Note 12 - Litigation and Environmental Matters",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1800/000104746918000856/a2234264z10-k.htm"
+ },
+ "terms_not_found": [
+  "anti",
+  "cosmetic",
+  "d:maryland",
+  "drug",
+  "food",
+  "kickback",
+  "maryland",
+  "medicaid",
+  "medicare",
+  "statute"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "State AGs; US Attorney District of Maryland",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0001047469-16-010246",
+   "filed_date": "2016-02-19",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "As previously mentioned, the Texas State Attorney General is investigating the sales and marketing activities of Abbott's biliary stent products and the United States Attorney's Office for the District of Maryland is investigating the sales and marketing activities for Abbott's coronary stents products. The government is seeking to determine whether any of these activities violated civil and/or criminal laws, including the Federal False Claims Act, the Food and Drug Cosmetic Act, and the Anti-Kickback Statute in connection with Medicare and/or Medicaid reimbursement paid to third parties.",
+   "paragraph_id": "par_af23619103f5bd26",
+   "paragraph_text": "As previously mentioned, the Texas State Attorney General is investigating the sales and marketing activities of Abbott's biliary stent products and the United States Attorney's Office for the District of Maryland is investigating the sales and marketing activities for Abbott's coronary stents products. The government is seeking to determine whether any of these activities violated civil and/or criminal laws, including the Federal False Claims Act, the Food and Drug Cosmetic Act, and the Anti-Kickback Statute in connection with Medicare and/or Medicaid reimbursement paid to third parties.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000104746916010246/a2227279z10-k.htm"
+  },
+  "id": "inq_384d96aa9d4b14ac",
+  "last_mention": [
+   {
+    "accession": "0001047469-17-000744",
+    "filed_date": "2017-02-17",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "As previously mentioned, the Texas State Attorney General is investigating the sales and marketing activities of Abbott's biliary stent products and the United States Attorney's Office for the District of Maryland is investigating the sales and marketing activities for Abbott's coronary stents products. The government is seeking to determine whether any of these activities violated civil and/or criminal laws, including the Federal False Claims Act, the Food and Drug Cosmetic Act, and the Anti-Kickback Statute in connection with Medicare and/or Medicaid reimbursement paid to third parties.",
+    "paragraph_id": "par_160630c14ff922c2",
+    "paragraph_text": "As previously mentioned, the Texas State Attorney General is investigating the sales and marketing activities of Abbott's biliary stent products and the United States Attorney's Office for the District of Maryland is investigating the sales and marketing activities for Abbott's coronary stents products. The government is seeking to determine whether any of these activities violated civil and/or criminal laws, including the Federal False Claims Act, the Food and Drug Cosmetic Act, and the Anti-Kickback Statute in connection with Medicare and/or Medicaid reimbursement paid to third parties.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1800/000104746917000744/a2230875z10-k.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Texas AG and USAO Maryland: stent sales and marketing investigations"
+ },
+ "ticker": "ABT",
+ "truncated": false,
+ "verify_version": "1"
+}

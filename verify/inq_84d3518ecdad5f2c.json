@@ -1,0 +1,500 @@
+{
+ "cik": "0000882095",
+ "company_name": "GILEAD SCIENCES, INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Through the acquisition, we acquired sofosbuvir, a nucleotide analog that acts to inhibit the replication of the hepatitis C virus (HCV)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "The '600 patent includes claims directed to methods of treating HCV with nucleoside compounds."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "In March 2015, the PTAB determined that Pharmasset and not Idenix was the first to invent the claimed methods of treating HCV."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 49,
+     "sentence": "In February 2016, we received a subpoena from the U.S. Attorney's Office for the District of Massachusetts requesting documents related to our support of 501(c)(3) organizations that provide financial assistance to patients, and for our HCV products, documents concerning our provision of financial assistance to patients."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "hcv"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Also in December 2013, Idenix and UDSG sued us in the U.S. District Court for the District of Massachusetts alleging that the commercialization of sofosbuvir will infringe U.S. Patent Nos. 6,914,054 (the '054 patent) and 7,608,597 (the '597 patent)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "In June 2014, the court transferred the Massachusetts litigation to the U.S. District Court for the District of Delaware."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 49,
+     "sentence": "In February 2016, we received a subpoena from the U.S. Attorney's Office for the District of Massachusetts requesting documents related to our support of 501(c)(3) organizations that provide financial assistance to patients, and for our HCV products, documents concerning our provision of financial assistance to patients."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "massachusetts"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cid"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "We expect that our arguments in the forthcoming post-trial motions and on appeal will focus on one or more of the arguments that we made to the judge and jury, those being (i) when properly construed, Gilead does not infringe the claims of the '597 patent, (ii) the patent is invalid for failure to properly describe the claimed invention and (iii) the patent is invalid because it does not enable one of skill in the art to practice the claimed invention."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "However, in June 2016, the court ruled in Gilead's favor on our defense of unclean hands and determined that Merck may not recover any damages from us for the '499 and '712 patents."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 38,
+     "sentence": "In November 2016, we and Teva entered into a settlement agreement to resolve the ongoing contested proceedings concerning Teva's ANDS for generic versions of Truvada, Atripla, and Viread as well as Gilead's patents associated with Truvada, Atripla, and Viread."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 46,
+     "sentence": "In January 2016, AIDS Healthcare Foundation, Inc. (AHF) filed a complaint with the U.S. District Court for the Northern District of California against Gilead, Japan Tobacco, Inc. and Japan Tobacco International, U.S.A. (together, JT), and Emory University (Emory)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 46,
+     "sentence": "In addition, AHF claims that Gilead, independently and together with JT, Akros, Janssen and J&J, is violating federal and state antitrust and unfair competition laws in the market for sales of TAF by offering TAF as part of a fixed-dose combination product with elvitegravir, cobicistat and emtricitabine (Genvoya), a fixed-dose combination product with elvitegravir and rilpivirine (Odefsey) and in a fixed-dosed combination product with elvitegravir (Descovy)."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "gilead"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000882095-17-000006",
+  "filed_date": "2017-02-27",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 281,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "For a description of our significant pending legal proceedings, please see Note 12, Commitments and Contingencies - Legal Proceedings of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K, which is incorporated herein by reference."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 12"
+   },
+   {
+    "characters": 28750,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 54,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Lease Arrangements"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Lease Arrangements",
+      "text": "We lease facilities and equipment related primarily to administrative, R&D, sales and marketing activities under various long-term non-cancelable operating leases in the United States and international markets. Our leases expire on various dates between 2017 and 2068, with many of our leases containing options to renew. Lease expense under our operating leases was approximately $81 million in 2016, $78 million in 2015 and $66 million in 2014."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Lease Arrangements",
+      "text": "Aggregate non-cancelable future minimum rental payments under operating leases are as follows (in millions):"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Lease Arrangements",
+      "text": "2017 | $ | 75\n2018 | 67\n2019 | 53\n2020 | 38\n2021 | 34\nThereafter | 102\nTotal | $ | 369"
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Legal Proceedings",
+      "text": "We are a party to various legal actions. The most significant of these are described below. We recognize accruals for such actions to the extent that we conclude that a loss is both probable and reasonably estimable. We accrue for the best estimate of a loss within a range; however, if no estimate in the range is better than any other, then we accrue the minimum amount in the range. If we determine that a loss is reasonably possible and the loss or range of loss can be estimated, we disclose the possible loss."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Legal Proceedings",
+      "text": "Unless otherwise noted, it is not possible to determine the outcome of these matters, and we cannot reasonably estimate the maximum potential exposure or the range of possible loss."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Legal Proceedings",
+      "text": "We did not recognize any accruals for litigation on our Consolidated Balance Sheets as of December 31, 2016 and 2015 as we did not believe losses were probable."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Litigation Related to Sofosbuvir"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Litigation Related to Sofosbuvir",
+      "text": "In January 2012, we acquired Pharmasset, Inc. (Pharmasset). Through the acquisition, we acquired sofosbuvir, a nucleotide analog that acts to inhibit the replication of the hepatitis C virus (HCV). In December 2013, we received FDA approval of sofosbuvir, now known commercially as Sovaldi. In October 2014, we also received approval of the fixed-dose combination of ledipasvir and sofosbuvir, now known commercially as Harvoni. In June 2016, we received approval of the fixed-dose combination of sofosbuvir and velpatasvir, now known commercially as Epclusa. We have received a number of contractual and intellectual property claims regarding sofosbuvir. While we have carefully considered these claims both prior to and following the acquisition and believe they are without merit, we cannot predict the ultimate outcome of such claims or range of loss, except where stated otherwise herein."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Litigation Related to Sofosbuvir",
+      "text": "We own patents and patent applications that claim sofosbuvir (Sovaldi) as a chemical entity and its metabolites and the fixed-dose combinations of ledipasvir and sofosbuvir (Harvoni) and sofosbuvir and velpatasvir (Epclusa). Third parties may have, or may obtain rights to, patents that allegedly could be used to prevent or attempt to prevent us from commercializing Epclusa, Harvoni or Sovaldi. For example, we are aware of patents and patent applications owned by other parties that have been or may in the future be alleged by such parties to cover the use of Epclusa, Harvoni and Sovaldi. We cannot predict the ultimate outcome of intellectual property claims related to Epclusa, Harvoni or Sovaldi. We have spent, and will continue to spend, significant resources defending against these claims."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Litigation Related to Sofosbuvir",
+      "text": "If third parties successfully obtain valid and enforceable patents, and successfully prove infringement of those patents by Epclusa, Harvoni and/or Sovaldi, we could be prevented from selling these products unless we were able to obtain a license under such patents. Such a license may not be available on commercially reasonable terms or at all."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Litigation Related to Sofosbuvir",
+      "text": "Interference Proceedings and Litigation with Idenix Pharmaceuticals, Inc. (Idenix), Universita Degli Studi di Cagliari (UDSG), Centre National de la Recherche Scientifique and L'Universite Montpellier II"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Litigation Related to Sofosbuvir",
+      "text": "In February 2012, we received notice that the U.S. Patent and Trademark Office (USPTO) had declared Interference No. 105,871 (First Idenix Interference) between our U.S. Patent No. 7,429,572 (the '572 patent) and Idenix's pending U.S. Patent Application No. 12/131,868 to determine who was the first to invent certain nucleoside compounds. In January 2014, the USPTO Patent Trial and Appeal Board (PTAB) determined that Pharmasset and not Idenix was the first to invent the compounds. Idenix has appealed the PTAB's decisions to the U.S. District Court for the District of Delaware, which has stayed that appeal pending the outcome of the appeal of the interference involving Idenix's U.S. Patent No. 7,608,600 (the '600 patent) as described below."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Litigation Related to Sofosbuvir",
+      "text": "In December 2013, after receiving our request to do so, the USPTO declared Interference No. 105,981 (Second Idenix Interference) between our pending U.S. Patent Application No. 11/854,218 and Idenix's U.S. Patent No. 7,608,600 (the '600 patent). The '600 patent includes claims directed to methods of treating HCV with nucleoside compounds. In March 2015, the PTAB determined that Pharmasset and not Idenix was the first to invent the claimed methods of treating HCV. Idenix appealed this decision in both the U.S. District Court for the District of Delaware and the U.S. Court of Appeal for the Federal Circuit (CAFC). The CAFC heard oral arguments in September 2016, and we are awaiting its decision. We filed a motion to dismiss the appeal in Delaware, and the court has stayed the appeal relating to the Second Idenix Interference."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Litigation Related to Sofosbuvir",
+      "text": "We believe that the Idenix claims involved in the First and Second Idenix Interferences, and similar U.S. and foreign patents claiming the same compounds, metabolites and uses thereof, are invalid. As a result, we filed an Impeachment Action in the Federal Court of Canada to invalidate Idenix Canadian Patent No. 2,490,191 (the '191 patent), which is the Canadian patent that corresponds to the '600 patent. Idenix asserted that the commercialization of Sovaldi in Canada will infringe its '191 patent and that our Canadian Patent No. 2,527,657, corresponding to our '572 patent, is invalid. In November 2015, the Canadian court held that Idenix's patent is invalid and that our patent is valid. Idenix appealed the decision to the Canadian Federal Court of Appeal in November 2015. The appeal hearing was held in January 2017 and we are awaiting the decision."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Litigation Related to Sofosbuvir",
+      "text": "We filed a similar legal action in Norway in the Oslo District Court seeking to invalidate Idenix's Norwegian patent corresponding to the '600 patent. In September 2013, Idenix filed an invalidation action in the Norwegian proceedings against our Norwegian Patent No. 333700, which corresponds to the '572 patent. In March 2014, the Norwegian court found all claims in the Idenix Norwegian patent to be invalid and upheld the validity of all claims in our patent. Idenix appealed the decision to the Norwegian Court of Appeal. In April 2016, the Court of Appeal issued its decision invalidating the Idenix patent and upholding our patent. Idenix has not filed a further appeal."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Litigation Related to Sofosbuvir",
+      "text": "In January 2013, we filed a legal action in the Federal Court of Australia seeking to invalidate Idenix's Australian patent corresponding to the '600 patent. In April 2013, Idenix asserted that the commercialization of Sovaldi in Australia infringes its Australian patent corresponding to the '600 patent. In March 2016, the Australian court revoked Idenix's Australian patent. Idenix has appealed this decision. The appeal hearing was held in November 2016 and we are awaiting the decision."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Litigation Related to Sofosbuvir",
+      "text": "In March 2014, the European Patent Office (EPO) granted Idenix European Patent No. 1 523 489 (the '489 patent), which corresponds to the '600 patent. The same day that the '489 patent was granted, we filed an opposition with the EPO seeking to revoke the '489 patent. An opposition hearing was held in February 2016, and the EPO ruled in our favor and revoked the '489 patent. Idenix has appealed. In March 2014, Idenix also initiated infringement proceedings against us in the United Kingdom (UK), Germany and France alleging that the commercialization of Sovaldi would infringe the UK, German and French counterparts of the '489 patent. A trial was held in the UK in October 2014. In December 2014, the High Court of Justice of England and Wales (UK Court) invalidated all challenged claims of the '489 patent on multiple grounds. Idenix appealed. In November 2016, the appeals court affirmed the UK Court's decision invalidating Idenix's patent. In March 2015, the German court in Düsseldorf determined that the Idenix patent was highly likely to be invalid and stayed the infringement proceedings pending the outcome of the opposition hearing held by the EPO in February 2016. Idenix has not appealed this decision of the German court staying the proceedings. Upon Idenix's request, the French proceedings have been stayed. Idenix has not been awarded patents corresponding to the '600 patent in Japan or China."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Litigation Related to Sofosbuvir",
+      "text": "In December 2013, Idenix, Universita Degli Studi di Cagliari (UDSG), Centre National de la Recherche Scientifique and L'Université Montpellier II sued us in U.S. District Court for the District of Delaware alleging that the commercialization of sofosbuvir will infringe the '600 patent and that an interference exists between the '600 patent and our U.S. Patent No. 8,415,322. Also in December 2013, Idenix and UDSG sued us in the U.S. District Court for the District of Massachusetts alleging that the commercialization of sofosbuvir will infringe U.S. Patent Nos. 6,914,054 (the '054 patent) and 7,608,597 (the '597 patent). In June 2014, the court transferred the Massachusetts litigation to the U.S. District Court for the District of Delaware. Idenix was acquired by Merck & Co. Inc. (Merck) in August 2014."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Litigation Related to Sofosbuvir",
+      "text": "Prior to trial in December 2016, Idenix committed to give us a covenant not to sue with respect to any claims arising out of the '054 patent related to sofosbuvir and withdrew that patent from the trial. In addition, Idenix declined to litigate the '600 patent infringement action at trial in light of the appeal currently pending at the CAFC. In January 2017, the District Court stayed Idenix's infringement claim on the '600 patent pending the outcome of the appeal of the interference decision on that patent, described above. A jury trial was held in December 2016 on the remaining '597 patent. In December 2016, the jury found that we willfully infringed the asserted claims of the '597 patent and awarded Idenix $2.54 billion in past damages. The parties will file post-trial motions and briefings during the first quarter of 2017, and we expect the judge to rule in the third or fourth quarter of 2017. Once the judge has issued these rulings, the case will move to the CAFC."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Litigation Related to Sofosbuvir",
+      "text": "Although we cannot predict with certainty the ultimate outcome of this litigation, we believe the jury verdict to be in error, and also believe that errors were also made by the court with respect to certain rulings made before and during trial. We are confident in the merits of our case and will vigorously pursue this position in post-trial motions and on appeal. We expect that our arguments in the forthcoming post-trial motions and on appeal will focus on one or more of the arguments that we made to the judge and jury, those being (i) when properly construed, Gilead does not infringe the claims of the '597 patent, (ii) the patent is invalid for failure to properly describe the claimed invention and (iii) the patent is invalid because it does not enable one of skill in the art to practice the claimed invention."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Litigation Related to Sofosbuvir",
+      "text": "In assessing whether we should accrue a liability for this litigation on our consolidated financial statements, we considered various factors, including the legal and factual circumstances of the case, the USPTO's invalidation of an Idenix patent similar to the '597 patent in dispute in this case, the jury's verdict, the Court's post-trial orders, the current status of the proceedings, applicable law, the views of legal counsel and the likelihood that the jury's verdict will be upheld on appeal. As a result of this review, we have determined, in accordance with applicable accounting standards that it is not probable that we will incur a loss as a result of this litigation, and therefore have not recorded a liability for this matter. While we believe a loss is not probable, it is reasonably possible that a loss could occur. If the jury's verdict is not upheld on appeal, the loss will be zero. If the jury's verdict is upheld on appeal, our estimated potential loss as of December 31, 2016 would include (i) the $2.54 billion determined by the jury, which represents 10% of our adjusted revenues from sofosbuvir containing products from launch through August 2016, (ii) approximately $230 million, which represents 10% of our adjusted revenues from sofosbuvir containing products from September 2016 through December 31, 2016, (iii) pre-judgment interest, (iv) enhanced damages of up to three times the sum of (i) and (ii) above as a result of the jury's finding of willfulness, and (v) attorney's fees. Therefore, we estimate the range of possible loss through December 31, 2016 to be between zero and $8.5 billion. This sum excludes (i) an immaterial amount related to pre-judgment sales and interest in January 2017, and (ii) going forward royalties yet to be assessed by the court, which we have estimated would be 10%, but which could be up to three times higher as a result of the jury's finding of willfulness, and which would be payable based on adjusted revenues from sofosbuvir-containing products for the period from January 26, 2017 through expiry of the Idenix patent in May 2021. We expect the judge to rule on the amount of going forward royalties and any enhanced damages in the course of deciding the post-trial motions at a time to be determined by the judge in this case. The court's determination of enhanced damages, if any, can also be appealed."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Litigation Related to Sofosbuvir",
+      "text": "If the jury's verdict is upheld on appeal, the amount we could be required to pay could be material. The timing and magnitude of the amount of any such payment could have a material adverse impact on our results of operations and stock price."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Litigation Related to Sofosbuvir",
+      "text": "In August 2013, Merck contacted us requesting that we pay royalties on the sales of sofosbuvir and obtain a license to U.S. Patent No. 7,105,499 (the '499 patent) and U.S. Patent No. 8,481,712 (the '712 patent), which it co-owns with Ionis Pharmaceuticals, Inc. The '499 and '712 patents cover compounds which do not include, but may relate to, sofosbuvir. We filed a lawsuit in August 2013 in the U.S. District Court for the Northern District of California seeking a declaratory judgment that the Merck patents are invalid and not infringed. During patent prosecution, Merck amended its patent application in an attempt to cover compounds related to sofosbuvir. Initially, in March 2016, a jury determined that we had not established that Merck's patents are invalid for lack of written description or lack of enablement and awarded Merck $200 million in damages. However, in June 2016, the court ruled in Gilead's favor on our defense of unclean hands and determined that Merck may not recover any damages from us for the '499 and '712 patents. The judge has determined that Merck is required to pay our attorney's fees due to the exceptional nature of this case. The amount of fees owed to us by Merck is yet to be determined by the court."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Litigation Related to Sofosbuvir",
+      "text": "Merck has filed a notice of appeal to the Court of Appeals for the Federal Circuit regarding the court's decision on our defense of unclean hands. We appealed the issue relating to the invalidity of Merck's patent. If the decision on our defense of unclean hands is reversed on appeal and Merck's patent is upheld, we may be required to pay damages and a royalty on sales of sofosbuvir-containing products following the appeal. In that event, the judge has indicated that she will determine the amount of the royalty, if necessary, at the conclusion of any appeal in this case."
+     },
+     {
+      "heading": true,
+      "ord": 26,
+      "text": "Litigation with the University of Minnesota"
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Litigation with the University of Minnesota",
+      "text": "The University of Minnesota (the University) has obtained Patent No. 8,815,830 (the '830 patent), which purports to broadly cover nucleosides with antiviral and anticancer activity. In August 2016, the University filed a lawsuit against us in the U.S. District Court for the District of Minnesota, alleging that the commercialization of sofosbuvir-containing products infringes the '830 patent. We believe that the '830 patent is invalid and will not be infringed by the continued commercialization of sofosbuvir."
+     },
+     {
+      "heading": true,
+      "ord": 28,
+      "text": "European Patent Claims"
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "European Patent Claims",
+      "text": "In February 2015, several parties filed oppositions in the EPO requesting revocation of our granted European patent covering sofosbuvir that expires in 2028. In October 2016, the EPO upheld the validity of certain claims of our sofosbuvir patent. We anticipate that the challengers will appeal this decision in favor of our patent. The appeal process may take several years."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "European Patent Claims",
+      "text": "In January 2016, several parties filed oppositions in the EPO requesting revocation of our granted European patent covering TAF that expires in 2021."
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "European Patent Claims",
+      "text": "In March 2016, three parties filed oppositions in the EPO requesting revocation of our granted European patent covering cobicistat that expires in 2027. While we are confident in the strength of our patents, we cannot predict the ultimate outcome of these oppositions."
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "European Patent Claims",
+      "text": "If we are unsuccessful in defending these oppositions, some or all of our patent claims may be narrowed or revoked and the patent protection for sofosbuvir, TAF and cobicistat in Europe could be substantially shortened or eliminated entirely. If our patents are revoked, and no other European patents are granted covering these compounds, our exclusivity may be based entirely on regulatory exclusivity granted by the European Medicines Agency. Sovaldi has been granted regulatory exclusivity that will prevent generic sofosbuvir from entering the European Union for 10 years following approval of Sovaldi, or January 2024. If we lose exclusivity for Sovaldi prior to 2028, our expected revenues and results of operations could be negatively impacted for the years including and succeeding the year in which such exclusivity is lost, which may cause our stock price to decline."
+     },
+     {
+      "heading": true,
+      "ord": 33,
+      "text": "Litigation with Generic Manufacturers"
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Litigation with Generic Manufacturers",
+      "text": "As part of the approval process for some of our products, FDA granted us a New Chemical Entity (NCE) exclusivity period during which other manufacturers' applications for approval of generic versions of our product will not be approved. Generic manufacturers may challenge the patents protecting products that have been granted NCE exclusivity one year prior to the end of the NCE exclusivity period. Generic manufacturers have sought and may continue to seek FDA approval for a similar or identical drug through an abbreviated new drug application (ANDA), the application form typically used by manufacturers seeking approval of a generic drug. The sale of generic versions of our products earlier than their patent expiration would have a significant negative effect on our revenues and results of operations. To seek approval for a generic version of a product having NCE status, a generic company may submit its ANDA to FDA four years after the branded product's approval. For sofosbuvir, this date falls in December 2017. Consequently, it is possible that one or more generics may file an ANDA for Sovaldi in December 2017."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Litigation with Generic Manufacturers",
+      "text": "Current legal proceedings of significance with generic manufacturers include:"
+     },
+     {
+      "heading": true,
+      "ord": 36,
+      "text": "HIV Products"
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "HIV Products",
+      "text": "In November 2011, December 2011 and August 2012, we received notices that Teva submitted an abbreviated new drug submission (ANDS) to the Canadian Minister of Health requesting permission to manufacture and market generic versions of Truvada, Atripla and Viread. In the notices, Teva alleges that the patents associated with Truvada, Atripla and Viread are invalid, unenforceable and/or will not be infringed by Teva's manufacture, use or sale of generic versions of those products. We filed lawsuits against Teva in the Federal Court of Canada seeking an order of prohibition against approval of these applications."
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "HIV Products",
+      "text": "In December 2013, the court issued an order prohibiting the Canadian Minister of Health from approving Teva's generic versions of our Viread, Truvada and Atripla products until expiry of our patents in July 2017. Teva has appealed that decision. The court's decision did not rule on the validity of the patents and accordingly the only issue on appeal is whether the Canadian Minister of Health should be prohibited from approving Teva's products. In November 2016, we and Teva entered into a settlement agreement to resolve the ongoing contested proceedings concerning Teva's ANDS for generic versions of Truvada, Atripla, and Viread as well as Gilead's patents associated with Truvada, Atripla, and Viread."
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "HIV Products",
+      "text": "In June 2014, we received notice that Apotex Inc. (Apotex) submitted an ANDS to the Canadian Minister of Health requesting permission to manufacture and market a generic version of Truvada and a separate ANDS requesting permission to manufacture and market a generic version of Viread. In the notice, Apotex alleges that three of the patents associated with Truvada and two of the patents associated with Viread are invalid, unenforceable and/or will not be infringed by Apotex's manufacture, use or sale of a generic version of Truvada or Viread. In August 2014, we filed lawsuits against Apotex in the Federal Court of Canada seeking orders of prohibition against approval of these ANDS. A hearing in those cases was held in April 2016. In July 2016, the court issued an order prohibiting the Canadian Minister of Health from approving Apotex's generic version of our Viread product until the expiry of our patents in July 2017. The court declined to prohibit approval of Apotex's generic version of our Truvada product. The court's decision did not rule on the validity of the patents. The launch of Apotex's generic version of our Truvada product would be at risk of infringement of our patents, including patents that we were unable to assert in the present lawsuit, and liability for our damages. Apotex has appealed the court's decision."
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "HIV Products",
+      "text": "In February 2016, we received notice that Mylan Pharmaceuticals, Inc. (Mylan) submitted an ANDA to FDA requesting permission to manufacture and market a generic version of Tybost (cobicistat). In the notice, Mylan alleges that the patent covering cobicistat is invalid as obvious and that Mylan's generic product cannot infringe an invalid claim. In March 2016, we filed lawsuits against Mylan in the U.S. District Court for the District of Delaware and U.S. District Court for the Northern District of West Virginia. In January 2017, we received a letter from Mylan notifying us that it had submitted a duplicate ANDA to FDA for this same product. We are currently evaluating Mylan's letter. The trial in Delaware is scheduled for January 2018. The patent in suit that covers Tybost is also listed in the Orange Book for Stribild and Genvoya."
+     },
+     {
+      "heading": true,
+      "ord": 41,
+      "text": "Letairis"
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "Letairis",
+      "text": "In February 2015, we received notice that Watson Laboratories, Inc. (Watson) submitted an ANDA to FDA requesting permission to manufacture and market a generic version of Letairis. In the notice, Watson alleges that one of the patents associated with ambrisentan tablets is invalid, unenforceable and/or will not be infringed by Watson's manufacture, use or sale of a generic version of Letairis. In April 2015, we filed a lawsuit against Watson in the U.S. District Court for the District of New Jersey for infringement of our patents. In January 2017, we reached an agreement with Watson to settle the litigation."
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "Letairis",
+      "text": "In June 2015, we received notice that SigmaPharm Laboratories, LLC (SigmaPharm) submitted an ANDA to FDA requesting permission to manufacture and market a generic version of Letairis. In the notice, SigmaPharm alleges that one of the patents associated with ambrisentan tablets is invalid, unenforceable and/or will not be infringed by SigmaPharm's manufacture, use or sale of a generic version of Letairis. In June 2015, we filed a lawsuit against SigmaPharm in the U.S. District Court for the District of New Jersey for infringement of our patents. The date for trial against SigmaPharm is not yet set but estimated to occur in the second quarter of 2017."
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "Letairis",
+      "text": "We cannot predict the ultimate outcome of these actions, and we may spend significant resources enforcing and defending these patents. If we are unsuccessful in these lawsuits, some or all of our claims in the patents may be narrowed or invalidated and the patent protection for our products could be substantially shortened. Further, if all of the patents covering one or more products are invalidated, FDA or the Canadian Minister of Health could approve the requests to manufacture a generic version of such products in the United States or Canada, respectively, prior to the expiration date of those patents. The sale of generic versions of these products earlier than their patent expiration could have a significant negative effect on our revenues and results of operations."
+     },
+     {
+      "heading": true,
+      "ord": 45,
+      "text": "TAF Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "TAF Litigation",
+      "text": "In January 2016, AIDS Healthcare Foundation, Inc. (AHF) filed a complaint with the U.S. District Court for the Northern District of California against Gilead, Japan Tobacco, Inc. and Japan Tobacco International, U.S.A. (together, JT), and Emory University (Emory). In April 2016, AHF amended its complaint to add Janssen and Johnson & Johnson Inc. (J&J) as defendants. AHF claims that U.S. Patent Nos. 7,390,791; 7,800,788; 8,754,065; 8,148,374; and 8,633,219 are invalid. In addition, AHF claims that Gilead, independently and together with JT, Akros, Janssen and J&J, is violating federal and state antitrust and unfair competition laws in the market for sales of TAF by offering TAF as part of a fixed-dose combination product with elvitegravir, cobicistat and emtricitabine (Genvoya), a fixed-dose combination product with elvitegravir and rilpivirine (Odefsey) and in a fixed-dosed combination product with elvitegravir (Descovy). AHF sought a declaratory judgment of invalidity against each of the patents as well as monetary damages. In May 2016, we, JT, Janssen, and J&J‎ filed motions to dismiss all of AHF's claims, which AHF opposed. In June 2016, a hearing was held on the motions to dismiss. In July 2016, the judge granted our and the other defendants' motions and dismissed all of AHF's claims. AHF has appealed the court's decision dismissing the challenge to the validity of our TAF patents."
+     },
+     {
+      "heading": true,
+      "ord": 47,
+      "text": "Department of Justice Investigations"
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "Department of Justice Investigations",
+      "text": "In June 2011, we received a subpoena from the U.S. Attorney's Office for the Northern District of California requesting documents related to the manufacture, and related quality and distribution practices, of Complera, Atripla, Truvada, Viread, Emtriva, Hepsera and Letairis. We cooperated with the government's inquiry. In April 2014, the United States Department of Justice informed us that, following an investigation, it declined to intervene in a False Claims Act lawsuit filed by two former employees. In April 2014, the former employees served a First Amended Complaint. In January 2015, the federal district court issued an order granting in its entirety, without prejudice, our motion to dismiss the First Amended Complaint. In February 2015, the plaintiffs filed a Second Amended Complaint and in June 2015, the federal district court issued an order granting our motion to dismiss the Second Amended Complaint. In July 2015, the plaintiffs filed a notice of appeal in the U.S. Court of Appeals for Ninth Circuit."
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "Department of Justice Investigations",
+      "text": "In February 2016, we received a subpoena from the U.S. Attorney's Office for the District of Massachusetts requesting documents related to our support of 501(c)(3) organizations that provide financial assistance to patients, and for our HCV products, documents concerning our provision of financial assistance to patients. Other companies have disclosed similar inquiries. We are cooperating with this inquiry."
+     },
+     {
+      "heading": true,
+      "ord": 50,
+      "text": "Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "Other Matters",
+      "text": "We are a party to various legal actions that arose in the ordinary course of our business. We do not believe that these other legal actions will have a material adverse impact on our consolidated business, financial position or results of operations."
+     },
+     {
+      "heading": true,
+      "ord": 52,
+      "text": "Other Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 53,
+      "subheading": "Other Commitments",
+      "text": "In the normal course of business, we enter into various firm purchase commitments primarily related to active pharmaceutical ingredients and certain inventory related items. As of December 31, 2016, these commitments for the next five years were approximately $1.1 billion in 2017, $345 million in 2018, $59 million in 2019, $20 million in 2020 and $20 million in 2021. The amounts related to active pharmaceutical ingredients represent minimum purchase commitments. Actual payments for the purchases related to active pharmaceutical ingredients were $2.0 billion in 2016, $2.2 billion in 2015 and $1.8 billion in 2014."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "12. COMMITMENTS AND CONTINGENCIES",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209517000006/a2016form10-k.htm"
+ },
+ "terms_not_found": [
+  "cid"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "Massachusetts Attorney General",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0000882095-16-000046",
+   "filed_date": "2016-05-06",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "In February 2016, the Massachusetts Attorney General's office served us with a Civil Investigative Demand requesting that we produce documents related to our HCV products. We are cooperating with this inquiry.",
+   "paragraph_id": "par_7f8e8be08fb2aad3",
+   "paragraph_text": "In January 2016, we received a letter from the Massachusetts Attorney General that their office is considering whether our pricing of Sovaldi and Harvoni may constitute an unfair trade practice in violation of Massachusetts law. In February 2016, the Massachusetts Attorney General's office served us with a Civil Investigative Demand requesting that we produce documents related to our HCV products. We are cooperating with this inquiry.",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209516000046/q116form10-q.htm"
+  },
+  "id": "inq_84d3518ecdad5f2c",
+  "last_mention": [
+   {
+    "accession": "0000882095-16-000054",
+    "filed_date": "2016-08-05",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In February 2016, the Massachusetts Attorney General's office served us with a Civil Investigative Demand (CID) requesting that we produce documents related to our HCV products. In July 2016, the Massachusetts Attorney General's office notified us of their decision to suspend Gilead's obligations under the CID until further notice.",
+    "paragraph_id": "par_c0e17cdcb3fd3790",
+    "paragraph_text": "In January 2016, we received a letter from the Massachusetts Attorney General that their office is considering whether our pricing of Sovaldi and Harvoni may constitute an unfair trade practice in violation of Massachusetts law. In February 2016, the Massachusetts Attorney General's office served us with a Civil Investigative Demand (CID) requesting that we produce documents related to our HCV products. In July 2016, the Massachusetts Attorney General's office notified us of their decision to suspend Gilead's obligations under the CID until further notice.",
+    "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209516000054/q216form10-q.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Massachusetts AG: HCV products civil investigative demand"
+ },
+ "ticker": "GILD",
+ "truncated": false,
+ "verify_version": "1"
+}

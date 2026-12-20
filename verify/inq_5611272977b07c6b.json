@@ -1,0 +1,503 @@
+{
+ "cik": "0001090012",
+ "company_name": "DEVON ENERGY CORP/DE",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Although management cannot predict the outcome of settlement negotiations, the resolution of this matter may result in a fine or penalty in excess of $100,000."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "$100000"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Although management cannot predict the outcome of settlement negotiations, the resolution of this matter may result in a fine or penalty in excess of $100,000."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "000"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Although management cannot predict the outcome of settlement negotiations, the resolution of this matter may result in a fine or penalty in excess of $100,000."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "As a result of our recent cumulative losses and our current realization assessment, we recorded a 100% valuation allowance against our U.S. deferred tax assets as of December 31, 2017 and December 31, 2016."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "100"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Devon Gas Services, L.P., a wholly-owned subsidiary of the Company, is currently in negotiations with the EPA with respect to alleged noncompliance with the leak detection and repair requirements of EPA regulations promulgated under the Clean Air Act at its Beaver Creek Gas Plant located near Riverton, Wyoming."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "air"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Devon Gas Services, L.P., a wholly-owned subsidiary of the Company, is currently in negotiations with the EPA with respect to alleged noncompliance with the leak detection and repair requirements of EPA regulations promulgated under the Clean Air Act at its Beaver Creek Gas Plant located near Riverton, Wyoming."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "clean"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "eagle"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "ford"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Using the fair value approaches described above, it was determined that the estimated fair value of EnLink's Texas, Louisiana and Crude and Condensate reporting units were less than their carrying amounts and a goodwill impairment loss of $492 million, $787 million and $49 million, respectively, was recognized in 2015."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 25,
+     "sentence": "Using the fair value approaches described above, it was determined that the estimated fair value of EnLink's Texas, General Partner and Crude and Condensate reporting units were less than their carrying amounts and a goodwill impairment loss of $473 million, $307 million and $93 million, respectively, was recognized in 2016."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "texas"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001564590-18-002582",
+  "filed_date": "2018-02-21",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 718,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 2,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We are involved in various legal proceedings incidental to our business. However, to our knowledge as of the date of this report, there were no material pending legal proceedings to which we are a party or to which any of our property is subject."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Devon Gas Services, L.P., a wholly-owned subsidiary of the Company, is currently in negotiations with the EPA with respect to alleged noncompliance with the leak detection and repair requirements of EPA regulations promulgated under the Clean Air Act at its Beaver Creek Gas Plant located near Riverton, Wyoming. Although management cannot predict the outcome of settlement negotiations, the resolution of this matter may result in a fine or penalty in excess of $100,000."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   },
+   {
+    "characters": 25328,
+    "kind": "contingencies",
+    "method": "title_heading",
+    "paragraph_count": 52,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "For a detailed discussion of contingencies and legal matters, see Note 21 in \"Item 8. Financial Statements and Supplementary Data\" of this report."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Critical Accounting Estimates"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Critical Accounting Estimates",
+      "text": "The preparation of financial statements in conformity with accounting principles generally accepted in the U.S. requires us to make estimates, judgments and assumptions that affect the reported amounts of assets and liabilities and disclosure of contingent assets and liabilities at the date of the financial statements and the reported amounts of revenues and expenses during the reporting period. Actual amounts could differ from these estimates, and changes in these estimates are recorded when known. We consider the following to be our most critical accounting estimates that involve judgment and have reviewed these critical accounting estimates with the Audit Committee of our Board of Directors."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Oil and Gas Assets Accounting, Reserves, Classification & Valuation"
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "Change in Accounting Principle"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Change in Accounting Principle",
+      "text": "In the fourth quarter of 2017, we changed our method of accounting for our oil and gas exploration and development activities from the full cost method to the successful efforts method. In accordance with FASB ASC 250 \"Accounting Changes and Error Corrections,\" financial information for prior periods has been recast to reflect retrospective application of the successful efforts method, as prescribed by the FASB ASC 932 \"Extractive Activities-Oil and Gas.\" As required by ASC 250, we have presented the accumulated effect of the change in accounting principle from Devon's inception to December 31, 2014 as a change in the beginning balance of our 2015 consolidated statements of equity."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Change in Accounting Principle",
+      "text": "To recast our financial statements, we made certain critical estimates, judgments and assumptions to apply successful efforts accounting to our historical operations. These critical items are similar to those pertaining to our ongoing successful efforts accounting, which are described below. For additional information regarding the effects of the change to the successful efforts method, including our underlying successful efforts accounting policies, see Note 2 in \"Item 8. Financial Statements and Supplementary Data\" of this report."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Change in Accounting Principle",
+      "text": "To illustrate the effect of the change to successful efforts accounting, the following table summarizes the $1.9 billion increase to our historical equity as of September 30, 2017, the date of our conversion. The increase was primarily driven by lower impairments, offset by higher DD&A and less capitalized expenses."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Change in Accounting Principle",
+      "text": "Category\nTotal equity as of September 30, 2017 (Full Cost) | $ | 11,934\nAdjustments from inception through 2007, net | (2,147 | )\nAdjustments after 2007:\nLower asset impairments, net | 18,317\nExploration expense | (5,402 | )\nHigher DD&A, driven largely by lower impairments | (5,036 | )\nG&A expensed rather than capitalized | (3,075 | )\nOther (asset dispositions, foreign exchange cumulative translation adjustment, etc.) | 418\nDeferred income tax on the above items | (1,152 | )\nTotal adjustments after 2007 | 4,070\nEquity increase (+16%) | 1,923\nTotal equity as of September 30, 2017 (Successful Efforts) | $ | 13,857"
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Reserves"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Reserves",
+      "text": "Our estimates of proved and proved developed reserves are a major component of DD&A calculations. Additionally, our proved reserves represent the element of these calculations that require the most subjective judgments. Estimates of reserves are forecasts based on engineering data, projected future rates of production and the timing of future expenditures. The process of estimating oil, gas and NGL reserves requires substantial judgment, resulting in imprecise determinations, particularly for new discoveries. Different reserve engineers may make different estimates of reserve quantities based on the same data. Our engineers prepare our reserve estimates. We then subject certain of our reserve estimates to audits performed by third-party petroleum consulting firms. In 2017, 88% of our reserves were subjected to such audits."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Reserves",
+      "text": "The passage of time provides more qualitative information regarding estimates of reserves, when revisions are made to prior estimates to reflect updated information. In the past five years, annual performance revisions to our reserve estimates, which have been both increases and decreases in individual years, have averaged less than 5% of the previous year's estimate. However, there can be no assurance that more significant revisions will not be necessary in the future. The data for a given reservoir may also change substantially over time as a result of numerous factors including, but not limited to, additional development activity, evolving production history and continual reassessment of the viability of production under varying economic conditions."
+     },
+     {
+      "heading": true,
+      "ord": 12,
+      "text": "Successful Efforts Method of Accounting and Classification"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Successful Efforts Method of Accounting and Classification",
+      "text": "We utilize the successful efforts method of accounting for our oil and natural gas exploration and development activities which requires management's assessment of the proper designation of wells and associated costs as developmental or exploratory. This classification assessment is dependent on the determination and existence of proved reserves, which is a critical estimate discussed in the previous section. The classification of developmental and exploratory costs has a direct impact on the amount of costs we initially recognize as exploration expense or capitalize, then subject to DD&A calculations and impairment assessments and valuations."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Successful Efforts Method of Accounting and Classification",
+      "text": "Once a well is drilled, the determination that proved reserves have been discovered may take considerable time and requires both judgment and application of industry experience. Development wells are always capitalized. Costs associated with drilling an exploratory well are initially capitalized, or suspended, pending a determination as to whether proved reserves have been found. At the end of each quarter, management reviews the status of all suspended exploratory drilling costs to determine whether the costs should continue to remain capitalized or shall be expensed. When making this determination, management considers current activities, near-term plans for additional exploratory or appraisal drilling and the likelihood of reaching a development program. If management determines future development activities and the determination of proved reserves are unlikely to occur, the associated suspended exploratory well costs are recorded as dry hole expense and reported in exploration expense in the Consolidated Comprehensive Statement of Earnings. Otherwise, the costs of exploratory wells remain capitalized. At December 31, 2017, Devon had approximately $200 million of well costs suspended for more than one year, which largely pertain to its Pike Heavy Oil project. Stratigraphic testing has demonstrated reserves can be produced economically at Pike. However, this capital intensive, long-duration project remains unsanctioned by Devon and its 50% partner, which is the primary reason reserves have not been designated as proven at Pike. With no lease expiration at Pike in the near future, management continues to keep the Pike exploratory costs capitalized."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Successful Efforts Method of Accounting and Classification",
+      "text": "Similar to the evaluation of suspended exploratory well costs, costs for undeveloped leasehold, for which reserves have not been proven, must also be evaluated for continued capitalization or impairment. At the end of each quarter, management assesses undeveloped leasehold costs for impairment by considering future drilling plans, drilling activity results, commodity price outlooks, planned future sales or expiration of all or a portion of such projects. Based on this assessment, Devon impaired $139 million of undeveloped leasehold in the fourth quarter of 2017. At December 31, 2017, Devon had $1.4 billion of undeveloped leasehold and capitalized interest which includes approximately $750 million related to Pike. Consistent with the evaluation above on suspended well costs, the costs for Pike continue to remain capitalized. Of the remaining undeveloped leasehold costs at December 31, 2017, $85 million is scheduled to expire in 2018. The leasehold expiring in 2018 relates to areas in which Devon is actively drilling. If our drilling is not successful, this leasehold could become partially or entirely impaired."
+     },
+     {
+      "heading": true,
+      "ord": 16,
+      "text": "Valuation of Long-Lived Assets"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Valuation of Long-Lived Assets",
+      "text": "Long-lived assets used in operations, including proved and unproved oil and gas properties, are depreciated and assessed for impairment annually or whenever changes in facts and circumstances indicate a possible significant deterioration in future cash flows expected to be generated by an asset group. For DD&A calculations and impairment assessments, management groups individual assets based on a judgmental assessment of the lowest level (\"common operating field\") for which there are identifiable cash flows that are largely independent of the cash flows of other groups of assets. The determination of common operating fields is largely based on geological structural features or stratigraphic condition, which requires judgment. Management also considers the nature of production, common infrastructure, common sales points, common processing plants, common regulation and management oversight to make common operating field determinations. These determinations impact the amount of DD&A recognized each period and could impact the determination and measurement of a potential asset impairment."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Valuation of Long-Lived Assets",
+      "text": "Management evaluates assets for impairment through an established process in which changes to significant assumptions such as prices, volumes, and future development plans are reviewed. If, upon review, the sum of the undiscounted pre-tax cash flows is less than the carrying value of the asset group, the carrying value is written down to estimated fair value. Because there usually is a lack of quoted market prices for long-lived assets, the fair value of impaired assets is typically determined based on the present values of expected future cash flows using discount rates believed to be consistent with those used by principal market participants. The expected future cash flows used for impairment reviews and related fair value calculations are typically based on judgmental assessments of future production volumes, commodity prices, operating costs, and capital investment plans, considering all available information at the date of review. Besides the estimates of reserves and future production volumes, future commodity prices are the largest driver in the variability of undiscounted pre-tax cash flows. For our impairment determinations, we generally utilize the forward strip prices for the first five years and apply internally generated price forecasts for subsequent years. We estimate and escalate or de-escalate future capital and operating costs by using a method that correlates cost movements to price movements similar to recent history. Changes to any of these assumptions could result in lower undiscounted pre-tax cash flows and impact both the recognition and timing of impairments. Due to suppressed commodity prices in 2015 and 2016, we recognized significant asset impairments in each of those years. With more stabilized and higher pricing in 2017, we did not recognize material asset impairments."
+     },
+     {
+      "heading": true,
+      "ord": 19,
+      "text": "Goodwill and Other Intangibles"
+     },
+     {
+      "heading": true,
+      "ord": 20,
+      "text": "Goodwill"
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Goodwill",
+      "text": "We test goodwill for impairment annually at October 31, or more frequently if events or changes in circumstances dictate that the carrying value of goodwill may not be recoverable. While we use data as of October 31 for our test, we typically complete the test in late December or early January as the October 31 market data used in our test becomes available."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Goodwill",
+      "text": "We assess the qualitative and quantitative factors to determine whether the fair value of a reporting unit is less than its carrying amount. Because quoted market prices are not available for our reporting units, the fair values of the reporting units are estimated based upon several valuation analyses, including comparable companies, comparable transactions and premiums paid. If the carrying value of a reporting unit exceeds its fair value, an impairment loss is recognized in an amount equal to that excess. The determination of fair value requires judgment and involves the use of significant estimates and assumptions about expected future cash flows derived from internal forecasts and the impact of market conditions on those assumptions. Critical assumptions primarily include revenue growth rates driven by future commodity prices and volume expectations, operating margins and capital expenditures."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Goodwill",
+      "text": "For the October 31, 2017 impairment tests for Devon's U.S. reporting unit and each of EnLink's reporting units, the fair value of each reporting unit exceeded its carrying value."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Goodwill",
+      "text": "Sustained weakness in the overall energy sector driven by low commodity prices, together with a decline in the EnLink unit price, caused a change in circumstances warranting an interim impairment test for EnLink's reporting units in 2015 and an update to be performed at December 31, 2015. Using the fair value approaches described above, it was determined that the estimated fair value of EnLink's Texas, Louisiana and Crude and Condensate reporting units were less than their carrying amounts and a goodwill impairment loss of $492 million, $787 million and $49 million, respectively, was recognized in 2015."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Goodwill",
+      "text": "Additionally, another interim impairment test was warranted during 2016 for EnLink's reporting units. Using the fair value approaches described above, it was determined that the estimated fair value of EnLink's Texas, General Partner and Crude and Condensate reporting units were less than their carrying amounts and a goodwill impairment loss of $473 million, $307 million and $93 million, respectively, was recognized in 2016."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Goodwill",
+      "text": "Our impairment determinations involved significant assumptions and judgments, as discussed above. Differing assumptions regarding any of these inputs could have a significant effect on the various valuations. If actual future results are not consistent with these assumptions and estimates, or the assumptions and estimates change due to new information, we may be exposed to additional goodwill impairment charges, which would be recognized in the period in which we would determine that the carrying value exceeds fair value. We would expect that a prolonged or sustained period of lower commodity prices would adversely affect the estimate of future operating results, which could result in future goodwill impairments for our reporting units due to the potential impact on the cash flows of our operations."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Goodwill",
+      "text": "The impairment of goodwill has no effect on liquidity or capital resources. However, it adversely affects our results of operations in the period recognized."
+     },
+     {
+      "heading": true,
+      "ord": 28,
+      "text": "Other Intangible Assets"
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Other Intangible Assets",
+      "text": "In 2015, the assessment of customer relationships was updated due to the factors described in the aforementioned goodwill section. This assessment resulted in a $223 million impairment of other intangible assets related to EnLink's Crude and Condensate reporting unit. Level 3 fair value measurements were utilized for the impairment analysis of definite-lived intangible assets, which included discounted cash flow estimates, consistent with those utilized in the goodwill impairment assessment."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Other Intangible Assets",
+      "text": "The other intangible assets impairment has no effect on liquidity or capital resources. However, it adversely affects our results of operations in the period recognized."
+     },
+     {
+      "heading": true,
+      "ord": 31,
+      "text": "Income Taxes"
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Income Taxes",
+      "text": "The amount of income taxes recorded requires interpretations of complex rules and regulations of federal, state, provincial and foreign tax jurisdictions. We recognize current tax expense based on estimated taxable income for the current period and the applicable statutory tax rates. We routinely assess potential uncertain tax positions and, if required, estimate and establish accruals for such amounts. We have recognized deferred tax assets and liabilities for temporary differences, operating losses and other tax carryforwards. We routinely assess our deferred tax assets and reduce such assets by a valuation allowance if we deem it is more likely than not that some portion or all of the deferred tax assets will not be realized. At the end of 2017 and 2016, we had deferred tax assets that largely resulted from the asset impairments recognized throughout 2016. As a result of our recent cumulative losses and our current realization assessment, we recorded a 100% valuation allowance against our U.S. deferred tax assets as of December 31, 2017 and December 31, 2016. Further, in 2017, we recognized a $660 million partial valuation allowance against certain Canadian deferred tax assets as a result of the Canadian legal entity restructuring."
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Income Taxes",
+      "text": "The accruals for deferred tax assets and liabilities are often based on assumptions that are subject to a significant amount of judgment by management. These assumptions and judgments are reviewed and adjusted as facts and circumstances change. Material changes to our income tax accruals may occur in the future based on the progress of ongoing audits, changes in legislation or resolution of pending matters."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Income Taxes",
+      "text": "We also assess factors relative to whether our foreign earnings are considered indefinitely reinvested. These factors include forecasted and actual results for both our U.S. and Canadian operations, borrowing conditions in the U.S. and existing U.S. income tax laws, particularly the laws pertaining to the deductibility of intangible drilling costs and repatriations of foreign earnings. Changes in any of these factors could require recognition of additional deferred, or even current, U.S. income tax expense. We accrue deferred U.S. income tax expense on our foreign earnings when the factors indicate that these earnings are no longer considered indefinitely reinvested."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Income Taxes",
+      "text": "For our foreign earnings deemed indefinitely reinvested, we do not calculate a hypothetical deferred tax liability on these earnings. Calculating a hypothetical tax on these accumulated earnings is much different from the calculation of the deferred tax liability on our earnings deemed not indefinitely reinvested. A hypothetical tax calculation on the indefinitely reinvested earnings would require the following additional activities:"
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "Income Taxes",
+      "text": "* | separate analysis of a diverse chain of foreign entities;"
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "Income Taxes",
+      "text": "* | relying on tax rates on a future remittance that could vary significantly depending on alternative approaches available to repatriate the earnings;"
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "Income Taxes",
+      "text": "* determining the nature of a yet-to-be-determined future remittance, such as whether the distribution would be a non-taxable return of capital or a distribution of taxable earnings and calculation of associated withholding taxes, which would vary significantly depending on the circumstances at the deemed time of remittance; and"
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Income Taxes",
+      "text": "* further analysis of a variety of other inputs such as the earnings, profits, U.S./foreign country tax treaty provisions and the related foreign taxes paid by our foreign subsidiaries, whose earnings are deemed permanently reinvested, over a lengthy history of operations."
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "Income Taxes",
+      "text": "Because of the administrative burden required to perform these additional activities, it is impractical to calculate a hypothetical tax on the foreign earnings associated with this separate and more complicated chain of companies."
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "Income Taxes",
+      "text": "Under the Tax Reform Legislation, the corporate income tax rate was reduced to 21% effective January 1, 2018. We are required to recognize the effect of the tax law changes in the period of enactment, such as determining the transition tax, remeasuring our U.S. deferred tax assets and liabilities and reassessing the net realizability of our deferred tax assets and liabilities."
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "Income Taxes",
+      "text": "In December 2017, the SEC staff issued Staff Accounting Bulletin No. 118, Income Tax Accounting Implications of the Tax Cuts and Jobs Act (SAB 118), which allows us to record provisional amounts during a measurement period not to extend beyond one year after the enactment date. As the Tax Reform Legislation was passed late in the fourth quarter of 2017 and ongoing guidance and accounting interpretation are expected over the next 12 months, we consider the accounting of the transition tax, deferred tax remeasurements, and other items to be incomplete due to the forthcoming guidance and our ongoing analysis of final year-end data and tax positions. We expect to complete our analysis within the measurement period in accordance with SAB 118."
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "Income Taxes",
+      "text": "Absent unexpected events and unexpected effects of the Tax Reform Legislation, Devon expects a positive impact on its future after-tax earnings, primarily due to the lower federal statutory tax rate."
+     },
+     {
+      "heading": true,
+      "ord": 44,
+      "text": "Non-GAAP Measures"
+     },
+     {
+      "heading": false,
+      "ord": 45,
+      "subheading": "Non-GAAP Measures",
+      "text": "We make reference to \"core earnings (loss) attributable to Devon\" and \"core earnings (loss) per share attributable to Devon\" in \"Overview of 2017 Results\" in this Item 7. that are not required by or presented in accordance with GAAP. These non-GAAP measures should not be considered as alternatives to GAAP measures. Core earnings attributable to Devon, as well as the per share amount, represent net earnings excluding certain noncash or non-recurring items that are typically excluded by securities analysts in their published estimates of our financial results. Our non-GAAP measures are typically used as a quarterly performance measure. Items may appear to be recurring when comparing on an annual basis. In the table below, restructuring and transaction costs were incurred in two of the three year periods; however, these costs relate to different restructuring programs. Amounts excluded for 2017 relate to asset dispositions, noncash asset impairments including noncash unproved asset impairments (included in exploration expenses), U.S. tax reform changes, deferred tax asset valuation allowance, derivatives and financial instrument fair value changes, legal entity restructuring and costs associated with early retirement of debt."
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "Non-GAAP Measures",
+      "text": "Amounts excluded for 2016 relate to asset dispositions, noncash asset impairments (including an impairment of goodwill) including noncash unproved asset impairments and dry hole costs relating to exploration expenses, rig stacking costs, deferred tax asset valuation allowance, restructuring and transaction costs associated with the 2016 workforce reduction, derivatives and financial instrument fair value changes and costs associated with early retirement of debt."
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "Non-GAAP Measures",
+      "text": "Amounts excluded for 2015 relate to asset dispositions, noncash asset impairments (including an impairment of goodwill) including noncash unproved asset impairments and dry hole costs relating to exploration expenses, rig stacking costs, deferred tax asset valuation allowance, restructuring and transaction costs, derivatives and financial instrument fair value changes and repatriation of funds to the U.S."
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "Non-GAAP Measures",
+      "text": "We believe these non-GAAP measures facilitate comparisons of our performance to earnings estimates published by securities analysts, which typically make similar adjustments in their estimates of our financial results. We also believe these non-GAAP measures can facilitate comparisons of our performance between periods and to the performance of our peers."
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "Non-GAAP Measures",
+      "text": "Below are reconciliations of our core earnings and earnings per share to their comparable GAAP measures."
+     },
+     {
+      "heading": false,
+      "ord": 50,
+      "subheading": "Non-GAAP Measures",
+      "text": "Before tax | After tax | After Noncontrolling Interests | Per Diluted Share\n2017\nEarnings attributable to Devon (GAAP) | $ | 896 | $ | 1,078 | $ | 898 | $ | 1.70\nAdjustments:\nAsset dispositions | (217 | ) | (138 | ) | (138 | ) | (0.26 | )\nAsset and exploration impairments | 234 | 152 | 146 | 0.27\nU.S. tax reform | - | (211 | ) | (112 | ) | (0.21 | )\nDeferred tax asset valuation allowance | - | (76 | ) | (76 | ) | (0.14 | )\nFair value changes in financial instruments and foreign currency | (218 | ) | (202 | ) | (201 | ) | (0.38 | )\nLegal entity restructuring | - | (86 | ) | (86 | ) | (0.16 | )\nEarly retirement of debt | (9 | ) | (7 | ) | (4 | ) | (0.01 | )\nCore earnings attributable to Devon (Non-GAAP) | $ | 686 | $ | 510 | $ | 427 | $ | 0.81\n2016*\nLoss attributable to Devon (GAAP) | $ | (1,317 | ) | $ | (1,458 | ) | $ | (1,056 | ) | $ | (2.09 | )\nAdjustments:\nAsset dispositions | (1,483 | ) | (989 | ) | (995 | ) | (1.95 | )\nAsset and exploration impairments | 1,430 | 1,230 | 807 | 1.60\nRig stacking costs | 10 | 6 | 6 | 0.01\nDeferred tax asset valuation allowance | - | 385 | 385 | 0.76\nRestructuring and transaction costs | 267 | 173 | 170 | 0.33\nFair value changes in financial instruments and foreign currency | 270 | 153 | 145 | 0.28\nEarly retirement of debt | 269 | 171 | 171 | 0.33\nCore loss attributable to Devon (Non-GAAP) | $ | (554 | ) | $ | (329 | ) | $ | (367 | ) | $ | (0.73 | )\n2015*\nLoss attributable to Devon (GAAP) | $ | (19,858 | ) | $ | (13,645 | ) | $ | (12,896 | ) | $ | (31.72 | )\nAdjustments:\nAsset dispositions | 7 | 8 | 8 | 0.02\nAsset and exploration impairments | 17,914 | 11,955 | 11,131 | 27.37\nRig stacking costs | 54 | 34 | 34 | 0.08\nDeferred tax asset valuation allowance | - | 403 | 403 | 0.99\nRestructuring and transaction costs | 78 | 52 | 52 | 0.13\nFair value changes in financial instruments and foreign currency | 1,967 | 1,349 | 1,346 | 3.31\nRepatriations | - | 33 | 33 | 0.08\nCore earnings attributable to Devon (Non-GAAP) | $ | 162 | $ | 189 | $ | 111 | $ | 0.26"
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "Non-GAAP Measures",
+      "text": "* | Prior year amounts have been recast due to change in accounting principle. See Note 2 in \"Item 8. Financial Statements and Supplementary Data\" of this report."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Contingencies and Legal Matters",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1090012/000156459018002582/dvn-10k_20171231.htm"
+ },
+ "terms_not_found": [
+  "eagle",
+  "ford"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "EPA",
+  "filings_with_mention": 1,
+  "first_mention": {
+   "accession": "0001564590-17-001607",
+   "filed_date": "2017-02-15",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "In addition, in August 2016, we received an information request from the EPA under the Clean Air Act relating to our compliance with certain air emission requirements under Clean Air Act regulations with respect to various locations in our Eagle Ford operations in south Texas. We responded to this information request in November 2016. Given its early stage and the general uncertainty in matters such as these, we are unable to predict the ultimate outcome of this information request, but it may result in the imposition of a fine or penalty, through settlement negotiations or otherwise, in excess of $100,000.",
+   "paragraph_id": "par_93a43912ff441014",
+   "paragraph_text": "In addition, in August 2016, we received an information request from the EPA under the Clean Air Act relating to our compliance with certain air emission requirements under Clean Air Act regulations with respect to various locations in our Eagle Ford operations in south Texas. We responded to this information request in November 2016. Given its early stage and the general uncertainty in matters such as these, we are unable to predict the ultimate outcome of this information request, but it may result in the imposition of a fine or penalty, through settlement negotiations or otherwise, in excess of $100,000.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000156459017001607/dvn-10k_20161231.htm"
+  },
+  "id": "inq_5611272977b07c6b",
+  "last_mention": [
+   {
+    "accession": "0001564590-17-001607",
+    "filed_date": "2017-02-15",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "In addition, in August 2016, we received an information request from the EPA under the Clean Air Act relating to our compliance with certain air emission requirements under Clean Air Act regulations with respect to various locations in our Eagle Ford operations in south Texas. We responded to this information request in November 2016. Given its early stage and the general uncertainty in matters such as these, we are unable to predict the ultimate outcome of this information request, but it may result in the imposition of a fine or penalty, through settlement negotiations or otherwise, in excess of $100,000.",
+    "paragraph_id": "par_93a43912ff441014",
+    "paragraph_text": "In addition, in August 2016, we received an information request from the EPA under the Clean Air Act relating to our compliance with certain air emission requirements under Clean Air Act regulations with respect to various locations in our Eagle Ford operations in south Texas. We responded to this information request in November 2016. Given its early stage and the general uncertainty in matters such as these, we are unable to predict the ultimate outcome of this information request, but it may result in the imposition of a fine or penalty, through settlement negotiations or otherwise, in excess of $100,000.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1090012/000156459017001607/dvn-10k_20161231.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 1,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA: Eagle Ford Clean Air Act information request"
+ },
+ "ticker": "DVN",
+ "truncated": false,
+ "verify_version": "1"
+}

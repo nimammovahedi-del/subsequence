@@ -1,0 +1,997 @@
+{
+ "cik": "0000033185",
+ "company_name": "EQUIFAX INC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "australian"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Consumer Settlement"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "On July 19, 2019 and July 22, 2019, we entered into multiple agreements that resolve the U.S. consolidated consumer class action cases, captioned In re: Equifax, Inc. Customer Data Security Breach Litigation, MDL No. 2800 (the \"U.S. Consumer MDL Litigation\"), and the investigations of the FTC, the CFPB, the Attorneys General of 48 states, the District of Columbia and Puerto Rico (the \"MSAG Group\") and the NYDFS (collectively, the \"Consumer Settlement\")."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Under the terms of the Consumer Settlement, the Company will contribute $380.5 million to a non-reversionary settlement fund (the \"Consumer Restitution Fund\") to provide restitution for U.S. consumers identified by the Company whose personal information was compromised as a result of the 2017 cybersecurity incident as well as to pay reasonable attorneys' fees and reasonable costs and expenses for the plaintiffs' counsel in the U.S. Consumer MDL Litigation (not to exceed $80.5 million), settlement administration costs and notice costs."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The Company has agreed to contribute up to an additional $125.0 million to the Consumer Restitution Fund to cover certain unreimbursed costs and expenditures incurred by affected U.S. consumers in the event the $380.5 million in the Consumer Restitution Fund is exhausted."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The Company also agreed to various business practice commitments related to consumer assistance and its information security program, including conducting third party assessments of its information security program."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "On January 13, 2020, the Northern District of Georgia, the U.S. District Court overseeing centralized pre-trial proceedings for the U.S. Consumer MDL Litigation and numerous other federal court actions relating to the 2017 cybersecurity incident (the \"MDL Court\"), entered an order granting final approval of the settlement in connection with the U.S. Consumer MDL Litigation."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Until the appeals are finally adjudicated or dismissed and the settlement becomes final in accordance with its terms, we can provide no assurance that the U.S. Consumer MDL Litigation will be resolved as contemplated by the settlement agreement."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "If the Court's order approving the settlement agreement was overturned by an appellate court and not cured in accordance with the terms of the consent orders with the FTC and CFPB, the consent orders with the FTC, CFPB and MSAG Group would remain in place and the Consumer Restitution Fund would be administered by the FTC."
+    }
+   ],
+   "sentences_with_term": 24,
+   "term": "consumer"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "On July 19, 2019 and July 22, 2019, we entered into multiple agreements that resolve the U.S. consolidated consumer class action cases, captioned In re: Equifax, Inc. Customer Data Security Breach Litigation, MDL No. 2800 (the \"U.S. Consumer MDL Litigation\"), and the investigations of the FTC, the CFPB, the Attorneys General of 48 states, the District of Columbia and Puerto Rico (the \"MSAG Group\") and the NYDFS (collectively, the \"Consumer Settlement\")."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 10,
+     "sentence": "In addition to seeking class certification on behalf of the approximately 19,000 Canadian consumers whose personal information was allegedly impacted by the 2017 cybersecurity incident, in some cases, plaintiffs also seek class certification on behalf of a larger group of Canadian consumers who had contracts for subscription products with Equifax around the time of the incident or earlier and were not impacted by the incident."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 11,
+     "sentence": "On December 13, 2019, the court in Ontario granted certification of a nationwide class that includes all impacted Canadians as well as Canadians who had subscription products with Equifax between March 7, 2017 and July 30, 2017 who were not impacted by the incident."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 13,
+     "sentence": "The U.K.'s Financial Conduct Authority (\"FCA\") opened an enforcement investigation against our U.K. subsidiary, Equifax Limited, in October 2017."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 15,
+     "sentence": "Equifax has been named as a defendant in various other legal actions, including administrative claims, regulatory matters, government investigations, class actions and other litigation arising in connection with our business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "On July 19, 2019 and July 22, 2019, we entered into multiple agreements that resolve the U.S. consolidated consumer class action cases, captioned In re: Equifax, Inc. Customer Data Security Breach Litigation, MDL No. 2800 (the \"U.S. Consumer MDL Litigation\"), and the investigations of the FTC, the CFPB, the Attorneys General of 48 states, the District of Columbia and Puerto Rico (the \"MSAG Group\") and the NYDFS (collectively, the \"Consumer Settlement\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "In addition to seeking class certification on behalf of the approximately 19,000 Canadian consumers whose personal information was allegedly impacted by the 2017 cybersecurity incident, in some cases, plaintiffs also seek class certification on behalf of a larger group of Canadian consumers who had contracts for subscription products with Equifax around the time of the incident or earlier and were not impacted by the incident."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "On December 13, 2019, the court in Ontario granted certification of a nationwide class that includes all impacted Canadians as well as Canadians who had subscription products with Equifax between March 7, 2017 and July 30, 2017 who were not impacted by the incident."
+    }
+   ],
+   "sentences_with_term": 10,
+   "term": "equifax"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "account"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "address"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "advertising"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "advised"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "In the event of a qualifying termination, the executive will become entitled to continuation of certain employee benefits for two years, as well as a lump sum severance payment, all of which differs by executive."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "become"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "civil"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "commence"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "commenced"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "competition"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Most of these lawsuits and government investigations have concluded or been resolved, including pursuant to the settlement agreements described below, while others remain ongoing."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "We face other lawsuits and government investigations related to the 2017 cybersecurity incident that have not yet been concluded or resolved."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "Most of these lawsuits and government investigations have concluded or been resolved, including pursuant to the settlement agreements described below, while others remain ongoing."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "We face other lawsuits and government investigations related to the 2017 cybersecurity incident that have not yet been concluded or resolved."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "concluded"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 13,
+     "sentence": "The U.K.'s Financial Conduct Authority (\"FCA\") opened an enforcement investigation against our U.K. subsidiary, Equifax Limited, in October 2017."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Once the activity was identified as potential unauthorized access, we acted to stop the intrusion and engaged a leading, independent cybersecurity firm to conduct a forensic investigation to determine the scope of the unauthorized access, including the specific information potentially impacted."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "The U.K.'s Financial Conduct Authority (\"FCA\") opened an enforcement investigation against our U.K. subsidiary, Equifax Limited, in October 2017."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 25,
+     "sentence": "This type of indemnity would typically make us responsible to indemnified parties for liabilities arising out of the conduct of, among others, contractors, licensees and invitees at or in connection with the use or occupancy of the leased premises."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "conduct"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "considered"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "In fiscal 2017, we experienced a cybersecurity incident following a criminal attack on our systems that involved the theft of certain personally identifiable information of U.S., Canadian and U.K. consumers."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "Under the terms of the Consumer Settlement, the Company will contribute $380.5 million to a non-reversionary settlement fund (the \"Consumer Restitution Fund\") to provide restitution for U.S. consumers identified by the Company whose personal information was compromised as a result of the 2017 cybersecurity incident as well as to pay reasonable attorneys' fees and reasonable costs and expenses for the plaintiffs' counsel in the U.S. Consumer MDL Litigation (not to exceed $80.5 million), settlement administration costs and notice costs."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The Company has agreed to contribute up to an additional $125.0 million to the Consumer Restitution Fund to cover certain unreimbursed costs and expenditures incurred by affected U.S. consumers in the event the $380.5 million in the Consumer Restitution Fund is exhausted."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 10,
+     "sentence": "Five putative Canadian class actions, four of which are on behalf of a national class of approximately 19,000 Canadian consumers, are pending against us in Ontario, British Columbia and Alberta."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 10,
+     "sentence": "In addition to seeking class certification on behalf of the approximately 19,000 Canadian consumers whose personal information was allegedly impacted by the 2017 cybersecurity incident, in some cases, plaintiffs also seek class certification on behalf of a larger group of Canadian consumers who had contracts for subscription products with Equifax around the time of the incident or earlier and were not impacted by the incident."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "In fiscal 2017, we experienced a cybersecurity incident following a criminal attack on our systems that involved the theft of certain personally identifiable information of U.S., Canadian and U.K. consumers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "As a result of the 2017 cybersecurity incident, we offered TrustedID® Premier, a credit file monitoring and identity theft protection product, for free to all eligible U.S. consumers who signed up through January 31, 2018."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "In late 2018, the Company extended the free credit monitoring services for an additional twelve months for eligible consumers impacted by the 2017 cybersecurity incident by providing them the opportunity to enroll in Experian® IDNotifyTM at no cost."
+    }
+   ],
+   "sentences_with_term": 14,
+   "term": "consumers"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "contacted"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "corrective"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "As a result of the 2017 cybersecurity incident, we offered TrustedID® Premier, a credit file monitoring and identity theft protection product, for free to all eligible U.S. consumers who signed up through January 31, 2018."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "In late 2018, the Company extended the free credit monitoring services for an additional twelve months for eligible consumers impacted by the 2017 cybersecurity incident by providing them the opportunity to enroll in Experian® IDNotifyTM at no cost."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "We also provided free credit reports and scores, credit monitoring and identity theft protection for twenty four months to impacted consumers in Canada and the U.K. We have recorded the expenses necessary to provide this service to those who signed up."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "We will from time to time issue standby letters of credit, performance or surety bonds or other guarantees in the normal course of business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "The aggregate notional amount of all performance bonds, surety bonds, and standby letters of credit is not material at December 31, 2020 and generally have a remaining maturity of one year or less."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 26,
+     "sentence": "Certain of our credit agreements include provisions which require us to make payments to preserve an expected economic return to the lenders if that economic return is diminished due to certain changes in law or regulations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 26,
+     "sentence": "In certain of these credit agreements, we also bear the risk of certain changes in tax laws that would be subject to payments to non-U.S. lenders to withholding taxes."
+    }
+   ],
+   "sentences_with_term": 7,
+   "term": "credit"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "(3) members of the current Board of Directors ceasing to constitute a majority of the Board of Directors, except for new directors that are regularly elected;"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 31,
+     "sentence": "The ability of some of our subsidiaries and associated companies to transfer funds to us is limited, in some cases, by certain restrictions imposed by foreign governments, which do not, individually or in the aggregate, materially limit our ability to service our indebtedness, meet our current obligations or pay dividends."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "current"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "customers"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "deceptive"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "declaratory"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "details"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Once the activity was identified as potential unauthorized access, we acted to stop the intrusion and engaged a leading, independent cybersecurity firm to conduct a forensic investigation to determine the scope of the unauthorized access, including the specific information potentially impacted."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "determine"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Once the activity was identified as potential unauthorized access, we acted to stop the intrusion and engaged a leading, independent cybersecurity firm to conduct a forensic investigation to determine the scope of the unauthorized access, including the specific information potentially impacted."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "engaged"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "expects"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "false"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "finalized"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "followed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "formally"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 10,
+     "sentence": "In addition to seeking class certification on behalf of the approximately 19,000 Canadian consumers whose personal information was allegedly impacted by the 2017 cybersecurity incident, in some cases, plaintiffs also seek class certification on behalf of a larger group of Canadian consumers who had contracts for subscription products with Equifax around the time of the incident or earlier and were not impacted by the incident."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 11,
+     "sentence": "On December 13, 2019, the court in Ontario granted certification of a nationwide class that includes all impacted Canadians as well as Canadians who had subscription products with Equifax between March 7, 2017 and July 30, 2017 who were not impacted by the incident."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Once the activity was identified as potential unauthorized access, we acted to stop the intrusion and engaged a leading, independent cybersecurity firm to conduct a forensic investigation to determine the scope of the unauthorized access, including the specific information potentially impacted."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "In late 2018, the Company extended the free credit monitoring services for an additional twelve months for eligible consumers impacted by the 2017 cybersecurity incident by providing them the opportunity to enroll in Experian® IDNotifyTM at no cost."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "We also provided free credit reports and scores, credit monitoring and identity theft protection for twenty four months to impacted consumers in Canada and the U.K. We have recorded the expenses necessary to provide this service to those who signed up."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "In addition to seeking class certification on behalf of the approximately 19,000 Canadian consumers whose personal information was allegedly impacted by the 2017 cybersecurity incident, in some cases, plaintiffs also seek class certification on behalf of a larger group of Canadian consumers who had contracts for subscription products with Equifax around the time of the incident or earlier and were not impacted by the incident."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "On December 13, 2019, the court in Ontario granted certification of a nationwide class that includes all impacted Canadians as well as Canadians who had subscription products with Equifax between March 7, 2017 and July 30, 2017 who were not impacted by the incident."
+    }
+   ],
+   "sentences_with_term": 7,
+   "term": "impacted"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Following the 2017 cybersecurity incident, hundreds of class actions and other lawsuits were filed against us typically alleging harm from the incident and seeking various remedies, including monetary and injunctive relief."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "Four putative class actions arising from the 2017 cybersecurity incident were filed against us in Fulton County Superior Court and Fulton County State Court in Georgia based on similar allegations and theories as alleged in the U.S. Consumer MDL Litigation and seek monetary damages, injunctive relief and other related relief on behalf of Georgia citizens."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "Following the 2017 cybersecurity incident, hundreds of class actions and other lawsuits were filed against us typically alleging harm from the incident and seeking various remedies, including monetary and injunctive relief."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "Four putative class actions arising from the 2017 cybersecurity incident were filed against us in Fulton County Superior Court and Fulton County State Court in Georgia based on similar allegations and theories as alleged in the U.S. Consumer MDL Litigation and seek monetary damages, injunctive relief and other related relief on behalf of Georgia citizens."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "injunctive"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "known"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "marketing"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "misleading"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Following the 2017 cybersecurity incident, hundreds of class actions and other lawsuits were filed against us typically alleging harm from the incident and seeking various remedies, including monetary and injunctive relief."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "Four putative class actions arising from the 2017 cybersecurity incident were filed against us in Fulton County Superior Court and Fulton County State Court in Georgia based on similar allegations and theories as alleged in the U.S. Consumer MDL Litigation and seek monetary damages, injunctive relief and other related relief on behalf of Georgia citizens."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 10,
+     "sentence": "Each of the proposed Canadian class actions asserts a number of common law and statutory claims seeking monetary damages and other related relief in connection with the 2017 cybersecurity incident."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "Following the 2017 cybersecurity incident, hundreds of class actions and other lawsuits were filed against us typically alleging harm from the incident and seeking various remedies, including monetary and injunctive relief."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "Four putative class actions arising from the 2017 cybersecurity incident were filed against us in Fulton County Superior Court and Fulton County State Court in Georgia based on similar allegations and theories as alleged in the U.S. Consumer MDL Litigation and seek monetary damages, injunctive relief and other related relief on behalf of Georgia citizens."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Each of the proposed Canadian class actions asserts a number of common law and statutory claims seeking monetary damages and other related relief in connection with the 2017 cybersecurity incident."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "monetary"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "As a result of the 2017 cybersecurity incident, we offered TrustedID® Premier, a credit file monitoring and identity theft protection product, for free to all eligible U.S. consumers who signed up through January 31, 2018."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "In late 2018, the Company extended the free credit monitoring services for an additional twelve months for eligible consumers impacted by the 2017 cybersecurity incident by providing them the opportunity to enroll in Experian® IDNotifyTM at no cost."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "We also provided free credit reports and scores, credit monitoring and identity theft protection for twenty four months to impacted consumers in Canada and the U.K. We have recorded the expenses necessary to provide this service to those who signed up."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "monitoring"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "notices"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "occurs"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000033185-21-000025",
+  "filed_date": "2021-02-25",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 8716,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 17,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Litigation and Investigations related to the 2017 Cybersecurity Incident"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Litigation and Investigations related to the 2017 Cybersecurity Incident",
+      "text": "In fiscal 2017, we experienced a cybersecurity incident following a criminal attack on our systems that involved the theft of certain personally identifiable information of U.S., Canadian and U.K. consumers. Following the 2017 cybersecurity incident, hundreds of class actions and other lawsuits were filed against us typically alleging harm from the incident and seeking various remedies, including monetary and injunctive relief. We were also subject to investigations and inquiries by federal, state and foreign governmental agencies and officials regarding the 2017 cybersecurity incident and related matters. Most of these lawsuits and government investigations have concluded or been resolved, including pursuant to the settlement agreements described below, while others remain ongoing. The Company's participation in these settlements does not constitute an admission by the Company of any fault or liability, and the Company does not admit fault or liability."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Consumer Settlement"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Consumer Settlement",
+      "text": "On July 19, 2019 and July 22, 2019, we entered into multiple agreements that resolve the U.S. consolidated consumer class action cases, captioned In re: Equifax, Inc. Customer Data Security Breach Litigation, MDL No. 2800 (the \"U.S. Consumer MDL Litigation\"), and the investigations of the FTC, the CFPB, the Attorneys General of 48 states, the District of Columbia and Puerto Rico (the \"MSAG Group\") and the NYDFS (collectively, the \"Consumer Settlement\"). Under the terms of the Consumer Settlement, the Company will contribute $380.5 million to a non-reversionary settlement fund (the \"Consumer Restitution Fund\") to provide restitution for U.S. consumers identified by the Company whose personal information was compromised as a result of the 2017 cybersecurity incident as well as to pay reasonable attorneys' fees and reasonable costs and expenses for the plaintiffs' counsel in the U.S. Consumer MDL Litigation (not to exceed $80.5 million), settlement administration costs and notice costs. The Company has agreed to contribute up to an additional $125.0 million to the Consumer Restitution Fund to cover certain unreimbursed costs and expenditures incurred by affected U.S. consumers in the event the $380.5 million in the Consumer Restitution Fund is exhausted. The Company also agreed to various business practice commitments related to consumer assistance and its information security program, including conducting third party assessments of its information security program."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Consumer Settlement",
+      "text": "On January 13, 2020, the Northern District of Georgia, the U.S. District Court overseeing centralized pre-trial proceedings for the U.S. Consumer MDL Litigation and numerous other federal court actions relating to the 2017 cybersecurity incident (the \"MDL Court\"), entered an order granting final approval of the settlement in connection with the U.S. Consumer MDL Litigation. The MDL Court entered an amended order granting final approval of the settlement on March 17, 2020. Several objectors have appealed the final approval order. Until the appeals are finally adjudicated or dismissed and the settlement becomes final in accordance with its terms, we can provide no assurance that the U.S. Consumer MDL Litigation will be resolved as contemplated by the settlement agreement. If the Court's order approving the settlement agreement was overturned by an appellate court and not cured in accordance with the terms of the consent orders with the FTC and CFPB, the consent orders with the FTC, CFPB and MSAG Group would remain in place and the Consumer Restitution Fund would be administered by the FTC. In that event, there is a risk that we would not be able to settle the U.S. Consumer MDL Litigation on acceptable terms or at all, which could have a material adverse effect on our financial condition."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Other Settlements"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Other Settlements",
+      "text": "Financial Institutions MDL Class Action. On May 15, 2020, the Company entered into a settlement agreement to resolve the consolidated financial institutions class action cases pending before the MDL Court (the \"Financial Institutions MDL Litigation\"). Under the settlement, the Company agreed to pay for valid claims submitted by class members up to a maximum amount, reasonable settlement administration and notice costs, and reasonable attorneys' fees and expenses. The Company also agreed to adopt and/or maintain certain business practices related to its information security program. The court granted final approval of the settlement on October 22, 2020."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Other Matters",
+      "text": "We face other lawsuits and government investigations related to the 2017 cybersecurity incident that have not yet been concluded or resolved. These ongoing matters may result in judgments, fines or penalties, settlements or other relief. We dispute the allegations in the remaining lawsuits and intend to defend against such claims. Set forth below are descriptions of the main categories of these matters."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Other Matters",
+      "text": "Georgia State Court Consumer Class Actions. Four putative class actions arising from the 2017 cybersecurity incident were filed against us in Fulton County Superior Court and Fulton County State Court in Georgia based on similar allegations and theories as alleged in the U.S. Consumer MDL Litigation and seek monetary damages, injunctive relief and other related relief on behalf of Georgia citizens. These cases were transferred to a single judge in the Fulton County Business Court and three of the cases were consolidated into a single action. On July 27, 2018, the Fulton County Business Court granted the Company's motion to stay the remaining single case, and on August 17, 2018, the Fulton County Business Court granted the Company's motion to stay the consolidated case. These cases remain stayed pending final resolution of the U.S. Consumer MDL Litigation."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Other Matters",
+      "text": "Canadian Class Actions. Five putative Canadian class actions, four of which are on behalf of a national class of approximately 19,000 Canadian consumers, are pending against us in Ontario, British Columbia and Alberta. Each of the proposed Canadian class actions asserts a number of common law and statutory claims seeking monetary damages and other related relief in connection with the 2017 cybersecurity incident. In addition to seeking class certification on behalf of the approximately 19,000 Canadian consumers whose personal information was allegedly impacted by the 2017 cybersecurity incident, in some cases, plaintiffs also seek class certification on behalf of a larger group of Canadian consumers who had contracts for subscription products with Equifax around the time of the incident or earlier and were not impacted by the incident."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Other Matters",
+      "text": "On December 13, 2019, the court in Ontario granted certification of a nationwide class that includes all impacted Canadians as well as Canadians who had subscription products with Equifax between March 7, 2017 and July 30, 2017 who were not impacted by the incident. Our motion for leave to appeal this decision was granted in part, and our appeal is now pending. All remaining purported class actions are at preliminary stages or stayed."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Other Matters",
+      "text": "Government Investigations. We have cooperated with federal, state and foreign governmental agencies and officials investigating or otherwise seeking information, testimony and/or documents, regarding the 2017 cybersecurity incident and related matters. Except as described below, these investigations have been resolved as discussed in prior filings or there has been no further activity."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Other Matters",
+      "text": "The U.K.'s Financial Conduct Authority (\"FCA\") opened an enforcement investigation against our U.K. subsidiary, Equifax Limited, in October 2017. The investigation by the FCA has involved a number of information requirements and interviews. We continue to respond to the information requirements and are cooperating with the investigation."
+     },
+     {
+      "heading": true,
+      "ord": 14,
+      "text": "Other"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Other",
+      "text": "Equifax has been named as a defendant in various other legal actions, including administrative claims, regulatory matters, government investigations, class actions and other litigation arising in connection with our business. Some of the legal actions include claims for substantial compensatory or punitive damages or claims for indeterminate amounts of damages. We believe we have defenses to and, where appropriate, will contest, many of these matters. Given the number of these matters, some are likely to result in adverse judgments, penalties, injunctions, fines or other relief. We may explore potential settlements before a case is taken through trial because of the uncertainty and risks inherent in the litigation process."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Other",
+      "text": "For information regarding our accounting for legal contingencies, see Note 6 of the Notes to Consolidated Financial Statements in Item 8 of this report."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 20398,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 35,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "2017 Cybersecurity Incident."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "In fiscal 2017, we experienced a cybersecurity incident following a criminal attack on our systems that involved the theft of certain personally identifiable information of U.S., Canadian and U.K. consumers. Criminals exploited a software vulnerability in a U.S. website application to gain unauthorized access to our network. In March 2017, the U.S. Department of Homeland Security distributed a notice concerning the software vulnerability. We undertook efforts to identify and remediate vulnerable systems; however, the vulnerability in the website application that was exploited was not identified by our security processes. We discovered unusual network activity in late-July 2017 and upon discovery promptly investigated the activity. Once the activity was identified as potential unauthorized access, we acted to stop the intrusion and engaged a leading, independent cybersecurity firm to conduct a forensic investigation to determine the scope of the unauthorized access, including the specific information potentially impacted. Based on our forensic investigation, the unauthorized access occurred from mid-May through July 2017."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Product Liability. As a result of the 2017 cybersecurity incident, we offered TrustedID® Premier, a credit file monitoring and identity theft protection product, for free to all eligible U.S. consumers who signed up through January 31, 2018. In late 2018, the Company extended the free credit monitoring services for an additional twelve months for eligible consumers impacted by the 2017 cybersecurity incident by providing them the opportunity to enroll in Experian® IDNotifyTM at no cost. We also provided free credit reports and scores, credit monitoring and identity theft protection for twenty four months to impacted consumers in Canada and the U.K. We have recorded the expenses necessary to provide this service to those who signed up. The remaining product liability balance at December 31, 2020 and 2019 was not material to the Consolidated Financial Statements."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "Litigation, Claims and Government Investigations. In fiscal 2017, we experienced a cybersecurity incident following a criminal attack on our systems that involved the theft of certain personally identifiable information of U.S., Canadian and U.K. consumers. Following the 2017 cybersecurity incident, hundreds of class actions and other lawsuits were filed against us typically alleging harm from the incident and seeking various remedies, including monetary and injunctive relief. We were also subject to investigations and inquiries by federal, state and foreign governmental agencies and officials regarding the 2017 cybersecurity incident and related matters. Most of these lawsuits and government investigations have concluded or been resolved, including pursuant to the settlement agreements described below, while others remain ongoing. The Company's participation in these settlements does not constitute an admission by the Company of any fault or liability, and the Company does not admit fault or liability."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "Consumer Settlement. On July 19, 2019 and July 22, 2019, we entered into multiple agreements that resolve the U.S. consolidated consumer class action cases, captioned In re: Equifax, Inc. Customer Data Security Breach Litigation, MDL No. 2800 (the \"U.S. Consumer MDL Litigation\"), and the investigations of the FTC, the CFPB, the Attorneys General of 48 states, the District of Columbia and Puerto Rico (the \"MSAG Group\") and the NYDFS (collectively, the \"Consumer Settlement\"). Under the terms of the Consumer Settlement, the Company will contribute $380.5 million to a non-reversionary settlement fund (the \"Consumer Restitution Fund\") to provide restitution for U.S. consumers identified by the Company whose personal information was compromised as a result of the 2017 cybersecurity incident as well as to pay reasonable attorneys' fees and reasonable costs and expenses for the plaintiffs' counsel in the U.S. Consumer MDL Litigation (not to exceed $80.5 million), settlement administration costs and notice costs. The Company has agreed to contribute up to an additional $125.0 million to the Consumer Restitution Fund to cover certain unreimbursed costs and expenditures incurred by affected U.S. consumers in the event the $380.5 million in the Consumer Restitution Fund is exhausted. The Company also agreed to various business practice commitments related to consumer assistance and its information security program, including conducting third party assessments of its information security program."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "On January 13, 2020, the Northern District of Georgia, the U.S. District Court overseeing centralized pre-trial proceedings for the U.S. Consumer MDL Litigation and numerous other federal court actions relating to the 2017 cybersecurity incident (the \"MDL Court\"), entered an order granting final approval of the settlement in connection with the U.S. Consumer MDL Litigation. The MDL Court entered an amended order granting final approval of the settlement on March 17, 2020. Several objectors have appealed the final approval order. Until the appeals are finally adjudicated or dismissed and the settlement becomes final in accordance with its terms, we can provide no assurance that the U.S. Consumer MDL Litigation will be resolved as contemplated by the settlement agreement. If the Court's order approving the settlement agreement was overturned by an appellate court and not cured in accordance with the terms of the consent orders with the FTC and CFPB, the consent orders with the FTC, CFPB and MSAG Group would remain in place and the Consumer Restitution Fund would be administered by the FTC. In that event, there is a risk that we would not be able to settle the U.S. Consumer MDL Litigation on acceptable terms or at all, which could have a material adverse effect on our financial condition."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "Other Settlements. Financial Institutions MDL Class Action. On May 15, 2020, the Company entered into a settlement agreement to resolve the consolidated financial institutions class action cases pending before the MDL Court (the \"Financial Institutions MDL Litigation\"). Under the settlement, the Company agreed to pay for valid claims submitted by class members up to a maximum amount, reasonable settlement administration and notice costs, and reasonable attorneys' fees and expenses. The Company also agreed to adopt and/or maintain certain business practices related to its information security program. The court granted final approval of the settlement on October 22, 2020."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "Other Matters. We face other lawsuits and government investigations related to the 2017 cybersecurity incident that have not yet been concluded or resolved. These ongoing matters may result in judgments, fines or penalties, settlements or other relief. We dispute the allegations in the remaining lawsuits and intend to defend against such claims. Set forth below are descriptions of the main categories of these matters."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "",
+      "text": "Georgia State Court Consumer Class Actions. Four putative class actions arising from the 2017 cybersecurity incident were filed against us in Fulton County Superior Court and Fulton County State Court in Georgia based on similar allegations and theories as alleged in the U.S. Consumer MDL Litigation and seek monetary damages, injunctive relief and other related relief on behalf of Georgia citizens. These cases were transferred to a single judge in the Fulton County Business Court and three of the cases were consolidated into a single action. On July 27, 2018, the Fulton County Business Court granted the Company's motion to stay the remaining single case, and on August 17, 2018, the Fulton County Business Court granted the Company's motion to stay the consolidated case. These cases remain stayed pending final resolution of the U.S. Consumer MDL Litigation."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "",
+      "text": "Canadian Class Actions. Five putative Canadian class actions, four of which are on behalf of a national class of approximately 19,000 Canadian consumers, are pending against us in Ontario, British Columbia and Alberta. Each of the proposed Canadian class actions asserts a number of common law and statutory claims seeking monetary damages and other related relief in connection with the 2017 cybersecurity incident. In addition to seeking class certification on behalf of the approximately 19,000 Canadian consumers whose personal information was allegedly impacted by the 2017 cybersecurity incident, in some cases, plaintiffs also seek class certification on behalf of a larger group of Canadian consumers who had contracts for subscription products with Equifax around the time of the incident or earlier and were not impacted by the incident."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "",
+      "text": "On December 13, 2019, the court in Ontario granted certification of a nationwide class that includes all impacted Canadians as well as Canadians who had subscription products with Equifax between March 7, 2017 and July 30, 2017 who were not impacted by the incident. Our motion for leave to appeal this decision was granted in part, and our appeal is now pending. All remaining purported class actions are at preliminary stages or stayed."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "",
+      "text": "Government Investigations. We have cooperated with federal, state and foreign governmental agencies and officials investigating or otherwise seeking information, testimony and/or documents, regarding the 2017 cybersecurity incident and related matters. Except as described below, these investigations have been resolved as discussed in prior filings or there has been no further activity."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "",
+      "text": "The U.K.'s Financial Conduct Authority (\"FCA\") opened an enforcement investigation against our U.K. subsidiary, Equifax Limited, in October 2017. The investigation by the FCA has involved a number of information requirements and interviews. We continue to respond to the information requirements and are cooperating with the investigation."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Data Processing, Outsourcing Services and Other Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Data Processing, Outsourcing Services and Other Agreements",
+      "text": "We have separate agreements with Google, Amazon Web Services, IBM, Tata Consultancy Services and others to outsource portions of our network and security infrastructure, computer data processing operations, applications development, business continuity and recovery services, help desk service and desktop support functions, operation of our voice and data networks, maintenance and related functions and to provide certain other administrative and operational services. The agreements expire between 2021 and 2027. The estimated aggregate minimum contractual obligation remaining under these agreements is approximately $318 million as of December 31, 2020, with no future year's minimum contractual obligation expected to exceed approximately $133 million. Annual payment obligations in regard to these agreements vary due to factors such as the volume of data processed; changes in our servicing needs as a result of new product offerings, acquisitions or divestitures; the introduction of significant new technologies; foreign currency; or the general rate of inflation. In certain circumstances (e.g., a change in control or for our convenience), we may terminate these data processing and outsourcing agreements, and, in doing so, certain of these agreements require us to pay significant termination fees."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Data Processing, Outsourcing Services and Other Agreements",
+      "text": "Under our agreement with IBM (which covers our operations in North America, Europe and Asia Pacific), we have outsourced certain of our mainframe and midrange operations, help desk service and desktop support functions, and the operation of our voice and data networks. The scope of services provided by IBM, and the term of our agreement with respect to such services, varies by geography and location. The estimated future minimum contractual obligation under the revised North America (US and Canada), Europe (UK and Spain), Australia and Latin America agreements is approximately $61 million for the remaining term, with no individual year's minimum expected to exceed approximately $37 million. We may terminate certain portions of this agreement without penalty in the event that IBM is in material breach of the terms of the agreement. During 2020, 2019 and 2018, we paid approximately $50 million, $52 million and $49 million, respectively, for these services."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Data Processing, Outsourcing Services and Other Agreements",
+      "text": "Under our agreement with Google, we have outsourced certain areas of our network and security infrastructure. The estimated future minimum contractual obligation under the agreement is approximately $120 million for the remaining term, with no individual year's minimum expected to exceed approximately $44 million. We may terminate certain portions of this agreement without penalty in the event that Google is in material breach of the terms of the agreement. During 2020, 2019 and 2018, we paid approximately $29 million, $14 million and $7 million, respectively, for these services."
+     },
+     {
+      "heading": true,
+      "ord": 17,
+      "text": "Change in Control Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Change in Control Agreements",
+      "text": "In February 2019, we adopted the Equifax Inc. Change in Control Severance Plan (the \"CIC Plan\") for certain key executives. The CIC Plan does not apply to Mark W. Begor, our Chief Executive Officer, whose severance benefits in a change of control are contained in his employment agreement with the Company. The CIC Plan and Mr. Begor's agreement provide for, among other things, certain payments and benefits in the event of a qualifying termination of employment (i.e., termination of employment by the executive for \"good reason\" or termination of employment by the Company without \"cause,\" each as defined in the applicable document) following a change in control of the Company. In the event of a qualifying termination, the executive will become entitled to continuation of certain employee benefits for two years, as well as a lump sum severance payment, all of which differs by executive."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Change in Control Agreements",
+      "text": "Change in control events potentially triggering benefits under the CIC Plan and Mr. Begor's agreement would occur, subject to certain exceptions, if (1) any person acquires 20% or more of our voting stock; (2) upon a merger or other business combination, our shareholders receive less than two-thirds of the common stock and combined voting power of the new company; (3) members of the current Board of Directors ceasing to constitute a majority of the Board of Directors, except for new directors that are regularly elected; (4) we sell or otherwise dispose of all or substantially all of our assets; or (5) we liquidate or dissolve. If these change in control benefits had been triggered as of December 31, 2020, payments of approximately $32.4 million would have been made."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Change in Control Agreements",
+      "text": "Under the Company's existing employee stock benefit plans, upon a change in control, outstanding awards will continue to vest in accordance with the terms. However, if outstanding awards are not assumed or continued in the change in control transaction or if the executive incurs a qualifying termination in connection with the change in control, then all outstanding stock options and nonvested stock awards will vest. With respect to unvested performance based share awards dependent upon the Company's three-year relative total shareholder return, if at least one calendar year of performance during the performance period has been completed prior to the change in control event, the awards will be paid out based on the Company's performance at that time; otherwise the payout of shares will be at 100% of the target award. Under the Company's existing director stock benefit plans, upon a change in control, all outstanding nonvested stock awards will vest."
+     },
+     {
+      "heading": true,
+      "ord": 21,
+      "text": "Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Guarantees",
+      "text": "We will from time to time issue standby letters of credit, performance or surety bonds or other guarantees in the normal course of business. The aggregate notional amount of all performance bonds, surety bonds, and standby letters of credit is not material at December 31, 2020 and generally have a remaining maturity of one year or less. We may issue other guarantees in the ordinary course of business. The maximum potential future payments we could be required to make under the guarantees is not material at December 31, 2020. We have agreed to guarantee the liabilities and performance obligations (some of which have limitations) of a certain debt collections and recovery management VIE under its commercial agreements. We cannot reasonably estimate our potential future payments under the guarantees and related provisions described above because we cannot predict when and under what circumstances these provisions may be triggered. We had no accruals related to guarantees on our Consolidated Balance Sheets at December 31, 2020."
+     },
+     {
+      "heading": true,
+      "ord": 23,
+      "text": "General Indemnifications"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "General Indemnifications",
+      "text": "Many of our commercial agreements contain commercially standard indemnification obligations related to tort, material breach or other liabilities that arise during the course of performance under the agreement. These indemnification obligations are typically mutual."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "General Indemnifications",
+      "text": "We are the lessee under many real estate leases. It is common in these commercial lease transactions for us, as the lessee, to agree to indemnify the lessor and other related third parties for tort, environmental and other liabilities that arise out of or relate to our use or occupancy of the leased premises. This type of indemnity would typically make us responsible to indemnified parties for liabilities arising out of the conduct of, among others, contractors, licensees and invitees at or in connection with the use or occupancy of the leased premises. This indemnity often extends to related liabilities arising from the negligence of the indemnified parties, but usually excludes any liabilities caused by either their sole or gross negligence and their willful misconduct."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "General Indemnifications",
+      "text": "Certain of our credit agreements include provisions which require us to make payments to preserve an expected economic return to the lenders if that economic return is diminished due to certain changes in law or regulations. In certain of these credit agreements, we also bear the risk of certain changes in tax laws that would be subject to payments to non-U.S. lenders to withholding taxes."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "General Indemnifications",
+      "text": "In conjunction with certain transactions, such as sales or purchases of operating assets or services in the ordinary course of business, or the disposition of certain assets or businesses, we sometimes provide routine indemnifications, the terms of which range in duration and sometimes are not limited."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "General Indemnifications",
+      "text": "The Company has entered into indemnification agreements with its directors and executive officers. Under these agreements, the Company has agreed to indemnify such individuals to the fullest extent permitted by law against liabilities that arise by reason of their status as directors or officers and to advance expenses incurred by such individuals in connection with the related legal proceedings. The Company maintains directors and officers liability insurance coverage to reduce its exposure to such obligations."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "General Indemnifications",
+      "text": "We cannot reasonably estimate our potential future payments under the indemnities and related provisions described above because we cannot predict when and under what circumstances these provisions may be triggered. We have no accrual related to indemnifications on our Consolidated Balance Sheets at December 31, 2020 and 2019."
+     },
+     {
+      "heading": true,
+      "ord": 30,
+      "text": "Subsidiary Dividend and Fund Transfer Limitations"
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Subsidiary Dividend and Fund Transfer Limitations",
+      "text": "The ability of some of our subsidiaries and associated companies to transfer funds to us is limited, in some cases, by certain restrictions imposed by foreign governments, which do not, individually or in the aggregate, materially limit our ability to service our indebtedness, meet our current obligations or pay dividends."
+     },
+     {
+      "heading": true,
+      "ord": 32,
+      "text": "Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Contingencies",
+      "text": "In addition to the matters set forth above, we are involved in legal and regulatory matters, government investigations, claims and litigation arising in the ordinary course of business. We periodically assess our exposure related to these matters based on the information which is available. We have recorded accruals in our Consolidated Financial Statements for those matters in which it is probable that we have incurred a loss and the amount of the loss, or range of loss, can be reasonably estimated."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Contingencies",
+      "text": "Although the final outcome of these matters cannot be predicted with certainty, any possible adverse outcome arising from these matters is not expected to have a material impact on our Consolidated Financial Statements, either individually or in the aggregate. However, our evaluation of the likely impact of these matters may change in the future. We accrue for unpaid legal fees for services performed to date."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/33185/000003318521000025/efx-20201231.htm"
+ },
+ "terms_not_found": [
+  "australian",
+  "account",
+  "address",
+  "advertising",
+  "advised",
+  "civil",
+  "commence",
+  "commenced",
+  "competition",
+  "considered",
+  "contacted",
+  "corrective",
+  "customers",
+  "deceptive",
+  "declaratory",
+  "details",
+  "expects",
+  "false",
+  "finalized",
+  "followed",
+  "formally",
+  "known",
+  "marketing",
+  "misleading",
+  "notices",
+  "occurs"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "ACCC",
+  "filings_with_mention": 10,
+  "first_mention": {
+   "accession": "0000033185-18-000011",
+   "filed_date": "2018-03-01",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "In March 2017, the Australian Competition and Consumer Commission (the \"ACCC\") commenced an investigation to determine whether the Company has been or is engaged in unlawful acts or practices relating to advertising, marketing and sale of consumer reports, credit scores or credit monitoring products in violation of the Australian Consumer Law, which prohibits misleading or deceptive conduct and false representations. The ACCC issued a number of notices to produce documents and information. The Company expects that the ACCC will commence proceedings. If this occurs the ACCC may seek restitution, civil monetary penalties, injunctive and declaratory relief or other corrective action. The Company continues to cooperate with the ACCC in its investigation.",
+   "paragraph_id": "par_89854e425ee7041b",
+   "paragraph_text": "ACCC Investigation. In March 2017, the Australian Competition and Consumer Commission (the \"ACCC\") commenced an investigation to determine whether the Company has been or is engaged in unlawful acts or practices relating to advertising, marketing and sale of consumer reports, credit scores or credit monitoring products in violation of the Australian Consumer Law, which prohibits misleading or deceptive conduct and false representations. The ACCC issued a number of notices to produce documents and information. The Company expects that the ACCC will commence proceedings. If this occurs the ACCC may seek restitution, civil monetary penalties, injunctive and declaratory relief or other corrective action. The Company continues to cooperate with the ACCC in its investigation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/33185/000003318518000011/efx10k20171231.htm"
+  },
+  "id": "inq_c824692185f99dd2",
+  "last_mention": [
+   {
+    "accession": "0000033185-20-000027",
+    "filed_date": "2020-04-21",
+    "form": "10-Q",
+    "kind": "legal_proceedings",
+    "matter_text": "In March 2017, the Australian Competition and Consumer Commission (the \"ACCC\") commenced an investigation to determine whether the Company has been or is engaged in unlawful acts or practices relating to advertising, marketing and sale of consumer reports, credit scores or credit monitoring products in violation of the Australian Consumer Law, which prohibits misleading or deceptive conduct and false representations. The ACCC issued a number of notices to produce documents and information. On March 16, 2018, the ACCC commenced proceedings against the Company. The proceedings were settled on October 2, 2018 and formally concluded on November 30, 2019. Pursuant to the settlement, Equifax paid a monetary penalty and provided refunds to certain impacted consumers. As it was not possible to refund all impacted customers, Equifax has undertaken to the ACCC to refund those customers if and when their current address and/or bank account details become known. On February 3, 2020, the ACCC advised Equifax that it considered the matter to be finalized. Remaining outstanding refund requests will continue to be followed up and processed if Equifax is contacted.",
+    "paragraph_id": "par_8faf6e2f986b22fa",
+    "paragraph_text": "In March 2017, the Australian Competition and Consumer Commission (the \"ACCC\") commenced an investigation to determine whether the Company has been or is engaged in unlawful acts or practices relating to advertising, marketing and sale of consumer reports, credit scores or credit monitoring products in violation of the Australian Consumer Law, which prohibits misleading or deceptive conduct and false representations. The ACCC issued a number of notices to produce documents and information. On March 16, 2018, the ACCC commenced proceedings against the Company. The proceedings were settled on October 2, 2018 and formally concluded on November 30, 2019. Pursuant to the settlement, Equifax paid a monetary penalty and provided refunds to certain impacted consumers. As it was not possible to refund all impacted customers, Equifax has undertaken to the ACCC to refund those customers if and when their current address and/or bank account details become known. On February 3, 2020, the ACCC advised Equifax that it considered the matter to be finalized. Remaining outstanding refund requests will continue to be followed up and processed if Equifax is contacted.",
+    "url": "https://www.sec.gov/Archives/edgar/data/33185/000003318520000027/efx-20200331.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 10,
+  "merged_from": [
+   "inq_9e076c127aa789ea"
+  ],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "ACCC: consumer reports advertising investigation and proceedings"
+ },
+ "ticker": "EFX",
+ "truncated": false,
+ "verify_version": "1"
+}

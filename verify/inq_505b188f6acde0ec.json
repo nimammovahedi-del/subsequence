@@ -1,0 +1,1270 @@
+{
+ "cik": "0001109357",
+ "company_name": "EXELON CORP",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$1.7m"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 106,
+     "sentence": "The PRPs have been provided with a draft statement of work that will form the basis of an Administrative Settlement Agreement and Order on Consent for the performance by the PRPs of the groundwater RI/FS and reimbursement of EPA's oversight costs."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 140,
+     "sentence": "On October 31, 2017, a three-member panel of the EACC conducted an administrative hearing on the City's petition."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "administrative"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 55,
+     "sentence": "BGE's total commitments under the lease agreement are $25 million, $26 million, $28 million , $28 million and $14 million related to years 2018, 2019, 2020, 2021and 2022, respectively."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 66,
+     "sentence": "As part of the execution of the NOSA on April 1, 2014, Generation executed an Indemnity Agreement pursuant to which Generation agreed to indemnify EDF and its affiliates against third-party claims that may arise from any future nuclear incident (as defined in the Price-Anderson Act) in connection with the CENG nuclear plants or their operations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 76,
+     "sentence": "Generation's settlement agreement does not include FitzPatrick and FitzPatrick does not currently have a settlement agreement in place."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 106,
+     "sentence": "The PRPs have been provided with a draft statement of work that will form the basis of an Administrative Settlement Agreement and Order on Consent for the performance by the PRPs of the groundwater RI/FS and reimbursement of EPA's oversight costs."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 108,
+     "sentence": "Generation has determined that a loss associated with this matter is probable under its indemnification agreement with Cotter and has recorded an estimated liability, which is included in the table above."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 116,
+     "sentence": "In July 2013, while reserving its rights and related defenses under a 2000 agreement covering the sale of this site, Pepco indicated its willingness to investigate the extent of, and propose an appropriate closure plan to address, ash on the right-of-way."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 117,
+     "sentence": "Pepco believes that the costs incurred in this matter may be recoverable from NRG under the 2000 sale agreement, but has not recorded an associated receivable for any potential recovery."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 126,
+     "sentence": "Under the terms of Exelon's intercompany money pool agreement, Exelon can lend to, but not borrow from the money pool."
+    }
+   ],
+   "sentences_with_term": 16,
+   "term": "agreement"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "As part of the MDPSC Order, Exelon agreed to provide a package of benefits to BGE customers, the City of Baltimore and the State of Maryland, resulting in an estimated direct investment in the State of Maryland of approximately $1 billion."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 25,
+     "sentence": "BGE's commercial commitments as of December 31, 2017, representing commitments potentially triggered by future events, were as follows:"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "(a) | Letters of credit (non-debt)-BGE maintains non-debt letters of credit to provide credit support for certain transactions as requested by third parties."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 49,
+     "sentence": "Successor\nExelon(a) | Generation(a) | ComEd(a)(c) | PECO(a)(c) | BGE(a)(c)(d)(e) | PHI(a) | Pepco(a) | DPL(a)(c) | ACE(a)\n2018 | $ | 188 | $ | 74 | $ | 7 | $ | 5 | $ | 34 | $ | 56 | $ | 8 | $ | 20 | $ | 9\n2019 | 129 | 29 | 6 | 5 | 34 | 42 | 7 | 10 | 8\n2020 | 147 | 47 | 4 | 5 | 34 | 44 | 6 | 13 | 8\n2021 | 142 | 48 | 4 | 5 | 32 | 40 | 5 | 12 | 7\n2022 | 119 | 46 | 2 | 5 | 17 | 39 | 4 | 12 | 6\nRemaining years | 787 | 573 | - | - | 19 | 194 | 8 | 54 | 19\nTotal minimum future lease payments | $ | 1,512 | $ | 817 | $ | 23 | $ | 25 | $ | 170 | $ | 415 | $ | 38 | $ | 121 | $ | 57"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 53,
+     "sentence": "As a result, ComEd, PECO, BGE and DPL have excluded these payments from the remaining years as such amounts would not be meaningful."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 53,
+     "sentence": "ComEd's, PECO's, BGE's and DPL's average annual obligation for these arrangements, included in each of the years 2018-2022, was $2 million, $5 million, $1 million and $2 million, respectively."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 55,
+     "sentence": "(e) The BGE column above includes minimum future lease payments associated with a 6-year lease for the Baltimore City conduit system that became effective during the fourth quarter of 2016."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 55,
+     "sentence": "BGE's total commitments under the lease agreement are $25 million, $26 million, $28 million , $28 million and $14 million related to years 2018, 2019, 2020, 2021and 2022, respectively."
+    }
+   ],
+   "sentences_with_term": 26,
+   "term": "bge"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 105,
+     "sentence": "Thereafter, the EPA will seek to enter into a Consent Decree with the PRPs to effectuate the remedy, which Generation currently expects will occur in late 2018 or early 2019."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 106,
+     "sentence": "The PRPs have been provided with a draft statement of work that will form the basis of an Administrative Settlement Agreement and Order on Consent for the performance by the PRPs of the groundwater RI/FS and reimbursement of EPA's oversight costs."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 110,
+     "sentence": "In December 2011, the U.S. District Court for the District of Columbia approved a Consent Decree entered into by Pepco and Pepco Energy Services with the DOEE, which requires Pepco and Pepco Energy Services to conduct a Remediation Investigation (RI)/ Feasibility Study (FS) for the Benning Road site and an approximately 10 to 15-acre portion of the adjacent Anacostia River."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 110,
+     "sentence": "The Consent Decree does not obligate Pepco or Pepco Energy Services to pay for or perform any remediation work, but it is anticipated that DOEE will look to Pepco and Pepco Energy Services to assume responsibility for cleanup of any conditions in the river that are determined to be attributable to past activities at the Benning Road site."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 112,
+     "sentence": "Upon DOEE's approval of the final RI and FS Reports, Pepco and Generation will have satisfied their obligations under the Consent Decree."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "consent"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "dump"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "dundalk"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "As part of the MDPSC Order, Exelon agreed to provide a package of benefits to BGE customers, the City of Baltimore and the State of Maryland, resulting in an estimated direct investment in the State of Maryland of approximately $1 billion."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "The direct investment commitment also includes $450 million to $500 million relating to Exelon and Generation's development or assistance in the development of 285 - 300 MWs of new generation in Maryland, which is expected to be completed within a period of 10 years."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Exelon and Generation have incurred $457 million towards satisfying the commitment for new generation development in the state of Maryland, with approximately 220 MW of the new generation commencing with commercial operations to date and an additional 10 MW commitment satisfied through a liquidated damages payment made in the fourth quarter of 2016."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 114,
+     "sentence": "Contemporaneous with the Benning RI/FS being performed by Pepco and Generation, DOEE and certain federal agencies have been conducting a separate RI/FS focused on the entire tidal reach of the Anacostia River extending from just north of the Maryland-D.C. boundary line to the confluence of the Anacostia and Potomac Rivers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 116,
+     "sentence": "In February 2013, Pepco received a letter from the MDE requesting that Pepco investigate the extent of waste on a Pepco right-of-way that traverses the Brandywine fly ash disposal site in Brandywine, Prince George's County, Maryland, owned by NRG Energy, Inc. (as successor to GenOn MD Ash Management, LLC) (NRG)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 131,
+     "sentence": "Pepco is subject to certain dividend restrictions established by settlements approved in Maryland and the District of Columbia."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 132,
+     "sentence": "DPL is subject to certain dividend restrictions established by settlements approved in Delaware and Maryland."
+    }
+   ],
+   "sentences_with_term": 7,
+   "term": "maryland"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 108,
+     "sentence": "On August 8, 2011, Cotter was notified by the DOJ that Cotter is considered a PRP with respect to the government's clean-up costs for contamination attributable to low level radioactive residues at a former storage and reprocessing facility named Latty Avenue near St. Louis, Missouri."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "prp"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 92,
+     "sentence": "For almost all of these sites, there are additional PRPs that may share responsibility for the ultimate remediation of each location."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 104,
+     "sentence": "By letter dated January 11, 2010, the EPA requested that the PRPs perform a supplemental feasibility study for a remediation alternative that would involve complete excavation of the radiological contamination."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 104,
+     "sentence": "On September 30, 2011, the PRPs submitted the supplemental feasibility study to the EPA for review."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 104,
+     "sentence": "Since June 2012, the EPA has requested that the PRPs perform a series of additional analyses and groundwater and soil sampling as part of the supplemental feasibility study."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 104,
+     "sentence": "The PRPs provided the draft final Remedial Investigation and Feasibility Study (RI/FS) to the EPA in January 2018, which formed the basis for EPA's proposed remedy selection, as further discussed below."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 104,
+     "sentence": "There are currently three PRPs participating in the West Lake Landfill remediation proceeding."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 104,
+     "sentence": "Investigation by Generation has identified a number of other parties who also may be PRPs and could be liable to contribute to the final remedy."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 105,
+     "sentence": "Thereafter, the EPA will seek to enter into a Consent Decree with the PRPs to effectuate the remedy, which Generation currently expects will occur in late 2018 or early 2019."
+    }
+   ],
+   "sentences_with_term": 18,
+   "term": "prps"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "sauer"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 76,
+     "sentence": "In August 2004, Generation and the DOJ, in close consultation with the DOE, reached a settlement under which the government agreed to reimburse Generation, subject to certain damage limitations based on the extent of the government's breach, for costs associated with storage of SNF at Generation's nuclear stations pending the DOE's fulfillment of its obligations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 76,
+     "sentence": "Generation's settlement agreement does not include FitzPatrick and FitzPatrick does not currently have a settlement agreement in place."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 76,
+     "sentence": "Calvert Cliffs, Ginna and Nine Mile Point each have separate settlement agreements in place with the DOE which were extended during 2017 to provide for the reimbursement of SNF storage costs through December 31, 2019."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 77,
+     "sentence": "Under the settlement agreements, Generation has received cumulative cash reimbursements for costs incurred as follows:"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 81,
+     "sentence": "(b) | Includes $53 and $49, respectively, for amounts received since April 1, 2014, for costs incurred under the CENG DOE Settlement Agreements prior to the consolidation of CENG."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 82,
+     "sentence": "As of December 31, 2017 and 2016, the amount of SNF storage costs for which reimbursement has been or will be requested from the DOE under the DOE settlement agreements is as follows:"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 106,
+     "sentence": "The PRPs have been provided with a draft statement of work that will form the basis of an Administrative Settlement Agreement and Order on Consent for the performance by the PRPs of the groundwater RI/FS and reimbursement of EPA's oversight costs."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 108,
+     "sentence": "The DOJ and the PRPs agreed to toll the statute of limitations until August 2018 so that settlement discussions could proceed."
+    }
+   ],
+   "sentences_with_term": 11,
+   "term": "settlement"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "superfund"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001628280-18-001324",
+  "filed_date": "2018-02-09",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 404,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 2,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "All Registrants"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "All Registrants",
+      "text": "The Registrants are parties to various lawsuits and regulatory proceedings in the ordinary course of their respective businesses. For information regarding material lawsuits and proceedings, see Note 3 - Regulatory Matters and Note 23 - Commitments and Contingencies of the Combined Notes to Consolidated Financial Statements. Such descriptions are incorporated herein by these references."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 3"
+   },
+   {
+    "characters": 63154,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 145,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Commitments"
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Constellation Merger Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Constellation Merger Commitments",
+      "text": "In February 2012, the MDPSC issued an Order approving the Exelon and Constellation merger. As part of the MDPSC Order, Exelon agreed to provide a package of benefits to BGE customers, the City of Baltimore and the State of Maryland, resulting in an estimated direct investment in the State of Maryland of approximately $1 billion."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Constellation Merger Commitments",
+      "text": "The direct investment includes the construction of a new 21-story headquarters building in Baltimore for Generation's competitive energy business that was substantially complete in November 2016 and is now occupied by approximately 1,500 Exelon employees. Generation's investment includes leasehold improvements that are not expected to exceed $110 million. In addition, Generation entered into a 20-year operating lease as the primary lessee of the building."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Constellation Merger Commitments",
+      "text": "The direct investment commitment also includes $450 million to $500 million relating to Exelon and Generation's development or assistance in the development of 285 - 300 MWs of new generation in Maryland, which is expected to be completed within a period of 10 years. The MDPSC order contemplates various options for complying with the new generation development commitments, including building or acquiring generating assets, making subsidy or compliance payments, or in circumstances in which the generation build is delayed or certain specified provisions are elected, making liquidated damages payments. Exelon and Generation have incurred $457 million towards satisfying the commitment for new generation development in the state of Maryland, with approximately 220 MW of the new generation commencing with commercial operations to date and an additional 10 MW commitment satisfied through a liquidated damages payment made in the fourth quarter of 2016. Additionally, during the fourth quarter of 2016, given continued declines in projected energy and capacity prices, Generation terminated rights to certain development projects originally intended to meet its remaining 55 MW commitment amount. The commitment will now most likely be satisfied via payment of liquidated damages or execution of a third party PPA, rather than by Generation constructing renewable generating assets. As a result, Exelon and Generation recorded a pre-tax $50 million loss contingency in Operating and maintenance expense in Exelon's and Generation's Consolidated Statements of Operations and Comprehensive Income for the year ended December 31, 2016."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Commercial Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Commercial Commitments",
+      "text": "Exelon's commercial commitments as of December 31, 2017, representing commitments potentially triggered by future events, were as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Commercial Commitments",
+      "text": "Expiration within\nTotal | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 and beyond\nLetters of credit (non-debt)(a) | $ | 1,226 | $ | 1,056 | $ | 154 | $ | 16 | $ | - | $ | - | $ | -\nSurety bonds(b) | 1,381 | 1,293 | 66 | 16 | 6 | - | -\nFinancing trust guarantees | 378 | - | - | - | - | - | 378\nGuaranteed lease residual values(c) | 21 | - | - | - | - | - | 21\nTotal commercial commitments | $ | 3,006 | $ | 2,349 | $ | 220 | $ | 32 | $ | 6 | $ | - | $ | 399"
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "__________"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "__________",
+      "text": "(a) | Letters of credit (non-debt)-Exelon and certain of its subsidiaries maintain non-debt letters of credit to provide credit support for certain transactions as requested by third parties."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "__________",
+      "text": "(b) | Surety bonds-Guarantees issued related to contract and commercial agreements, excluding bid bonds."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "__________",
+      "text": "(c) Represents the maximum potential obligation in the event that the fair value of certain leased equipment and fleet vehicles is zero at the end of the maximum lease term. The maximum lease term associated with these assets ranges from 3 to 8 years. The maximum potential obligation at the end of the minimum lease term would be $56 million, $16 million of which is a guarantee by Pepco, $23 million by DPL and $15 million by ACE. The minimum lease term associated with these assets ranges from 1 to 4 years. Historically, payments under the guarantees have not been made and PHI believes the likelihood of payments being required under the guarantees is remote."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "__________",
+      "text": "Generation's commercial commitments as of December 31, 2017, representing commitments potentially triggered by future events, were as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "__________",
+      "text": "Expiration within\nTotal | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 and beyond\nLetters of credit (non-debt)(a) | $ | 1,177 | $ | 1,007 | $ | 154 | $ | 16 | $ | - | $ | - | $ | -\nSurety bonds | 1,209 | 1,164 | 45 | - | - | - | -\nTotal commercial commitments | $ | 2,386 | $ | 2,171 | $ | 199 | $ | 16 | $ | - | $ | - | $ | -"
+     },
+     {
+      "heading": true,
+      "ord": 14,
+      "text": "__________"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "__________",
+      "text": "(a) | Letters of credit (non-debt)-Non-debt letters of credit maintained to provide credit support for certain transactions as requested by third parties."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "__________",
+      "text": "ComEd's commercial commitments as of December 31, 2017, representing commitments potentially triggered by future events, were as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "__________",
+      "text": "Expiration within\nTotal | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 and beyond\nLetters of credit (non-debt)(a) | $ | 2 | $ | 2 | $ | - | $ | - | $ | - | $ | - | $ | -\nSurety bonds(b) | 10 | 8 | 2 | - | - | - | -\nFinancing trust guarantees | 200 | - | - | - | - | - | 200\nTotal commercial commitments | $ | 212 | $ | 10 | $ | 2 | $ | - | $ | - | $ | - | $ | 200"
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "__________"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "__________",
+      "text": "(a) | Letters of credit (non-debt)-ComEd maintains non-debt letters of credit to provide credit support for certain transactions as requested by third parties."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "__________",
+      "text": "(b) | Surety bonds-Guarantees issued related to contract and commercial agreements, excluding bid bonds."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "__________",
+      "text": "PECO's commercial commitments as of December 31, 2017, representing commitments potentially triggered by future events, were as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "__________",
+      "text": "Expiration within\nTotal | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 and beyond\nSurety bonds(a) | $ | 9 | $ | 8 | $ | 1 | $ | - | $ | - | $ | - | $ | -\nFinancing trust guarantees | 178 | - | - | - | - | - | 178\nTotal commercial commitments | $ | 187 | $ | 8 | $ | 1 | $ | - | $ | - | $ | - | $ | 178"
+     },
+     {
+      "heading": true,
+      "ord": 23,
+      "text": "__________"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "__________",
+      "text": "(a) | Surety bonds-Guarantees issued related to contract and commercial agreements, excluding bid bonds."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "__________",
+      "text": "BGE's commercial commitments as of December 31, 2017, representing commitments potentially triggered by future events, were as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "__________",
+      "text": "Expiration within\nTotal | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 and beyond\nLetters of credit (non-debt)(a) | $ | 2 | $ | 2 | $ | - | $ | - | $ | - | $ | - | $ | -\nSurety bonds(b) | 11 | 10 | 1 | - | - | - | -\nTotal commercial commitments | $ | 13 | $ | 12 | $ | 1 | $ | - | $ | - | $ | - | $ | -"
+     },
+     {
+      "heading": true,
+      "ord": 27,
+      "text": "__________"
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "__________",
+      "text": "(a) | Letters of credit (non-debt)-BGE maintains non-debt letters of credit to provide credit support for certain transactions as requested by third parties."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "__________",
+      "text": "PHI commercial commitments (Successor) as of December 31, 2017, representing commitments potentially triggered by future events, were as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "__________",
+      "text": "Expiration within\nTotal | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 and beyond\nSurety bonds | $ | 63 | $ | 48 | $ | 15 | $ | - | $ | - | $ | - | $ | -\nGuaranteed lease residual values(a) | 21 | - | - | - | - | - | 21\nTotal commercial commitments | $ | 84 | $ | 48 | $ | 15 | $ | - | $ | - | $ | - | $ | 21"
+     },
+     {
+      "heading": true,
+      "ord": 31,
+      "text": "__________"
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "__________",
+      "text": "(a) Represents the maximum potential obligation in the event that the fair value of certain leased equipment and fleet vehicles is zero at the end of the maximum lease term. The maximum lease term associated with these assets ranges from 3 to 8 years. The maximum potential obligation at the end of the minimum lease term would be $56 million. The minimum lease term associated with these assets ranges from 1 to 4 years. Historically, payments under the guarantees have not been made and PHI believes the likelihood of payments being required under the guarantees is remote."
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "__________",
+      "text": "Pepco commercial commitments as of December 31, 2017, representing commitments potentially triggered by future events, were as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "__________",
+      "text": "Expiration within\nTotal | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 and beyond\nSurety bonds(a) | $ | 54 | $ | 41 | $ | 13 | $ | - | $ | - | $ | - | $ | -\nGuaranteed lease residual values(b) | 6 | - | - | - | - | - | 6\nTotal commercial commitments | $ | 60 | $ | 41 | $ | 13 | $ | - | $ | - | $ | - | $ | 6"
+     },
+     {
+      "heading": true,
+      "ord": 35,
+      "text": "__________"
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "__________",
+      "text": "(a) | Surety bonds-Guarantees issued related to contract and commercial agreements, excluding bid bonds."
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "__________",
+      "text": "(b) Represents the maximum potential obligation in the event that the fair value of certain leased equipment and fleet vehicles is zero at the end of the maximum lease term. The maximum lease term associated with these assets ranges from 3 to 8 years. The maximum potential obligation at the end of the minimum lease term would be $16 million. The minimum lease term associated with these assets ranges from 1 to 4 years. Historically, payments under the guarantees have not been made and PHI believes the likelihood of payments being required under the guarantees is remote."
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "__________",
+      "text": "DPL commercial commitments as of December 31, 2017, representing commitments potentially triggered by future events, were as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "__________",
+      "text": "Expiration within\nTotal | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 and beyond\nSurety bonds(a) | $ | 4 | $ | 3 | $ | 1 | $ | - | $ | - | $ | - | $ | -\nGuaranteed lease residual values(b) | 8 | - | - | - | - | - | 8\nTotal commercial commitments | $ | 12 | $ | 3 | $ | 1 | $ | - | $ | - | $ | - | $ | 8"
+     },
+     {
+      "heading": true,
+      "ord": 40,
+      "text": "__________"
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "__________",
+      "text": "(a) | Surety bonds-Guarantees issued related to contract and commercial agreements, excluding bid bonds."
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "__________",
+      "text": "(b) Represents the maximum potential obligation in the event that the fair value of certain leased equipment and fleet vehicles is zero at the end of the maximum lease term. The maximum lease term associated with these assets ranges from 3 to 8 years. The maximum potential obligation at the end of the minimum lease term would be $23 million. The minimum lease term associated with these assets ranges from 1 to 4 years. Historically, payments under the guarantees have not been made and PHI believes the likelihood of payments being required under the guarantees is remote."
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "__________",
+      "text": "ACE commercial commitments as of December 31, 2017, representing commitments potentially triggered by future events, were as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "__________",
+      "text": "Expiration within\nTotal | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 and beyond\nSurety bonds | $ | 4 | $ | 3 | $ | 1 | $ | - | $ | - | $ | - | $ | -\nGuaranteed lease residual values(a) | 6 | - | - | - | - | - | 6\nTotal commercial commitments | $ | 10 | $ | 3 | $ | 1 | $ | - | $ | - | $ | - | $ | 6"
+     },
+     {
+      "heading": true,
+      "ord": 45,
+      "text": "__________"
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "__________",
+      "text": "(a) Represents the maximum potential obligation in the event that the fair value of certain leased equipment and fleet vehicles is zero at the end of the maximum lease term. The maximum lease term associated with these assets ranges from 3 to 8 years. The maximum potential obligation at the end of the minimum lease term would be $15 million. The minimum lease term associated with these assets ranges from 1 to 4 years. Historically, payments under the guarantees have not been made and PHI believes the likelihood of payments being required under the guarantees is remote."
+     },
+     {
+      "heading": true,
+      "ord": 47,
+      "text": "Leases"
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "Leases",
+      "text": "Minimum future operating lease payments, including lease payments for contracted generation, vehicles, real estate, computers, rail cars, operating equipment and office equipment, as of December 31, 2017 were:"
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "Leases",
+      "text": "Successor\nExelon(a) | Generation(a) | ComEd(a)(c) | PECO(a)(c) | BGE(a)(c)(d)(e) | PHI(a) | Pepco(a) | DPL(a)(c) | ACE(a)\n2018 | $ | 188 | $ | 74 | $ | 7 | $ | 5 | $ | 34 | $ | 56 | $ | 8 | $ | 20 | $ | 9\n2019 | 129 | 29 | 6 | 5 | 34 | 42 | 7 | 10 | 8\n2020 | 147 | 47 | 4 | 5 | 34 | 44 | 6 | 13 | 8\n2021 | 142 | 48 | 4 | 5 | 32 | 40 | 5 | 12 | 7\n2022 | 119 | 46 | 2 | 5 | 17 | 39 | 4 | 12 | 6\nRemaining years | 787 | 573 | - | - | 19 | 194 | 8 | 54 | 19\nTotal minimum future lease payments | $ | 1,512 | $ | 817 | $ | 23 | $ | 25 | $ | 170 | $ | 415 | $ | 38 | $ | 121 | $ | 57"
+     },
+     {
+      "heading": true,
+      "ord": 50,
+      "text": "__________"
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "__________",
+      "text": "(a) | Includes amounts related to shared use land arrangements."
+     },
+     {
+      "heading": false,
+      "ord": 52,
+      "subheading": "__________",
+      "text": "(b) | Excludes Generation's contingent operating lease payments associated with contracted generation agreements."
+     },
+     {
+      "heading": false,
+      "ord": 53,
+      "subheading": "__________",
+      "text": "(c) Amounts related to certain real estate leases and railroad licenses effectively have indefinite payment periods. As a result, ComEd, PECO, BGE and DPL have excluded these payments from the remaining years as such amounts would not be meaningful. ComEd's, PECO's, BGE's and DPL's average annual obligation for these arrangements, included in each of the years 2018-2022, was $2 million, $5 million, $1 million and $2 million, respectively. Also includes amounts related to shared use land arrangements."
+     },
+     {
+      "heading": false,
+      "ord": 54,
+      "subheading": "__________",
+      "text": "(d) | Includes all future lease payments on a 99-year real estate lease that expires in 2106."
+     },
+     {
+      "heading": false,
+      "ord": 55,
+      "subheading": "__________",
+      "text": "(e) The BGE column above includes minimum future lease payments associated with a 6-year lease for the Baltimore City conduit system that became effective during the fourth quarter of 2016. BGE's total commitments under the lease agreement are $25 million, $26 million, $28 million , $28 million and $14 million related to years 2018, 2019, 2020, 2021and 2022, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 56,
+      "subheading": "__________",
+      "text": "The following table presents the Registrants' rental expense under operating leases for the years ended December 31, 2017, 2016 and 2015:"
+     },
+     {
+      "heading": false,
+      "ord": 57,
+      "subheading": "__________",
+      "text": "For the Year Ended December 31, | Exelon | Generation(a) | ComEd | PECO | BGE | Pepco | DPL | ACE\n2017 | $ | 709 | $ | 578 | $ | 9 | $ | 9 | $ | 32 | $ | 11 | $ | 16 | $ | 14\n2016 | 777 | 667 | 15 | 7 | 22 | 8 | 15 | 13\n2015 | 922 | 851 | 12 | 9 | 32 | 7 | 14 | 13"
+     },
+     {
+      "heading": false,
+      "ord": 58,
+      "subheading": "__________",
+      "text": "Successor | Predecessor\nFor the Year Ended December 31, 2017 | March 24, 2016 to December 31, 2016 | January 1, 2016 to March 23, 2016 | For the Year Ended December 31, 2015\nPHI\nRental expense under operating leases | $ | 63 | $ | 49 | $ | 12 | $ | 60"
+     },
+     {
+      "heading": true,
+      "ord": 59,
+      "text": "__________"
+     },
+     {
+      "heading": false,
+      "ord": 60,
+      "subheading": "__________",
+      "text": "(a) Includes contingent operating lease payments associated with contracted generation agreements that are not included in the minimum future operating lease payments table above. Payments made under Generation's contracted generation lease agreements totaled $508 million, $604 million and $798 million during 2017, 2016 and 2015, respectively. Excludes contract amortization associated with purchase accounting and contract acquisitions."
+     },
+     {
+      "heading": false,
+      "ord": 61,
+      "subheading": "__________",
+      "text": "For information regarding capital lease obligations, see Note 13-Debt and Credit Agreements."
+     },
+     {
+      "heading": true,
+      "ord": 62,
+      "text": "Nuclear Insurance"
+     },
+     {
+      "heading": false,
+      "ord": 63,
+      "subheading": "Nuclear Insurance",
+      "text": "Generation is subject to liability, property damage and other risks associated with major incidents at any of its nuclear stations. Generation has mitigated its financial exposure to these risks through insurance and other industry risk-sharing provisions."
+     },
+     {
+      "heading": false,
+      "ord": 64,
+      "subheading": "Nuclear Insurance",
+      "text": "The Price-Anderson Act was enacted to ensure the availability of funds for public liability claims arising from an incident at any of the U.S. licensed nuclear facilities and to limit the liability of nuclear reactor owners for such claims from any single incident. As of December 31, 2017, the current liability limit per incident is $13.4 billion and is subject to change to account for the effects of inflation and changes in the number of licensed reactors at least once every five years with the last adjustment effective September 10, 2013. In accordance with the Price-Anderson Act, Generation maintains financial protection at levels equal to the amount of liability insurance available from private sources through the purchase of private nuclear energy liability insurance for public liability claims that could arise in the event of an incident. Effective January 1, 2017, the required amount of nuclear energy liability insurance purchased is $450 million for each operating site. Claims exceeding that amount are covered through mandatory participation in a financial protection pool, as required by the Price Anderson-Act, which provides the additional $13.0 billion per incident in funds available for public liability claims. Participation in this secondary financial protection pool requires the operator of each reactor to fund its proportionate share of costs for any single incident that exceeds the primary layer of financial protection. Exelon's share of this secondary layer would be approximately $2.8 billion, however any amounts payable under this secondary layer would be capped at $420 million per year."
+     },
+     {
+      "heading": false,
+      "ord": 65,
+      "subheading": "Nuclear Insurance",
+      "text": "In addition, the U.S. Congress could impose revenue-raising measures on the nuclear industry to pay public liability claims exceeding the $13.4 billion limit for a single incident."
+     },
+     {
+      "heading": false,
+      "ord": 66,
+      "subheading": "Nuclear Insurance",
+      "text": "As part of the execution of the NOSA on April 1, 2014, Generation executed an Indemnity Agreement pursuant to which Generation agreed to indemnify EDF and its affiliates against third-party claims that may arise from any future nuclear incident (as defined in the Price-Anderson Act) in connection with the CENG nuclear plants or their operations. Exelon guarantees Generation's obligations under this indemnity. See Note 2 - Variable Interest Entities for additional information on Generation's operations relating to CENG."
+     },
+     {
+      "heading": false,
+      "ord": 67,
+      "subheading": "Nuclear Insurance",
+      "text": "Generation is required each year to report to the NRC the current levels and sources of property insurance that demonstrates Generation possesses sufficient financial resources to stabilize and decontaminate a reactor and reactor station site in the event of an accident. The property insurance maintained for each facility is currently provided through insurance policies purchased from NEIL, an industry mutual insurance company of which Generation is a member."
+     },
+     {
+      "heading": false,
+      "ord": 68,
+      "subheading": "Nuclear Insurance",
+      "text": "NEIL may declare distributions to its members as a result of favorable operating experience. In recent years NEIL has made distributions to its members, but Generation cannot predict the level of future distributions or if they will continue at all. Generation's portion of the distribution declared by NEIL is estimated to be $60 million for 2017, and was $21 million for 2016 and 2015. The distributions were recorded as a reduction to Operating and maintenance expense within Exelon and Generation's Consolidated Statements of Operations and Comprehensive Income."
+     },
+     {
+      "heading": false,
+      "ord": 69,
+      "subheading": "Nuclear Insurance",
+      "text": "Premiums paid to NEIL by its members are also subject to a potential assessment for adverse loss experience in the form of a retrospective premium obligation. NEIL has never assessed this retrospective premium since its formation in 1973, and Generation cannot predict the level of future assessments if any. The current maximum aggregate annual retrospective premium obligation for Generation is approximately $360 million. NEIL requires its members to maintain an investment grade credit rating or to ensure collectability of their annual retrospective premium obligation by providing a financial guarantee, letter of credit, deposit premium, or some other means of assurance."
+     },
+     {
+      "heading": false,
+      "ord": 70,
+      "subheading": "Nuclear Insurance",
+      "text": "NEIL provides \"all risk\" property damage, decontamination and premature decommissioning insurance for each station for losses resulting from damage to its nuclear plants, either due to accidents or acts of terrorism. If the decision is made to decommission the facility, a portion of the insurance proceeds will be allocated to a fund, which Generation is required by the NRC to maintain, to provide for decommissioning the facility. In the event of an insured loss, Generation is unable to predict the timing of the availability of insurance proceeds to Generation and the amount of such proceeds that would be available. In the event that one or more acts of terrorism cause accidental property damage within a twelve-month period from the first accidental property damage under one or more policies for all insured plants, the maximum recovery by Exelon will be an aggregate of $3.2 billion plus such additional amounts as the insurer may recover for all such losses from reinsurance, indemnity and any other source, applicable to such losses."
+     },
+     {
+      "heading": false,
+      "ord": 71,
+      "subheading": "Nuclear Insurance",
+      "text": "For its insured losses, Generation is self-insured to the extent that losses are within the policy deductible or exceed the amount of insurance maintained. Uninsured losses and other expenses, to the extent not recoverable from insurers or the nuclear industry, could also be borne by Generation. Any such losses could have a material adverse effect on Exelon's and Generation's financial conditions, results of operations and cash flows."
+     },
+     {
+      "heading": true,
+      "ord": 72,
+      "text": "Spent Nuclear Fuel Obligation"
+     },
+     {
+      "heading": false,
+      "ord": 73,
+      "subheading": "Spent Nuclear Fuel Obligation",
+      "text": "Under the NWPA, the DOE is responsible for the development of a geologic repository for and the disposal of SNF and high-level radioactive waste. As required by the NWPA, Generation is a party to contracts with the DOE (Standard Contracts) to provide for disposal of SNF from Generation's nuclear generating stations. In accordance with the NWPA and the Standard Contracts, Generation historically had paid the DOE one mill ($0.001) per kWh of net nuclear generation for the cost of SNF disposal. On November 19, 2013, the D.C. Circuit Court ordered the DOE to submit to Congress a proposal to reduce the current SNF disposal fee to zero, unless and until there is a viable disposal program. On May 9, 2014, the DOE notified Generation that the SNF disposal fee remained in effect through May 15, 2014, after which time the fee was set to zero. As a result, for the year ended December 31, 2017, 2016 and 2015, Generation did not incur any expense in SNF disposal fees. Until a new fee structure is in effect, Exelon and Generation will not accrue any further costs related to SNF disposal fees. This fee may be adjusted prospectively to ensure full cost recovery. The NWPA and the Standard Contracts required the DOE to begin taking possession of SNF generated by nuclear generating units by no later than January 31, 1998. The DOE, however, failed to meet that deadline and its performance has been, and is expected to be, delayed significantly."
+     },
+     {
+      "heading": false,
+      "ord": 74,
+      "subheading": "Spent Nuclear Fuel Obligation",
+      "text": "The 2010 Federal budget (which became effective October 1, 2009) eliminated almost all funding for the creation of the Yucca Mountain repository while the Obama Administration devised a new strategy for long-term SNF management. The Blue Ribbon Commission (BRC) on America's Nuclear Future, appointed by the U.S. Energy Secretary, released a report on January 26, 2012, detailing comprehensive recommendations for creating a safe, long-term solution for managing and disposing of the nation's SNF and high-level radioactive waste."
+     },
+     {
+      "heading": false,
+      "ord": 75,
+      "subheading": "Spent Nuclear Fuel Obligation",
+      "text": "In early 2013, the DOE issued an updated \"Strategy for the Management and Disposal of Used Nuclear Fuel and High-Level Radioactive Waste\" in response to the BRC recommendations. This strategy included a consolidated interim storage facility that was planned to be operational in 2025. However, due to continued delays on the part of the DOE, Generation currently assumes the DOE will begin accepting SNF in 2030 and uses that date for purposes of estimating the nuclear decommissioning asset retirement obligations. The SNF acceptance date assumption is based on management's estimates of the amount of time required for DOE to select a site location and develop the necessary infrastructure for long-term SNF storage."
+     },
+     {
+      "heading": false,
+      "ord": 76,
+      "subheading": "Spent Nuclear Fuel Obligation",
+      "text": "In August 2004, Generation and the DOJ, in close consultation with the DOE, reached a settlement under which the government agreed to reimburse Generation, subject to certain damage limitations based on the extent of the government's breach, for costs associated with storage of SNF at Generation's nuclear stations pending the DOE's fulfillment of its obligations. Generation's settlement agreement does not include FitzPatrick and FitzPatrick does not currently have a settlement agreement in place. Calvert Cliffs, Ginna and Nine Mile Point each have separate settlement agreements in place with the DOE which were extended during 2017 to provide for the reimbursement of SNF storage costs through December 31, 2019. Generation submits annual reimbursement requests to the DOE for costs associated with the storage of SNF. In all cases, reimbursement requests are made only after costs are incurred and only for costs resulting from DOE delays in accepting the SNF."
+     },
+     {
+      "heading": false,
+      "ord": 77,
+      "subheading": "Spent Nuclear Fuel Obligation",
+      "text": "Under the settlement agreements, Generation has received cumulative cash reimbursements for costs incurred as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 78,
+      "subheading": "Spent Nuclear Fuel Obligation",
+      "text": "Total | Net(a)\nCumulative cash reimbursements(b) | $ | 1,167 | $ | 1,006"
+     },
+     {
+      "heading": true,
+      "ord": 79,
+      "text": "__________"
+     },
+     {
+      "heading": false,
+      "ord": 80,
+      "subheading": "__________",
+      "text": "(a) | Total after considering amounts due to co-owners of certain nuclear stations and to the former owner of Oyster Creek."
+     },
+     {
+      "heading": false,
+      "ord": 81,
+      "subheading": "__________",
+      "text": "(b) | Includes $53 and $49, respectively, for amounts received since April 1, 2014, for costs incurred under the CENG DOE Settlement Agreements prior to the consolidation of CENG."
+     },
+     {
+      "heading": false,
+      "ord": 82,
+      "subheading": "__________",
+      "text": "As of December 31, 2017 and 2016, the amount of SNF storage costs for which reimbursement has been or will be requested from the DOE under the DOE settlement agreements is as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 83,
+      "subheading": "__________",
+      "text": "December 31, 2017 | December 31, 2016\nDOE receivable - current(a) | $ | 94 | $ | 109\nDOE receivable - noncurrent(b) | 15 | 15\nAmounts owed to co-owners(a)(c) | (11 | ) | (13 | )"
+     },
+     {
+      "heading": true,
+      "ord": 84,
+      "text": "__________"
+     },
+     {
+      "heading": false,
+      "ord": 85,
+      "subheading": "__________",
+      "text": "(a) | Recorded in Accounts receivable, other."
+     },
+     {
+      "heading": true,
+      "ord": 86,
+      "text": "(b) | Recorded in Deferred debits and other assets, other"
+     },
+     {
+      "heading": false,
+      "ord": 87,
+      "subheading": "(b) | Recorded in Deferred debits and other assets, other",
+      "text": "(c) Non-CENG amounts owed to co-owners are recorded in Accounts receivable, other. CENG amounts owed to co-owners are recorded in Accounts payable. Represents amounts owed to the co-owners of Peach Bottom, Quad Cities, and Nine Mile Point Unit 2 generating facilities."
+     },
+     {
+      "heading": false,
+      "ord": 88,
+      "subheading": "(b) | Recorded in Deferred debits and other assets, other",
+      "text": "The Standard Contracts with the DOE also required the payment to the DOE of a one-time fee applicable to nuclear generation through April 6, 1983. The fee related to the former PECO units has been paid. Pursuant to the Standard Contracts, ComEd previously elected to defer payment of the one-time fee of $277 million for its units (which are now part of Generation), with interest to the date of payment, until just prior to the first delivery of SNF to the DOE. The unfunded liabilities for SNF disposal costs, including the one-time fee, were transferred to Generation as part of Exelon's 2001 corporate restructuring. A prior owner of FitzPatrick also elected to defer payment of the one-time fee of $34 million for the FitzPatrick unit. As part of the FitzPatrick acquisition on March 31, 2017, Generation assumed a SNF liability for the DOE one-time fee obligation with interest related to FitzPatrick along with an offsetting asset for the contractual right to reimbursement from NYPA, a prior owner of FitzPatrick, for amounts paid for the FitzPatrick DOE one-time fee obligation. The amounts were recorded at fair value. See Note 4 - Mergers, Acquisitions and Dispositions for additional information on the FitzPatrick acquisition. As of December 31, 2017 and 2016, the SNF liability for the one-time fee with interest was $1,147 million and $1,024 million, respectively, which is included in Exelon's and Generation's Consolidated Balance Sheets. Interest for Exelon's and Generation's SNF liabilities accrues at the 13-week Treasury Rate. The 13-week Treasury Rate in effect, for calculation of the interest accrual at December 31, 2017, was 1.149%. The outstanding one-time fee obligations for the Nine Mile Point, Ginna, Oyster Creek and TMI units remain with the former owners. The Clinton and Calvert Cliffs units have no outstanding obligation. See Note 11 - Fair Value of Financial Assets and Liabilities for additional information."
+     },
+     {
+      "heading": true,
+      "ord": 89,
+      "text": "Environmental Remediation Matters"
+     },
+     {
+      "heading": false,
+      "ord": 90,
+      "subheading": "Environmental Remediation Matters",
+      "text": "General. The Registrants' operations have in the past, and may in the future, require substantial expenditures to comply with environmental laws. Additionally, under Federal and state environmental laws, the Registrants are generally liable for the costs of remediating environmental contamination of property now or formerly owned by them and of property contaminated by hazardous substances generated by them. The Registrants own or lease a number of real estate parcels, including parcels on which their operations or the operations of others may have resulted in contamination by substances that are considered hazardous under environmental laws. In addition, the Registrants are currently involved in a number of proceedings relating to sites where hazardous substances have been deposited and may be subject to additional proceedings in the future. Unless otherwise disclosed, the Registrants cannot reasonably estimate whether they will incur significant liabilities for additional investigation and remediation costs at these or additional sites identified by the Registrants, environmental agencies or others, or whether such costs will be recoverable from third parties, including customers. Additional costs could have a material, unfavorable impact on the Registrants' financial conditions, results of operations and cash flows."
+     },
+     {
+      "heading": true,
+      "ord": 91,
+      "text": "MGP Sites"
+     },
+     {
+      "heading": false,
+      "ord": 92,
+      "subheading": "MGP Sites",
+      "text": "ComEd, PECO, BGE and DPL have identified sites where former MGP activities have or may have resulted in actual site contamination. For almost all of these sites, there are additional PRPs that may share responsibility for the ultimate remediation of each location."
+     },
+     {
+      "heading": false,
+      "ord": 93,
+      "subheading": "MGP Sites",
+      "text": "* ComEd has identified 42 sites, 19 of which have been remediated and approved by the Illinois EPA or the U.S. EPA and 23 that are currently under some degree of active study and/or remediation. ComEd expects the majority of the remediation at these sites to continue through at least 2022."
+     },
+     {
+      "heading": false,
+      "ord": 94,
+      "subheading": "MGP Sites",
+      "text": "* PECO has identified 26 sites, 17 of which have been remediated in accordance with applicable PA DEP regulatory requirements and 9 that are currently under some degree of active study and/or remediation. PECO expects the majority of the remediation at these sites to continue through at least 2022."
+     },
+     {
+      "heading": false,
+      "ord": 95,
+      "subheading": "MGP Sites",
+      "text": "* BGE has identified 13 former gas manufacturing or purification sites, 11 of which the remediation has been completed and approved by the MDE and 2 that require some level of remediation and/or ongoing monitoring. BGE has determined that a loss associated with these sites is probable and has recorded an estimated liability, which is included in the table below. However, it is reasonably possible that BGE's cost of remediation for one of its sites could be up to $13 million."
+     },
+     {
+      "heading": false,
+      "ord": 96,
+      "subheading": "MGP Sites",
+      "text": "* DPL has identified 3 sites, 2 of which remediation has been completed and approved by the MDE or the Delaware Department of Natural Resources and Environmental Control. The remaining site is under study and the required cost at the site is not expected to be material."
+     },
+     {
+      "heading": false,
+      "ord": 97,
+      "subheading": "MGP Sites",
+      "text": "The historical nature of the MGP sites and the fact that many of the sites have been buried and built over, impacts the ability to determine a precise estimate of the ultimate costs prior to initial sampling and determination of the exact scope and method of remedial activity. Management determines its best estimate of remediation costs using all available information at the time of each study, including probabilistic and deterministic modeling for ComEd and PECO, and the remediation standards currently required by the applicable state environmental agency. Prior to completion of any significant clean up, each site remediation plan is approved by the appropriate state environmental agency."
+     },
+     {
+      "heading": false,
+      "ord": 98,
+      "subheading": "MGP Sites",
+      "text": "ComEd, pursuant to an ICC order, and PECO, pursuant to settlements of natural gas distribution rate cases with the PAPUC, are currently recovering environmental remediation costs of former MGP facility sites through customer rates. See Note 3 - Regulatory Matters for additional information regarding the associated regulatory assets. While BGE and DPL do not have riders for MGP clean-up costs, they have historically received recovery of actual clean-up costs in distribution rates."
+     },
+     {
+      "heading": false,
+      "ord": 99,
+      "subheading": "MGP Sites",
+      "text": "As of December 31, 2017 and 2016, the Registrants had accrued the following undiscounted amounts for environmental liabilities in Other current liabilities and Other deferred credits and other liabilities within their respective Consolidated Balance Sheets:"
+     },
+     {
+      "heading": false,
+      "ord": 100,
+      "subheading": "MGP Sites",
+      "text": "December 31, 2017 | Total environmental investigation and remediation reserve | Portion of total related to MGP investigation and remediation\nExelon | $ | 466 | $ | 315\nGeneration | 117 | -\nComEd | 285 | 283\nPECO | 30 | 28\nBGE | 5 | 4\nPHI | 29 | -\nPepco | 27 | -\nDPL | 1 | -\nACE | 1 | -"
+     },
+     {
+      "heading": false,
+      "ord": 101,
+      "subheading": "MGP Sites",
+      "text": "December 31, 2016 | Total environmental investigation and remediation reserve | Portion of total related to MGP investigation and remediation\nExelon | $ | 429 | $ | 325\nGeneration | 72 | -\nComEd | 292 | 291\nPECO | 33 | 31\nBGE | 2 | 2\nPHI | 30 | 1\nPepco | 27 | -\nDPL | 2 | 1\nACE | 1 | -"
+     },
+     {
+      "heading": false,
+      "ord": 102,
+      "subheading": "MGP Sites",
+      "text": "During the third quarter of 2017, ComEd, PECO, BGE and DPL completed an annual study of their future estimated MGP remediation requirements. The study resulted in a $13 million and $2 million increase to environmental liabilities and related regulatory assets for ComEd and PECO, respectively, and no change at BGE and DPL."
+     },
+     {
+      "heading": true,
+      "ord": 103,
+      "text": "Solid and Hazardous Waste"
+     },
+     {
+      "heading": false,
+      "ord": 104,
+      "subheading": "Solid and Hazardous Waste",
+      "text": "Cotter Corporation. The EPA has advised Cotter Corporation (Cotter), a former ComEd subsidiary, that it is potentially liable in connection with radiological contamination at a site known as the West Lake Landfill in Missouri. In 2000, ComEd sold Cotter to an unaffiliated third-party. As part of the sale, ComEd agreed to indemnify Cotter for any liability arising in connection with the West Lake Landfill. In connection with Exelon's 2001 corporate restructuring, this responsibility to indemnify Cotter was transferred to Generation. On May 29, 2008, the EPA issued a Record of Decision (ROD) approving a landfill cover remediation approach. By letter dated January 11, 2010, the EPA requested that the PRPs perform a supplemental feasibility study for a remediation alternative that would involve complete excavation of the radiological contamination. On September 30, 2011, the PRPs submitted the supplemental feasibility study to the EPA for review. Since June 2012, the EPA has requested that the PRPs perform a series of additional analyses and groundwater and soil sampling as part of the supplemental feasibility study. This further analysis was focused on a partial excavation remedial option. The PRPs provided the draft final Remedial Investigation and Feasibility Study (RI/FS) to the EPA in January 2018, which formed the basis for EPA's proposed remedy selection, as further discussed below. There are currently three PRPs participating in the West Lake Landfill remediation proceeding. Investigation by Generation has identified a number of other parties who also may be PRPs and could be liable to contribute to the final remedy. Further investigation is ongoing. As of December 31, 2016, Generation had previously recorded an estimated liability for its anticipated share of a landfill cover remedy, which at the time was estimated to cost approximately $90 million in total."
+     },
+     {
+      "heading": false,
+      "ord": 105,
+      "subheading": "Solid and Hazardous Waste",
+      "text": "On February 1, 2018, the EPA announced its proposed remedy involving partial excavation of the site with an enhanced landfill cover. The proposed remedy will be open for public comment through March 22, 2018 and Generation currently expects that a ROD will be issued during the third quarter of 2018. Thereafter, the EPA will seek to enter into a Consent Decree with the PRPs to effectuate the remedy, which Generation currently expects will occur in late 2018 or early 2019. The estimated cost of the remedy, taking into account the current EPA technical requirements and the total costs expected to be incurred by the PRPs in fully executing the remedy, is approximately $340 million, including cost escalation on an undiscounted basis, which would be allocated among the final group of PRPs. Generation has determined that a loss associated with the EPA's partial excavation and enhanced landfill cover remedy is probable and has recorded a liability as of December 31, 2017, included in the table above, that reflects management's best estimate of Cotter's allocable share of the ultimate cost for the entire remediation effort. Given the joint and several nature of this liability, the magnitude of Generation's ultimate liability will depend on the actual costs incurred to implement the ultimate required remediation remedy as well as on the nature and terms of any cost-sharing arrangements with the final group of PRPs. Therefore, it is reasonably possible that the ultimate cost and Generation's associated allocable share recorded as of December 31, 2017, could differ significantly once these uncertainties are resolved, which could have a material impact on Exelon's and Generation's future financial conditions, results of operations and cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 106,
+      "subheading": "Solid and Hazardous Waste",
+      "text": "On January 16, 2018, the PRPs were advised by the EPA that it will begin an additional investigation and evaluation of groundwater conditions at the West Lake Landfill. The PRPs have been provided with a draft statement of work that will form the basis of an Administrative Settlement Agreement and Order on Consent for the performance by the PRPs of the groundwater RI/FS and reimbursement of EPA's oversight costs. The purposes of this new RI/FS are to define the nature and extent of any groundwater contamination from the West Lake Landfill site, determine the potential risk posed to human health and the environment, and evaluate remedial alternatives. Generation estimates the undiscounted cost for the groundwater RI/FS for West Lake to be approximately $20 million and Generation has recorded a liability as of December 31, 2017, included in the table above, that reflects management's best estimate of Cotter's allocable share of the cost among the PRPs. At this time Generation cannot predict the likelihood or the extent to which, if any, remediation activities will be required and cannot estimate a reasonably possible range of loss for response costs beyond those associated with the RI/FS component. It is reasonably possible, however, that resolution of this matter could have a material, unfavorable impact on Exelon's and Generation's future results of operations and cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 107,
+      "subheading": "Solid and Hazardous Waste",
+      "text": "During December 2015, the EPA took two actions related to the West Lake Landfill designed to abate what it termed as imminent and dangerous conditions at the landfill. The first involved installation by the PRPs of a non-combustible surface cover to protect against surface fires in areas where radiological materials are believed to have been disposed. Generation has accrued what it believes to be an adequate amount to cover its anticipated liability for this interim action, and the work is expected to be completed in 2018. The second action involved EPA's public statement that it will require the PRPs to construct a barrier wall in an adjacent landfill to prevent a subsurface fire from spreading to those areas of the West Lake Landfill where radiological materials are believed to have been disposed. At this time, Generation believes that the requirement to build a barrier wall is remote in light of other technologies that have been employed by the adjacent landfill owner. Finally, one of the other PRPs, the landfill owner and operator of the adjacent landfill, has indicated that it will be making a contribution claim against Cotter for costs that it has incurred to prevent the subsurface fire from spreading to those areas of the West Lake Landfill where radiological materials are believed to have been disposed. At this time, Exelon and Generation do not possess sufficient information to assess this claim and therefore are unable to estimate a range of loss, if any. As such, no liability has been recorded for the potential contribution claim. It is reasonably possible, however, that resolution of this matter could have a material, unfavorable impact on Exelon's and Generation's financial conditions, results of operations and cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 108,
+      "subheading": "Solid and Hazardous Waste",
+      "text": "On August 8, 2011, Cotter was notified by the DOJ that Cotter is considered a PRP with respect to the government's clean-up costs for contamination attributable to low level radioactive residues at a former storage and reprocessing facility named Latty Avenue near St. Louis, Missouri. The Latty Avenue site is included in ComEd's indemnification responsibilities discussed above as part of the sale of Cotter. The radioactive residues had been generated initially in connection with the processing of uranium ores as part of the U.S. Government's Manhattan Project. Cotter purchased the residues in 1969 for initial processing at the Latty Avenue facility for the subsequent extraction of uranium and metals. In 1976, the NRC found that the Latty Avenue site had radiation levels exceeding NRC criteria for decontamination of land areas. Latty Avenue was investigated and remediated by the United States Army Corps of Engineers pursuant to funding under FUSRAP. The DOJ has not yet formally advised the PRPs of the amount that it is seeking, but it is believed to be approximately $90 million from all PRPs. The DOJ and the PRPs agreed to toll the statute of limitations until August 2018 so that settlement discussions could proceed. Generation has determined that a loss associated with this matter is probable under its indemnification agreement with Cotter and has recorded an estimated liability, which is included in the table above."
+     },
+     {
+      "heading": false,
+      "ord": 109,
+      "subheading": "Solid and Hazardous Waste",
+      "text": "Commencing in February 2012, a number of lawsuits have been filed in the U.S. District Court for the Eastern District of Missouri. Among the defendants were Exelon, Generation and ComEd, all of which were subsequently dismissed from the case, as well as Cotter, which remains a defendant. The suits allege that individuals living in the North St. Louis area developed some form of cancer or other serious illness due to Cotter's negligent or reckless conduct in processing, transporting, storing, handling and/or disposing of radioactive materials. Plaintiffs are asserting public liability claims under the Price-Anderson Act. Their state law claims for negligence, strict liability, emotional distress, and medical monitoring have been dismissed. The complaints do not contain specific damage claims. In the event of a finding of liability against Cotter, it is reasonably possible that Generation would be financially responsible due to its indemnification responsibilities of Cotter described above. The court has dismissed a number of the lawsuits as untimely, and that ruling is currently on appeal. Pre-trial motions and discovery are proceeding in the remaining cases and a pre-trial scheduling order has been filed with the court. At this stage of the litigation, Generation cannot estimate a range of loss, if any. As such, no liability has been recorded for these lawsuits."
+     },
+     {
+      "heading": false,
+      "ord": 110,
+      "subheading": "Solid and Hazardous Waste",
+      "text": "Benning Road Site. In September 2010, PHI received a letter from EPA identifying the Benning Road site as one of six land-based sites potentially contributing to contamination of the lower Anacostia River. A portion of the site was formerly the location of a Pepco Energy Services electric generating facility. That generating facility was deactivated in June 2012 and plant structure demolition was completed in July 2015. The remaining portion of the site consists of a Pepco transmission and distribution service center that remains in operation. In December 2011, the U.S. District Court for the District of Columbia approved a Consent Decree entered into by Pepco and Pepco Energy Services with the DOEE, which requires Pepco and Pepco Energy Services to conduct a Remediation Investigation (RI)/ Feasibility Study (FS) for the Benning Road site and an approximately 10 to 15-acre portion of the adjacent Anacostia River. The RI/FS will form the basis for the remedial actions for the Benning Road site and for the Anacostia River sediment associated with the site. The Consent Decree does not obligate Pepco or Pepco Energy Services to pay for or perform any remediation work, but it is anticipated that DOEE will look to Pepco and Pepco Energy Services to assume responsibility for cleanup of any conditions in the river that are determined to be attributable to past activities at the Benning Road site. Pursuant to Exelon's March 23, 2016 acquisition of PHI, Pepco Energy Services was transferred to Generation."
+     },
+     {
+      "heading": false,
+      "ord": 111,
+      "subheading": "Solid and Hazardous Waste",
+      "text": "Since 2013, Pepco and Pepco Energy Services (now Generation) have been performing RI work and have submitted multiple draft RI reports to the DOEE. Once the RI work is completed, Pepco and Generation will issue a draft \"final\" RI report for review and comment by DOEE and the public. Pepco and Generation will then proceed to develop an FS to evaluate possible remedial alternatives for submission to DOEE. The Court has established a schedule for completion of the RI and FS, and approval by the DOEE, by May 6, 2019."
+     },
+     {
+      "heading": false,
+      "ord": 112,
+      "subheading": "Solid and Hazardous Waste",
+      "text": "Upon DOEE's approval of the final RI and FS Reports, Pepco and Generation will have satisfied their obligations under the Consent Decree. At that point, DOEE will prepare a Proposed Plan regarding further response actions. After considering public comment on the Proposed Plan, DOEE will issue a Record of Decision identifying any further response actions determined to be necessary."
+     },
+     {
+      "heading": false,
+      "ord": 113,
+      "subheading": "Solid and Hazardous Waste",
+      "text": "PHI, Pepco and Generation have determined that a loss associated with this matter is probable and have accrued an estimated liability, which is included in the table above."
+     },
+     {
+      "heading": false,
+      "ord": 114,
+      "subheading": "Solid and Hazardous Waste",
+      "text": "Anacostia River Tidal Reach. Contemporaneous with the Benning RI/FS being performed by Pepco and Generation, DOEE and certain federal agencies have been conducting a separate RI/FS focused on the entire tidal reach of the Anacostia River extending from just north of the Maryland-D.C. boundary line to the confluence of the Anacostia and Potomac Rivers. In March 2016, DOEE released a draft of the river-wide RI Report for public review and comment. The river-wide RI incorporated the results of the river sampling performed by Pepco and Pepco Energy Services as part of the Benning RI/FS, as well as similar sampling efforts conducted by owners of other sites adjacent to this segment of the river and supplemental river sampling conducted by DOEE's contractor. DOEE asked Pepco, along with parties responsible for other sites along the river, to participate in a \"Consultative Working Group\" to provide input into the process for future remedial actions addressing the entire tidal reach of the river and to ensure proper coordination with the other river cleanup efforts currently underway, including cleanup of the river segment adjacent to the Benning Road site resulting from the Benning RI/FS. Pepco responded that it will participate in the Consultative Working Group but its participation is not an acceptance of any financial responsibility beyond the work that will be performed at the Benning Road site described above. DOEE has advised the Consultative Working Group that the federal and DOEE authorities are conducting the remedial investigation and that a feasibility study of potential remedies is being prepared. DOEE currently is working under a statutorily mandated date to complete the Record of Decision selecting the final remedy for the project by June 30, 2018. However, on January 11, 2018 the DOEE requested at a hearing of the District of Columbia Council Committee of the Environment that this statutory deadline be extended until December 31, 2019 to reflect the time necessary to complete the investigation. A recommendation by the Committee to the DC Council is expected in the near future. The District of Columbia Council will make the final determination to extend the deadline. An appropriate liability for Pepco's share of investigation costs has been accrued and is included in the table above. Although Pepco has determined that it is probable that costs for remediation will be incurred, Pepco cannot estimate the reasonably possible range of loss at this time and no liability has been accrued for those future costs."
+     },
+     {
+      "heading": false,
+      "ord": 115,
+      "subheading": "Solid and Hazardous Waste",
+      "text": "Conectiv Energy Wholesale Power Generation Sites. In July 2010, PHI sold the wholesale power generation business of Conectiv Energy Holdings, Inc. and substantially all of its subsidiaries (Conectiv Energy) to Calpine Corporation (Calpine). Under New Jersey's Industrial Site Recovery Act (ISRA), the transfer of ownership triggered an obligation on the part of Conectiv Energy to remediate any environmental contamination at each of the nine Conectiv Energy generating facility sites located in New Jersey. Under the terms of the sale, Calpine has assumed responsibility for performing the ISRA-required remediation and for the payment of all related ISRA compliance costs up to $10 million. Predecessor PHI was obligated to indemnify Calpine for any ISRA compliance remediation costs in excess of $10 million. According to PHI's estimates, the costs of ISRA-required remediation activities at the nine generating facility sites located in New Jersey are in the range of approximately $7 million to $18 million, and predecessor PHI recorded an estimated liability for its share of the estimated clean-up costs. Pursuant to Exelon's March 2016 acquisition of PHI, the Conectiv Energy legal entity was transferred to Generation and the liability for Predecessor PHI's share of the estimated clean- up costs was also transferred to Generation and is included in the table above as a liability of Generation. The responsibility to indemnify Calpine is shared by PHI and Generation."
+     },
+     {
+      "heading": false,
+      "ord": 116,
+      "subheading": "Solid and Hazardous Waste",
+      "text": "Brandywine Fly Ash Disposal Site. In February 2013, Pepco received a letter from the MDE requesting that Pepco investigate the extent of waste on a Pepco right-of-way that traverses the Brandywine fly ash disposal site in Brandywine, Prince George's County, Maryland, owned by NRG Energy, Inc. (as successor to GenOn MD Ash Management, LLC) (NRG). In July 2013, while reserving its rights and related defenses under a 2000 agreement covering the sale of this site, Pepco indicated its willingness to investigate the extent of, and propose an appropriate closure plan to address, ash on the right-of-way. Pepco submitted a schedule for development of a closure plan to MDE on September 30, 2013 and, by letter dated October 18, 2013, MDE approved the schedule."
+     },
+     {
+      "heading": false,
+      "ord": 117,
+      "subheading": "Solid and Hazardous Waste",
+      "text": "Pepco has determined that a loss associated with this matter is probable and has recorded an estimated liability, which is included in the table above. Pepco believes that the costs incurred in this matter may be recoverable from NRG under the 2000 sale agreement, but has not recorded an associated receivable for any potential recovery."
+     },
+     {
+      "heading": true,
+      "ord": 118,
+      "text": "Litigation and Regulatory Matters"
+     },
+     {
+      "heading": true,
+      "ord": 119,
+      "text": "Asbestos Personal Injury Claims"
+     },
+     {
+      "heading": false,
+      "ord": 120,
+      "subheading": "Asbestos Personal Injury Claims",
+      "text": "Exelon and Generation. Generation maintains estimated liabilities for claims associated with asbestos-related personal injury actions in certain facilities that are currently owned by Generation or were previously owned by ComEd and PECO. The estimated liabilities are recorded on an undiscounted basis and exclude the estimated legal costs associated with handling these matters, which could be material."
+     },
+     {
+      "heading": false,
+      "ord": 121,
+      "subheading": "Asbestos Personal Injury Claims",
+      "text": "At December 31, 2017 and 2016, Generation had recorded estimated liabilities of approximately $78 million and $83 million, respectively, in total for asbestos-related bodily injury claims. As of December 31, 2017, approximately $21 million of this amount related to 230 open claims presented to Generation, while the remaining $57 million is for estimated future asbestos-related bodily injury claims anticipated to arise through 2050, based on actuarial assumptions and analyses, which are updated on an annual basis. On a quarterly basis, Generation monitors actual experience against the number of forecasted claims to be received and expected claim payments and evaluates whether adjustments to the estimated liabilities are necessary."
+     },
+     {
+      "heading": false,
+      "ord": 122,
+      "subheading": "Asbestos Personal Injury Claims",
+      "text": "On November 22, 2013, the Supreme Court of Pennsylvania held that the Pennsylvania Workers Compensation Act does not apply to an employee's disability or death resulting from occupational disease, such as diseases related to asbestos exposure, which manifests more than 300 weeks after the employee's last employment-based exposure, and that therefore the exclusivity provision of the Act does not preclude such employee from suing his or her employer in court. The Supreme Court's ruling reverses previous rulings by the Pennsylvania Superior Court precluding current and former employees from suing their employers in court, despite the fact that the same employee was not eligible for workers compensation benefits for diseases that manifest more than 300 weeks after the employee's last employment-based exposure to asbestos. Since the Pennsylvania Supreme Court's ruling in November 2013, Exelon, Generation, and PECO have experienced an increase in asbestos-related personal injury claims brought by former PECO employees, all of which have been accrued for on a claim by claim basis. Those additional claims are taken into account in projecting estimated future asbestos-related bodily injury claims."
+     },
+     {
+      "heading": false,
+      "ord": 123,
+      "subheading": "Asbestos Personal Injury Claims",
+      "text": "On November 4, 2015, the Illinois Supreme Court found that the provisions of the Illinois' Workers' Compensation Act and the Workers' Occupational Diseases Act barred an employee from bringing a direct civil action against an employer for latent diseases, including asbestos-related diseases that fall outside the 25-year limit of the statute of repose. The Illinois Supreme Court's ruling reversed previous rulings by the Illinois Court of Appeals, which initially ruled that the Illinois Worker's Compensation law should not apply in cases where the diagnosis of an asbestos related disease occurred after the 25-year maximum time period for filing a Worker's Compensation claim. As a result of this ruling, Exelon, Generation, and ComEd have not recorded an increase to the asbestos-related bodily injury liability as of December 31, 2017."
+     },
+     {
+      "heading": false,
+      "ord": 124,
+      "subheading": "Asbestos Personal Injury Claims",
+      "text": "There is a reasonable possibility that Exelon may have additional exposure to estimated future asbestos-related bodily injury claims in excess of the amount accrued and the increases could have a material unfavorable impact on Exelon's, Generation's and PECO's financial conditions, results of operations and cash flows."
+     },
+     {
+      "heading": true,
+      "ord": 125,
+      "text": "Fund Transfer Restrictions (Exelon, Generation, ComEd, PECO, BGE, Pepco, DPL and ACE)"
+     },
+     {
+      "heading": false,
+      "ord": 126,
+      "subheading": "Fund Transfer Restrictions (Exelon, Generation, ComEd, PECO, BGE, Pepco, DPL and ACE)",
+      "text": "Under applicable law, Exelon may borrow or receive an extension of credit from its subsidiaries. Under the terms of Exelon's intercompany money pool agreement, Exelon can lend to, but not borrow from the money pool."
+     },
+     {
+      "heading": false,
+      "ord": 127,
+      "subheading": "Fund Transfer Restrictions (Exelon, Generation, ComEd, PECO, BGE, Pepco, DPL and ACE)",
+      "text": "The Federal Power Act declares it to be unlawful for any officer or director of any public utility \"to participate in the making or paying of any dividends of such public utility from any funds properly included in capital account.\" What constitutes \"funds properly included in capital account\" is undefined in the Federal Power Act or the related regulations; however, FERC has consistently interpreted the provision to allow dividends to be paid as long as: (1) the source of the dividends is clearly disclosed; (2) the dividend is not excessive; and (3) there is no self-dealing on the part of corporate officials. While these restrictions may limit the absolute amount of dividends that a particular subsidiary may pay, Exelon does not believe these limitations are materially limiting because, under these limitations, the subsidiaries are allowed to pay dividends sufficient to meet Exelon's actual cash needs."
+     },
+     {
+      "heading": false,
+      "ord": 128,
+      "subheading": "Fund Transfer Restrictions (Exelon, Generation, ComEd, PECO, BGE, Pepco, DPL and ACE)",
+      "text": "Under Illinois law, ComEd may not pay any dividend on its stock unless, among other things, \"[its] earnings and earned surplus are sufficient to declare and pay same after provision is made for reasonable and proper reserves,\" or unless it has specific authorization from the ICC. ComEd has also agreed in connection with financings arranged through ComEd Financing III that it will not declare dividends on any shares of its capital stock in the event that: (1) it exercises its right to extend the interest payment periods on the subordinated debt securities issued to ComEd Financing III; (2) it defaults on its guarantee of the payment of distributions on the preferred trust securities of ComEd Financing III; or (3) an event of default occurs under the Indenture under which the subordinated debt securities are issued."
+     },
+     {
+      "heading": false,
+      "ord": 129,
+      "subheading": "Fund Transfer Restrictions (Exelon, Generation, ComEd, PECO, BGE, Pepco, DPL and ACE)",
+      "text": "PECO's Articles of Incorporation prohibit payment of any dividend on, or other distribution to the holders of, common stock if, after giving effect thereto, the capital of PECO represented by its common stock together with its retained earnings is, in the aggregate, less than the involuntary liquidating value of its then outstanding preferred securities. On May 1, 2013, PECO redeemed all outstanding preferred securities. As a result, the above ratio calculation is no longer applicable. Additionally, PECO may not declare dividends on any shares of its capital stock in the event that: (1) it exercises its right to extend the interest payment periods on the subordinated debentures, which were issued to PEC L.P. or PECO Trust IV; (2) it defaults on its guarantee of the payment of distributions on the Series D Preferred Securities of PEC L.P. or the preferred trust securities of PECO Trust IV; or (3) an event of default occurs under the Indenture under which the subordinated debentures are issued."
+     },
+     {
+      "heading": false,
+      "ord": 130,
+      "subheading": "Fund Transfer Restrictions (Exelon, Generation, ComEd, PECO, BGE, Pepco, DPL and ACE)",
+      "text": "BGE is subject to certain dividend restrictions established by the MDPSC. First, BGE was prohibited from paying a dividend on its common shares through the end of 2014. Second, BGE is prohibited from paying a dividend on its common shares if (a) after the dividend payment, BGE's equity ratio would be below 48% as calculated pursuant to the MDPSC's ratemaking precedents or (b) BGE's senior unsecured credit rating is rated by two of the three major credit rating agencies below investment grade. Finally, BGE must notify the MDPSC that it intends to declare a dividend on its common shares at least 30 days before such a dividend is paid."
+     },
+     {
+      "heading": false,
+      "ord": 131,
+      "subheading": "Fund Transfer Restrictions (Exelon, Generation, ComEd, PECO, BGE, Pepco, DPL and ACE)",
+      "text": "Pepco is subject to certain dividend restrictions established by settlements approved in Maryland and the District of Columbia. Pepco is prohibited from paying a dividend on its common shares if (a) after the dividend payment, Pepco's equity ratio would be 48% as equity levels are calculated under the ratemaking precedents of the commissions and the Board or (b) Pepco's senior unsecured credit rating is rated by one of the three major credit rating agencies below investment grade."
+     },
+     {
+      "heading": false,
+      "ord": 132,
+      "subheading": "Fund Transfer Restrictions (Exelon, Generation, ComEd, PECO, BGE, Pepco, DPL and ACE)",
+      "text": "DPL is subject to certain dividend restrictions established by settlements approved in Delaware and Maryland. DPL is prohibited from paying a dividend on its common shares if (a) after the dividend payment, DPL's equity ratio would be 48% as equity levels are calculated under the ratemaking precedents of the commissions and the Board or (b) DPL's senior unsecured credit rating is rated by one of the three major credit rating agencies below investment grade."
+     },
+     {
+      "heading": false,
+      "ord": 133,
+      "subheading": "Fund Transfer Restrictions (Exelon, Generation, ComEd, PECO, BGE, Pepco, DPL and ACE)",
+      "text": "ACE is subject to certain dividend restrictions established by settlements approved in New Jersey. ACE is prohibited from paying a dividend on its common shares if (a) after the dividend payment, ACE's equity ratio would be 48% as equity levels are calculated under the ratemaking precedents of the commissions and the Board or (b) ACE's senior unsecured credit rating is rated by one of the three major credit rating agencies below investment grade."
+     },
+     {
+      "heading": true,
+      "ord": 134,
+      "text": "Conduit Lease with City of Baltimore"
+     },
+     {
+      "heading": false,
+      "ord": 135,
+      "subheading": "Conduit Lease with City of Baltimore",
+      "text": "On September 23, 2015, the Baltimore City Board of Estimates approved an increase in annual rental fees for access to the Baltimore City underground conduit system effective November 1, 2015, from $12 million to $42 million, subject to an annual increase thereafter based on the Consumer Price Index. BGE subsequently entered into litigation with the City regarding the amount of and basis for establishing the conduit fee. On November 30, 2016, the Baltimore City Board of Estimates approved a settlement agreement entered into between BGE and the City to resolve the disputes and pending litigation related to BGE's use of and payment for the underground conduit system. As a result of the settlement, the parties have entered into a six-year lease that reduces the annual expense to $25 million in the first three years and caps the annual expense in the last three years to not more than $29 million. BGE recorded a decrease to Operating and maintenance expense in the fourth quarter of 2016 of approximately $28 million for the reversal of the previously higher fees accrued as well as the settlement of prior year disputed fee true-up amounts."
+     },
+     {
+      "heading": true,
+      "ord": 136,
+      "text": "Deere Wind Energy Assets"
+     },
+     {
+      "heading": false,
+      "ord": 137,
+      "subheading": "Deere Wind Energy Assets",
+      "text": "In 2013, Deere & Company (Deere) filed a lawsuit against Generation in the Delaware Superior Court relating to Generation's acquisition of the Deere wind energy assets. Under the purchase agreement, Deere was entitled to receive earn-out payments if certain specific wind projects already under development in Michigan met certain development and construction milestones following the sale. In the complaint, Deere sought to recover a $14 million earn-out payment associated with one such project, which was never completed. On June 2, 2016, the Delaware Superior Court entered summary judgment in favor of Deere. As a result, in the second quarter of 2016, Generation increased its accrued liability to $14 million. On January 17, 2017, Generation filed an appeal with the Delaware Supreme Court. On December 18, 2017, the Delaware Supreme Court reversed the Superior Court decision and entered final judgment in favor of Generation. As a result, in the fourth quarter of 2017, Generation reversed its previously established liability of $14 million."
+     },
+     {
+      "heading": true,
+      "ord": 138,
+      "text": "City of Everett Tax Increment Financing Agreement (Exelon)"
+     },
+     {
+      "heading": false,
+      "ord": 139,
+      "subheading": "City of Everett Tax Increment Financing Agreement (Exelon)",
+      "text": "On April 10, 2017, the City of Everett petitioned the Massachusetts Economic Assistance Coordinating Council (EACC) to revoke the 1999 tax increment financing agreement (TIF Agreement)"
+     },
+     {
+      "heading": false,
+      "ord": 140,
+      "subheading": "City of Everett Tax Increment Financing Agreement (Exelon)",
+      "text": "relating to Mystic 8 & 9 on the grounds that the total investment in Mystic 8 & 9 materially deviates from the investment set forth in the TIF Agreement. On October 31, 2017, a three-member panel of the EACC conducted an administrative hearing on the City's petition. On November 30, 2017, the hearing panel issued a tentative decision denying the City's petition, finding that there was no material misrepresentation that would justify revocation of the TIF Agreement. On December 13, 2017, the tentative decision was adopted by the full EACC. On January 12, 2018, the City filed a complaint in Massachusetts Superior Court requesting, among other things, that the court set aside the EACC's decision, grant the City's request to decertify the Project and the TIF Agreement, and award the City damages for alleged underpaid taxes over the period of the TIF Agreement. Generation vigorously contested the City's claims before the EACC and will continue to do so in the Massachusetts Superior Court proceeding. Generation continues to believe that the City's claim lacks merit. Accordingly, Generation has not recorded a liability for payment resulting from such a revocation, nor can Generation estimate a reasonably possible range of loss, if any, associated with any such revocation. Further, it is reasonably possible that property taxes assessed in future periods, including those following the expiration of the current TIF Agreement in 2019, could be material to Generation's results of operations and cash flows."
+     },
+     {
+      "heading": true,
+      "ord": 141,
+      "text": "General"
+     },
+     {
+      "heading": false,
+      "ord": 142,
+      "subheading": "General",
+      "text": "The Registrants are involved in various other litigation matters that are being defended and handled in the ordinary course of business. The assessment of whether a loss is probable or a reasonable possibility, and whether the loss or a range of loss is estimable, often involves a series of complex judgments about future events. The Registrants maintain accruals for such losses that are probable of being incurred and subject to reasonable estimation. Management is sometimes unable to estimate an amount or range of reasonably possible loss, particularly where (1) the damages sought are indeterminate, (2) the proceedings are in the early stages, or (3) the matters involve novel or unsettled legal theories. In such cases, there is considerable uncertainty regarding the timing or ultimate resolution of such matters, including a possible eventual loss."
+     },
+     {
+      "heading": true,
+      "ord": 143,
+      "text": "Income Taxes"
+     },
+     {
+      "heading": false,
+      "ord": 144,
+      "subheading": "Income Taxes",
+      "text": "See Note 14 - Income Taxes for information regarding the Registrants' income tax refund claims and certain tax positions, including the 1999 sale of fossil-generating assets."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "23. Commitments and Contingencies (All Registrants)",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1109357/000162828018001324/exc-20171231x10k.htm"
+ },
+ "terms_not_found": [
+  "$1.7m",
+  "dump",
+  "dundalk",
+  "sauer",
+  "superfund"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "EPA",
+  "filings_with_mention": 8,
+  "first_mention": {
+   "accession": "0001193125-16-457652",
+   "filed_date": "2016-02-10",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "Sauer Dump. On May 30, 2012, BGE was notified by the U.S. EPA that it is considered a PRP at the Sauer Dump Superfund site in Dundalk, Maryland. The U.S. EPA offered BGE and three other PRPs the opportunity to conduct an environmental investigation and present cleanup recommendations at the site. In addition, the U.S. EPA is seeking recovery from the PRPs of $1.7 million for past cleanup and investigation costs at the site. On March 11, 2013, BGE and three other PRPs signed an Administrative Settlement Agreement and Order on Consent with the U.S. EPA which requires the PRPs to conduct a remedial investigation and feasibility study at the site to determine what, if any, are the appropriate and recommended cleanup activities for the site. The ultimate outcome of this proceeding is uncertain. Since the U.S. EPA has not selected a cleanup remedy and the allocation of the cleanup costs among the PRPs has not been determined, an estimate of the range of BGE's reasonably possible loss, if any, cannot be determined.",
+   "paragraph_id": "par_ec7842e0ded494b7",
+   "paragraph_text": "Sauer Dump. On May 30, 2012, BGE was notified by the U.S. EPA that it is considered a PRP at the Sauer Dump Superfund site in Dundalk, Maryland. The U.S. EPA offered BGE and three other PRPs the opportunity to conduct an environmental investigation and present cleanup recommendations at the site. In addition, the U.S. EPA is seeking recovery from the PRPs of $1.7 million for past cleanup and investigation costs at the site. On March 11, 2013, BGE and three other PRPs signed an Administrative Settlement Agreement and Order on Consent with the U.S. EPA which requires the PRPs to conduct a remedial investigation and feasibility study at the site to determine what, if any, are the appropriate and recommended cleanup activities for the site. The ultimate outcome of this proceeding is uncertain. Since the U.S. EPA has not selected a cleanup remedy and the allocation of the cleanup costs among the PRPs has not been determined, an estimate of the range of BGE's reasonably possible loss, if any, cannot be determined.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312516457652/d129102d10k.htm"
+  },
+  "id": "inq_505b188f6acde0ec",
+  "last_mention": [
+   {
+    "accession": "0001628280-17-010625",
+    "filed_date": "2017-11-02",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "Sauer Dump. On May 30, 2012, BGE was notified by the U.S. EPA that it is considered a PRP at the Sauer Dump Superfund site in Dundalk, Maryland. The U.S. EPA offered BGE and three other PRPs the opportunity to conduct an environmental investigation and present cleanup recommendations at the site. In addition, the U.S. EPA is seeking recovery from the PRPs for past cleanup and investigation costs at the site. On March 11, 2013, BGE and three other PRPs signed an Administrative Settlement Agreement and Order on Consent with the U.S. EPA which requires the PRPs to conduct a remedial investigation and feasibility study at the site to determine what, if any, are the appropriate and recommended cleanup activities for the site. Although the ultimate outcome of this proceeding is uncertain based on the information complied to date, BGE has developed an estimate of the range of the probable liability; such costs would be shared by the 4 identified PRPs. BGE has accrued an appropriate reserve for its share of the estimated liabilities that is included it in the table above. It is possible, however, that final resolution of this matter could have a material, unfavorable impact on BGE's future results of operations and cash flows.",
+    "paragraph_id": "par_3f51e7c7d5e5a235",
+    "paragraph_text": "Sauer Dump. On May 30, 2012, BGE was notified by the U.S. EPA that it is considered a PRP at the Sauer Dump Superfund site in Dundalk, Maryland. The U.S. EPA offered BGE and three other PRPs the opportunity to conduct an environmental investigation and present cleanup recommendations at the site. In addition, the U.S. EPA is seeking recovery from the PRPs for past cleanup and investigation costs at the site. On March 11, 2013, BGE and three other PRPs signed an Administrative Settlement Agreement and Order on Consent with the U.S. EPA which requires the PRPs to conduct a remedial investigation and feasibility study at the site to determine what, if any, are the appropriate and recommended cleanup activities for the site. Although the ultimate outcome of this proceeding is uncertain based on the information complied to date, BGE has developed an estimate of the range of the probable liability; such costs would be shared by the 4 identified PRPs. BGE has accrued an appropriate reserve for its share of the estimated liabilities that is included it in the table above. It is possible, however, that final resolution of this matter could have a material, unfavorable impact on BGE's future results of operations and cash flows.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1109357/000162828017010625/exc-2017930x10q.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 8,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA: Sauer Dump Superfund site"
+ },
+ "ticker": "EXC",
+ "truncated": false,
+ "verify_version": "1"
+}

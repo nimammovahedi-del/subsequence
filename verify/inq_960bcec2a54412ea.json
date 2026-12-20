@@ -1,0 +1,138 @@
+{
+ "cik": "0000815097",
+ "company_name": "Carnival Corp Ltd.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "affairs"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "costa"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "egyptian"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "environmental"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "egypt"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "misdemeanors"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "safaga"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000815097-18-000005",
+  "filed_date": "2018-01-29",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 438,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "As previously disclosed, on May 19, 2017, Holland America Line and Princess Cruises notified the National Oceanic and Atmospheric Administration (\"NOAA\") regarding discharges made by certain vessels in the recently expanded area of the National Marine Sanctuary in the Farallones Islands. NOAA continues to conduct an investigation. We believe the ultimate outcome will not have a material impact on our consolidated financial statements."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509718000005/a2017form10-kfrontpart.htm"
+ },
+ "terms_not_found": [
+  "affairs",
+  "costa",
+  "egyptian",
+  "environmental",
+  "egypt",
+  "misdemeanors",
+  "safaga"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "Egyptian Environmental Affairs Agency; Safaga Court of Misdemeanors",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0000815097-16-000030",
+   "filed_date": "2016-01-29",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "On December 28, 2014, the Egyptian Environmental Affairs Agency began an investigation into allegations that Costa neoClassica breached Egyptian environmental laws. We are conducting our own internal investigation into this matter.",
+   "paragraph_id": "par_9c543adc43b7d6f1",
+   "paragraph_text": "On December 28, 2014, the Egyptian Environmental Affairs Agency began an investigation into allegations that Costa neoClassica breached Egyptian environmental laws. We are conducting our own internal investigation into this matter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509716000030/a2015form10-kfrontpart.htm"
+  },
+  "id": "inq_960bcec2a54412ea",
+  "last_mention": [
+   {
+    "accession": "0000815097-17-000001",
+    "filed_date": "2017-01-30",
+    "form": "10-K",
+    "kind": "legal_proceedings",
+    "matter_text": "As previously disclosed, in 2014 the Egyptian Environmental Affairs Agency began an investigation into allegations that the Costa neoClassica breached Egyptian environmental laws. The Safaga (Egypt) Court of Misdemeanors issued a ruling quantifying the alleged damages caused to the environment in an amount not material to our consolidated financial statements.",
+    "paragraph_id": "par_c715782a92201365",
+    "paragraph_text": "As previously disclosed, in 2014 the Egyptian Environmental Affairs Agency began an investigation into allegations that the Costa neoClassica breached Egyptian environmental laws. The Safaga (Egypt) Court of Misdemeanors issued a ruling quantifying the alleged damages caused to the environment in an amount not material to our consolidated financial statements.",
+    "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509717000001/a2016form10-kfrontpart.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Egyptian Environmental Affairs Agency: Costa neoClassica investigation"
+ },
+ "ticker": "CCL",
+ "truncated": false,
+ "verify_version": "1"
+}

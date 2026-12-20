@@ -1,0 +1,337 @@
+{
+ "cik": "0001524472",
+ "company_name": "Xylem Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$1.6m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "high"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "korea"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "seoul"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "solutions"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "south"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "We have received notification from the U.S. Environmental Protection Agency, and from similar state and foreign environmental agencies, that a number of sites formerly or currently owned and/or operated by Xylem or for which we are responsible under the Distribution Agreement, and other properties or water supplies that may be or have been impacted from those operations, contain disposed or recycled materials or wastes and require environmental investigation and/or remediation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "Our accrued liabilities for these environmental matters represent the best estimates related to the investigation and remediation of environmental media such as water, soil, soil vapor, air and structures, as well as related legal fees."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "water"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "From time to time claims may be asserted against Xylem alleging injury caused by any of our products resulting from asbestos exposure."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Pursuant to the Distribution Agreement among ITT Corporation (now ITT LLC), Exelis and Xylem, ITT Corporation (now ITT LLC) has an obligation to indemnify, defend and hold Xylem harmless for asbestos product liability matters, including settlements, judgments, and legal defense costs associated with all pending and future claims that may arise from past sales of ITT's legacy products."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "As part of our 2011 spin-off from our former parent, ITT Corporation (now ITT LLC), Exelis Inc. and Xylem will indemnify, defend and hold harmless each of the other parties with respect to such parties' assumed or retained liabilities under the Distribution Agreement and breaches of the Distribution Agreement or related spin agreements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "The former parent's indemnification obligations include asserted and unasserted asbestos and silica liability claims that relate to the presence or alleged presence of asbestos or silica in products manufactured, repaired or sold prior to October 31, 2011, the Distribution Date, subject to limited exceptions with respect to certain employee claims, or in the structure or material of any building or facility, subject to exceptions with respect to employee claims relating to Xylem buildings or facilities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Xylem has not recorded a liability for material matters for which we expect to be indemnified by the former parent or Exelis Inc. through the Distribution Agreement and we are not aware of any claims or other circumstances that would give rise to material payments from us under such indemnifications."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "We have received notification from the U.S. Environmental Protection Agency, and from similar state and foreign environmental agencies, that a number of sites formerly or currently owned and/or operated by Xylem or for which we are responsible under the Distribution Agreement, and other properties or water supplies that may be or have been impacted from those operations, contain disposed or recycled materials or wastes and require environmental investigation and/or remediation."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "xylem"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$550"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "550"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "korean"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001524472-18-000006",
+  "filed_date": "2018-02-23",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 567,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "From time to time we are involved in legal proceedings that are incidental to the operation of our businesses. These proceedings may seek remedies relating to environmental matters, intellectual property matters, acquisitions or divestitures, personal injury claims, employment and pension matters, government contract issues and commercial or contractual disputes. See Note 18, \"Commitments and Contingencies\", of the consolidated financial statements included in Item 8 of Part II of this 10-K for information regarding certain legal proceedings we are involved in."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 18"
+   },
+   {
+    "characters": 7016,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 21,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Legal Proceedings",
+      "text": "From time to time we are involved in legal proceedings that are incidental to the operation of our businesses. These proceedings may seek remedies relating to environmental matters, intellectual property matters, acquisitions or divestitures, personal injury claims, employment and pension matters, government contract issues and commercial or contractual disputes."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Legal Proceedings",
+      "text": "From time to time claims may be asserted against Xylem alleging injury caused by any of our products resulting from asbestos exposure. We believe there are numerous legal defenses available for such claims and would defend ourselves vigorously. Pursuant to the Distribution Agreement among ITT Corporation (now ITT LLC), Exelis and Xylem, ITT Corporation (now ITT LLC) has an obligation to indemnify, defend and hold Xylem harmless for asbestos product liability matters, including settlements, judgments, and legal defense costs associated with all pending and future claims that may arise from past sales of ITT's legacy products."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Legal Proceedings",
+      "text": "Although the ultimate outcome of any legal matter cannot be predicted with certainty, based on present information, including our assessment of the merits of the particular claims, we do not expect that any asserted or unasserted legal claims or proceedings, individually or in aggregate, will have a material adverse effect on our results of operations, or financial condition."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Legal Proceedings",
+      "text": "We have estimated and accrued $10 million and $11 million as of December 31, 2017 and 2016, respectively for these general legal matters."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Indemnifications"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Indemnifications",
+      "text": "As part of our 2011 spin-off from our former parent, ITT Corporation (now ITT LLC), Exelis Inc. and Xylem will indemnify, defend and hold harmless each of the other parties with respect to such parties' assumed or retained liabilities under the Distribution Agreement and breaches of the Distribution Agreement or related spin agreements. The former parent's indemnification obligations include asserted and unasserted asbestos and silica liability claims that relate to the presence or alleged presence of asbestos or silica in products manufactured, repaired or sold prior to October 31, 2011, the Distribution Date, subject to limited exceptions with respect to certain employee claims, or in the structure or material of any building or facility, subject to exceptions with respect to employee claims relating to Xylem buildings or facilities. The indemnification associated with pending and future asbestos claims does not expire. Xylem has not recorded a liability for material matters for which we expect to be indemnified by the former parent or Exelis Inc. through the Distribution Agreement and we are not aware of any claims or other circumstances that would give rise to material payments from us under such indemnifications. On May 29, 2015, Harris Inc. acquired Exelis. As the parent of Exelis, Harris Inc. is responsible for Exelis's indemnification obligations under the Distribution Agreement."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Guarantees",
+      "text": "We obtain certain stand-by letters of credit, bank guarantees and surety bonds from third-party financial institutions in the ordinary course of business when required under contracts or to satisfy insurance related requirements. As of December 31, 2017, the amount of stand-by letters of credit, bank guarantees and surety bonds was $240 million."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Environmental"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Environmental",
+      "text": "In the ordinary course of business, we are subject to federal, state, local, and foreign environmental laws and regulations. We are responsible, or are alleged to be responsible, for ongoing environmental investigation and remediation of sites in various countries. These sites are in various stages of investigation and/or remediation and in many of these proceedings our liability is considered de minimis. We have received notification from the U.S. Environmental Protection Agency, and from similar state and foreign environmental agencies, that a number of sites formerly or currently owned and/or operated by Xylem or for which we are responsible under the Distribution Agreement, and other properties or water supplies that may be or have been impacted from those operations, contain disposed or recycled materials or wastes and require environmental investigation and/or remediation. These sites include instances where we have been identified as a potentially responsible party under federal and state environmental laws and regulations."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Environmental",
+      "text": "Accruals for environmental matters are recorded on a site-by-site basis when it is probable that a liability has been incurred and the amount of the liability can be reasonably estimated, based on current law and existing technologies. Our accrued liabilities for these environmental matters represent the best estimates related to the investigation and remediation of environmental media such as water, soil, soil vapor, air and structures, as well as related legal fees. These estimates, and related accruals, are reviewed quarterly and updated for progress of investigation and remediation efforts and changes in facts and legal circumstances. Liabilities for these environmental expenditures are recorded on an undiscounted basis. We have estimated and accrued $4 million and $4 million as of December 31, 2017 and 2016, respectively, for environmental matters."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Environmental",
+      "text": "It is difficult to estimate the final costs of investigation and remediation due to various factors, including incomplete information regarding particular sites and other potentially responsible parties, uncertainty regarding the extent of investigation or remediation and our share, if any, of liability for such conditions, the selection of alternative remedial approaches, and changes in environmental standards and regulatory requirements. We believe the total amount accrued is reasonable based on existing facts and circumstances."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Operating Leases"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Operating Leases",
+      "text": "We lease certain offices, manufacturing buildings, machinery, computers and other equipment. We often pay maintenance, insurance and tax expense related to leased assets. Total rent expense for the three years ended December 31, 2017 was as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Operating Leases",
+      "text": "(in millions) | Total\n2017 | 70\n2016 | 63\n2015 | 59"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Operating Leases",
+      "text": "At December 31, 2017, we are obligated to make minimum rental payments under operating leases which are as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Operating Leases",
+      "text": "(in millions) | 2018 | 2019 | 2020 | 2021 | 2022 | Thereafter\nMinimum rental payments | $ | 65 | $ | 53 | $ | 42 | $ | 29 | $ | 23 | $ | 45"
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "Warranties"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Warranties",
+      "text": "We warrant numerous products, the terms of which vary widely. In general, we warrant products against defect and specific non-performance. Warranty expense was $28 million, $32 million, and $32 million for 2017, 2016 and 2015, respectively. The table below provides changes in the combined current and non-current product warranty accruals over each period."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Warranties",
+      "text": "(in millions) | 2017 | 2016\nWarranty accrual - January 1 | $ | 99 | $ | 33\nNet charges for product warranties in the period | 28 | 32\nSettlement of warranty claims | (48 | ) | (31 | )\nWarranty accrual acquired | - | 66\nForeign currency and other | 3 | (1 | )\nWarranty accrual - December 31 | $ | 82 | $ | 99"
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1524472/000152447218000006/xyl1231201710k.htm"
+ },
+ "terms_not_found": [
+  "$1.6m",
+  "high",
+  "korea",
+  "seoul",
+  "solutions",
+  "south",
+  "$550",
+  "550",
+  "korean"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "KFTC; Seoul High Court",
+  "filings_with_mention": 2,
+  "first_mention": {
+   "accession": "0001524472-16-000027",
+   "filed_date": "2016-02-26",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "On December 17, 2014, the Korea Fair Trade Commission (\"KFTC\") issued a written decision regarding an investigation into bid-rigging allegations against Xylem Water Solutions South Korea Co., Ltd. (\"Xylem South Korea\"), a subsidiary of Xylem Inc. The KFTC found that certain employees of Xylem South Korea had participated in activities that violated Korea's antitrust laws. Xylem South Korea was assessed a fine of approximately $1.6 million, and following criminal prosecution a minimal criminal penalty was imposed. In January 2015, Xylem South Korea paid the fine and filed an appeal of the KFTC's decision with the Seoul High Court.",
+   "paragraph_id": "par_99a2b6e8ddd08ccb",
+   "paragraph_text": "On December 17, 2014, the Korea Fair Trade Commission (\"KFTC\") issued a written decision regarding an investigation into bid-rigging allegations against Xylem Water Solutions South Korea Co., Ltd. (\"Xylem South Korea\"), a subsidiary of Xylem Inc. The KFTC found that certain employees of Xylem South Korea had participated in activities that violated Korea's antitrust laws. Xylem South Korea was assessed a fine of approximately $1.6 million, and following criminal prosecution a minimal criminal penalty was imposed. In January 2015, Xylem South Korea paid the fine and filed an appeal of the KFTC's decision with the Seoul High Court.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1524472/000152447216000027/xyl1231201510k.htm"
+  },
+  "id": "inq_e8c4d014f0477aa4",
+  "last_mention": [
+   {
+    "accession": "0001524472-17-000008",
+    "filed_date": "2017-02-23",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "On December 17, 2014, the Korea Fair Trade Commission (\"KFTC\") issued a written decision regarding an investigation into bid-rigging allegations against Xylem Water Solutions South Korea Co., Ltd. (\"Xylem South Korea\"), a subsidiary of Xylem Inc. The KFTC found that certain employees of Xylem South Korea had participated in activities that violated Korea's antitrust laws. Xylem South Korea was assessed a fine of approximately $1.6 million, and following criminal prosecution a minimal criminal penalty was imposed. After a series of appeals filed by both Xylem and the KFTC, the Korean Supreme Court ruled in December 2016 that a number of claims brought by the KFTC were barred by the applicable statute of limitations and Xylem's fine was reduced by approximately $550 thousand. This matter is now closed.",
+    "paragraph_id": "par_0760ccbef1ea169d",
+    "paragraph_text": "On December 17, 2014, the Korea Fair Trade Commission (\"KFTC\") issued a written decision regarding an investigation into bid-rigging allegations against Xylem Water Solutions South Korea Co., Ltd. (\"Xylem South Korea\"), a subsidiary of Xylem Inc. The KFTC found that certain employees of Xylem South Korea had participated in activities that violated Korea's antitrust laws. Xylem South Korea was assessed a fine of approximately $1.6 million, and following criminal prosecution a minimal criminal penalty was imposed. After a series of appeals filed by both Xylem and the KFTC, the Korean Supreme Court ruled in December 2016 that a number of claims brought by the KFTC were barred by the applicable statute of limitations and Xylem's fine was reduced by approximately $550 thousand. This matter is now closed.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1524472/000152447217000008/xyl1231201610k.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 2,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "KFTC: Xylem South Korea bid-rigging decision and appeal"
+ },
+ "ticker": "XYL",
+ "truncated": false,
+ "verify_version": "1"
+}

@@ -1,0 +1,819 @@
+{
+ "cik": "0000831001",
+ "company_name": "CITIGROUP INC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "bafin"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cgme"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 43,
+     "sentence": "Beginning in 2015, Citigroup, Citibank, CGMI, CGML and numerous other parties were named as defendants in a number of industry-wide putative class actions related to interest rate swap (IRS) trading."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 45,
+     "sentence": "Beginning in 2010, the SIPA trustee commenced actions against multiple Citi entities, including Citibank, Citicorp North America, Inc., and CGML, captioned PICARD v. CITIBANK, N.A., ET AL., seeking recovery of monies that originated at BLMIS and were allegedly received by the Citi entities as subsequent transferees."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 46,
+     "sentence": "In February 2022, the SIPA trustee filed an amended complaint against Citibank, Citicorp North America, Inc., and CGML."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 47,
+     "sentence": "Beginning in 2010, the British Virgin Islands liquidators of Fairfield Sentry Limited, whose assets were invested with BLMIS, commenced multiple actions against CGML, Citibank (Switzerland) AG, Citibank, NA London, Citivic Nominees Ltd., Cititrust Bahamas Ltd., and Citibank Korea Inc.,"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 49,
+     "sentence": "In August 2022, the United States District Court for the Southern District of New York affirmed various decisions of the bankruptcy court, which dismissed claims against CGML, Citibank (Switzerland) AG, Citibank, NA London, Citivic Nominees Ltd., Cititrust Bahamas Ltd., and Citibank Korea Inc., and permitted a single claim against Citibank, NA London, CGML, Citivic Nominees Ltd., and Citibank (Switzerland) AG to proceed."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 49,
+     "sentence": "In September 2022, CGML, Citibank (Switzerland) AG, Citibank, NA London, and Citivic Nominees Ltd. moved for leave to appeal the district court's decision permitting the single claim to proceed against them."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 49,
+     "sentence": "In July 2023, the United States Court of Appeals for the Second Circuit granted CGML, Citibank (Switzerland) AG, Citivic Nominees Ltd., and Citibank, NA London leave to appeal the district court's decision permitting a single claim to proceed against them and ordered those appeals to be heard in tandem with the liquidators' pending consolidated direct appeal."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 63,
+     "sentence": "Regulatory Action: On May 24, 2023, the UK Competition and Markets Authority (CMA) announced that it had provisionally found that Citigroup, CGML, and four other banks unlawfully shared information related to the buying and selling of British pound sterling-denominated government bonds issued by the United Kingdom."
+    }
+   ],
+   "sentences_with_term": 15,
+   "term": "cgml"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "In accordance with ASC 450, Citigroup establishes accruals for contingencies, including any litigation, regulatory or tax matters disclosed herein, when Citigroup believes it is probable that a loss has been incurred and the amount of the loss can be reasonably estimated."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "In accordance with ASC 450, if Citigroup has not accrued for a matter because Citigroup believes that a loss is reasonably possible but not probable, or that a loss is probable but not reasonably estimable, and the reasonably possible loss is material, it discloses the loss contingency."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "In addition, Citigroup discloses matters for which it has accrued if it believes a reasonably possible exposure to material loss exists in excess of the amount accrued."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "In accordance with ASC 450, Citigroup's disclosure includes an estimate of the reasonably possible loss or range of loss for those matters as to which an estimate can be made."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "In addition to the matters described below, in the ordinary course of business, Citigroup, its affiliates and subsidiaries, and current and former officers, directors and employees (for purposes of this section, sometimes collectively referred to as Citigroup and Related Parties) routinely are named as defendants in, or as parties to, various legal actions and proceedings."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "In the ordinary course of business, Citigroup and Related Parties also are subject to governmental and regulatory examinations, information-gathering requests, investigations and proceedings (both formal and informal), certain of which may result in adverse judgments, settlements, fines, penalties, restitution, disgorgement, injunctions or other relief."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "In addition, certain affiliates and subsidiaries of Citigroup are banks, registered broker-dealers, futures commission merchants, investment advisors or other regulated entities and, in those capacities, are subject to regulation by various U.S., state and foreign securities, banking, commodity futures, consumer protection and other regulators."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "In connection with formal and informal inquiries by these regulators, Citigroup and such affiliates and subsidiaries receive numerous requests, subpoenas and orders seeking documents, testimony and other information in connection with various aspects of their regulated activities."
+    }
+   ],
+   "sentences_with_term": 65,
+   "term": "citigroup"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 26,
+     "sentence": "Beginning in 2015, four claims were filed in the Court of First Instance of Athens by former Citi employees against Citibank Europe PLC (as a successor to Citibank International PLC, Athens branch) regarding the treatment of their pension benefits following the sale of Citi's consumer operations in Greece."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "In SOULTANA AGGELAKI & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY, in February 2017, the Court of First Instance of Athens issued a decision rejecting the claims."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "In AGGELAKIS CHRISTOS & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY, in February 2017,"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 29,
+     "sentence": "On appeal, the Athens Court of Appeal initially stayed the case pending the outcome of the appeal filed with the Supreme Court in SOULTANA AGGELAKI & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY and has now scheduled a hearing for March 18, 2025."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 30,
+     "sentence": "In GIACHOUNTOUDI & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY, on October 15, 2024, the Court of First Instance of Athens issued a decision rejecting the claims."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 31,
+     "sentence": "In GLYKAS & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY, in August 2017, the Court of"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "On appeal, the Athens Court of Appeal initially stayed the action pending the outcome of the appeal filed with the Supreme Court in SOULTANA AGGELAKI & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY and has scheduled a hearing for March 4, 2025."
+    }
+   ],
+   "sentences_with_term": 7,
+   "term": "europe"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "The Evans application seeks compensatory damages for losses alleged to have arisen from the actions at issue in the European Commission's foreign exchange spot trading infringement decision (European Commission Decision of May 16, 2019 in Case AT.40135-FOREX (Three Way Banana Split) C(2019) 3631 final)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "Claimant seeks damages on behalf of certain institutional investors for losses alleged to have arisen from the actions at issue in the European Commission's foreign exchange spot trading infringement decision (European Commission Decision of May 16, 2019 in Case AT.40135- FOREX (Three Way Banana Split) C(2019) 3631 final)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 66,
+     "sentence": "In February 2021, purchasers of Euro-denominated sovereign debt issued by European central governments added CGMI, CGML, and others as defendants to a putative class action, captioned IN RE EUROPEAN GOVERNMENT BONDS ANTITRUST LITIGATION, in the United States District Court for the Southern District of New York."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 66,
+     "sentence": "Plaintiffs allege that defendants engaged in a conspiracy to inflate prices of European government bonds in primary market auctions and to fix the prices of European government bonds in secondary markets."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "european"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "german"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Because of the global scope of Citigroup's operations and its presence in countries around the world, Citigroup and Related Parties are subject to litigation and governmental and regulatory examinations, information-gathering requests, investigations and proceedings (both formal and informal) in multiple jurisdictions with legal, regulatory and tax regimes that may differ substantially, and present substantially different risks, from those Citigroup and Related Parties are subject to in the United States."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 48,
+     "sentence": "captioned FAIRFIELD SENTRY LTD., ET AL. v. CITIGROUP GLOBAL MARKETS LTD., ET AL.;"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 64,
+     "sentence": "Antitrust and Other Litigation: In 2018, a putative class action was filed against Citigroup, CGMI, Citigroup Financial Products Inc., Citigroup Global Markets Holdings Inc., Banamex, Grupo Banamex, and other banks, captioned IN RE MEXICAN GOVERNMENT BONDS ANTITRUST LITIGATION, in the United States District Court for the Southern District of New York."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "global"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "In 2019, two applications, captioned MICHAEL O'HIGGINS FX CLASS REPRESENTATIVE LIMITED v. BARCLAYS BANK PLC AND OTHERS and PHILLIP EVANS v. BARCLAYS BANK PLC AND OTHERS, were made to the U.K.'s Competition Appeal Tribunal requesting permission to commence collective proceedings against Citigroup, Citibank, and other defendants."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "On February 8, 2024, Michael O'Higgins FX Class Representative Limited withdrew its application."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "In SOULTANA AGGELAKI & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY, in February 2017, the Court of First Instance of Athens issued a decision rejecting the claims."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "In AGGELAKIS CHRISTOS & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY, in February 2017,"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 29,
+     "sentence": "On appeal, the Athens Court of Appeal initially stayed the case pending the outcome of the appeal filed with the Supreme Court in SOULTANA AGGELAKI & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY and has now scheduled a hearing for March 18, 2025."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 30,
+     "sentence": "In GIACHOUNTOUDI & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY, on October 15, 2024, the Court of First Instance of Athens issued a decision rejecting the claims."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 31,
+     "sentence": "In GLYKAS & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY, in August 2017, the Court of"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "On appeal, the Athens Court of Appeal initially stayed the action pending the outcome of the appeal filed with the Supreme Court in SOULTANA AGGELAKI & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY and has scheduled a hearing for March 4, 2025."
+    }
+   ],
+   "sentences_with_term": 9,
+   "term": "limited"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 19,
+     "sentence": "Plaintiffs allege that defendants manipulated the foreign exchange markets."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "Plaintiffs allege that defendants manipulated the foreign exchange markets."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "On December 13, 2021, a Dutch foundation filed a writ of summons against Citigroup, Citibank, and other defendants, captioned STICHTING FX CLAIMS v. NATWEST MARKETS N.V., ET AL., in the Amsterdam District Court in the Netherlands."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 48,
+     "sentence": "captioned FAIRFIELD SENTRY LTD., ET AL. v. CITIGROUP GLOBAL MARKETS LTD., ET AL.;"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 48,
+     "sentence": "FAIRFIELD SENTRY LTD., ET AL. v. ZURICH CAPITAL MARKETS COMPANY, ET AL.;"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 63,
+     "sentence": "Regulatory Action: On May 24, 2023, the UK Competition and Markets Authority (CMA) announced that it had provisionally found that Citigroup, CGML, and four other banks unlawfully shared information related to the buying and selling of British pound sterling-denominated government bonds issued by the United Kingdom."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 64,
+     "sentence": "Antitrust and Other Litigation: In 2018, a putative class action was filed against Citigroup, CGMI, Citigroup Financial Products Inc., Citigroup Global Markets Holdings Inc., Banamex, Grupo Banamex, and other banks, captioned IN RE MEXICAN GOVERNMENT BONDS ANTITRUST LITIGATION, in the United States District Court for the Southern District of New York."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 66,
+     "sentence": "Plaintiffs allege that defendants engaged in a conspiracy to inflate prices of European government bonds in primary market auctions and to fix the prices of European government bonds in secondary markets."
+    }
+   ],
+   "sentences_with_term": 8,
+   "term": "markets"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "prudential"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000831001-25-000067",
+  "filed_date": "2025-02-21",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 48374,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 74,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Accounting and Disclosure Framework"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Accounting and Disclosure Framework",
+      "text": "ASC 450 governs the disclosure and recognition of loss contingencies, including potential losses from litigation, regulatory, tax and other matters. ASC 450 defines a \"loss contingency\" as \"an existing condition, situation, or set of circumstances involving uncertainty as to possible loss to an entity that will ultimately be resolved when one or more future events occur or fail to occur.\" It imposes different requirements for the recognition and disclosure of loss contingencies based on the likelihood of occurrence of the contingent future event or events. It distinguishes among degrees of likelihood using the following three terms: \"probable,\" meaning that \"the future event or events are likely to occur\"; \"remote,\" meaning that \"the chance of the future event or events occurring is slight\"; and \"reasonably possible,\" meaning that \"the chance of the future event or events occurring is more than remote but less than likely.\" These three terms are used below as defined in ASC 450."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Accounting and Disclosure Framework",
+      "text": "Accruals. ASC 450 requires accrual for a loss contingency when it is \"probable that one or more future events will occur confirming the fact of loss\" and \"the amount of the loss can be reasonably estimated.\" In accordance with ASC 450, Citigroup establishes accruals for contingencies, including any litigation, regulatory or tax matters disclosed herein, when Citigroup believes it is probable that a loss has been incurred and the amount of the loss can be reasonably estimated. When the reasonable estimate of the loss is within a range of amounts, the minimum amount of the range is accrued, unless some higher amount within the range is a better estimate than any other amount within the range. Once established, accruals are adjusted from time to time, as appropriate, in light of additional information. The amount of loss ultimately incurred in relation to those matters may be substantially higher or lower than the amounts accrued for those matters."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Accounting and Disclosure Framework",
+      "text": "Disclosure. ASC 450 requires disclosure of a loss contingency if \"there is at least a reasonable possibility that a loss or an additional loss may have been incurred\" and there is no accrual for the loss because the conditions described above are not met or an exposure to loss exists in excess of the amount accrued. In accordance with ASC 450, if Citigroup has not accrued for a matter because Citigroup believes that a loss is reasonably possible but not probable, or that a loss is probable but not reasonably estimable, and the reasonably possible loss is material, it discloses the loss contingency. In addition, Citigroup discloses matters for which it has accrued if it believes a reasonably possible exposure to material loss exists in excess of the amount accrued. In accordance with ASC 450, Citigroup's disclosure includes an estimate of the reasonably possible loss or range of loss for those matters as to which an estimate can be made. ASC 450 does not require disclosure of an estimate of the reasonably possible loss or range of loss where an estimate cannot be made. Neither accrual nor disclosure is required for losses that are deemed remote."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "Litigation, Regulatory and Other Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Litigation, Regulatory and Other Contingencies",
+      "text": "Overview. In addition to the matters described below, in the ordinary course of business, Citigroup, its affiliates and subsidiaries, and current and former officers, directors and employees (for purposes of this section, sometimes collectively referred to as Citigroup and Related Parties) routinely are named as defendants in, or as parties to, various legal actions and proceedings. Certain of these actions and proceedings assert claims or seek relief in connection with alleged violations of consumer protection, fair lending, securities, banking, antifraud, antitrust, anti-money laundering, employment and other statutory and common laws. Certain of these actual or threatened legal actions and proceedings include claims for substantial or indeterminate compensatory or punitive damages, or for injunctive relief, and in some instances seek recovery on a class-wide basis."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Litigation, Regulatory and Other Contingencies",
+      "text": "In the ordinary course of business, Citigroup and Related Parties also are subject to governmental and regulatory examinations, information-gathering requests, investigations and proceedings (both formal and informal), certain of which may result in adverse judgments, settlements, fines, penalties, restitution, disgorgement, injunctions or other relief. In addition, certain affiliates and subsidiaries of Citigroup are banks, registered broker-dealers, futures commission merchants, investment advisors or other regulated entities and, in those capacities, are subject to regulation by various U.S., state and foreign securities, banking, commodity futures, consumer protection and other regulators. In connection with formal and informal inquiries by these regulators, Citigroup and such affiliates and subsidiaries receive numerous requests, subpoenas and orders seeking documents, testimony and other information in connection with various aspects of their regulated activities. From time to time Citigroup and Related Parties also receive grand jury subpoenas and other requests for information or assistance, formal or informal, from federal or state law enforcement agencies including, among others, various United States Attorneys' Offices, the Money Laundering and Asset Recovery Section and other divisions of the Department of Justice, the Financial Crimes Enforcement Network of the United States Department of the Treasury, and the Federal Bureau of Investigation relating to Citigroup and its customers."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Litigation, Regulatory and Other Contingencies",
+      "text": "Because of the global scope of Citigroup's operations and its presence in countries around the world, Citigroup and Related Parties are subject to litigation and governmental and regulatory examinations, information-gathering requests, investigations and proceedings (both formal and informal) in multiple jurisdictions with legal, regulatory and tax regimes that may differ substantially, and present substantially different risks, from those Citigroup and Related Parties are subject to in the United States. In some instances, Citigroup and Related Parties may be involved in proceedings involving the same subject matter in multiple jurisdictions, which may result in overlapping, cumulative or inconsistent outcomes."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Litigation, Regulatory and Other Contingencies",
+      "text": "Citigroup seeks to resolve all litigation, regulatory, tax and other matters in the manner management believes is in the best interests of Citigroup and its shareholders, and contests liability, allegations of wrongdoing and, where applicable, the amount of damages or scope of any penalties or other relief sought as appropriate in each pending matter."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Litigation, Regulatory and Other Contingencies",
+      "text": "Inherent Uncertainty of the Matters Disclosed. Certain of the matters disclosed below involve claims for substantial or indeterminate damages. The claims asserted in these matters typically are broad, often spanning a multiyear period and sometimes a wide range of business activities, and the plaintiffs' or claimants' alleged damages frequently are not quantified or factually supported in the complaint or statement of claim. Other matters relate to regulatory investigations or proceedings, as to which there may be no objective basis for quantifying the range of potential fine, penalty or other remedy. As a result, Citigroup is often unable to estimate the loss in such matters, even if it believes that a loss is probable or reasonably possible, until developments in the case, proceeding or investigation have yielded additional information sufficient to support a quantitative assessment of the range of reasonably possible loss. Such developments may include, among other things, discovery from adverse parties or third parties, rulings by the court on key issues, analysis by retained experts and engagement in settlement negotiations."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Litigation, Regulatory and Other Contingencies",
+      "text": "Depending on a range of factors, such as the complexity of the facts, the novelty of the legal theories, the pace of discovery, the court's scheduling order, the timing of court decisions and the adverse party's, regulator's or other authority's willingness to negotiate in good faith toward a resolution, it may be months or years after the filing of a case or commencement of a proceeding or an investigation before an estimate of the range of reasonably possible loss can be made."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Litigation, Regulatory and Other Contingencies",
+      "text": "Matters as to Which an Estimate Can Be Made. For some of the matters disclosed below, Citigroup is currently able to estimate a reasonably possible loss or range of loss in excess of amounts accrued (if any). For some of the matters included within this estimation, an accrual has been made because a loss is believed to be both probable and reasonably estimable, but a reasonably possible exposure to loss exists in excess of the amount accrued. In these cases, the estimate reflects the reasonably possible range of loss in excess of the accrued amount. For other matters included within this estimation, no accrual has been made because a loss, although estimable, is believed to be reasonably possible, but not probable; in these cases, the estimate reflects the reasonably possible loss or range of loss. As of December 31, 2024, Citigroup estimates that the reasonably possible unaccrued loss for these matters ranges up to approximately $1.3 billion in the aggregate."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Litigation, Regulatory and Other Contingencies",
+      "text": "These estimates are based on currently available information. As available information changes, the matters for which Citigroup is able to estimate will change, and the estimates themselves will change. In addition, while many estimates presented in financial statements and other financial disclosures involve significant judgment and may be subject to significant uncertainty, estimates of the range of reasonably possible loss arising from litigation, regulatory and tax proceedings are subject to particular uncertainties. For example, at the time of making an estimate, (i) Citigroup may have only preliminary, incomplete or inaccurate information about the facts underlying the claim, (ii) its assumptions about the future rulings of the court, other tribunal or authority on significant issues, or the behavior and incentives of adverse parties, regulators or other authorities, may prove to be wrong and (iii) the outcomes it is attempting to predict are often not"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Litigation, Regulatory and Other Contingencies",
+      "text": "amenable to the use of statistical or other quantitative analytical tools. In addition, from time to time an outcome may occur that Citigroup had not accounted for in its estimate because it had deemed such an outcome to be remote. For all of these reasons, the amount of loss in excess of amounts accrued in relation to matters for which an estimate has been made could be substantially higher or lower than the range of loss included in the estimate."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Litigation, Regulatory and Other Contingencies",
+      "text": "Matters as to Which an Estimate Cannot Be Made. For other matters disclosed below, Citigroup is not currently able to estimate the reasonably possible loss or range of loss. Many of these matters remain in very preliminary stages (even in some cases where a substantial period of time has passed since the commencement of the matter), with few or no substantive legal decisions by the court, tribunal or other authority defining the scope of the claims, the class (if any) or the potentially available damages or other exposure, and fact discovery is still in progress or has not yet begun. In many of these matters, Citigroup has not yet answered the complaint or statement of claim or asserted its defenses, nor has it engaged in any negotiations with the adverse party (whether a regulator, taxing authority or a private party). For all these reasons, Citigroup cannot at this time estimate the reasonably possible loss or range of loss, if any, for these matters."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Litigation, Regulatory and Other Contingencies",
+      "text": "Opinion of Management as to Eventual Outcome. Subject to the foregoing, it is the opinion of Citigroup's management, based on current knowledge and after taking into account its current accruals, that the eventual outcome of all matters described in this Note would not likely have a material adverse effect on the consolidated financial condition of Citigroup."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Litigation, Regulatory and Other Contingencies",
+      "text": "Nonetheless, given the substantial or indeterminate amounts sought in certain of these matters, and the inherent unpredictability of such matters, an adverse outcome in certain of these matters could, from time to time, have a material adverse effect on Citigroup's consolidated results of operations or cash flows in particular quarterly or annual periods."
+     },
+     {
+      "heading": true,
+      "ord": 17,
+      "text": "Foreign Exchange Matters"
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Foreign Exchange Matters",
+      "text": "In 2019, two applications, captioned MICHAEL O'HIGGINS FX CLASS REPRESENTATIVE LIMITED v. BARCLAYS BANK PLC AND OTHERS and PHILLIP EVANS v. BARCLAYS BANK PLC AND OTHERS, were made to the U.K.'s Competition Appeal Tribunal requesting permission to commence collective proceedings against Citigroup, Citibank, and other defendants. On February 8, 2024, Michael O'Higgins FX Class Representative Limited withdrew its application. The Evans application seeks compensatory damages for losses alleged to have arisen from the actions at issue in the European Commission's foreign exchange spot trading infringement decision (European Commission Decision of May 16, 2019 in Case AT.40135-FOREX (Three Way Banana Split) C(2019) 3631 final). After claimants appealed the U.K. Competition Appeal Tribunal's judgment on certification, the Court of Appeal issued a judgment in November 2023 that the U.K. Competition Appeal Tribunal should not have declined to certify the proceedings. On April 17, 2024, the U.K. Supreme Court granted the defendants' permission to appeal the Court of Appeal's judgment. On September 2, 2024, the U.K. Supreme Court scheduled a hearing of the appeal for April 1-2, 2025. Additional information concerning these actions is publicly available in court filings under the case numbers 1329/7/7/19 and 1336/7/7/19 in the U.K. Competition Appeal Tribunal, CA-2022-002002 and CA-2022-002003 in the Court of Appeal, and UKSC 2023/0177 in the U.K. Supreme Court."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Foreign Exchange Matters",
+      "text": "In 2019, a putative class action was filed against Citibank and other defendants, captioned J WISBEY & ASSOCIATES PTY LTD v. UBS AG & ORS, in the Federal Court of Australia. Plaintiffs allege that defendants manipulated the foreign exchange markets. Plaintiffs assert claims under antitrust laws and seek compensatory damages and declaratory and injunctive relief. Additional information concerning this action is publicly available in court filings under the docket number VID567/2019."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Foreign Exchange Matters",
+      "text": "In 2019, two motions for certification of class actions filed against Citigroup, Citibank, Citicorp, and other defendants were consolidated, under the caption GERTLER, ET AL. v. DEUTSCHE BANK AG, in the Tel Aviv Central District Court in Israel. Plaintiffs allege that defendants manipulated the foreign exchange markets. In August 2021, Citibank's motion to dismiss plaintiffs' petition for certification was denied. In April 2022, the Supreme Court of Israel denied Citibank's motion for leave to appeal the Central District Court's denial of its motion to dismiss. On February 20, 2024, the parties filed a motion for the Tel Aviv Central District Court to approve a settlement. On September 15, 2024, the parties responded to objections filed in connection with the proposed settlement. On December 26, 2024, the court held a hearing to consider whether to approve the settlement. Additional information concerning this action is publicly available in court filings under the docket number CA 29013-09-18."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Foreign Exchange Matters",
+      "text": "On December 13, 2021, a Dutch foundation filed a writ of summons against Citigroup, Citibank, and other defendants, captioned STICHTING FX CLAIMS v. NATWEST MARKETS N.V., ET AL., in the Amsterdam District Court in the Netherlands. Claimant seeks damages on behalf of certain institutional investors for losses alleged to have arisen from the actions at issue in the European Commission's foreign exchange spot trading infringement decision (European Commission Decision of May 16, 2019 in Case AT.40135- FOREX (Three Way Banana Split) C(2019) 3631 final). In March 2023, the court dismissed claims made on behalf of parties located outside the Netherlands and permitted the other claims to go forward. Claimant appealed that decision and in September 2023 and January 2025 filed new writs of summons asserting similar claims on behalf of additional institutional investors. Additional information concerning this action is publicly available in court filings under the case numbers C/13/718639 / HA ZA 22-460 and C/13/743903 / HA ZA 23-1143 in the Amsterdam District Court and under the case number 200.329.379/01 in the Amsterdam Court of Appeal."
+     },
+     {
+      "heading": true,
+      "ord": 22,
+      "text": "Fund Administration Matter"
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Fund Administration Matter",
+      "text": "In 2016, an arbitration proceeding was commenced in Brazil's Market Arbitration Chamber against an asset manager of a Brazilian real estate investment fund and Citibank Distribuidora de Titulos e Valores Mob S.A. (Citi DTVM)."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Fund Administration Matter",
+      "text": "The claimant alleged that the asset manager had engaged in fraud in connection with investments in real estate projects and that Citi DTVM, as fund administrator, should be held jointly and severally liable for its investment losses. In 2020, the arbitration panel concluded that the asset manager had engaged in fraudulent activities in certain real estate projects and that Citi DTVM was jointly and severally liable pursuant to the terms of the fund administration contract. The damages phase of the arbitration proceeding is ongoing."
+     },
+     {
+      "heading": true,
+      "ord": 25,
+      "text": "Greek Pension Claims"
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Greek Pension Claims",
+      "text": "Beginning in 2015, four claims were filed in the Court of First Instance of Athens by former Citi employees against Citibank Europe PLC (as a successor to Citibank International PLC, Athens branch) regarding the treatment of their pension benefits following the sale of Citi's consumer operations in Greece."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Greek Pension Claims",
+      "text": "In SOULTANA AGGELAKI & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY, in February 2017, the Court of First Instance of Athens issued a decision rejecting the claims. In January 2019, the Athens Court of Appeal affirmed the decision of the Court of First Instance of Athens. On May 14, 2024, following the further appeal by the claimants, the Greek Supreme Court dismissed some claims, allowed others to proceed, and referred others back to the Athens Court of Appeal for further consideration of the calculation methodology. The Court of Appeal held a hearing on February 18, 2025. Additional information concerning this action is available in court filings under the docket numbers 70/2019 in the Athens Court of Appeal and 430/2024 in the Greek Supreme Court."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Greek Pension Claims",
+      "text": "In AGGELAKIS CHRISTOS & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY, in February 2017,"
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Greek Pension Claims",
+      "text": "the Court of First Instance of Athens dismissed the claims. On appeal, the Athens Court of Appeal initially stayed the case pending the outcome of the appeal filed with the Supreme Court in SOULTANA AGGELAKI & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY and has now scheduled a hearing for March 18, 2025. Additional information is available in court filings under the docket number 4716/2020 in the Athens Court of Appeal."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Greek Pension Claims",
+      "text": "In GIACHOUNTOUDI & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY, on October 15, 2024, the Court of First Instance of Athens issued a decision rejecting the claims. The claimants have appealed, and the Court of Appeal has scheduled a hearing for March 18, 2025. This matter is filed under the docket numbers 2808/92/2019 in the Court of First Instance of Athens and 1086/771/2025 in the Athens Court of Appeal."
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Greek Pension Claims",
+      "text": "In GLYKAS & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY, in August 2017, the Court of"
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Greek Pension Claims",
+      "text": "First Instance of Athens dismissed the claims. On appeal, the Athens Court of Appeal initially stayed the action pending the outcome of the appeal filed with the Supreme Court in SOULTANA AGGELAKI & OTHERS v. CITIBANK EUROPE PUBLIC LIMITED COMPANY and has scheduled a hearing for March 4, 2025. Additional information is available in court filings under the docket number 4717/2020 in the Athens Court of Appeal."
+     },
+     {
+      "heading": true,
+      "ord": 33,
+      "text": "Interbank Offered Rates-Related Litigation and Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Interbank Offered Rates-Related Litigation and Other Matters",
+      "text": "Citigroup and Citibank, along with other U.S. Dollar (USD) LIBOR panel banks, are defendants in a multi-district litigation proceeding before the United States District Court for the Southern District of New York captioned IN RE LIBOR-BASED FINANCIAL INSTRUMENTS ANTITRUST LITIGATION. The putative class actions and certain of the individual actions have been dismissed as to Citigroup and Citibank based on pretrial rulings or following settlements. Plaintiffs with surviving claims against Citigroup and Citibank assert claims under the Sherman Act and state law based on allegations that defendants suppressed or otherwise manipulated USD LIBOR. Plaintiffs seek compensatory damages and other relief. Additional information concerning these actions and related actions and appeals is publicly available in court filings under the docket numbers 11 MD 2262 (S.D.N.Y.) (Buchwald, J.) and 17-1569 (2d Cir.)."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Interbank Offered Rates-Related Litigation and Other Matters",
+      "text": "In August 2020, individual borrowers and consumers of loans and credit cards filed an action against Citigroup, Citibank, CGMI, and other defendants, captioned MCCARTHY, ET AL. v. INTERCONTINENTAL EXCHANGE, INC., ET AL., in the United States District Court for the Northern District of California. Plaintiffs allege that defendants conspired to fix ICE LIBOR, assert claims under the Sherman Act and the Clayton Act, and seek declaratory relief, injunctive relief, and treble damages. In October 2022, plaintiffs filed an amended complaint. In October 2023, the district court granted defendants' motion to dismiss the amended complaint with prejudice for all claims against Citigroup, Citibank, and CGMI. On December 9, 2024, the United States Court of Appeals for the Ninth Circuit affirmed the district court's ruling in all respects. On December 24, 2024, plaintiffs filed a petition for rehearing en banc. Additional information concerning this action is publicly available in court filings under the docket numbers 20-CV-5832 (N.D. Cal.) (Donato, J.) and 23-3458 (9th Cir.)."
+     },
+     {
+      "heading": true,
+      "ord": 36,
+      "text": "Interchange Fee Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "Interchange Fee Litigation",
+      "text": "Beginning in 2005, several putative class actions were filed against Citigroup, Citibank, and Citicorp, together with Visa, MasterCard, and other banks and their affiliates, in various federal district courts and consolidated with other related individual cases in a multi-district litigation proceeding in the United States District Court for the Eastern District of New York. This proceeding is captioned IN RE PAYMENT CARD INTERCHANGE FEE AND MERCHANT DISCOUNT ANTITRUST LITIGATION."
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "Interchange Fee Litigation",
+      "text": "The plaintiffs, merchants that accept Visa and MasterCard branded payment cards, as well as various membership associations that claim to represent certain groups of merchants, allege, among other things, that defendants have engaged in conspiracies to set the price of interchange and merchant discount fees on credit and debit card transactions and to restrain trade unreasonably through various Visa and MasterCard rules governing merchant conduct, all in violation of Section 1 of the Sherman Act and certain California statutes. Plaintiffs further allege violations of Section 2 of the Sherman Act. Supplemental complaints also were filed against"
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Interchange Fee Litigation",
+      "text": "defendants in the putative class actions alleging that Visa's and MasterCard's respective initial public offerings were anticompetitive and violated Section 7 of the Clayton Act, and that MasterCard's initial public offering constituted a fraudulent conveyance."
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "Interchange Fee Litigation",
+      "text": "In 2014, the district court entered a final judgment approving the terms of a class settlement. Various objectors appealed from the final class settlement approval order to the United States Court of Appeals for the Second Circuit. In 2016, the Court of Appeals reversed the district court's approval of the class settlement and remanded for further proceedings. The district court thereafter appointed separate counsel for a putative class seeking damages and a putative class seeking injunctive relief. Amended or new complaints on behalf of the putative classes and various individual merchants were subsequently filed, including a further amended complaint on behalf of a putative damages class and a new complaint on behalf of a putative injunctive class, both of which named Citigroup, Citibank, and Citicorp LLC. In addition, numerous merchants have filed amended or new complaints against Visa, MasterCard, and in some instances one or more issuing banks, including Citigroup, Citibank, and Citicorp Payment Services."
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "Interchange Fee Litigation",
+      "text": "In 2019, the district court granted the damages class plaintiffs' motion for final approval of a new settlement with the defendants. The settlement involves the damages class only and does not settle the claims of the injunctive relief class or any actions brought on a non-class basis by individual merchants. The settlement provides for a cash payment to the damages class of $6.24 billion, later reduced by $700 million based on the transaction volume of class members that opted out from the settlement. Several merchants and merchant groups appealed the final approval order. In September 2021, the court granted the injunctive relief class plaintiffs' motion to certify a non-opt-out class. On March 15, 2023, the United States Court of Appeals for the Second Circuit affirmed the district court's final approval of the damages class settlement and remanded the case back to the district court for administration of the settlement claims process. On January 8, 2024, the district court issued decisions on two pending motions for summary judgment. It granted in part and denied in part defendants' motions for summary judgment. The district court also denied Mastercard's motion for summary judgment as to Mastercard's lack of market power. From February to April 2024, the court issued opinions regarding the parties' remaining respective summary judgment motions. On March 26, 2024, the injunctive relief class plaintiffs filed a motion seeking preliminary approval of the parties' March 25, 2024, agreement to settle the injunctive relief class claims. On June 25, 2024, the district court denied the motion for preliminary approval of the injunctive relief class settlement. Beginning on June 25, 2024, the district court issued orders concluding the multi-district litigation proceedings and remanding the cases to other districts in GRUBHUB HOLDINGS, INC., ET AL. v. VISA INC., ET AL.; MIRAGE WINE & SPIRITS, INC., ET AL. v. VISA INC., ET AL.; TARGET CORP., ET AL. v. VISA INC., ET AL.; and 7-ELEVEN, INC., ET AL. v. VISA INC., ET AL. Additional information concerning these actions is publicly available in court filings under the docket numbers 1:05-md-01720 (E.D.N.Y.) (Brodie, J.); 1:13-cv-04442 (S.D.N.Y.) (Hellerstein, J.); 1:13-cv-03477 (S.D.N.Y.) (Hellerstein, J.); and 1:19-cv-07273 (N.D. Ill.) (Chang, J.)."
+     },
+     {
+      "heading": true,
+      "ord": 42,
+      "text": "Interest Rate and Credit Default Swap Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "Interest Rate and Credit Default Swap Litigation",
+      "text": "Beginning in 2015, Citigroup, Citibank, CGMI, CGML and numerous other parties were named as defendants in a number of industry-wide putative class actions related to interest rate swap (IRS) trading. These actions have been consolidated in the United States District Court for the Southern District of New York under the caption IN RE INTEREST RATE SWAPS ANTITRUST LITIGATION. The actions allege that defendants colluded to prevent the development of exchange-like trading for IRS and assert federal and state antitrust claims and claims for unjust enrichment. Also consolidated under the same caption are individual actions filed by swap execution facilities, asserting federal and state antitrust claims, as well as claims for unjust enrichment and tortious interference with business relations. Plaintiffs in these actions seek treble damages, fees, costs, and injunctive relief. Lead plaintiffs in the class action moved for class certification in 2019 and subsequently filed an amended complaint. On December 15, 2023, the court denied plaintiffs' motion for class certification. On July 11, 2024, the district court granted preliminary approval of the parties' settlement of the class action. On October 10, 2024, the district court issued an order granting the motion to approve preliminarily the plans of allocation and preliminarily providing for notice to the settlement class. Additional information concerning these actions is publicly available in court filings under the docket numbers 18-CV-5361 (S.D.N.Y.) (Oetken, J.) and 16-MD-2704 (S.D.N.Y.) (Oetken, J.) and 24-81 (2d Cir.)."
+     },
+     {
+      "heading": true,
+      "ord": 44,
+      "text": "Madoff-Related Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 45,
+      "subheading": "Madoff-Related Litigation",
+      "text": "In 2008, a Securities Investor Protection Act (SIPA) trustee was appointed for the SIPA liquidation of Bernard L. Madoff Investment Securities LLC (BLMIS) in the United States Bankruptcy Court for the Southern District of New York. Beginning in 2010, the SIPA trustee commenced actions against multiple Citi entities, including Citibank, Citicorp North America, Inc., and CGML, captioned PICARD v. CITIBANK, N.A., ET AL., seeking recovery of monies that originated at BLMIS and were allegedly received by the Citi entities as subsequent transferees."
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "Madoff-Related Litigation",
+      "text": "In February 2022, the SIPA trustee filed an amended complaint against Citibank, Citicorp North America, Inc., and CGML. In April 2022, these Citi entities moved to dismiss the amended complaint, which the bankruptcy court denied. In November 2022, the remaining Citi entities moved to file an interlocutory appeal of the bankruptcy court's decision, which the district court denied on March 14, 2024, and answered the amended complaint. Additional information concerning these actions is publicly available in court filings under the docket numbers 10-5345 (Bankr. S.D.N.Y.) (Beckerman, J.) and 22-9597 (S.D.N.Y.) (Gardephe, J.)."
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "Madoff-Related Litigation",
+      "text": "Beginning in 2010, the British Virgin Islands liquidators of Fairfield Sentry Limited, whose assets were invested with BLMIS, commenced multiple actions against CGML, Citibank (Switzerland) AG, Citibank, NA London, Citivic Nominees Ltd., Cititrust Bahamas Ltd., and Citibank Korea Inc.,"
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "Madoff-Related Litigation",
+      "text": "captioned FAIRFIELD SENTRY LTD., ET AL. v. CITIGROUP GLOBAL MARKETS LTD., ET AL.; FAIRFIELD SENTRY LTD., ET AL. v. CITIBANK (SWITZERLAND) AG, ET AL.; FAIRFIELD SENTRY LTD., ET AL. v. ZURICH CAPITAL MARKETS COMPANY, ET AL.; FAIRFIELD SENTRY LTD., ET AL. v. CITIBANK NA LONDON, ET AL.; FAIRFIELD SENTRY LTD., ET AL. v. CITIVIC NOMINEES LTD., ET AL.; FAIRFIELD SENTRY LTD., ET AL. v. DON CHIMANGO SA, ET AL.; and FAIRFIELD SENTRY LTD., ET AL. v. CITIBANK KOREA INC. ET AL., in the United States Bankruptcy Court for the Southern District of New York. The actions seek recovery of monies that were allegedly received directly or indirectly from Fairfield Sentry."
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "Madoff-Related Litigation",
+      "text": "In August 2022, the United States District Court for the Southern District of New York affirmed various decisions of the bankruptcy court, which dismissed claims against CGML, Citibank (Switzerland) AG, Citibank, NA London, Citivic Nominees Ltd., Cititrust Bahamas Ltd., and Citibank Korea Inc., and permitted a single claim against Citibank, NA London, CGML, Citivic Nominees Ltd., and Citibank (Switzerland) AG to proceed. In September 2022, the liquidators appealed the district court's decision dismissing the liquidators' claims. In September 2022, CGML, Citibank (Switzerland) AG, Citibank, NA London, and Citivic Nominees Ltd. moved for leave to appeal the district court's decision permitting the single claim to proceed against them. In July 2023, the United States Court of Appeals for the Second Circuit granted CGML, Citibank (Switzerland) AG, Citivic Nominees Ltd., and Citibank, NA London leave to appeal the district court's decision permitting a single claim to proceed against them and ordered those appeals to be heard in tandem with the liquidators' pending consolidated direct appeal."
+     },
+     {
+      "heading": false,
+      "ord": 50,
+      "subheading": "Madoff-Related Litigation",
+      "text": "In May 2023, the liquidators voluntarily dismissed the single pending claim against Citibank (Switzerland) AG and Citivic Nominees Ltd. without prejudice, but the action continued against other defendants. On January 9, 2025, the liquidators voluntarily dismissed the entire action with prejudice, thereby permanently disposing of the single pending claim the liquidators previously voluntarily dismissed without prejudice. The claims previously dismissed by the bankruptcy court against Citibank (Switzerland) AG and Citivic Nominees Ltd. remain subject to the pending consolidated direct appeal in the United States Court of Appeals for the Second Circuit and are unaffected by the liquidators' voluntary dismissals. Additional information is publicly available in court filings under the docket numbers 10-13164, 10-3496, 10-3622, 10-3634, 10-4100, 10-3640, 11-2770, 12-1142, 12-1298 (Bankr. S.D.N.Y.) (Mastando, J.); 19-3911, 19-4267, 19-4396, 19-4484, 19-5106, 19-5135, 19-5109, 21-2997, 21-3243, 21-3526, 21-3529, 21-3530, 21-3998, 21-4307, 21-4498, 21-4496 (S.D.N.Y.) (Broderick, J.); and 22-2101 (consolidated lead appeal), 22-2557, 22-2122, 23-697, 22-2562, 22-2216, 22-2545, 22-2308, 22-2591, 22-2502, 22-2553, 22-2398, 22-2582, 23-965 (consolidated lead appeal), 23-549, 23-572, 23-573, 23-975, 23-982, 23-987 (2d Cir.)."
+     },
+     {
+      "heading": true,
+      "ord": 51,
+      "text": "New York Attorney General Unauthorized Wire Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 52,
+      "subheading": "New York Attorney General Unauthorized Wire Litigation",
+      "text": "On January 30, 2024, the New York Attorney General's Office filed an action against Citibank captioned THE PEOPLE OF THE STATE OF NEW YORK v. CITIBANK, N.A. in the United States District Court for the Southern District of New York. The action alleges that Citi has failed to comply with the Electronic Funds Transfer Act (EFTA) and certain New York state laws in its treatment of unauthorized wire transfers and seeks an injunction, restitution, disgorgement of profits, civil penalties under New York state law, and monetary damages. On April 2, 2024, Citibank filed a motion to dismiss. On January 21, 2025, the court entered an order granting in part and denying in part Citibank's motion to dismiss, holding that consumer wire transfers are covered by EFTA. On February 18, 2025, Citibank filed a motion to certify the court's order for interlocutory appeal. Additional information concerning this action is publicly available in court filings under the docket number 1:24-cv-00659-JPO (S.D.N.Y.) (Oetken, J.)."
+     },
+     {
+      "heading": true,
+      "ord": 53,
+      "text": "Parmalat Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 54,
+      "subheading": "Parmalat Litigation",
+      "text": "In 2004, an Italian commissioner appointed to oversee the administration of various Parmalat companies filed a complaint against Citigroup, Citibank, and related parties, alleging that the defendants facilitated a number of frauds by Parmalat insiders. In 2008, a jury rendered a verdict in Citigroup's favor and awarded Citi $431 million. In 2019, the Italian Supreme Court affirmed the decision in the full amount of $431 million. Citigroup has taken steps to enforce the judgment in Italian and Belgian courts. Additional information concerning these actions is publicly available in court filings under the docket numbers 27618/2014, 4133/2019, 22098/2019, and 3023/2024 (Italy), and 20/3617/A, 20/4007/A, and C.24.266.T (Belgium)."
+     },
+     {
+      "heading": false,
+      "ord": 55,
+      "subheading": "Parmalat Litigation",
+      "text": "In 2015, Parmalat filed a claim in an Italian civil court in Milan claiming damages of €1.8 billion against Citigroup, Citibank, and related parties. The Milan court dismissed Parmalat's claim on grounds that it was duplicative of Parmalat's previously unsuccessful claims. In 2019, the Milan Court of Appeal rejected Parmalat's appeal of the Milan court's dismissal. In June 2019, Parmalat filed a further appeal with the Italian Supreme Court, and a hearing took place in November 2024. Additional information concerning this action is publicly available in court filings under the docket numbers 1009/2018 and 20598/2019."
+     },
+     {
+      "heading": false,
+      "ord": 56,
+      "subheading": "Parmalat Litigation",
+      "text": "On January 29, 2020, Parmalat, its three directors, and its sole shareholder, Sofil S.a.s., as co-plaintiffs, filed a claim before the Italian civil court in Milan seeking a declaratory judgment that they do not owe compensatory damages of €990 million to Citibank. On November 5, 2020, Citibank joined the proceedings, seeking dismissal of the declaratory judgment application and raised a counterclaim, seeking €990 million as damages. These proceedings are currently stayed. Additional information concerning this action is publicly available in court filings under the docket number 8611/2020."
+     },
+     {
+      "heading": true,
+      "ord": 57,
+      "text": "Shareholder Derivative and Securities Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 58,
+      "subheading": "Shareholder Derivative and Securities Litigation",
+      "text": "Beginning in October 2020, four derivative actions were filed in the United States District Court for the Southern District of New York, purportedly on behalf of Citigroup (as nominal defendant) against certain of Citigroup's current and former directors. The actions were later consolidated under the case name IN RE CITIGROUP INC. SHAREHOLDER DERIVATIVE LITIGATION. The consolidated complaint asserts claims for breach of fiduciary duty, unjust enrichment, and contribution and indemnification in connection with defendants' alleged failures to implement adequate internal controls. In addition, the consolidated complaint asserts derivative claims for violations of Sections 10(b) and 14(a) of the Securities Exchange Act of 1934 in connection with statements in Citigroup's 2019 and 2020 annual meeting proxy statements. In February 2021, the court stayed the action pending resolution of defendants' motion to dismiss in IN RE CITIGROUP SECURITIES LITIGATION. In April 2023, after defendants' motion to dismiss was granted in IN RE CITIGROUP SECURITIES LITIGATION, the court maintained the stay in this action pending resolution of the securities plaintiffs' motion for leave to amend the complaint and, if leave is granted, any subsequent motion to dismiss. Additional information concerning this action is publicly available in court filings under the docket number 1:20-CV-09438 (S.D.N.Y.) (Preska, J.)."
+     },
+     {
+      "heading": false,
+      "ord": 59,
+      "subheading": "Shareholder Derivative and Securities Litigation",
+      "text": "Beginning in December 2020, two derivative actions were filed in the Supreme Court of the State of New York, purportedly on behalf of Citigroup (as nominal defendant) against certain of Citigroup's current and former directors, and certain current and former officers. The actions were later consolidated under the case name IN RE CITIGROUP INC. DERIVATIVE LITIGATION, and the court stayed the action pending resolution of defendants' motion to dismiss in IN RE CITIGROUP SECURITIES LITIGATION. In April 2023, a third related derivative action also filed in the Supreme Court of the State of New York was consolidated for all purposes into this action. That same month, following the dismissal of the securities complaint in IN RE CITIGROUP SECURITIES LITIGATION, the court maintained the stay in this action pending resolution of the securities plaintiffs' motion for leave to amend the complaint and, if leave is granted, any subsequent motion to dismiss. Additional information concerning this action is publicly available in court filings under the docket number 656759/2020 (N.Y. Sup. Ct.) (Schecter, J.)."
+     },
+     {
+      "heading": false,
+      "ord": 60,
+      "subheading": "Shareholder Derivative and Securities Litigation",
+      "text": "On August 2, 2022, a shareholder derivative action captioned LIPSHUTZ ET AL. v. COSTELLO ET AL. was filed in the United States District Court for the Eastern District of New York, purportedly on behalf of Citigroup (as nominal defendant) against Citigroup's current directors. The action raises substantially the same claims and allegations as IN RE CITIGROUP INC. SHAREHOLDER DERIVATIVE LITIGATION. The LIPSHUTZ action additionally asserts that plaintiffs made a litigation demand on the Citigroup Board of Directors and that the demand was wrongfully refused. In May 2023, on defendants' motion, the action was transferred to the United States District Court for the Southern District of New York so that it could be litigated along with IN RE CITIGROUP INC. SHAREHOLDER DERIVATIVE LITIGATION and IN RE CITIGROUP SECURITIES LITIGATION. Additional information concerning this action is publicly available in court filings under the docket number 1:23-CV-04058 (S.D.N.Y.) (Preska, J.)."
+     },
+     {
+      "heading": false,
+      "ord": 61,
+      "subheading": "Shareholder Derivative and Securities Litigation",
+      "text": "Beginning in October 2020, three putative class action complaints were filed in the United States District Court for the Southern District of New York against Citigroup and certain of its current and former officers, asserting violations of Sections 10(b) and 20(a) of the Securities Exchange Act of 1934 in connection with defendants' alleged misstatements concerning Citigroup's internal controls. The actions were consolidated under the case name IN RE CITIGROUP SECURITIES LITIGATION. The consolidated complaint later added certain of Citigroup's current and former directors as defendants. On March 24, 2023, the court granted defendants' motion to dismiss without prejudice. On May 24, 2023, plaintiffs moved for leave to file a second amended complaint against Citigroup and certain of Citigroup's current or former officers for alleged violations of Sections 10(b) and 20(a) of the Securities Exchange Act of 1934 based on alleged misstatements concerning risk management and internal controls. Additional information concerning this action is publicly available in court filings under the docket number 1:20-CV-09132 (S.D.N.Y.) (Preska, J.)."
+     },
+     {
+      "heading": true,
+      "ord": 62,
+      "text": "Sovereign Securities Matters"
+     },
+     {
+      "heading": false,
+      "ord": 63,
+      "subheading": "Sovereign Securities Matters",
+      "text": "Regulatory Action: On May 24, 2023, the UK Competition and Markets Authority (CMA) announced that it had provisionally found that Citigroup, CGML, and four other banks unlawfully shared information related to the buying and selling of British pound sterling-denominated government bonds issued by the United Kingdom. The CMA noted that Citigroup and CGML applied for leniency and had reached an agreement to settle with the CMA. On February 21, 2025, the CMA announced resolutions with Citigroup and CGML related to conduct that occurred between 2011 and 2013 and imposed a fine of £17.16 million."
+     },
+     {
+      "heading": false,
+      "ord": 64,
+      "subheading": "Sovereign Securities Matters",
+      "text": "Antitrust and Other Litigation: In 2018, a putative class action was filed against Citigroup, CGMI, Citigroup Financial Products Inc., Citigroup Global Markets Holdings Inc., Banamex, Grupo Banamex, and other banks, captioned IN RE MEXICAN GOVERNMENT BONDS ANTITRUST LITIGATION, in the United States District Court for the Southern District of New York. The complaint alleges that defendants colluded in the Mexican sovereign bond market. In September 2019, the court granted defendants' motion to dismiss. In December 2019, plaintiffs filed an amended complaint against Banamex and other market makers in the Mexican sovereign bond market. Plaintiffs no longer assert any claims against Citigroup or any other U.S. Citi affiliates. The amended complaint alleges a conspiracy to fix prices in the Mexican sovereign bond market, asserts antitrust and unjust enrichment claims, and seeks treble damages, restitution, and injunctive relief. In November 2020, the court granted defendants' motion to dismiss, and the plaintiffs appealed. On February 9, 2024, the United States Court of Appeals for the Second Circuit vacated the dismissal. On June 12, 2024, plaintiffs filed a third amended complaint. On July 29, 2024, certain defendants, including Banamex, filed a motion to dismiss the third amended complaint. On January"
+     },
+     {
+      "heading": false,
+      "ord": 65,
+      "subheading": "Sovereign Securities Matters",
+      "text": "15, 2025, the court denied the motion to dismiss. Additional information concerning this action is publicly available in court filings under the docket numbers 18-CV-2830 (S.D.N.Y.) (Oetken, J.) and 22-2039 (2d Cir.)."
+     },
+     {
+      "heading": false,
+      "ord": 66,
+      "subheading": "Sovereign Securities Matters",
+      "text": "In February 2021, purchasers of Euro-denominated sovereign debt issued by European central governments added CGMI, CGML, and others as defendants to a putative class action, captioned IN RE EUROPEAN GOVERNMENT BONDS ANTITRUST LITIGATION, in the United States District Court for the Southern District of New York. Plaintiffs allege that defendants engaged in a conspiracy to inflate prices of European government bonds in primary market auctions and to fix the prices of European government bonds in secondary markets. Plaintiffs assert a claim under the Sherman Act and seek treble damages and attorneys' fees. In March 2022, the court granted defendants' motion to dismiss the fourth amended complaint as to certain defendants but denied defendants' motion to dismiss as to other defendants, including CGMI and CGML. In October 2023, plaintiffs filed a fifth amended complaint. On December 9, 2024, the court granted final approval of plaintiffs' settlement of the action with certain defendants, including CGMI and CGML. Additional information concerning this action is publicly available in court filings under the docket number 19-CV-2601 (S.D.N.Y.) (Marrero, J.)."
+     },
+     {
+      "heading": true,
+      "ord": 67,
+      "text": "Variable Rate Demand Obligation Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 68,
+      "subheading": "Variable Rate Demand Obligation Litigation",
+      "text": "In 2019, plaintiffs in the consolidated actions CITY OF PHILADELPHIA v. BANK OF AMERICA CORP, ET AL. and MAYOR AND CITY COUNCIL OF BALTIMORE v. BANK OF AMERICA CORP., ET AL. filed a consolidated complaint naming as defendants Citigroup, Citibank, CGMI, CGML, and numerous other industry participants. The consolidated complaint asserts violations of the Sherman Act, as well as claims for breach of contract, breach of fiduciary duty, and unjust enrichment, and seeks damages and injunctive relief based on allegations that defendants served as remarketing agents for municipal bonds called variable rate demand obligations (VRDOs) and colluded to set artificially high VRDO interest rates. On November 6, 2020, the court granted in part and denied in part defendants' motion to dismiss the consolidated complaint."
+     },
+     {
+      "heading": false,
+      "ord": 69,
+      "subheading": "Variable Rate Demand Obligation Litigation",
+      "text": "On June 2, 2021, the Board of Directors of the San Diego Association of Governments, acting as the San Diego County Regional Transportation Commission, filed a parallel putative class action against the same defendants named in the already pending nationwide consolidated class action. The two actions were consolidated and on August 6, 2021, plaintiffs in the nationwide putative class action filed a consolidated amended complaint, captioned THE CITY OF PHILADELPHIA, MAYOR AND CITY COUNCIL OF BALTIMORE, THE BOARD OF DIRECTORS OF THE SAN DIEGO ASSOCIATION OF GOVERNMENTS, ACTING AS THE SAN DIEGO COUNTY REGIONAL TRANSPORTATION COMMISSION v. BANK OF AMERICA CORP., ET AL."
+     },
+     {
+      "heading": false,
+      "ord": 70,
+      "subheading": "Variable Rate Demand Obligation Litigation",
+      "text": "In September 2021, defendants moved to dismiss the consolidated amended complaint in part. In June 2022, the court granted in part and denied in part defendants' partial motion to dismiss the consolidated amended complaint. In October 2022, plaintiffs filed a motion to certify a class of persons and entities who, from February 2008 to November 2015, paid interest rates on VRDOs with respect to the antitrust claim. Plaintiffs also moved to certify a subclass of individuals who entered into remarketing agreements with the defendants during that same period. On September 21, 2023, the court granted plaintiffs' motion for class certification, certifying both an antitrust class and a breach-of-contract subclass. On October 5, 2023, defendants filed a Rule 23(f) petition seeking leave to appeal the certification ruling. On November 8, 2023, the plaintiffs voluntarily dismissed certain defendants from the case, including Citigroup, Citibank, and CGML. On February 5, 2024, the United States Court of Appeals for the Second Circuit granted defendants' Rule 23(f) petition to appeal the district court's order granting class certification. Additional information concerning this action is publicly available in court filings under the docket number 19-CV-1608 (S.D.N.Y.) (Furman, J.) and 23-7328 (2d Cir.)."
+     },
+     {
+      "heading": false,
+      "ord": 71,
+      "subheading": "Variable Rate Demand Obligation Litigation",
+      "text": "Since April 2018, Citigroup and certain of its affiliates, including Citibank and CGMI, have been named in state court qui tam lawsuits in which Edelweiss Fund, LLC alleges that Citi and other financial institutions defrauded certain state and municipal VRDO issuers in connection with resetting VRDO interest rates. Filed under each state's respective false claims act, these actions are pending in state courts in California, Illinois, New Jersey, and New York, and are captioned STATE OF CALIFORNIA EX REL. EDELWEISS FUND, LLC v. JP MORGAN CHASE & CO., ET AL., STATE OF ILLINOIS EX REL. EDELWEISS FUND, LLC v. JP MORGAN CHASE & CO., ET AL., STATE OF NEW JERSEY EX REL. EDELWEISS FUND, LLC v. JP MORGAN CHASE & CO., ET AL., and STATE OF NEW YORK EX REL. EDELWEISS FUND, LLC v. JP MORGAN CHASE & CO., ET AL., respectively. In the Illinois state qui tam, the parties entered into a settlement agreement effective February 1, 2024. In the New Jersey state qui tam, on December 27, 2024, the Appellate Division of the New Jersey Superior Court remanded the case to the trial court for the entry of summary judgment in favor of defendants. Additional information concerning these actions is publicly available in court filings under the docket numbers CGC-14-540777 (Cal. Super. Ct.) (Schulman, J.), 2017 L 000289 (Ill. Cir. Ct.) (Donnelly, J.), L-885-15 (N.J. Super. Ct.) (Hurd, J.), and 100559/2014 (N.Y. Sup. Ct.) (Borrok, J.)."
+     },
+     {
+      "heading": true,
+      "ord": 72,
+      "text": "Settlement Payments"
+     },
+     {
+      "heading": false,
+      "ord": 73,
+      "subheading": "Settlement Payments",
+      "text": "Payments required in settlement agreements described above have been made or are covered by existing litigation or other accruals."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100125000067/c-20241231.htm"
+ },
+ "terms_not_found": [
+  "bafin",
+  "cgme",
+  "german",
+  "prudential"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "UK FCA; PRA; BaFin",
+  "filings_with_mention": 1,
+  "first_mention": {
+   "accession": "0000831001-24-000100",
+   "filed_date": "2024-08-02",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "On May 21, 2024, Citigroup Global Markets Limited (CGML) entered into resolutions with the U.K. Financial Conduct Authority for £27.77 million and the Prudential Regulation Authority for £33.88 million. On June 20, 2024, the German BaFin announced a resolution with Citigroup Global Markets Europe (CGME) for €12.97 million. Several European regulatory agencies are continuing to conduct investigations or make inquiries. CGML and CGME are cooperating with these investigations and inquiries.",
+   "paragraph_id": "par_ef28aada739cc475",
+   "paragraph_text": "On May 21, 2024, Citigroup Global Markets Limited (CGML) entered into resolutions with the U.K. Financial Conduct Authority for £27.77 million and the Prudential Regulation Authority for £33.88 million. On June 20, 2024, the German BaFin announced a resolution with Citigroup Global Markets Europe (CGME) for €12.97 million. Several European regulatory agencies are continuing to conduct investigations or make inquiries. CGML and CGME are cooperating with these investigations and inquiries.",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000100/c-20240630.htm"
+  },
+  "id": "inq_4fa932642b625a16",
+  "last_mention": [
+   {
+    "accession": "0000831001-24-000100",
+    "filed_date": "2024-08-02",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "On May 21, 2024, Citigroup Global Markets Limited (CGML) entered into resolutions with the U.K. Financial Conduct Authority for £27.77 million and the Prudential Regulation Authority for £33.88 million. On June 20, 2024, the German BaFin announced a resolution with Citigroup Global Markets Europe (CGME) for €12.97 million. Several European regulatory agencies are continuing to conduct investigations or make inquiries. CGML and CGME are cooperating with these investigations and inquiries.",
+    "paragraph_id": "par_ef28aada739cc475",
+    "paragraph_text": "On May 21, 2024, Citigroup Global Markets Limited (CGML) entered into resolutions with the U.K. Financial Conduct Authority for £27.77 million and the Prudential Regulation Authority for £33.88 million. On June 20, 2024, the German BaFin announced a resolution with Citigroup Global Markets Europe (CGME) for €12.97 million. Several European regulatory agencies are continuing to conduct investigations or make inquiries. CGML and CGME are cooperating with these investigations and inquiries.",
+    "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100124000100/c-20240630.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 1,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "UK FCA, PRA and BaFin: equities trading incident"
+ },
+ "ticker": "C",
+ "truncated": false,
+ "verify_version": "1"
+}

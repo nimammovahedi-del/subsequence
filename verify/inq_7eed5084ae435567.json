@@ -1,0 +1,411 @@
+{
+ "cik": "0000885725",
+ "company_name": "BOSTON SCIENTIFIC CORP",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "The complaint, which was filed in the United States District Court for the Northern District of California, alleges that Janssen violated the federal False Claims Act and state law when providing pricing information for ZYTIGA to the government in connection with direct government sales and government-funded drug reimbursement programs."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "california"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cognis"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "d:minnesota"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "guided"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "learning"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "minnesota"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "physician"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "teligen"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "Under the terms of the Court-approved Scheduling Order, Counsel for Mr. Errichiello was required to file an Amended Complaint on or before June 4, 2021, which they did."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "The Amended Complaint seeks unspecified compensatory damages in favor of the alleged class as well as unspecified equitable relief."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "In response, the Company brought a Motion to Dismiss the Amended Complaint which it filed on July 19, 2021."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "The Trust subsequently agreed to stay its demand, pending the outcome of any dispositive motion against the Amended Complaint in the class action complaint described above."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "On June 20, 2019, the complaint was amended to include BTG International Limited as a defendant."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "The complaint was amended in February 2021 and alleged that BTG and Janssen violated antitrust laws by attempting to enforce certain patents against potential generic competitors."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "On April 21, 2018, the Company and Boston Scientific Neuromodulation Corporation filed a patent infringement, theft of trade secrets and tortious interference with a contract action against Nevro in United States District Court for the District of Delaware (18-cv-664), and amended the complaint on July 18, 2018, alleging that nine U.S. patents owned by Boston Scientific Neuromodulation Corporation were infringed by Nevro's SenzaTM I and SenzaTM II SCS Systems."
+    }
+   ],
+   "sentences_with_term": 7,
+   "term": "amended"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cognistm"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "crt"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "icd"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "On December 16, 2020, Mariano Errichiello, individually and on behalf of all others similarly situated, filed a second, materially similar class action complaint against the Company, Michael F. Mahoney, Joseph M. Fitzgerald, and Daniel J. Brennan in the United States District Court for the District of Massachusetts."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "On February 10, 2021, the Boston SEC issued a second voluntary request for additional documents and information."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "second"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "teligentm"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "The absence of significant third-party insurance coverage increases our potential exposure to unanticipated claims or adverse decisions."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "third"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000885725-23-000008",
+  "filed_date": "2023-02-23",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 219,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "See Note I - Commitments and Contingencies to our consolidated financial statements included in Item 8. Financial Statements and Supplementary Data of this Annual Report on Form 10-Kand incorporated herein by reference."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note I"
+   },
+   {
+    "characters": 21379,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 26,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The medical device market in which we participate is largely technology driven. As a result, intellectual property rights, particularly patents and trade secrets, play a significant role in product development and differentiation. Over the years, there has been litigation initiated against us by others, including our competitors, claiming that our current or former product offerings infringe patents owned or licensed by them. Intellectual property litigation is inherently complex and unpredictable. In addition, competing parties frequently file multiple suits to leverage patent portfolios across product lines, technologies and geographies and to balance risk and exposure between the parties. In some cases, several competitors are parties in the same proceeding, or in a series of related proceedings, or litigate multiple features of a single class of devices. These dynamics frequently drive settlement not only for individual cases, but also for a series of pending and potentially related and unrelated cases. Although monetary and injunctive relief is typically sought, remedies and restitution are generally not determined until the conclusion of the trial court proceedings and can be modified on appeal. Accordingly, the outcomes of individual cases are difficult to time, predict or quantify and are often dependent upon the outcomes of other cases in other geographies."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "During recent years, we successfully negotiated closure of several long-standing legal matters and have received favorable rulings in several other matters; however, there continues to be outstanding intellectual property litigation. Adverse outcomes in one or more of these matters could have a material adverse effect on our ability to sell certain products and on our operating margins, financial position, results of operations and/or liquidity."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "In addition, product liability, securities and commercial claims have been asserted against us and similar claims may be asserted against us in the future related to events not known to management at the present time. We maintain an insurance policy providing limited coverage against securities claims and we are substantially self-insured with respect to product liability claims and fully self-insured with respect to intellectual property infringement claims. The absence of significant third-party insurance coverage increases our potential exposure to unanticipated claims or adverse decisions. Product liability claims, securities and commercial litigation and other legal proceedings in the future, regardless of their outcome, could have a material adverse effect on our ability to sell certain products and on our operating margins, financial position, results of operations and/or liquidity."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "In addition, like other companies in the medical device industry, we are subject to extensive regulation by national, state and local government agencies in the U.S. and other countries in which we operate. From time to time we are the subject of qui tam actions and governmental investigations often involving regulatory, marketing and other business practices. These qui tam actions and governmental investigations could result in the commencement of civil and criminal proceedings, substantial fines, penalties and administrative remedies and have a material adverse effect on our financial position, results of operations and/or liquidity."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "In accordance with FASB ASC Topic 450, Contingencies, we accrue anticipated costs of settlement, damages, losses for product liability claims and, under certain conditions, costs of defense, based on historical experience or to the extent specific losses are probable and estimable. Otherwise, we expense these costs as incurred. If the estimate of a probable loss is a range and no amount within the range is more likely, we accrue the minimum amount of the range."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "Our accrual for legal matters that are probable and estimable was $443 million as of December 31, 2022, and $548 million as of December 31, 2021, and includes certain estimated costs of settlement, damages and defense primarily related to product liability cases or claims related to our transvaginal surgical mesh products. A portion of our legal accrual for transvaginal surgical mesh product claims is already funded through our qualified settlement fund (QSF), which is included in restricted cash and restricted cash equivalents in Other current assets of $149 million as of December 31, 2022, and $188 million as of December 31, 2021. Refer to Note A - Significant Accounting Policies for additional information."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "We recorded litigation-related net charges of $173 million in 2022, $430 million in 2021 and $278 million in 2020, primarily related to ongoing litigation associated with our transvaginal surgical mesh products principally in the U.S. and Australia, as well as costs associated with certain other legal matters. We increased the accrual associated with transvaginal mesh claims to account for changes in our estimates regarding settlement and litigation activity. The charges recorded in 2020 were also inclusive of a reserve related to claims made by a coalition of state attorneys general, which has since been settled."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "We continue to assess certain litigation and claims to determine the amounts, if any, that management believes will be paid as a result of such claims and litigation and, therefore, additional losses may be accrued and paid in the future, which could materially adversely impact our operating results, cash flows and/or our ability to comply with our financial covenant. In management's opinion, we are not currently involved in any legal proceedings other than those specifically identified below, which, individually or in the aggregate, could have a material adverse effect on our financial condition, operations and/or cash flows. Unless included in our legal accrual or otherwise indicated below, a range of loss associated with any individual material legal proceeding cannot be reasonably estimated."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Patent Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Patent Litigation",
+      "text": "On October 28, 2015, the Company filed suit against Cook Group Limited and Cook Medical LLC (collectively, Cook) in the United States District Court for the District of Delaware (1:15-cv-00980) alleging infringement of certain Company patents regarding Cook's InstinctTM Endoscopic Hemoclip. The Company seeks lost profits, a reasonable royalty and a permanent injunction. The case was transferred to the District Court for the Southern District of Indiana. Cook filed Inter Partes Review (IPR) requests with the U.S. Patent and Trademark Office (USPTO) against four then-asserted patents, which resulted in the court staying the case until 2020. All IPRs concluded and confirmed the validity of certain claims of each challenged patent. In February 2023, the District Court issued summary judgment rulings dismissing certain claims and defenses. Trial on the remaining two asserted patents is scheduled for May 2023. The Company has also asserted patents against Cook in Germany and the United Kingdom. Trials are scheduled in the United Kingdom in February 2023 and in Germany in April 2023."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Patent Litigation",
+      "text": "On November 20, 2017, The Board of Regents, University of Texas System and TissueGen. Inc. (collectively, UT), served a lawsuit against us in the Western District of Texas. The complaint against the Company alleges patent infringement of two U.S. patents owned by UT, relating to \"Drug Releasing Biodegradable Fiber Implant\" and \"Drug Releasing Biodegradable Fiber for Delivery of Therapeutics,\" and affects the manufacture, use and sale of our SynergyTM Stent System. UT primarily seeks a reasonable royalty. On March 12, 2018, the District Court for the Western District of Texas dismissed the action and transferred it to the United States District Court for the District of Delaware. On September 5, 2019, the Court of Appeals for the Federal Circuit affirmed the dismissal of the District Court for the Western District of Texas. In April 2020, the United States Supreme Court denied the UT's Petition for Certiorari. UT proceeded with its case against us in Delaware. In January 2023, a jury trial was held on the issue of whether the one UT patent still asserted in the case was valid and whether it was infringed by the Company. On January 31, 2023, a jury concluded that UT's patent was valid and willfully infringed by the Company, and awarded UT $42 million in damages. The Company intends to appeal the jury's verdict."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "Product Liability Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Product Liability Litigation",
+      "text": "Multiple product liability cases or claims related to transvaginal surgical mesh products designed to treat stress urinary incontinence and pelvic organ prolapse have been asserted against us, predominantly in the United States, Canada, the United Kingdom, Scotland, Ireland, and Australia. Plaintiffs generally seek monetary damages based on allegations of personal injury associated with the use of our transvaginal surgical mesh products, including design and manufacturing claims, failure to warn, breach of warranty, fraud, violations of state consumer protection laws and loss of consortium claims. We have entered into individual and master settlement agreements in principle or are in the final stages of entering agreements with certain plaintiffs' counsel, to resolve the majority of these cases and claims. All settlement agreements were entered into solely by way of compromise and without any admission or concession by us of any liability or wrongdoing. In addition, in April 2021 the Company's Board of Directors received a shareholder demand under section 220 of the Delaware General Corporation Law, for inspection of books and records related to mesh settlements. The Company has notified our insurer and retained counsel to respond to the demand."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Product Liability Litigation",
+      "text": "We have established a product liability accrual for remaining claims asserted against us associated with our transvaginal surgical mesh products and the costs of defense thereof. While our U.S. case count has remained materially the same over the past three years, we have increased our reserve to account for changes in our estimates regarding settlement and litigation activity. We continue to engage in discussions with plaintiffs' counsel regarding potential resolution of pending cases and claims. We continue to vigorously contest these cases and claims and expect that more cases will go to trial in the coming years than have gone to trial in the past several years. The final resolution of the cases and claims is uncertain and could have a material impact on our results of operations, financial condition and/or liquidity. Trials involving our transvaginal surgical mesh products have resulted in both favorable and unfavorable judgments for us. We do not believe that the judgment in any one trial is representative of potential outcomes of all cases or claims related to our transvaginal surgical mesh products."
+     },
+     {
+      "heading": true,
+      "ord": 14,
+      "text": "Governmental Investigations and Qui Tam Matters"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Governmental Investigations and Qui Tam Matters",
+      "text": "On December 1, 2015, the Brazilian governmental entity known as CADE (the Administrative Council of Economic Defense), served a search warrant on the offices of our Brazilian subsidiary, as well as on the Brazilian offices of several other major medical device makers who do business in Brazil, in furtherance of an investigation into alleged anti-competitive activity with respect to certain tender offers for government contracts. On June 20, 2017, CADE, through the publication of a \"technical note,\" announced that it was launching a formal administrative proceeding against Boston Scientific's Brazilian subsidiary, Boston Scientific do Brasil Ltda. (BSB), as well as against the Brazilian operations of Medtronic, Biotronik and St. Jude Medical, two Brazilian associations, ABIMED and AMBIMO and 29 individuals for alleged anti-competitive behavior. Under applicable guidance, BSB could be fined a percentage of BSB's 2016 gross revenues. In August 2021, the investigating commissioner issued a preliminary recommendation of liability against all of the involved companies, and also recommended that CADE impose fines and penalties. However, on October 25, 2021, the CADE Attorney General's office recommended dismissal of the charges and allegations against BSB and the individual BSB employees who were still individual defendants. Subsequently, on March 30, 2022, the Federal Prosecutor's office issued a non-binding recommendation that is contrary to the Attorney General's recommendation. The full Commission is considering both of these recommendations but has not yet issued its decision. We continue to deny the allegations, intend to defend ourselves vigorously and will appeal any decision of liability by the full Commission to the Brazilian courts. During such an appeal, the decision would have no force and effect, and the Court would consider the case without being bound by CADE's decision."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Governmental Investigations and Qui Tam Matters",
+      "text": "In March 2022, the Company received a whistleblower letter alleging Foreign Corrupt Practices Act violations in Vietnam. The Company has received related subpoenas for documents from the Office of the U.S. Attorney for the District of Massachusetts and the Securities and Exchange Commission. The Company is cooperating with government agencies while investigating these allegations."
+     },
+     {
+      "heading": true,
+      "ord": 17,
+      "text": "Other Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Other Proceedings",
+      "text": "On December 4, 2020, Enrique Jevons, individually and on behalf of all others similarly situated, filed a class action complaint against the Company, Michael F. Mahoney and Daniel J. Brennan, stemming from the recall and retirement of the LOTUS EdgeTM Aortic Valve System (LOTUS System) in United States District Court for the Eastern District of New York. On December 14, 2020, the parties agreed to transfer the case to the United States District Court for the District of Massachusetts. On December 16, 2020, Mariano Errichiello, individually and on behalf of all others similarly situated, filed a second, materially similar class action complaint against the Company, Michael F. Mahoney, Joseph M. Fitzgerald, and Daniel J. Brennan in the United States District Court for the District of Massachusetts. Subsequently, on March 30, 2021, the Court consolidated the two actions, and appointed Mariano Errichiello as the lead plaintiff. Under the terms of the Court-approved Scheduling Order, Counsel for Mr. Errichiello was required to file an Amended Complaint on or before June 4, 2021, which they did. The Amended Complaint seeks unspecified compensatory damages in favor of the alleged class as well as unspecified equitable relief. In response, the Company brought a Motion to Dismiss the Amended Complaint which it filed on July 19, 2021. On December 20, 2022, the Court granted in part and denied in part the Company's motion to dismiss. The Company intends to vigorously defend itself against the surviving allegations. On December 15, 2020, the Securities and Exchange Commission's Boston Regional Office (Boston SEC) notified the Company that it was conducting an investigation related to the Company's decision to retire the LOTUS System and issued a voluntary request for documents and information related to that decision. On February 10, 2021, the Boston SEC issued a second voluntary request for additional documents and information. The Company cooperated fully with the requests, and on January 3, 2022, the SEC informed us that it was concluding its investigation and that it did not intend to recommend an enforcement action. On February 8, 2021, the Company received a letter from The Vladimir Gusinsky Revocable Trust, a shareholder, demanding that the Company's Board of Directors conduct an investigation into actions by the Company's directors and executive officers regarding statements made about the effectiveness and commercial viability of the LOTUS System. The Trust subsequently agreed to stay its demand, pending the outcome of any dispositive motion against the Amended Complaint in the class action complaint described above. The Company received letters on behalf of the Union Excavators Local 731 Pension Fund and Diane Nachbaur, two stockholders of the Company, on July 26, 2021, and July 29, 2021, respectively, each demanding access to certain books and records of the Company, pursuant to 8 Delaware Section 220, regarding the business, operations, effectiveness and commercial viability of the LOTUS system, and related items."
+     },
+     {
+      "heading": true,
+      "ord": 19,
+      "text": "Matters Concluded Since December 31, 2021"
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Matters Concluded Since December 31, 2021",
+      "text": "On December 21, 2017, Janssen Biotech, Inc., Janssen Oncology, Inc, Janssen Research & Development, LLC, and Johnson & Johnson (collectively, Janssen) were served with a qui tam complaint filed on behalf of the United States, 29 states, and the District of Columbia. The complaint, which was filed in the United States District Court for the Northern District of California, alleges that Janssen violated the federal False Claims Act and state law when providing pricing information for ZYTIGA to the government in connection with direct government sales and government-funded drug reimbursement programs. The case has been transferred to United States District Court for the District of New Jersey. On June 20, 2019, the complaint was amended to include BTG International Limited as a defendant. In May 2020, a class action complaint was filed in New Jersey federal court against Janssen and BTG by a direct purchaser of Zytiga on behalf of similarly situated entities. The complaint was amended in February 2021 and alleged that BTG and Janssen violated antitrust laws by attempting to enforce certain patents against potential generic competitors. On October 12, 2021, the court granted BTG and Janssen's motion to compel arbitration in the direct purchaser action and stayed all direct purchaser proceedings. On December 17, 2021, the court granted BTG's motion to dismiss the qui tam action. On January 10, 2022, the court granted the parties' stipulation of dismissal with prejudice as to the claims of the direct purchaser plaintiff, whose claims had been stayed in the October 12, 2021, order compelling arbitration."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Matters Concluded Since December 31, 2021",
+      "text": "On May 16, 2018, Arthur Rosenthal et al., filed a plenary summons against Boston Scientific Corporation and Boston Scientific Limited with the High Court of Ireland alleging that payments were due pursuant a transaction agreement regarding Labcoat Limited, a company Boston Scientific purchased in 2008 that provided coating technology for drug-eluting stents. Labcoat sought monetary damages related to an earn-out provision. On March 25, 2022, the parties agreed to a confidential settlement which resolved the dispute. The settlement did not have a material impact on our financial position or results of operations."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Matters Concluded Since December 31, 2021",
+      "text": "On December 9, 2016, the Company and Boston Scientific Neuromodulation Corporation filed a patent infringement action against Nevro Corp. (Nevro) in United States District Court for the District of Delaware (16-cv-1163) alleging that ten U.S. patents owned by Boston Scientific Neuromodulation Corporation were infringed by Nevro's SenzaTM Spinal Cord Stimulation (SCS) System. The Company sought lost profits, a reasonable royalty and a permanent injunction. At a trial held in October and November 2021 regarding six of Boston Scientific's originally asserted patent claims, a jury granted Boston Scientific a monetary award, finding that each asserted claim was valid, that four of the six claims were infringed by Nevro, and that two of the claims were willfully infringed by Nevro. On July 29, 2022, the parties reached a confidential settlement agreement, pursuant to which the Company agreed to make a payment to Nevro of $85 million to resolve all pending litigation between the parties, including this matter and the 18-cv-664 and 21-cv-258 matters described below."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Matters Concluded Since December 31, 2021",
+      "text": "On April 21, 2018, the Company and Boston Scientific Neuromodulation Corporation filed a patent infringement, theft of trade secrets and tortious interference with a contract action against Nevro in United States District Court for the District of Delaware (18-cv-664), and amended the complaint on July 18, 2018, alleging that nine U.S. patents owned by Boston Scientific Neuromodulation Corporation were infringed by Nevro's SenzaTM I and SenzaTM II SCS Systems. On December 9, 2019, Nevro filed an answer and counterclaims, in which it alleged that our SCS systems infringed five Nevro patents. Nevro sought lost profits, a reasonable royalty and a permanent injunction. On July 29, 2022, the parties agreed to a confidential settlement, described above."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Matters Concluded Since December 31, 2021",
+      "text": "On February 23, 2021, Nevro filed a complaint against the Company in the United States District Court for the District of Delaware (21-cv-258). The complaint alleged infringement of five Nevro patents by certain of the Company's spinal cord stimulation systems. Nevro sought lost profits, a reasonable royalty and a permanent injunction. On July 29, 2022, the parties agreed to a confidential settlement, described above."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Matters Concluded Since December 31, 2021",
+      "text": "The Company was previously named a defendant in multiple filed product liability cases involving our Greenfield Vena Cava Filter, which we discontinued marketing and actively selling in the fourth quarter of 2018. Most of the filed cases were part of a consolidated matter in Middlesex County, Massachusetts. We had also received notice of multiple additional unfiled claims. As of December 31, 2022, we have entered into master settlement agreements, the last of which was finalized on January 12, 2023, to resolve all but a small handful of these cases and claims."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572523000008/bsx-20221231.htm"
+ },
+ "terms_not_found": [
+  "cognis",
+  "d:minnesota",
+  "guided",
+  "learning",
+  "minnesota",
+  "physician",
+  "teligen",
+  "cognistm",
+  "crt",
+  "icd",
+  "teligentm"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "HHS-OIG",
+  "filings_with_mention": 12,
+  "first_mention": {
+   "accession": "0000885725-16-000045",
+   "filed_date": "2016-08-03",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "On May 5, 2014, we were served with a subpoena from the U.S. Department of Health and Human Services, Office of the Inspector General. The subpoena seeks information relating to the launch of the Cognis and Teligen line of devices in 2008, the performance of those devices from 2007 to 2009, and the operation of the Physician Guided Learning Program. On May 6, 2016, a qui tam lawsuit in this matter was unsealed in the U.S. District Court for the District of Minnesota. At the same time, we learned that U.S. Government and the State of California had earlier declined to intervene in that lawsuit on April 15, 2016. The complaint was served on us on July 21, 2016",
+   "paragraph_id": "par_6bd8873d1dd1aedd",
+   "paragraph_text": "On May 5, 2014, we were served with a subpoena from the U.S. Department of Health and Human Services, Office of the Inspector General. The subpoena seeks information relating to the launch of the Cognis and Teligen line of devices in 2008, the performance of those devices from 2007 to 2009, and the operation of the Physician Guided Learning Program. On May 6, 2016, a qui tam lawsuit in this matter was unsealed in the U.S. District Court for the District of Minnesota. At the same time, we learned that U.S. Government and the State of California had earlier declined to intervene in that lawsuit on April 15, 2016. The complaint was served on us on July 21, 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572516000045/q22016form10-q.htm"
+  },
+  "id": "inq_7eed5084ae435567",
+  "last_mention": [
+   {
+    "accession": "0000885725-22-000006",
+    "filed_date": "2022-02-23",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "On May 5, 2014, we were served with a subpoena from the U.S. Department of Health and Human Services, Office of the Inspector General. The subpoena sought information related to the launch of the CognisTM CRT-D and TeligenTM ICD line of devices in 2008, the performance of those devices from 2007 to 2009 and the operation of our Physician Guided Learning Program. We cooperated with this request. On May 6, 2016, a qui tam lawsuit in this matter was unsealed in the United States District Court for the District of Minnesota. At the same time, we learned that the U.S. federal government and the State of California had earlier declined to intervene in that lawsuit on April 15, 2016. The complaint was served on us on July 21, 2016. On October 7, 2016, the plaintiff/relator served an amended complaint that dropped the allegations relating to our Physician Guided Learning Program. We filed a motion to dismiss the amended complaint on December 7, 2016 and the court heard our motion to dismiss on April 5, 2017. On August 29, 2017, the Court granted the motion to dismiss, without prejudice and on September 19, 2017, the relator filed a Second Amended Complaint. We filed a motion to dismiss the Second Amended Complaint on October 10, 2017 and the Court denied that motion on December 13, 2017. On July 31, 2018, the relator filed a motion seeking leave to file a Third Amended Complaint. The Court denied the motion on October 30, 2018. In February 2021, we filed a motion for summary judgment, which the relator opposed, and on August 13, 2021, the Court granted the motion in its entirety. Subsequently, the parties resolved the matter, effective October 4, 2021, and the matter is now concluded. The resolution did not result in any material liability to the Company.",
+    "paragraph_id": "par_eb3b2b8e6166bc3e",
+    "paragraph_text": "On May 5, 2014, we were served with a subpoena from the U.S. Department of Health and Human Services, Office of the Inspector General. The subpoena sought information related to the launch of the CognisTM CRT-D and TeligenTM ICD line of devices in 2008, the performance of those devices from 2007 to 2009 and the operation of our Physician Guided Learning Program. We cooperated with this request. On May 6, 2016, a qui tam lawsuit in this matter was unsealed in the United States District Court for the District of Minnesota. At the same time, we learned that the U.S. federal government and the State of California had earlier declined to intervene in that lawsuit on April 15, 2016. The complaint was served on us on July 21, 2016. On October 7, 2016, the plaintiff/relator served an amended complaint that dropped the allegations relating to our Physician Guided Learning Program. We filed a motion to dismiss the amended complaint on December 7, 2016 and the court heard our motion to dismiss on April 5, 2017. On August 29, 2017, the Court granted the motion to dismiss, without prejudice and on September 19, 2017, the relator filed a Second Amended Complaint. We filed a motion to dismiss the Second Amended Complaint on October 10, 2017 and the Court denied that motion on December 13, 2017. On July 31, 2018, the relator filed a motion seeking leave to file a Third Amended Complaint. The Court denied the motion on October 30, 2018. In February 2021, we filed a motion for summary judgment, which the relator opposed, and on August 13, 2021, the Court granted the motion in its entirety. Subsequently, the parties resolved the matter, effective October 4, 2021, and the matter is now concluded. The resolution did not result in any material liability to the Company.",
+    "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572522000006/bsx-20211231.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 12,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "HHS-OIG: Cognis and Teligen device subpoena and qui tam"
+ },
+ "ticker": "BSX",
+ "truncated": false,
+ "verify_version": "1"
+}

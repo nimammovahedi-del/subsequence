@@ -1,0 +1,715 @@
+{
+ "cik": "0001527166",
+ "company_name": "Carlyle Group Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "connecticut"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 36,
+     "sentence": "Investments outside the United States may be subject to less developed bankruptcy, corporate, partnership and other laws (which may have the effect of disregarding or otherwise circumventing the limited liability structures potentially causing the actions or liabilities of one fund or a portfolio company to adversely impact the Company or an unrelated fund or portfolio company)."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "partnership"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "acceleration"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "advisor"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "allegedly"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "The plaintiffs seek, among other things, actual damages for lost income, rescission of the investment transactions described in the complaint and disgorgement of all fees received."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "The plaintiffs seek, among other things, actual damages for lost income, rescission of the investment transactions described in the complaint and disgorgement of all fees received."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "complaint"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "district"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "employee"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "In the ordinary course of business, the Company is a party to litigation, investigations, inquiries, employment-related matters, disputes and other potential claims."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 6,
+     "sentence": "It is not possible to predict the ultimate outcome of all pending investigations and legal proceedings and employment-related matters, and some of the matters discussed above involve claims for potentially large and/or indeterminate amounts of damages."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "In the ordinary course of business, the Company is a party to litigation, investigations, inquiries, employment-related matters, disputes and other potential claims."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 29,
+     "sentence": "It is not possible to predict the ultimate outcome of all pending investigations and legal proceedings and employment-related matters, and some of the matters discussed above involve claims for potentially large and/or indeterminate amounts of damages."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "employment"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "example"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "finally"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "fully"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "The suit alleges that investment decisions by New Mexico public investment funds were improperly influenced by campaign contributions and payments to politically connected placement agents."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "In addition to these unfunded commitments, the Company may from time to time exercise its right to purchase additional interests in its investment funds that become available in the ordinary course of their operations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "On September 3, 2019, the Company entered into an agreement with a financial institution pursuant to which the Company is the guarantor on loans made to eligible employees investing in Carlyle sponsored funds (the \"Program\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "The aggregate Program limit of loans is $100.0 million, and is collateralized by each borrower's interest in the Carlyle sponsored funds."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "The Company is party to an agreement with a financial institution pursuant to which the Company is the guarantor on a credit facility for eligible employees investing in Carlyle sponsored funds."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "Certain consolidated subsidiaries of the Company are the guarantor of revolving credit facilities for certain funds in the Investment Solutions segment."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "The outstanding balances are secured by uncalled capital commitments from the underlying funds and the Company believes the likelihood of any material funding under this guarantee to be remote."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "A liability for potential repayment of previously received performance allocations of $22.2 million at December 31, 2019, is shown as accrued giveback obligations in the consolidated balance sheets, representing the giveback obligation that would need to be paid if the funds were liquidated at their current fair values at December 31, 2019."
+    }
+   ],
+   "sentences_with_term": 18,
+   "term": "funds"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "historical"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Carlyle Capital Corporation Limited (\"CCC\") was a fund sponsored by the Company that invested in AAA-rated residential mortgage backed securities on a highly leveraged basis."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Carlyle Capital Corporation Limited (\"CCC\") was a fund sponsored by the Company that invested in AAA-rated residential mortgage backed securities on a highly leveraged basis."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "invested"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "The suit alleges that investment decisions by New Mexico public investment funds were improperly influenced by campaign contributions and payments to politically connected placement agents."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "The plaintiffs seek, among other things, actual damages for lost income, rescission of the investment transactions described in the complaint and disgorgement of all fees received."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "A Luxembourg subsidiary of CEREP I, a real estate fund, has been involved since 2010 in a tax dispute with the French authorities relating to whether gain from the sale of an investment was taxable in France."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The remaining €80.5 million will be retained by the Company and CEREP I. Accordingly, the Company recognized $71.5 million in principal investment income during the year ended December 31, 2019."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Unfunded\nCommitments\nCorporate Private Equity | $ | 2,378.7\nReal Assets | 972.2\nGlobal Credit | 412.5\nInvestment Solutions | 100.5\nTotal | $ | 3,863.9"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "In addition to these unfunded commitments, the Company may from time to time exercise its right to purchase additional interests in its investment funds that become available in the ordinary course of their operations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "Certain consolidated subsidiaries of the Company are the guarantor of revolving credit facilities for certain funds in the Investment Solutions segment."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "The suit alleges that investment decisions by New Mexico public investment funds were improperly influenced by campaign contributions and payments to politically connected placement agents."
+    }
+   ],
+   "sentences_with_term": 12,
+   "term": "investment"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "monitoring"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 36,
+     "sentence": "Investments outside the United States may be subject to less developed bankruptcy, corporate, partnership and other laws (which may have the effect of disregarding or otherwise circumventing the limited liability structures potentially causing the actions or liabilities of one fund or a portfolio company to adversely impact the Company or an unrelated fund or portfolio company)."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "portfolio"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "practices"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "registered"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "relationship"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Carlyle Capital Corporation Limited (\"CCC\") was a fund sponsored by the Company that invested in AAA-rated residential mortgage backed securities on a highly leveraged basis."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "On September 3, 2019, the Company entered into an agreement with a financial institution pursuant to which the Company is the guarantor on loans made to eligible employees investing in Carlyle sponsored funds (the \"Program\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "The aggregate Program limit of loans is $100.0 million, and is collateralized by each borrower's interest in the Carlyle sponsored funds."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "The Company is party to an agreement with a financial institution pursuant to which the Company is the guarantor on a credit facility for eligible employees investing in Carlyle sponsored funds."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "The receivables are collateralized by investments made by individual senior Carlyle professionals and employees in Carlyle-sponsored funds."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Carlyle Capital Corporation Limited (\"CCC\") was a fund sponsored by the Company that invested in AAA-rated residential mortgage backed securities on a highly leveraged basis."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "sponsored"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "termination"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "In January 2020, a majority of those loans and securities were sold to third-party investors."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "third-party"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "wrongful"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001527166-20-000006",
+  "filed_date": "2020-02-12",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 8078,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 8,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "In the ordinary course of business, the Company is a party to litigation, investigations, inquiries, employment-related matters, disputes and other potential claims. Certain of these matters are described below. The Company is not currently able to estimate the reasonably possible amount of loss or range of loss, in excess of amounts accrued, for the matters that have not been resolved. The Company does not believe it is probable that the outcome of any existing litigation, investigations, disputes or other potential claims will materially affect the Company or these financial statements in excess of amounts accrued. The Company believes that the matters described below are without merit."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Along with many other companies and individuals in the financial sector, the Company and Carlyle Mezzanine Partners, L.P. (\"CMP\") are named as defendants in Foy v. Austin Capital, a case filed in June 2009 in state court in New Mexico, which purports to be a qui tam suit on behalf of the State of New Mexico under the state Fraud Against Taxpayers Act (\"FATA\"). The suit alleges that investment decisions by New Mexico public investment funds were improperly influenced by campaign contributions and payments to politically connected placement agents. The plaintiffs seek, among other things, actual damages for lost income, rescission of the investment transactions described in the complaint and disgorgement of all fees received. In September 2017, the Court dismissed the lawsuit and the plaintiffs then filed an appeal seeking to reverse that decision. That appeal is pending. The Attorney General may also separately pursue its own recovery from defendants in the action."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Carlyle Capital Corporation Limited (\"CCC\") was a fund sponsored by the Company that invested in AAA-rated residential mortgage backed securities on a highly leveraged basis. In March of 2008, amidst turmoil throughout the mortgage markets and money markets, CCC filed for insolvency protection in Guernsey. The Guernsey liquidators who took control of CCC in March 2008 filed a suit on July 7, 2010 against the Company, certain of its affiliates and the former directors of CCC in the Royal Court of Guernsey seeking more than $1.0 billion in damages in a case styled Carlyle Capital Corporation Limited v. Conway et al. On September 4, 2017, the Royal Court of Guernsey ruled that the Company and Directors of CCC acted reasonably and appropriately in the management and governance of CCC and that none of the Company, its affiliates or former directors of CCC had any liability. In December 2017, the plaintiff filed a notice of appeal of the trial court decision. A hearing before the Guernsey appellate court took place from October 8 through October 18, 2018. On April 12, 2019, the Guernsey Court of Appeal dismissed the appeal and affirmed the trial court's decision. On July 31, 2019, the plaintiffs filed a notice of appeal with the Judicial Committee of the Privy Council. To date, the Company has received approximately £23.3 million ($30.9 million as of December 31, 2019) from the plaintiff as a deposit towards their obligation to reimburse the Company for legal fees and expenses incurred to defend against the claims. A hearing on Plaintiff's appeal has been scheduled for October 5-8, 2020. The Company has not recognized income in respect of the reimbursement as of December 31, 2019, as such amount is subject to adjustment pending a final determination of the correct reimbursement amount."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "A Luxembourg subsidiary of CEREP I, a real estate fund, has been involved since 2010 in a tax dispute with the French authorities relating to whether gain from the sale of an investment was taxable in France. In April 2015, the French tax court issued an opinion in this matter adverse to CEREP I, holding the Luxembourg subsidiary of CEREP I liable for approximately €105 million (including interest accrued since the beginning of the tax dispute). CEREP I paid approximately €30 million of the tax obligations and the Company paid the remaining approximately €75 million in its capacity as a guarantor. The Company appealed the decision of the French tax court. In December 2017, the French appellate court reversed the earlier tax court opinion and awarded the Company a refund of the full €105 million of tax and penalties (inclusive of amounts paid by CEREP I) and awarded interest on the refund of €12.5 million, before tax. The French tax authorities appealed the decision. The parties agreed to settle this matter by reducing the tax claim to €37.1 million of French tax and interest. The remaining €80.5 million will be retained by the Company and CEREP I. Accordingly, the Company recognized $71.5 million in principal investment income during the year ended December 31, 2019."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "The Company currently is and expects to continue to be, from time to time, subject to examinations, formal and informal inquiries and investigations by various U.S. and non-U.S. governmental and regulatory agencies, including but not limited to, the SEC, Department of Justice, state attorneys general, FINRA, National Futures Association and the U.K. Financial Conduct Authority. The Company routinely cooperates with such examinations, inquiries and investigations, and they may result in the commencement of civil, criminal, or administrative or other proceedings against the Company or its personnel."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "During 2017, the Company entered into settlement and purchase agreements with investors in a hedge fund and two structured finance vehicles managed by Vermillion related to investments of approximately $400 million in petroleum commodities that the Company believes were misappropriated by third parties outside the U.S. During the fourth quarter of 2018, the Company reached an agreement with the primary underwriters in the marine cargo insurance policies for $55 million, of which the Company recognized approximately $32 million in insurance proceeds during the year ended December 31, 2018, with the remaining proceeds to be distributed to former investors. Although additional recovery efforts continue, there is no assurance that the Company will be successful in any of these efforts and the Company will not recognize any amounts in respect of such recoveries until such amounts are probable of payment."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "It is not possible to predict the ultimate outcome of all pending investigations and legal proceedings and employment-related matters, and some of the matters discussed above involve claims for potentially large and/or indeterminate amounts of damages. Based on information known by management, management does not believe that as of the date of this filing the final resolutions of the matters above will have a material effect upon the Company's consolidated financial statements. However, given the potentially large and/or indeterminate amounts of damages sought in certain of these matters and the inherent unpredictability of investigations and litigations, it is possible that an adverse outcome in certain matters could, from time to time, have a material effect on the Company's financial results in any particular period."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "The Company accrues an estimated loss contingency liability when it is probable that such a liability has been incurred and the amount of the loss can be reasonably estimated. As of December 31, 2019, the Company had recorded liabilities aggregating to approximately $35 million for litigation-related contingencies, regulatory examinations and inquiries, and other matters. The Company evaluates its outstanding legal and regulatory proceedings and other matters each quarter to assess its loss contingency accruals, and makes adjustments in such accruals, upwards or downward, as appropriate, based on management's best judgment after consultation with counsel. There is no assurance that the Company's accruals for loss contingencies will not need to be adjusted in the future or that, in light of the uncertainties involved in such matters, the ultimate resolution of these matters will not significantly exceed the accruals that the Company has recorded."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 20755,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 40,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Capital Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Capital Commitments",
+      "text": "The Company and its unconsolidated affiliates have unfunded commitments to entities within the following segments as of December 31, 2019 (Dollars in millions):"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Capital Commitments",
+      "text": "Unfunded\nCommitments\nCorporate Private Equity | $ | 2,378.7\nReal Assets | 972.2\nGlobal Credit | 412.5\nInvestment Solutions | 100.5\nTotal | $ | 3,863.9"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Capital Commitments",
+      "text": "Of the $3.9 billion of unfunded commitments, approximately $3.3 billion is subscribed individually by senior Carlyle professionals, advisors and other professionals, with the balance funded directly by the Company. In addition to these unfunded commitments, the Company may from time to time exercise its right to purchase additional interests in its investment funds that become available in the ordinary course of their operations. Additionally, as of December 31, 2019 certain subsidiaries of the Company had $53.5 million in commitments related to the origination and syndication of loans and securities under the Carlyle Capital Solutions platform. In January 2020, a majority of those loans and securities were sold to third-party investors."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "Guaranteed Loans"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Guaranteed Loans",
+      "text": "In December 2019, the Company entered into an agreement with a financial institution pursuant to which the Company provided a $130.0 million guarantee on a revolving credit facility for a fund in the Real Assets segment. The outstanding balance is secured by uncalled capital commitments of the fund's limited partners. The Company has not funded any amounts under the guarantee to date, and believes the likelihood of any material funding under this guarantee to be remote. The fair value of the guarantee is not significant to the consolidated financial statements."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Guaranteed Loans",
+      "text": "On September 3, 2019, the Company entered into an agreement with a financial institution pursuant to which the Company is the guarantor on loans made to eligible employees investing in Carlyle sponsored funds (the \"Program\"). The Program has an initial period of one year, renewed annually, and accrued interest at either the WSJ Prime Rate minus 1.00% floating or the 12MAT Index plus 2.00% floating, in either case with a floor rate of 3.50% (versus actual rates of 3.75% and 4.05%, respectively, as of December 31, 2019). The aggregate Program limit of loans is $100.0 million, and is collateralized by each borrower's interest in the Carlyle sponsored funds. As of December 31, 2019, approximately $10.1 million was outstanding under the Program and payable by the employees. The Company has not funded any amounts under the guarantee to date, and believes the likelihood of any material funding under this guarantee to be remote. The fair value of the guarantee is not significant to the consolidated financial statements."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Guaranteed Loans",
+      "text": "The Company is party to an agreement with a financial institution pursuant to which the Company is the guarantor on a credit facility for eligible employees investing in Carlyle sponsored funds. This credit facility, which was replaced by the Program, renewed on an annual basis, allowed for annual incremental borrowings up to an aggregate of $11.3 million, and accrued interest at the lower of the prime rate, as defined, or three-month LIBOR plus 3%, reset quarterly. Subsequent to September 3, 2019, no incremental borrowings are allowed under the facility, and the remaining balance was substantially transferred to the Program. As of December 31, 2019 and 2018, approximately $1.5 million and $10.3 million, respectively, was outstanding under the credit facility and payable by the employees. The amount funded by the Company under this guarantee was not material."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Guaranteed Loans",
+      "text": "Certain consolidated subsidiaries of the Company are the guarantor of revolving credit facilities for certain funds in the Investment Solutions segment. The guarantee is limited to the lesser of the total amount drawn under the credit facilities or the net asset value of the guarantor subsidiaries, which was approximately $10.6 million as of December 31, 2019. The outstanding balances are secured by uncalled capital commitments from the underlying funds and the Company believes the likelihood of any material funding under this guarantee to be remote."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Contingent Obligations (Giveback)"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Contingent Obligations (Giveback)",
+      "text": "A liability for potential repayment of previously received performance allocations of $22.2 million at December 31, 2019, is shown as accrued giveback obligations in the consolidated balance sheets, representing the giveback obligation that would need to be paid if the funds were liquidated at their current fair values at December 31, 2019. However, the ultimate giveback obligation, if any, generally is not paid until the end of a fund's life or earlier if the giveback becomes fixed and early payment is agreed upon by the fund's partners (see Note 2). The Company has recorded $1.4 million of unbilled receivables from former and current employees and senior Carlyle professionals for both December 31, 2019 and 2018, related to giveback obligations, which are included in due from affiliates and other receivables, net in the accompanying consolidated balance sheets. The receivables are collateralized by investments made by individual senior Carlyle professionals and employees in Carlyle-sponsored funds. In addition, $164.4 million and $176.1 million have been withheld from distributions of carried interest to senior Carlyle professionals and employees for potential giveback obligations as of December 31, 2019 and 2018, respectively. Such amounts are held on behalf of the respective current and former Carlyle employees to satisfy any givebacks they may owe and are held by entities not included in the accompanying consolidated balance sheets. Current and former senior Carlyle professionals and employees are personally responsible for their giveback obligations. As of December 31, 2019, approximately $14.1 million of the Company's accrued giveback obligation is the responsibility of various current and former senior Carlyle professionals and other limited partners of the Carlyle Holdings partnerships, and the net accrued giveback obligation attributable to Carlyle Holdings is $8.1 million."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Contingent Obligations (Giveback)",
+      "text": "During the year ended December 31, 2019, the Company paid $41.3 million to satisfy giveback obligations related to two of its Legacy Energy funds. Approximately $22.1 million of these obligations was paid by current and former senior Carlyle professionals and $19.2 million by Carlyle Holdings."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Contingent Obligations (Giveback)",
+      "text": "If, at December 31, 2019, all of the investments held by the Company's Funds were deemed worthless, a possibility that management views as remote, the amount of realized and distributed carried interest subject to potential giveback would be $0.4 billion, on an after-tax basis where applicable."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Leases"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Leases",
+      "text": "The Company's leases primarily consist of operating leases for office space in various countries around the world, including its headquarters in Washington, D.C. These leases have remaining lease terms of 1 year to 15 years, some of which include options to extend for up to 5 years and some of which include an option to terminate the leases within 1 year. The Company also has operating leases for office equipment and vehicles, which are not significant."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Leases",
+      "text": "In June 2018, the Company entered into an amended non-cancelable lease agreement expiring on March 31, 2030 for its Washington, D.C. office. In connection with the amended lease, the Company exercised an option to terminate its office lease in Arlington, Virginia at the end of 2019. The Company will be relocating one of its New York City offices in late 2020 to new office space in Midtown New York. The new lease was signed in July 2018 and expires in 2036. In connection with this new lease, the Company incurred a charge of $63.5 million (including transaction costs) during 2018 related to the assignment of an existing office lease in New York City. The charge is expected to be paid over approximately 15 years beginning in 2021. This charge (excluding $3.5 million of transaction costs paid) was accounted for as a lease incentive, and is included in accounts payable, accrued expenses and other liabilities in the accompanying consolidated balance sheets, since the lease has not yet commenced."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Leases",
+      "text": "The following table summarizes the Company's lease cost, cash flows and other supplemental information related to its operating leases (Dollars in millions):"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Leases",
+      "text": "Year Ended December 31,\n2019\nOperating lease cost | $ | 48.9\nSublease income | (2.3 | )\nTotal operating lease cost | $ | 46.6\nCash paid for amounts included in the measurement of operating lease liabilities | $ | 61.3\nWeighted-average remaining lease term | 9.8\nWeighted-average discount rate | 5.3 | %"
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Leases",
+      "text": "Maturities of lease liabilities related to operating leases were as follows (Dollars in millions):"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Leases",
+      "text": "Year ending December 31,\n2020 | $ | 56.9\n2021 | 47.3\n2022 | 56.5\n2023 | 52.0\n2024 | 50.6\nThereafter | 438.4\nTotal lease payments | $ | 701.7\nLess payments for leases that have not yet commenced | (328.8 | )\nLess imputed interest | (84.7 | )\nTotal lease liabilities | $ | 288.2"
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Leases",
+      "text": "Rent expense was approximately $48.9 million, $51.3 million and $56.6 million for the years ended December 31, 2019, 2018 and 2017, respectively, and is included in general, administrative and other expenses in the consolidated statements of operations."
+     },
+     {
+      "heading": true,
+      "ord": 21,
+      "text": "Legal Matters"
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Legal Matters",
+      "text": "In the ordinary course of business, the Company is a party to litigation, investigations, inquiries, employment-related matters, disputes and other potential claims. Certain of these matters are described below. The Company is not currently able to estimate the reasonably possible amount of loss or range of loss, in excess of amounts accrued, for the matters that have not been resolved. The Company does not believe it is probable that the outcome of any existing litigation, investigations, disputes or other potential claims will materially affect the Company or these financial statements in excess of amounts accrued. The Company believes that the matters described below are without merit."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Legal Matters",
+      "text": "Along with many other companies and individuals in the financial sector, the Company and Carlyle Mezzanine Partners, L.P. (\"CMP\") are named as defendants in Foy v. Austin Capital, a case filed in June 2009 in state court in New Mexico, which purports to be a qui tam suit on behalf of the State of New Mexico under the state Fraud Against Taxpayers Act (\"FATA\"). The suit alleges that investment decisions by New Mexico public investment funds were improperly influenced by campaign contributions and payments to politically connected placement agents. The plaintiffs seek, among other things, actual damages for lost income, rescission of the investment transactions described in the complaint and disgorgement of all fees received. In September 2017, the Court dismissed the lawsuit and the plaintiffs then filed an appeal seeking to reverse that decision. That appeal is pending. The Attorney General may also separately pursue its own recovery from defendants in the action."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Legal Matters",
+      "text": "Carlyle Capital Corporation Limited (\"CCC\") was a fund sponsored by the Company that invested in AAA-rated residential mortgage backed securities on a highly leveraged basis. In March of 2008, amidst turmoil throughout the mortgage markets and money markets, CCC filed for insolvency protection in Guernsey. The Guernsey liquidators who took control of CCC in March 2008 filed a suit on July 7, 2010 against the Company, certain of its affiliates and the former directors of CCC in the Royal Court of Guernsey seeking more than $1.0 billion in damages in a case styled Carlyle Capital Corporation Limited v. Conway et al. On September 4, 2017, the Royal Court of Guernsey ruled that the Company and Directors of CCC acted reasonably and appropriately in the management and governance of CCC and that none of the Company, its affiliates or former directors of CCC had any liability. In December 2017, the plaintiff filed a notice of appeal of the trial court decision. A hearing before the Guernsey appellate court took place from October 8 through October 18, 2018. On April 12, 2019, the Guernsey Court of Appeal dismissed the appeal and affirmed the trial court's decision. On July 31, 2019, the plaintiffs filed a notice of appeal with the Judicial Committee of the Privy Council. A hearing on Plaintiff's appeal has been scheduled for October 5-8, 2020. To date, the Company has received approximately £23.3 million ($30.9 million as of December 31, 2019) from the plaintiff as a deposit towards their obligation to reimburse the Company for legal fees and expenses incurred to defend against the claims. The Company has not recognized income in respect of the reimbursement as of December 31, 2019, as such amount is subject to adjustment pending a final determination of the correct reimbursement amount."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Legal Matters",
+      "text": "A Luxembourg subsidiary of CEREP I, a real estate fund, has been involved since 2010 in a tax dispute with the French authorities relating to whether gain from the sale of an investment was taxable in France. In April 2015, the French tax court issued an opinion in this matter adverse to CEREP I, holding the Luxembourg subsidiary of CEREP I liable for approximately €105 million (including interest accrued since the beginning of the tax dispute). CEREP I paid approximately €30 million of the tax obligations and the Company paid the remaining approximately €75 million in its capacity as a guarantor. The Company appealed the decision of the French tax court. In December 2017, the French appellate court reversed the earlier tax court opinion and awarded the Company a refund of the full €105 million of tax and penalties (inclusive of amounts paid by CEREP I) and awarded interest on the refund of €12.5 million, before tax. The French tax authorities appealed the decision. The parties agreed to settle this matter by reducing the tax claim to €37.1 million of French tax and interest. The remaining €80.5 million will be retained by the Company and CEREP I. Accordingly, the Company recognized $71.5 million in principal investment income during the year ended December 31, 2019."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Legal Matters",
+      "text": "The Company currently is and expects to continue to be, from time to time, subject to examinations, formal and informal inquiries and investigations by various U.S. and non-U.S. governmental and regulatory agencies, including but not limited to, the SEC, Department of Justice, state attorneys general, FINRA, National Futures Association and the U.K. Financial Conduct Authority. The Company routinely cooperates with such examinations, inquiries and investigations, and they may result in the commencement of civil, criminal, or administrative or other proceedings against the Company or its personnel."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Legal Matters",
+      "text": "During 2017, the Company entered into settlement and purchase agreements with investors in a hedge fund and two structured finance vehicles managed by Vermillion related to investments of approximately $400 million in petroleum commodities that the Company believes were misappropriated by third parties outside the U.S. During the fourth quarter of"
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Legal Matters",
+      "text": "2018, the Company reached an agreement with the primary underwriters in the marine cargo insurance policies for $55 million, of which the Company recognized approximately $32 million in insurance proceeds during the year ended December 31, 2018, with the remaining proceeds to be distributed to former investors. Although additional recovery efforts continue, there is no assurance that the Company will be successful in any of these efforts and the Company will not recognize any amounts in respect of such recoveries until such amounts are probable of payment."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Legal Matters",
+      "text": "It is not possible to predict the ultimate outcome of all pending investigations and legal proceedings and employment-related matters, and some of the matters discussed above involve claims for potentially large and/or indeterminate amounts of damages. Based on information known by management, management does not believe that as of the date of this filing the final resolutions of the matters above will have a material effect upon the Company's consolidated financial statements. However, given the potentially large and/or indeterminate amounts of damages sought in certain of these matters and the inherent unpredictability of investigations and litigations, it is possible that an adverse outcome in certain matters could, from time to time, have a material effect on the Company's financial results in any particular period."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Legal Matters",
+      "text": "The Company accrues an estimated loss contingency liability when it is probable that such a liability has been incurred and the amount of the loss can be reasonably estimated. As of December 31, 2019, the Company had recorded liabilities aggregating to approximately $35 million for litigation-related contingencies, regulatory examinations and inquiries, and other matters. The Company evaluates its outstanding legal and regulatory proceedings and other matters each quarter to assess its loss contingency accruals, and makes adjustments in such accruals, upwards or downward, as appropriate, based on management's best judgment after consultation with counsel. There is no assurance that the Company's accruals for loss contingencies will not need to be adjusted in the future or that, in light of the uncertainties involved in such matters, the ultimate resolution of these matters will not significantly exceed the accruals that the Company has recorded."
+     },
+     {
+      "heading": true,
+      "ord": 31,
+      "text": "Indemnifications"
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Indemnifications",
+      "text": "In the normal course of business, the Company and its subsidiaries enter into contracts that contain a variety of representations and warranties and provide general indemnifications. The Company's maximum exposure under these arrangements is unknown as this would involve future claims that may be made against the Company that have not yet occurred. However, based on experience, the Company believes the risk of material loss to be remote."
+     },
+     {
+      "heading": true,
+      "ord": 33,
+      "text": "Risks and Uncertainties"
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Risks and Uncertainties",
+      "text": "Carlyle's funds seek investment opportunities that offer the possibility of attaining substantial capital appreciation. Certain events particular to each industry in which the underlying investees conduct their operations, as well as general economic conditions, may have a significant negative impact on the Company's investments and profitability. Such events are beyond the Company's control, and the likelihood that they may occur and the effect on the Company cannot be predicted."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Risks and Uncertainties",
+      "text": "Furthermore, certain of the funds' investments are made in private companies and there are generally no public markets for the underlying securities at the current time. The funds' ability to liquidate their publicly-traded investments are often subject to limitations, including discounts that may be required to be taken on quoted prices due to the number of shares being sold. The funds' ability to liquidate their investments and realize value is subject to significant limitations and uncertainties, including among others currency fluctuations and natural disasters."
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "Risks and Uncertainties",
+      "text": "The Company and the funds make investments outside of the United States. Investments outside the United States may be subject to less developed bankruptcy, corporate, partnership and other laws (which may have the effect of disregarding or otherwise circumventing the limited liability structures potentially causing the actions or liabilities of one fund or a portfolio company to adversely impact the Company or an unrelated fund or portfolio company). Non-U.S. investments are subject to the same risks associated with the Company's U.S. investments as well as additional risks, such as fluctuations in foreign currency exchange rates, unexpected changes in regulatory requirements, heightened risk of political and economic instability, difficulties in managing non-U.S. investments, potentially adverse tax consequences and the burden of complying with a wide variety of foreign laws."
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "Risks and Uncertainties",
+      "text": "Furthermore, Carlyle is exposed to economic risk concentrations related to certain large investments as well as concentrations of investments in certain industries and geographies."
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "Risks and Uncertainties",
+      "text": "Additionally, the Company encounters credit risk. Credit risk is the risk of default by a counterparty in the Company's investments in debt securities, loans, leases and derivatives that result from a borrower's, lessee's or derivative counterparty's inability or unwillingness to make required or expected payments."
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Risks and Uncertainties",
+      "text": "The Company considers cash, cash equivalents, securities, receivables, equity method investments, accounts payable, accrued expenses, other liabilities, loans, senior notes, assets and liabilities of Consolidated Funds and contingent and other consideration for acquisitions to be its financial instruments. Except for the senior notes, the carrying amounts reported in the consolidated balance sheets for these financial instruments equal or closely approximate their fair values. The fair value of the senior notes is disclosed in Note 7."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1527166/000152716620000006/cg2019123110-k.htm"
+ },
+ "terms_not_found": [
+  "connecticut",
+  "acceleration",
+  "advisor",
+  "allegedly",
+  "district",
+  "employee",
+  "example",
+  "finally",
+  "fully",
+  "historical",
+  "monitoring",
+  "practices",
+  "registered",
+  "relationship",
+  "termination",
+  "wrongful"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "SEC",
+  "filings_with_mention": 13,
+  "first_mention": {
+   "accession": "0001527166-16-000025",
+   "filed_date": "2016-05-04",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "Finally, the SEC has initiated an investigation regarding a complaint allegedly made by a former employee who has filed a claim against the Partnership in Federal District Court in Connecticut for wrongful termination of his employment. We are cooperating fully with the SEC's inquiries.",
+   "paragraph_id": "par_84891ca18a40b4ec",
+   "paragraph_text": "The Partnership currently is and expects to continue to be, from time to time, subject to examinations, formal and informal inquiries and investigations by various U.S. and non-U.S. governmental and regulatory agencies, including but not limited to, the SEC, Department of Justice, state attorneys general, FINRA and the U.K. Financial Conduct Authority. The Partnership routinely cooperates with such examinations, inquiries and investigations, and they may result in the commencement of civil, criminal, or administrative or other proceedings against the Partnership or its personnel. Recently, the SEC has informally requested information about the Partnership's historical practices relating to the acceleration of monitoring fees received from the Partnership's portfolio companies. In addition, the SEC has requested information regarding the Partnership's relationship with a third-party investment adviser to a registered investment company that has invested in various investment funds sponsored by the Partnership. Finally, the SEC has initiated an investigation regarding a complaint allegedly made by a former employee who has filed a claim against the Partnership in Federal District Court in Connecticut for wrongful termination of his employment. We are cooperating fully with the SEC's inquiries.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527166/000152716616000025/cg201633110-qdocument.htm"
+  },
+  "id": "inq_c52dfe8cf9f96716",
+  "last_mention": [
+   {
+    "accession": "0001527166-19-000018",
+    "filed_date": "2019-05-01",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "For example, among various other requests for information, the SEC has requested information about: (i) the Partnership's historical practices relating to the acceleration of monitoring fees received from certain of the Partnership's funds' portfolio companies, and (ii) the Partnership's relationship with a third-party investment advisor to a registered investment company that has invested in various investment funds sponsored by the Partnership. The Partnership is cooperating fully with the SEC's inquiries.",
+    "paragraph_id": "par_ef852dc0a8f016c8",
+    "paragraph_text": "The Partnership currently is and expects to continue to be, from time to time, subject to examinations, formal and informal inquiries and investigations by various U.S. and non-U.S. governmental and regulatory agencies, including but not limited to, the SEC, Department of Justice, state attorneys general, FINRA, National Futures Association and the U.K. Financial Conduct Authority. The Partnership routinely cooperates with such examinations, inquiries and investigations, and they may result in the commencement of civil, criminal, or administrative or other proceedings against the Partnership or its personnel. For example, among various other requests for information, the SEC has requested information about: (i) the Partnership's historical practices relating to the acceleration of monitoring fees received from certain of the Partnership's funds' portfolio companies, and (ii) the Partnership's relationship with a third-party investment advisor to a registered investment company that has invested in various investment funds sponsored by the Partnership. The Partnership is cooperating fully with the SEC's inquiries.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1527166/000152716619000018/cg201933110-qdocument.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 13,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "SEC: employee complaint and monitoring fee acceleration inquiries"
+ },
+ "ticker": "CG",
+ "truncated": false,
+ "verify_version": "1"
+}

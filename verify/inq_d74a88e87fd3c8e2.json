@@ -1,0 +1,479 @@
+{
+ "cik": "0000823768",
+ "company_name": "WASTE MANAGEMENT INC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "conservation"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "(b) | Insurance reserves of $68 million related to the acquisition of Advanced Disposal."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "* Disposal - We have several agreements expiring at various dates through 2052 that require us to dispose of a minimum number of tons at third-party disposal facilities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "We generally fulfill our minimum contractual obligations by disposing of volumes collected in the ordinary course of business at these disposal facilities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "Each of the NPL sites we own was initially developed by others as a landfill disposal facility."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "Proceedings arising under Superfund typically involve numerous waste generators and other waste transportation and disposal companies and seek to allocate or recover costs associated with site investigation and remediation, which costs could be substantial and could have a material adverse effect on our consolidated financial statements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "From time to time, we are also named as defendants in personal injury and property damage lawsuits, including purported class actions, on the basis of having owned, operated or transported waste to a disposal facility that is alleged to have contaminated the environment or, in certain cases, on the basis of having conducted environmental remediation activities at sites."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "disposal"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "Letters of credit generally are supported by our $3.5 billion revolving credit facility and other credit lines established for that purpose."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "* As of December 31, 2020, WM Holdings has fully and unconditionally guaranteed all of WM's senior indebtedness, including its senior notes, $3.5 billion revolving credit facility and certain letter of credit lines, which mature through 2050."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "Each of the NPL sites we own was initially developed by others as a landfill disposal facility."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "From time to time, we are also named as defendants in personal injury and property damage lawsuits, including purported class actions, on the basis of having owned, operated or transported waste to a disposal facility that is alleged to have contaminated the environment or, in certain cases, on the basis of having conducted environmental remediation activities at sites."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "facility"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "franklin"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Management does not expect that any claims against or draws on these instruments would have a material adverse effect on our financial condition, results of operations or cash flows."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 29,
+     "sentence": "Tax Matters - We maintain a liability for uncertain tax positions, the balance of which management believes is adequate."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "management"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "metro"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "nov"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "recovery"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "recycling"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "resource"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "violation"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "* Waste Paper - We are party to waste paper purchase agreements expiring at various dates through 2023 that require us to purchase a minimum number of tons of waste paper."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "Our obligations generally are based on per ton rates for waste actually received at our transfer stations or landfills."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "Proceedings arising under Superfund typically involve numerous waste generators and other waste transportation and disposal companies and seek to allocate or recover costs associated with site investigation and remediation, which costs could be substantial and could have a material adverse effect on our consolidated financial statements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "On October 11, 2017, the EPA issued its Record of Decision (\"ROD\") with respect to the previously proposed remediation plan for the San Jacinto waste pits in Harris County, Texas."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "McGinnes Industrial Maintenance Corporation (\"MIMC\"), an indirect wholly-owned subsidiary of WM, operated some of the waste pits from 1965 to 1966 and has been named as a site PRP."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "From time to time, we are also named as defendants in personal injury and property damage lawsuits, including purported class actions, on the basis of having owned, operated or transported waste to a disposal facility that is alleged to have contaminated the environment or, in certain cases, on the basis of having conducted environmental remediation activities at sites."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "waste"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "wisconsin"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "On April 9, 2018, MIMC and International Paper Company entered into an Administrative Order on Consent agreement with the EPA to develop a remedial design for the EPA's proposed remedy for the site."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "consent"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "decree"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001558370-21-001348",
+  "filed_date": "2021-02-22",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 193,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Information regarding our legal proceedings can be found under the Environmental Matters and Litigation sections of Note 11 to the Consolidated Financial Statements included within this report."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": "Note 11"
+   },
+   {
+    "characters": 20772,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 30,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Financial Instruments - We have obtained letters of credit, surety bonds and insurance policies and have established trust funds and issued financial guarantees to support tax-exempt bonds, contracts, performance of landfill final capping, closure and post-closure requirements, environmental remediation and other obligations. Letters of credit generally are supported by our $3.5 billion revolving credit facility and other credit lines established for that purpose. These facilities are discussed further in Note 7. Surety bonds and insurance policies are supported by (i) a diverse group of third-party surety and insurance companies; (ii) an entity in which we have a noncontrolling financial interest or (iii) a wholly-owned insurance captive, the sole business of which is to issue surety bonds and/or insurance policies on our behalf."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Management does not expect that any claims against or draws on these instruments would have a material adverse effect on our financial condition, results of operations or cash flows. We have not experienced any unmanageable difficulty in obtaining the required financial assurance instruments for our current operations. In an ongoing effort to mitigate risks of future cost increases and reductions in available capacity, we continue to evaluate various options to access cost-effective sources of financial assurance."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Insurance - We carry insurance coverage for protection of our assets and operations from certain risks including general liability, automobile liability, workers' compensation, real and personal property, directors' and officers' liability, pollution legal liability, cyber incident liability and other coverages we believe are customary to the industry. Our exposure to loss for insurance claims is generally limited to the per-incident deductible under the related insurance policy. Our exposure could increase if our insurers are unable to meet their commitments on a timely basis."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "We have retained a significant portion of the risks related to our health and welfare, general liability, automobile liability and workers' compensation claims programs. \"General liability\" refers to the self-insured portion of specific third-party claims made against us that may be covered under our commercial General Liability Insurance Policy. For our self-insured portions, the exposure for unpaid claims and associated expenses, including incurred but not reported losses, is based on an actuarial valuation or internal estimates. The accruals for these liabilities could be revised if future occurrences or loss development significantly differ from such valuations and estimates. We use a wholly-owned insurance captive to insure the deductibles for our general liability, automobile liability and workers' compensation claims programs. As of December 31, 2020, both our commercial General Liability Insurance Policy and our workers' compensation insurance program carried self-insurance exposures of up to $5 million per incident. As of December 31, 2020, our automobile liability insurance program included a per-incident deductible of up to $10 million. Our receivable balance associated with insurance claims was $139 million and $126 million as of December 31, 2020 and 2019, respectively. The changes to our insurance reserves for the year ended December 31 are summarized below (in millions):"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "2020(a) | 2019\nBalance as of January 1 | $ | 575 | $ | 567\nSelf-insurance expense | 172 | 171\nCash paid and other | (151) | (163)\nOther (b) | 68 | -\nBalance as of December 31 | $ | 664 | $ | 575\nCurrent portion as of December 31 | $ | 175 | $ | 145\nLong-term portion as of December 31 | $ | 489 | $ | 430"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "(a) | Based on current estimates, we anticipate that most of our insurance reserves will be settled in cash over the next six years."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "(b) | Insurance reserves of $68 million related to the acquisition of Advanced Disposal."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "We do not expect the impact of any known casualty, property, environmental or other contingency to have a material impact on our financial condition, results of operations or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "",
+      "text": "Operating and Financing Leases - Our operating and financing leases are discussed in Note 8."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Other Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Other Commitments",
+      "text": "* Disposal - We have several agreements expiring at various dates through 2052 that require us to dispose of a minimum number of tons at third-party disposal facilities. Under these put-or-pay agreements, we are required to pay for the agreed upon minimum volumes regardless of the actual number of tons placed at the facilities. We generally fulfill our minimum contractual obligations by disposing of volumes collected in the ordinary course of business at these disposal facilities."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Other Commitments",
+      "text": "* Waste Paper - We are party to waste paper purchase agreements expiring at various dates through 2023 that require us to purchase a minimum number of tons of waste paper. The cost per ton we pay is based on market prices."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Other Commitments",
+      "text": "* Royalties - We have various arrangements that require us to make royalty payments to third parties including prior land owners, lessors or host communities where our operations are located. Our obligations generally are based on per ton rates for waste actually received at our transfer stations or landfills. Royalty agreements that are non-cancelable and require fixed or minimum payments are included in our financing leases and other debt obligations in our Consolidated Balance Sheets as disclosed in Note 7."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Other Commitments",
+      "text": "Our unconditional purchase obligations are generally established in the ordinary course of our business and are structured in a manner that provides us with access to important resources at competitive, market-driven rates. As of December 31, 2020, our estimated minimum obligations associated with unconditional purchase obligations, which are not recognized in our Consolidated Balance Sheets, were $160 million in 2021, $147 million in 2022, $133 million in 2023, $114 million in 2024, $100 million in 2025 and $454 million thereafter. We may also establish unconditional purchase obligations in conjunction with acquisitions or divestitures. Our actual future minimum obligations under these outstanding purchase agreements are generally quantity driven and, as a result, our associated financial obligations are not fixed as of December 31, 2020. For contracts that require us to purchase minimum quantities of goods or services, we have estimated our future minimum obligations based on the current market values of the underlying products or services or contractually stated amounts. We currently expect the products and services provided by these agreements to continue to meet the needs of our ongoing operations. Therefore, we do not expect these established arrangements to materially impact our future financial position, results of operations or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Other Commitments",
+      "text": "Guarantees - We have entered into the following guarantee agreements associated with our operations:"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Other Commitments",
+      "text": "* As of December 31, 2020, WM Holdings has fully and unconditionally guaranteed all of WM's senior indebtedness, including its senior notes, $3.5 billion revolving credit facility and certain letter of credit lines, which mature through 2050. WM has fully and unconditionally guaranteed the senior indebtedness of WM Holdings, which matures in 2026. Performance under these guarantee agreements would be required if either party defaulted on their respective obligations. No additional liabilities have been recorded for these intercompany guarantees because all of the underlying obligations are reflected in our Consolidated Balance Sheets."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Other Commitments",
+      "text": "* WM and WM Holdings have guaranteed subsidiary debt obligations, including tax-exempt bonds, financing leases and other indebtedness. If a subsidiary fails to meet its obligations associated with its debt agreements as they come due, WM or WM Holdings will be required to perform under the related guarantee agreement. No additional liabilities have been recorded for these intercompany guarantees because all of the underlying obligations are reflected in our Consolidated Balance Sheets. See Note 7 for information related to the balances and maturities of these debt obligations."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Other Commitments",
+      "text": "* Certain of our subsidiaries have guaranteed the market or contractually-determined value of certain homeowners' properties that are adjacent to or near certain of our landfills. These guarantee agreements extend over the life of the respective landfill. Under these agreements, we would be responsible for the difference, if any, between the sale value and the guaranteed market or contractually-determined value of the homeowners' properties. As of December 31, 2020, we have agreements guaranteeing certain market value losses for certain properties adjacent to or near 18 of our landfills. We do not believe that these contingent obligations will have a material adverse effect on the Company's financial position, results of operations or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Other Commitments",
+      "text": "* We have indemnified the purchasers of businesses or divested assets for the occurrence of specified events under certain of our divestiture agreements. Other than certain identified items that are currently recorded as obligations, we do not believe that it is possible to determine the contingent obligations associated with these indemnities. Additionally, under certain of our acquisition agreements, we have provided for additional consideration to be paid to the sellers if established financial targets or other market conditions are achieved post-closing and we have recognized liabilities for these contingent obligations based on an estimate of the fair value of these contingencies at the time of acquisition. We do not currently believe that contingent obligations to provide indemnification or pay additional post-closing consideration in connection with our divestitures or acquisitions will have a material adverse effect on the Company's business, financial condition, results of operations or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Other Commitments",
+      "text": "* WM and WM Holdings guarantee the service, lease, financial and general operating obligations of certain of their subsidiaries. If such a subsidiary fails to meet its contractual obligations as they come due, the guarantor has an unconditional obligation to perform on its behalf. No additional liability has been recorded for service, financial or general operating guarantees because the subsidiaries' obligations are properly accounted for as costs of operations as services are provided or general operating obligations as incurred. No additional liability has been recorded for the lease guarantees because the subsidiaries' obligations are properly accounted for as operating or financing leases, as appropriate."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Other Commitments",
+      "text": "Environmental Matters - A significant portion of our operating costs and capital expenditures could be characterized as costs of environmental protection. The nature of our operations, particularly with respect to the construction, operation and maintenance of our landfills, subjects us to an array of laws and regulations relating to the protection of the environment. Under current laws and regulations, we may have liabilities for environmental damage caused by our operations, or for damage caused by conditions that existed before we acquired a site. In addition to remediation activity required by state or local authorities, such liabilities include PRP investigations. The costs associated with these liabilities can include settlements, certain legal and consultant fees, as well as incremental internal and external costs directly associated with site investigation and clean-up."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Other Commitments",
+      "text": "As of December 31, 2020, we have been notified by the government that we are a PRP in connection with 75 locations listed on the Environmental Protection Agency's (\"EPA's\") Superfund National Priorities List (\"NPL\"). Of the 75 sites at which claims have been made against us, 15 are sites we own. Each of the NPL sites we own was initially developed by others as a landfill disposal facility. At each of these facilities, we are working in conjunction with the government to evaluate or remediate identified site problems, and we have either agreed with other legally liable parties on an arrangement for sharing the costs of remediation or are working toward a cost-sharing agreement. We generally expect to receive any amounts due from other participating parties at or near the time that we make the remedial expenditures. The other 60 NPL sites, which we do not own, are at various procedural stages under the Comprehensive Environmental Response, Compensation and Liability Act of 1980, as amended, known as CERCLA or Superfund."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Other Commitments",
+      "text": "The majority of proceedings involving NPL sites that we do not own are based on allegations that certain of our subsidiaries (or their predecessors) transported hazardous substances to the sites, often prior to our acquisition of these subsidiaries. CERCLA generally provides for liability for those parties owning, operating, transporting to or disposing at the sites. Proceedings arising under Superfund typically involve numerous waste generators and other waste transportation and disposal companies and seek to allocate or recover costs associated with site investigation and remediation, which costs could be substantial and could have a material adverse effect on our consolidated financial statements. At some of the sites at which we have been identified as a PRP, our liability is well defined as a consequence of a governmental decision and an agreement among liable parties as to the share each will pay for implementing that remedy. At other sites, where no remedy has been selected or the liable parties have been unable to agree on an appropriate allocation, our future costs are uncertain."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Other Commitments",
+      "text": "On October 11, 2017, the EPA issued its Record of Decision (\"ROD\") with respect to the previously proposed remediation plan for the San Jacinto waste pits in Harris County, Texas. McGinnes Industrial Maintenance Corporation (\"MIMC\"), an indirect wholly-owned subsidiary of WM, operated some of the waste pits from 1965 to 1966 and has been named as a site PRP. In 1998, WM acquired the stock of the parent entity of MIMC. MIMC has been working with the EPA and other named PRPs as the process of addressing the site proceeds. On April 9, 2018, MIMC and International Paper Company entered into an Administrative Order on Consent agreement with the EPA to develop a remedial design for the EPA's proposed remedy for the site. Allocation of responsibility among the PRPs for the proposed remedy has not been established. As of December 31, 2020 and 2019, the recorded liability for MIMC's estimated potential share of the EPA's proposed remedy and related costs was $55 million and $56 million, respectively. MIMC's ultimate liability could be materially different from current estimates."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Other Commitments",
+      "text": "From time to time, we are also named as defendants in personal injury and property damage lawsuits, including purported class actions, on the basis of having owned, operated or transported waste to a disposal facility that is alleged to have contaminated the environment or, in certain cases, on the basis of having conducted environmental remediation activities at sites. Some of the lawsuits may seek to have us pay the costs of monitoring of allegedly affected sites and health care examinations of allegedly affected persons for a substantial period of time even where no actual damage is proven. While we believe we have meritorious defenses to these lawsuits, the ultimate resolution is often substantially uncertain due to the difficulty of determining the cause, extent and impact of alleged contamination (which may have occurred over a long period of time), the potential for successive groups of complainants to emerge, the diversity of the individual plaintiffs' circumstances, and the potential contribution or indemnification obligations of co-defendants or other third parties, among other factors. Additionally, we often enter into agreements with landowners imposing obligations on us to meet certain regulatory or contractual conditions upon site closure or upon termination of the agreements. Compliance with these agreements inherently involves subjective determinations and may result in disputes, including litigation."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Other Commitments",
+      "text": "Litigation - As a large company with operations across the U.S. and Canada, we are subject to various proceedings, lawsuits, disputes and claims arising in the ordinary course of our business. Many of these actions raise complex factual and legal issues and are subject to uncertainties. Actions that have been filed against us, and that may be filed against us in the future, include personal injury, property damage, commercial, customer, and employment-related claims, including purported state and national class action lawsuits related to: alleged environmental contamination, including releases of hazardous material and odors; sales and marketing practices, customer service agreements and prices and fees; and federal and state wage and hour and other laws. The plaintiffs in some actions seek unspecified damages or injunctive relief, or both. These actions are in various procedural stages, and some are covered in part by insurance. We currently do not believe that the eventual outcome of any such actions will have a material adverse effect on the Company's business, financial condition, results of operations or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Other Commitments",
+      "text": "WM's charter and bylaws provide that WM shall indemnify against all liabilities and expenses, and upon request shall advance expenses to any person, who is subject to a pending or threatened proceeding because such person is or was a director or officer of the Company. Such indemnification is required to the maximum extent permitted under Delaware law. Accordingly, the director or officer must execute an undertaking to reimburse the Company for any fees advanced if it is later determined that the director or officer was not permitted to have such fees advanced under Delaware law. Additionally, the Company has direct contractual obligations to provide indemnification to each of the members of WM's Board of Directors and each of WM's executive officers. The Company may incur substantial expenses in connection with the fulfillment of its advancement of costs and indemnification obligations in connection with actions or proceedings that may be brought against its former or current officers, directors and employees."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Other Commitments",
+      "text": "Multiemployer Defined Benefit Pension Plans - About 20% of our workforce is covered by collective bargaining agreements with various local unions across the U.S. and Canada. As a result of some of these agreements, certain of our subsidiaries are participating employers in a number of Multiemployer Pension Plans for the covered employees. Refer to Note 10 for additional information about our participation in Multiemployer Pension Plans considered individually significant. In connection with our ongoing renegotiation of various collective bargaining agreements, we may discuss and negotiate for the complete or partial withdrawal from one or more of these Multiemployer Pension Plans. A complete or partial withdrawal from a Multiemployer Pension Plan may also occur if employees covered by a collective bargaining agreement vote to decertify a union from continuing to represent them. Any other circumstance resulting in a decline in Company contributions to a Multiemployer Pension Plan through a reduction in the labor force, whether through attrition over time or through a business event (such as the discontinuation or nonrenewal of a customer contract, the decertification of a union, or relocation, reduction or discontinuance of certain operations) may also trigger a complete or partial withdrawal from one or more of these pension plans."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Other Commitments",
+      "text": "In 2020, 2019 and 2018, we recognized $4 million, $1 million and $3 million, respectively, of charges to operating expenses for the withdrawal from certain underfunded Multiemployer Pension Plans. We do not believe that any future liability relating to our past or current participation in, or withdrawals from, the Multiemployer Pension Plans to which we contribute will have a material adverse effect on our business, financial condition or liquidity. However, liability for future withdrawals could have a material adverse effect on our results of operations or cash flows for a particular reporting period, depending on the number of employees withdrawn and the financial condition of the Multiemployer Pension Plan(s) at the time of such withdrawal(s)."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Other Commitments",
+      "text": "Tax Matters - We maintain a liability for uncertain tax positions, the balance of which management believes is adequate. Results of audit assessments by taxing authorities are not currently expected to have a material adverse effect on our financial condition, results of operations or cash flows. See Note 9 for additional discussion regarding income taxes."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/823768/000155837021001348/wm-20201231x10k.htm"
+ },
+ "terms_not_found": [
+  "conservation",
+  "franklin",
+  "metro",
+  "nov",
+  "recovery",
+  "recycling",
+  "resource",
+  "violation",
+  "wisconsin",
+  "decree"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA",
+  "filings_with_mention": 15,
+  "first_mention": {
+   "accession": "0001193125-17-138491",
+   "filed_date": "2017-04-26",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "On July 10, 2013, the EPA issued a Notice of Violation (\"NOV\") to Waste Management of Wisconsin, Inc., an indirect wholly-owned subsidiary of WM, alleging violations of the Resource Conservation Recovery Act concerning acceptance of certain waste that was not permitted to be disposed of at the Metro Recycling & Disposal Facility in Franklin, Wisconsin. The parties are exchanging information and working to resolve the NOV.",
+   "paragraph_id": "par_56a5e87e541a72cc",
+   "paragraph_text": "On July 10, 2013, the EPA issued a Notice of Violation (\"NOV\") to Waste Management of Wisconsin, Inc., an indirect wholly-owned subsidiary of WM, alleging violations of the Resource Conservation Recovery Act concerning acceptance of certain waste that was not permitted to be disposed of at the Metro Recycling & Disposal Facility in Franklin, Wisconsin. The parties are exchanging information and working to resolve the NOV.",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312517138491/d355982d10q.htm"
+  },
+  "id": "inq_d74a88e87fd3c8e2",
+  "last_mention": [
+   {
+    "accession": "0001558370-20-012210",
+    "filed_date": "2020-11-02",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "On July 10, 2013, the EPA issued a Notice of Violation (\"NOV\") to Waste Management of Wisconsin, Inc., an indirect wholly-owned subsidiary of WM, alleging violations of the Resource Conservation and Recovery Act concerning acceptance of certain waste that was not permitted to be disposed of at the Metro Recycling & Disposal Facility in Franklin, Wisconsin. The parties have agreed to resolve this matter through payment of a penalty, implementation of additional monitoring activities and revisions to waste acceptance protocols at the facility. The related Consent Decree became final in September 2020, and the outcome of this matter is not material to the Company's business, financial condition, results of operations or cash flows.",
+    "paragraph_id": "par_7b9a75df2886e5f7",
+    "paragraph_text": "On July 10, 2013, the EPA issued a Notice of Violation (\"NOV\") to Waste Management of Wisconsin, Inc., an indirect wholly-owned subsidiary of WM, alleging violations of the Resource Conservation and Recovery Act concerning acceptance of certain waste that was not permitted to be disposed of at the Metro Recycling & Disposal Facility in Franklin, Wisconsin. The parties have agreed to resolve this matter through payment of a penalty, implementation of additional monitoring activities and revisions to waste acceptance protocols at the facility. The related Consent Decree became final in September 2020, and the outcome of this matter is not material to the Company's business, financial condition, results of operations or cash flows.",
+    "url": "https://www.sec.gov/Archives/edgar/data/823768/000155837020012210/wm-20200930x10q.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 15,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA: RCRA notice of violation, Franklin, Wisconsin facility"
+ },
+ "ticker": "WM",
+ "truncated": false,
+ "verify_version": "1"
+}

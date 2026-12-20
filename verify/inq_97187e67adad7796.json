@@ -1,0 +1,673 @@
+{
+ "cik": "0001060391",
+ "company_name": "REPUBLIC SERVICES, INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "america"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "arbor"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "bfi"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "As used herein, the term legal proceedings refers to litigation and similar claims against us and our subsidiaries, excluding: (1) ordinary course accidents, general commercial liability and workers' compensation claims, which are covered by insurance programs, subject to customary deductibles, and which, together with self-insured employee health care costs, are discussed in Note 7, Other Liabilities, to our consolidated financial statements in Item 8 of this Form 10-K; and (2) environmental remediation liabilities, which are discussed in Note 8, Landfill and Environmental Costs, to our consolidated financial statements in Item 8 of this Form 10-K."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "Legal Proceedings over Certain Environmental Matters Involving Governmental Authorities with Possible Sanctions of $100,000 or More"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "Item 103 of the SEC's Regulation S-K requires disclosure of certain environmental matters when a governmental authority is a party to the proceedings and the proceedings involve potential monetary sanctions unless we reasonably believe the monetary sanctions will not equal or exceed $100,000."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "As used herein, the term legal proceedings refers to litigation and similar claims against us and our subsidiaries, excluding: (1) ordinary course accidents, general commercial liability and workers' compensation claims, which are covered by insurance programs, subject to customary deductibles, and which, together with insured employee health care costs, are discussed in Note 7, Other Liabilities; and (2) environmental remediation liabilities, which are discussed in Note 8, Landfill and Environmental Costs."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "We must provide financial assurance to governmental agencies and a variety of other entities under applicable environmental regulations relating to our landfill operations for capping, closure and post-closure costs, and our performance under certain collection, landfill and transfer station contracts."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "The amount of the financial assurance requirements for capping, closure and post-closure costs is determined by applicable state environmental regulations, which vary by state."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "environmental"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "On December 20, 2016, the EPA issued a Finding of Violation (FOV) to Allied Waste Niagara Falls Landfill, LLC (Allied-Niagara)."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "finding"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "On December 20, 2016, the EPA issued a Finding of Violation (FOV) to Allied Waste Niagara Falls Landfill, LLC (Allied-Niagara)."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "The FOV alleges violations of the Clean Air Act and associated regulations relating to operation of Allied-Niagara's Pine Avenue Landfill in Niagara County, New York."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "Allied-Niagara is negotiating a resolution to the FOV, including the amount of the penalty."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "fov"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "hills"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "As used herein, the term legal proceedings refers to litigation and similar claims against us and our subsidiaries, excluding: (1) ordinary course accidents, general commercial liability and workers' compensation claims, which are covered by insurance programs, subject to customary deductibles, and which, together with self-insured employee health care costs, are discussed in Note 7, Other Liabilities, to our consolidated financial statements in Item 8 of this Form 10-K; and (2) environmental remediation liabilities, which are discussed in Note 8, Landfill and Environmental Costs, to our consolidated financial statements in Item 8 of this Form 10-K."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 6,
+     "sentence": "Pine Avenue Landfill Matter"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "On December 20, 2016, the EPA issued a Finding of Violation (FOV) to Allied Waste Niagara Falls Landfill, LLC (Allied-Niagara)."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "The FOV alleges violations of the Clean Air Act and associated regulations relating to operation of Allied-Niagara's Pine Avenue Landfill in Niagara County, New York."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "West Contra Costa Sanitary Landfill Matters"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "The West Contra Costa Sanitary Landfill is a closed landfill formerly operated by West Contra Costa Sanitary Landfill, Inc. (WCCSL)."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "The top deck area of the closed landfill is being utilized for a composting operation."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "In 2017 and 2018, the California State Water Resources Control Board (Water Board) issued three NOVs alleging that operations at the closed landfill violated stormwater and waste discharge requirements permits."
+    }
+   ],
+   "sentences_with_term": 15,
+   "term": "landfill"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "michigan"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "north"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "In 2017, the Contra Costa County Health Department and the Bay Area Air Quality Management District requested that the Contra Costa County District Attorney's Office (DA) initiate a civil enforcement action against WCCSL with respect to Notices of Violation (NOVs) from 2016 and 2017 for issues including alleged offsite odors from the composting operation and fire events in compost curing piles."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "In 2017 and 2018, the California State Water Resources Control Board (Water Board) issued three NOVs alleging that operations at the closed landfill violated stormwater and waste discharge requirements permits."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "WCCSL is negotiating a resolution to the NOVs, including the amount of penalties and enforcement costs."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "novs"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "In 2017, the Contra Costa County Health Department and the Bay Area Air Quality Management District requested that the Contra Costa County District Attorney's Office (DA) initiate a civil enforcement action against WCCSL with respect to Notices of Violation (NOVs) from 2016 and 2017 for issues including alleged offsite odors from the composting operation and fire events in compost curing piles."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "quality"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "salem"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "systems"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "township"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "On December 20, 2016, the EPA issued a Finding of Violation (FOV) to Allied Waste Niagara Falls Landfill, LLC (Allied-Niagara)."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "In 2017, the Contra Costa County Health Department and the Bay Area Air Quality Management District requested that the Contra Costa County District Attorney's Office (DA) initiate a civil enforcement action against WCCSL with respect to Notices of Violation (NOVs) from 2016 and 2017 for issues including alleged offsite odors from the composting operation and fire events in compost curing piles."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "violation"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "On December 20, 2016, the EPA issued a Finding of Violation (FOV) to Allied Waste Niagara Falls Landfill, LLC (Allied-Niagara)."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 9,
+     "sentence": "In 2017 and 2018, the California State Water Resources Control Board (Water Board) issued three NOVs alleging that operations at the closed landfill violated stormwater and waste discharge requirements permits."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "We have entered into agreements to pay royalties to prior landowners, lessors or host communities, based on, among other things, revenue received and waste tonnage disposed at specified landfills."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "We own a 19.9% interest in a company that, among other activities, issues financial surety bonds to secure capping, closure and post-closure obligations for companies operating in the solid waste industry."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 31,
+     "sentence": "Governmental regulation of the waste management industry requires us to obtain and retain numerous governmental permits to conduct various aspects of our operations."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "waste"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$0.4m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$0.9m"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "administrative"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "Our reimbursement obligations under these bonds are secured by an indemnity agreement with the investee and letters of credit."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "agreement"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "bfiws"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "consent"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "file"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "gccs"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "intent"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "mdeq"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001060391-19-000008",
+  "filed_date": "2019-02-08",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 4534,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 10,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "General Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "General Legal Proceedings",
+      "text": "We are subject to extensive and evolving laws and regulations and have implemented safeguards to respond to regulatory requirements. In the normal course of our business, we become involved in legal proceedings. Some may result in fines, penalties or judgments against us, which may impact earnings and cash flows for a particular period. Although we cannot predict the ultimate outcome of any legal matter with certainty, we do not believe the outcome of any of our pending legal proceedings will have a material adverse effect on our consolidated financial position, results of operations or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "General Legal Proceedings",
+      "text": "As used herein, the term legal proceedings refers to litigation and similar claims against us and our subsidiaries, excluding: (1) ordinary course accidents, general commercial liability and workers' compensation claims, which are covered by insurance programs, subject to customary deductibles, and which, together with self-insured employee health care costs, are discussed in Note 7, Other Liabilities, to our consolidated financial statements in Item 8 of this Form 10-K; and (2) environmental remediation liabilities, which are discussed in Note 8, Landfill and Environmental Costs, to our consolidated financial statements in Item 8 of this Form 10-K."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "General Legal Proceedings",
+      "text": "We accrue for legal proceedings when losses become probable and reasonably estimable. We have recorded an aggregate accrual of approximately $23 million relating to our outstanding legal proceedings as of December 31, 2018. As of the end of each applicable reporting period, we review each of our legal proceedings and, where it is probable that a liability has been incurred, we accrue for all probable and reasonably estimable losses. Where we are able to reasonably estimate a range of losses we may incur with respect to such a matter, we record an accrual for the amount within the range that constitutes our best estimate. If we are able to reasonably estimate a range but no amount within the range appears to be a better estimate than any other, we use the amount that is the low end of such range. If we had used the high ends of such ranges, our aggregate potential liability would be approximately $14 million higher than the amount recorded as of December 31, 2018."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "General Legal Proceedings",
+      "text": "Legal Proceedings over Certain Environmental Matters Involving Governmental Authorities with Possible Sanctions of $100,000 or More"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "General Legal Proceedings",
+      "text": "Item 103 of the SEC's Regulation S-K requires disclosure of certain environmental matters when a governmental authority is a party to the proceedings and the proceedings involve potential monetary sanctions unless we reasonably believe the monetary sanctions will not equal or exceed $100,000. We are disclosing the following matters in accordance with that requirement:"
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Pine Avenue Landfill Matter"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Pine Avenue Landfill Matter",
+      "text": "On December 20, 2016, the EPA issued a Finding of Violation (FOV) to Allied Waste Niagara Falls Landfill, LLC (Allied-Niagara). The FOV alleges violations of the Clean Air Act and associated regulations relating to operation of Allied-Niagara's Pine Avenue Landfill in Niagara County, New York. On October 16, 2017, Allied-Niagara received a civil penalty demand from the EPA. The demand proposes a penalty of $0.6 million or $2.5 million, depending on the results of requested sampling analysis at the site. Allied-Niagara is negotiating a resolution to the FOV, including the amount of the penalty."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "West Contra Costa Sanitary Landfill Matters"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "West Contra Costa Sanitary Landfill Matters",
+      "text": "The West Contra Costa Sanitary Landfill is a closed landfill formerly operated by West Contra Costa Sanitary Landfill, Inc. (WCCSL). The top deck area of the closed landfill is being utilized for a composting operation. In 2017, the Contra Costa County Health Department and the Bay Area Air Quality Management District requested that the Contra Costa County District Attorney's Office (DA) initiate a civil enforcement action against WCCSL with respect to Notices of Violation (NOVs) from 2016 and 2017 for issues including alleged offsite odors from the composting operation and fire events in compost curing piles. In 2017 and 2018, the California State Water Resources Control Board (Water Board) issued three NOVs alleging that operations at the closed landfill violated stormwater and waste discharge requirements permits. In September 2018, we received separate penalty demands from the DA and the Water Board, totaling approximately $1.2 million in civil penalties and enforcement costs. WCCSL is negotiating a resolution to the NOVs, including the amount of penalties and enforcement costs."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 10303,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 32,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Legal Proceedings",
+      "text": "We are subject to extensive and evolving laws and regulations and have implemented safeguards to respond to regulatory requirements. In the normal course of our business, we become involved in legal proceedings. Some may result in fines, penalties or judgments against us, or settlements, which may impact earnings and cash flows for a particular period. Although we cannot predict the ultimate outcome of any legal matter with certainty, we do not believe the outcome of any of our pending legal proceedings will have a material adverse impact on our consolidated financial position, results of operations or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Legal Proceedings",
+      "text": "As used herein, the term legal proceedings refers to litigation and similar claims against us and our subsidiaries, excluding: (1) ordinary course accidents, general commercial liability and workers' compensation claims, which are covered by insurance programs, subject to customary deductibles, and which, together with insured employee health care costs, are discussed in Note 7, Other Liabilities; and (2) environmental remediation liabilities, which are discussed in Note 8, Landfill and Environmental Costs."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Legal Proceedings",
+      "text": "We accrue for legal proceedings when losses become probable and reasonably estimable. We have recorded an aggregate accrual of approximately $23 million relating to our outstanding legal proceedings as of December 31, 2018. As of the end of each applicable reporting period, we review each of our legal proceedings and, where it is probable that a liability has been incurred, we accrue for all probable and reasonably estimable losses. Where we can reasonably estimate a range of losses we may incur regarding such a matter, we record an accrual for the amount within the range that constitutes our best estimate. If we can reasonably estimate a range but no amount within the range appears to be a better estimate than any other, we use the amount that is the low end of such range. If we had used the high ends of such ranges, our aggregate potential liability would be approximately $14 million higher than the amount recorded as of December 31, 2018."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "Lease Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Lease Commitments",
+      "text": "We and our subsidiaries lease real property, equipment and software under various operating leases with remaining terms from one month to 16 years. Rent expense during the years ended December 31, 2018, 2017 and 2016 was $87.9 million, $72.9 million and $56.8 million, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Lease Commitments",
+      "text": "Future minimum lease obligations under non-cancelable operating leases with initial terms in excess of one year as of December 31, 2018 are as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Lease Commitments",
+      "text": "2019 | $ | 38.7\n2020 | 35.1\n2021 | 32.1\n2022 | 27.7\n2023 | 26.2\nThereafter | 129.2\n$ | 289.0"
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Unconditional Purchase Commitments"
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Royalties"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Royalties",
+      "text": "We have entered into agreements to pay royalties to prior landowners, lessors or host communities, based on, among other things, revenue received and waste tonnage disposed at specified landfills. These royalties are generally payable quarterly and amounts incurred, but not paid, are accrued in our consolidated balance sheets. Royalties are accrued as revenue is received or tonnage is disposed of, as applicable, in the landfills."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "Disposal Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Disposal Agreements",
+      "text": "We have several agreements that require us to dispose of a minimum number of tons at third-party disposal facilities. Under these put-or-pay agreements, we must pay for agreed-upon minimum volumes regardless of the actual number of tons placed at the facilities."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Disposal Agreements",
+      "text": "Our unconditional purchase commitments have varying expiration dates, with some extending through the remaining life of the respective landfill. Future minimum payments under unconditional purchase commitments, consisting primarily of (1) disposal related agreements, which include fixed or minimum royalty payments, host agreements, and take-or-pay and put-or-pay agreements, and (2) other obligations including committed capital expenditures and consulting service agreements as of December 31, 2018 are as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Disposal Agreements",
+      "text": "2019 | $ | 350.8\n2020 | 83.0\n2021 | 46.1\n2022 | 38.5\n2023 | 30.8\nThereafter | 341.6\n$ | 890.8"
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "Restricted Cash and Other Financial Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Restricted Cash and Other Financial Guarantees",
+      "text": "We must provide financial assurance to governmental agencies and a variety of other entities under applicable environmental regulations relating to our landfill operations for capping, closure and post-closure costs, and our performance under certain collection, landfill and transfer station contracts. We satisfy our financial assurance requirements by providing surety bonds, letters of credit, insurance policies or trust deposits. The amount of the financial assurance requirements for capping, closure and post-closure costs is determined by applicable state environmental regulations, which vary by state. The financial assurance requirements for capping, closure and post-closure costs can either be for costs associated with a portion of the landfill or the entire landfill. Generally, states will require a third-party engineering specialist to determine the estimated capping, closure and post-closure costs that are used to determine the required amount of financial assurance for a landfill. The amount of financial assurance required can, and generally will, differ from the obligation determined and recorded under U.S. GAAP. The amount of the financial assurance requirements related to contract performance varies by contract. Additionally, we are required to provide financial assurance for our insurance program and collateral for certain performance obligations."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Restricted Cash and Other Financial Guarantees",
+      "text": "We had the following financial instruments and collateral in place to secure our financial assurances as of December 31:"
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Restricted Cash and Other Financial Guarantees",
+      "text": "2018 | 2017\nLetters of credit | $ | 474.2 | $ | 490.3\nSurety bonds | 3,418.5 | 3,307.3"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Restricted Cash and Other Financial Guarantees",
+      "text": "The outstanding letters of credit used $379.6 million of availability under our Credit Facility as of December 31, 2018 and $462.7 million of availability under our Replaced Credit Facilities as of December 31, 2017. Surety bonds subject to expiration will expire on various dates through 2026."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Restricted Cash and Other Financial Guarantees",
+      "text": "These financial instruments are issued in the normal course of business and are not debt. Because we currently have no liability for this financial assurance, it is not reflected in our consolidated balance sheets. However, we have recorded capping, closure and post-closure obligations and insurance reserves as they are incurred."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Restricted Cash and Other Financial Guarantees",
+      "text": "Our restricted cash and marketable securities include, among other things, restricted cash and marketable securities held for capital expenditures under certain debt facilities, restricted cash pursuant to a holdback arrangement, restricted cash and marketable securities pledged to regulatory agencies and governmental entities as financial guarantees of our performance under certain collection, landfill and transfer station contracts and permits, and relating to our final capping, closure and post-closure obligations at our landfills, and restricted cash and marketable securities related to our insurance obligations."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Restricted Cash and Other Financial Guarantees",
+      "text": "The following table summarizes our restricted cash and marketable securities as of December 31:"
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Restricted Cash and Other Financial Guarantees",
+      "text": "2018 | 2017\nFinancing proceeds | $ | - | $ | 38.6\nCapping, closure and post-closure obligations | 29.5 | 28.6\nInsurance | 78.6 | 71.4\nOther | - | 2.5\nTotal restricted cash and marketable securities | $ | 108.1 | $ | 141.1"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Restricted Cash and Other Financial Guarantees",
+      "text": "We own a 19.9% interest in a company that, among other activities, issues financial surety bonds to secure capping, closure and post-closure obligations for companies operating in the solid waste industry. We account for this investment under the cost method of accounting. There have been no identified events or changes in circumstances that may have a significant adverse effect on the recoverability of this investment. This investee company and the parent company of the investee had written surety bonds for us relating primarily to our landfill operations for capping, closure and post-closure, of which $1,366.1 million were outstanding as of December 31, 2018. Our reimbursement obligations under these bonds are secured by an indemnity agreement with the investee and letters of credit. There were no letters of credit outstanding as of December 31, 2018 and 2017 associated with these reimbursement obligations."
+     },
+     {
+      "heading": true,
+      "ord": 25,
+      "text": "Off-Balance Sheet Arrangements"
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Off-Balance Sheet Arrangements",
+      "text": "We have no off-balance sheet debt or similar obligations, other than operating leases and the financial assurances discussed above, which are not classified as debt. We have no transactions or obligations with related parties that are not disclosed, consolidated into or reflected in our reported financial position or results of operations. We have not guaranteed any third-party debt."
+     },
+     {
+      "heading": true,
+      "ord": 27,
+      "text": "Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Guarantees",
+      "text": "We enter into contracts in the normal course of business that include indemnification clauses. Indemnifications relating to known liabilities are recorded in the consolidated financial statements based on our best estimate of required future payments. Certain of these indemnifications relate to contingent events or occurrences, such as the imposition of additional taxes due to a change in the tax law or adverse interpretation of the tax law, and indemnifications made in divestiture agreements where we indemnify the buyer for liabilities that relate to our activities prior to the divestiture and that may become known in the future. We do not believe that these contingent obligations will have a material effect on our consolidated financial position, results of operations or cash flows."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Guarantees",
+      "text": "We have entered into agreements with property owners to guarantee the value of property that is adjacent to certain of our landfills. These agreements have varying terms. We do not believe that these contingent obligations will have a material effect on our consolidated financial position, results of operations or cash flows."
+     },
+     {
+      "heading": true,
+      "ord": 30,
+      "text": "Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Other Matters",
+      "text": "Our business activities are conducted in the context of a developing and changing statutory and regulatory framework. Governmental regulation of the waste management industry requires us to obtain and retain numerous governmental permits to conduct various aspects of our operations. These permits are subject to revocation, modification or denial. The costs and other capital expenditures that may be required to obtain or retain the applicable permits or comply with applicable regulations could be significant. Any revocation, modification or denial of permits could have a material adverse effect on us."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1060391/000106039119000008/rsg-2018x1231x10xk.htm"
+ },
+ "terms_not_found": [
+  "america",
+  "arbor",
+  "bfi",
+  "hills",
+  "michigan",
+  "north",
+  "salem",
+  "systems",
+  "township",
+  "$0.4m",
+  "$0.9m",
+  "administrative",
+  "bfiws",
+  "consent",
+  "file",
+  "gccs",
+  "intent",
+  "mdeq"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA; Michigan DEQ",
+  "filings_with_mention": 9,
+  "first_mention": {
+   "accession": "0001060391-16-000114",
+   "filed_date": "2016-10-28",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "BFI Waste Systems of North America, LLC (BFI) owns a landfill gas collection and control system at the Arbor Hills Landfill in Salem Township, Michigan. The Michigan Department of Environmental Quality issued NOVs to BFI on February 2, March 15, and April 29, 2016 and the United States Environmental Protection Agency issued a Finding of Violation (FOV) to BFI on September 29, 2016. The NOVs and FOV relate to alleged off site odors and operation conditions at the landfill. BFI has not yet received a civil penalty demand from either agency.",
+   "paragraph_id": "par_1666660b96510756",
+   "paragraph_text": "BFI Waste Systems of North America, LLC (BFI) owns a landfill gas collection and control system at the Arbor Hills Landfill in Salem Township, Michigan. The Michigan Department of Environmental Quality issued NOVs to BFI on February 2, March 15, and April 29, 2016 and the United States Environmental Protection Agency issued a Finding of Violation (FOV) to BFI on September 29, 2016. The NOVs and FOV relate to alleged off site odors and operation conditions at the landfill. BFI has not yet received a civil penalty demand from either agency.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1060391/000106039116000114/rsg930201610-q.htm"
+  },
+  "id": "inq_97187e67adad7796",
+  "last_mention": [
+   {
+    "accession": "0001060391-18-000033",
+    "filed_date": "2018-10-26",
+    "form": "10-Q",
+    "kind": "legal_proceedings",
+    "matter_text": "BFI Waste Systems of North America, LLC (\"BFIWS\") formerly owned a landfill gas collection and control system (\"GCCS\") at the Arbor Hills Landfill in Salem Township, Michigan. The Michigan Department of Environmental Quality (\"MDEQ\") issued NOVs to BFIWS on February 2, March 15, April 29, and December 14, 2016 and the EPA issued a Finding of Violation (\"FOV\") to BFIWS on September 29, 2016. The NOVs and FOV, which were issued prior to the transfer of ownership of the GCCS, relate to alleged off site odors and operation conditions at the landfill. On March 20, 2018, BFIWS received a Notice of Intent to File Civil Administrative Complaint from the EPA that proposes a penalty of $0.9 million. BFIWS resolved the FOV on September 28, 2018 by entering a Consent Agreement and Final Order that calls for the payment of a $0.4 million penalty. BFIWS has not received a proposed civil penalty or demand from MDEQ.",
+    "paragraph_id": "par_8b93b4556fa0f959",
+    "paragraph_text": "BFI Waste Systems of North America, LLC (\"BFIWS\") formerly owned a landfill gas collection and control system (\"GCCS\") at the Arbor Hills Landfill in Salem Township, Michigan. The Michigan Department of Environmental Quality (\"MDEQ\") issued NOVs to BFIWS on February 2, March 15, April 29, and December 14, 2016 and the EPA issued a Finding of Violation (\"FOV\") to BFIWS on September 29, 2016. The NOVs and FOV, which were issued prior to the transfer of ownership of the GCCS, relate to alleged off site odors and operation conditions at the landfill. On March 20, 2018, BFIWS received a Notice of Intent to File Civil Administrative Complaint from the EPA that proposes a penalty of $0.9 million. BFIWS resolved the FOV on September 28, 2018 by entering a Consent Agreement and Final Order that calls for the payment of a $0.4 million penalty. BFIWS has not received a proposed civil penalty or demand from MDEQ.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1060391/000106039118000033/rsg930201810-q.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 9,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA and Michigan EGLE: Arbor Hills Landfill violation notices"
+ },
+ "ticker": "RSG",
+ "truncated": false,
+ "verify_version": "1"
+}

@@ -1,0 +1,793 @@
+{
+ "cik": "0000831259",
+ "company_name": "FREEPORT-MCMORAN INC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$148000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$169000"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Under a memorandum of understanding with the U.S. Bureau of Land Management (BLM), site surveys are being performed on over 5,000 mining claims, ranging from undisturbed claims to claims with mining features."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "148"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 39,
+     "sentence": "Royalty and related assessment charges:\nProduction and delivery | $ | 203 | a\nInterest expense, net | 145\nProvision for income taxes | 7 | b\nNet loss attributable to noncontrolling interests | (169 | )\n$ | 186"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 47,
+     "sentence": "Tax Year | Tax Assessment | Interest Assessment | Total\n2005 | $ | 77 | $ | 37 | $ | 114\n2007 | 48 | 24 | 72\n2008, 2010 to 2011 | 56 | 37 | 93\n2012 | 125 | 1 | 126\n2013 | 160 | 80 | 240\n2014 | 160 | 7 | 167\n2015 | 169 | - | 169\n$ | 795 | $ | 186 | $ | 981"
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "169"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "The historical processing sites are in various stages of assessment and remediation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Based on these surveys, BLM may provide no further action determinations for undisturbed claims or requests for additional assessment or closure activities for others."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "The ultimate amount of reclamation and closure costs to be incurred at PT-FI's operations will be determined based on applicable laws and regulations and PT-FI's assessment of appropriate remedial activities in the circumstances, after consultation with governmental authorities, affected local residents and other affected parties and cannot currently be projected with precision."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 34,
+     "sentence": "In certain jurisdictions, FCX must pay a portion of the disputed amount to the local government in order to formally appeal the assessment."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 39,
+     "sentence": "Royalty and related assessment charges:\nProduction and delivery | $ | 203 | a\nInterest expense, net | 145\nProvision for income taxes | 7 | b\nNet loss attributable to noncontrolling interests | (169 | )\n$ | 186"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 44,
+     "sentence": "Tax Year | Tax Assessment | Penalty and Interest Assessment | Total\n2003 to 2005 | $ | 16 | $ | 54 | $ | 70\n2006 | 7 | 59 | 66\n2007 to 2008 | 33 | 31 | 64\n2009 | 59 | 49 | 108\n2010 | 66 | 107 | 173\n2011, 2014 to 2017 | 72 | 64 | 136\n$ | 253 | $ | 364 | $ | 617"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 47,
+     "sentence": "Tax Year | Tax Assessment | Interest Assessment | Total\n2005 | $ | 77 | $ | 37 | $ | 114\n2007 | 48 | 24 | 72\n2008, 2010 to 2011 | 56 | 37 | 93\n2012 | 125 | 1 | 126\n2013 | 160 | 80 | 240\n2014 | 160 | 7 | 167\n2015 | 169 | - | 169\n$ | 795 | $ | 186 | $ | 981"
+    }
+   ],
+   "sentences_with_term": 7,
+   "term": "assessment"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "Cerro Verde is subject to regulation under the Mine Closure Law administered by the Peruvian Ministry of Energy and Mines."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "The latest closure plan and cost estimate for the Cerro Verde mine expansion were submitted to the Peruvian regulatory authorities in November 2013 and approved in August 2014."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "At December 31, 2017, Cerro Verde had accrued reclamation and closure costs of $108 million."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "Cerro Verde Royalty Dispute."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "SUNAT, the Peru national tax authority, has assessed mining royalties on ore processed by the Cerro Verde concentrator, which commenced operations in late 2006, for the period December 2006 to December 2011."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "Cerro Verde contested these assessments because it believes that its 1998 stability agreement exempts from royalties all minerals extracted from its mining concession, irrespective of the method used for processing those minerals."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "No assessments have been issued for the period from January 2012 through December 2013, and no assessments can be issued for years after 2013, as Cerro Verde began paying royalties on all of its production in January 2014 under its new 15-year stability agreement."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "Since 2014, Cerro Verde has been paying the disputed assessments for the period from December 2006 through December 2008 under an installment program ($142 million paid by Cerro Verde through December 31, 2017)."
+    }
+   ],
+   "sentences_with_term": 19,
+   "term": "cerro"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "enlozada"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "We are involved in numerous legal proceedings that arise in the ordinary course of our business or are associated with environmental issues arising from legacy operations conducted over the years by Freeport Minerals Corporation (FMC) and its affiliates."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "Environmental."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "FCX subsidiaries are subject to various national, state and local environmental laws and regulations that govern emissions of air pollutants; discharges of water pollutants; generation, handling, storage and disposal of hazardous substances, hazardous wastes and other toxic materials; and remediation, restoration and reclamation of environmental contamination."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "As a result, because of FCX's acquisition of FMC in 2007, many of the subsidiary companies FCX now owns are responsible for a wide variety of environmental remediation projects throughout the U.S., and FCX expects to spend substantial sums annually for many years to address those remediation issues."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "Certain FCX subsidiaries have been advised by the U.S. Environmental Protection Agency (EPA), the Department of the Interior, the Department of Agriculture and various state agencies that, under CERCLA or similar state laws and regulations, they may be liable for costs of responding to environmental conditions at a number of sites that have been or are being investigated to determine whether releases of hazardous substances have occurred and, if so, to develop and implement remedial actions to address environmental concerns."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "A summary of changes in estimated environmental obligations for the years ended December 31 follows:"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "a. | Represents accretion of the fair value of environmental obligations assumed in the 2007 acquisition of FMC, which were determined on a discounted cash flow basis."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Estimated future environmental cash payments (on an undiscounted and unescalated basis) total $134 million in 2018, $132 million in 2019, $117 million in 2020, $119 million in 2021, $88 million in 2022 and $2.7 billion thereafter."
+    }
+   ],
+   "sentences_with_term": 31,
+   "term": "environmental"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "hyuarondo"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "nov"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "oefa"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "SUNAT, the Peru national tax authority, has assessed mining royalties on ore processed by the Cerro Verde concentrator, which commenced operations in late 2006, for the period December 2006 to December 2011."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "peru"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "In Re The General Adjudication of All Rights to Use Water in the Gila River System and Sources, Maricopa County, Superior Court, Cause Nos. W-1 (Salt), W-2 (Verde), W-3 (Upper Gila), and W-4 (San Pedro)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "Cerro Verde is subject to regulation under the Mine Closure Law administered by the Peruvian Ministry of Energy and Mines."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "The latest closure plan and cost estimate for the Cerro Verde mine expansion were submitted to the Peruvian regulatory authorities in November 2013 and approved in August 2014."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "At December 31, 2017, Cerro Verde had accrued reclamation and closure costs of $108 million."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "Cerro Verde Royalty Dispute."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "SUNAT, the Peru national tax authority, has assessed mining royalties on ore processed by the Cerro Verde concentrator, which commenced operations in late 2006, for the period December 2006 to December 2011."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "Cerro Verde contested these assessments because it believes that its 1998 stability agreement exempts from royalties all minerals extracted from its mining concession, irrespective of the method used for processing those minerals."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "No assessments have been issued for the period from January 2012 through December 2013, and no assessments can be issued for years after 2013, as Cerro Verde began paying royalties on all of its production in January 2014 under its new 15-year stability agreement."
+    }
+   ],
+   "sentences_with_term": 20,
+   "term": "verde"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "violation"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000831259-18-000008",
+  "filed_date": "2018-02-20",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 12045,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 15,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We are involved in numerous legal proceedings that arise in the ordinary course of our business or are associated with environmental issues arising from legacy operations conducted over the years by Freeport Minerals Corporation (FMC) and its affiliates. We are also involved periodically in reviews, inquiries, investigations and other proceedings initiated by or involving government agencies, some of which may result in adverse judgments, settlements, fines, penalties, injunctions or other relief. Management does not believe, based on currently available information, that the outcome of any legal proceeding will have a material adverse effect on our financial condition; although individual outcomes could be material to our operating results for a particular period, depending on the nature and magnitude of the outcome and the operating results for the period. Below is a discussion of our material water rights legal proceedings. Refer to Note 12 for discussion of our other material legal proceedings."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Water Rights Legal Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Water Rights Legal Proceedings",
+      "text": "Our operations in the western United States (U.S.) require significant secure quantities of water for mining, ore processing and related support facilities. Continuous operation of our mines is dependent on, among other things, our ability to maintain our water rights and claims and the continuing physical availability of the water supplies. In the arid western U.S., where certain of our mines are located, water rights are often contested, and disputes over water rights are generally time-consuming, expensive and not necessarily dispositive unless they resolve both actual and potential claims. The loss of a water right, or a currently available water supply could force us to curtail operations, or force premature closures, thereby increasing and/or accelerating costs or foregoing profitable operations."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Water Rights Legal Proceedings",
+      "text": "At our North America operations, certain of our water supplies are supported by surface water rights, which give us the right to use public waters for a statutorily defined beneficial use at a designated location. In Arizona, where our operations use both surface and groundwater, we are a participant in an active general stream adjudication in which the Arizona courts have been attempting, for over 40 years, to quantify and prioritize surface water claims for the Gila River, one of the state's largest river systems, which primarily affect our Morenci, Safford and Sierrita mines. The adjudication is addressing the state law claims of thousands of competing users, including us, as well as significant federal water claims that are potentially adverse to the state law claims of both surface water and groundwater users. Groundwater is treated differently from surface water under Arizona law, which historically allowed land owners to pump unlimited quantities of subsurface water, subject only to the requirement of putting it to \"reasonable use.\" However, court decisions in the adjudication have concluded that certain underground water constitutes \"subflow\" that is to be treated legally as surface water and is therefore subject to the Arizona doctrine of prior appropriation. This category of underground water is subject to the adjudication and potentially unavailable to groundwater pumpers in the absence of valid surface water claims, which historic groundwater pumpers typically do not have. Any re-characterization of groundwater as surface water could affect the ability of consumers, farmers, ranchers, municipalities, and industrial users like us to continue to access water supplies that have been relied on for decades. Because we are a user of both groundwater and surface water in Arizona, we are an active participant in the adjudication proceeding."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Water Rights Legal Proceedings",
+      "text": "In Re The General Adjudication of All Rights to Use Water in the Gila River System and Sources, Maricopa County, Superior Court, Cause Nos. W-1 (Salt), W-2 (Verde), W-3 (Upper Gila), and W-4 (San Pedro). This case was originally initiated in 1974 with the filing of a petition with the Arizona State Land Department and was consolidated and transferred to the Maricopa County Superior Court in 1981. The principal parties, in addition to us, include: the state of Arizona; the Gila Valley Irrigation District; the Franklin Irrigation District; the San Carlos Irrigation and Drainage District; the Salt River Project; the San Carlos Apache Tribe; the Gila River Indian Community (GRIC); and the U.S. on behalf of those tribes, on its own behalf, and on behalf of the White Mountain Apache Tribe, the Fort McDowell Mohave-Apache Indian Community, the Salt River Pima-Maricopa Indian Community, and the Payson Community of Yavapai Apache Indians."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Water Rights Legal Proceedings",
+      "text": "Prior to January 1, 1983, various Indian tribes filed suits in the U.S. District Court in Arizona claiming superior rights to water being used by many other water users, including us, and claiming damages for prior use in derogation of their allegedly superior rights. These federal proceedings have either been stayed pending the Arizona Superior Court adjudications or have been settled."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Water Rights Legal Proceedings",
+      "text": "The Maricopa County Superior Court issued a decision in 2005 in the Gila River adjudication that directed the Arizona Department of Water Resources (ADWR) to prepare detailed recommendations regarding the delineation of the \"subflow\" zone of the San Pedro River, a tributary of the Gila River. According to the court, the subflow zone is the subsurface area adjacent to the river consisting of the floodplain Holocene alluvium. Underground water within the subflow zone is presumed to constitute appropriable subflow rather than groundwater. Although we have minimal interests in the San Pedro River Basin, a decision that re-characterizes groundwater in that basin as appropriable surface water may set a precedent for other river systems in Arizona that could have material implications for many commercial, industrial, municipal and agricultural users of groundwater, including our Arizona operations."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Water Rights Legal Proceedings",
+      "text": "In June 2009, ADWR produced its recommended subflow zone delineation, which was objected to by numerous parties. Following a series of hearings and court rulings, ADWR submitted a revised subflow zone delineation report in 2014. The court held hearings in 2015 to address the parties' comments and objections. In 2017, the court approved ADWR's revised delineation, and no party has appealed that decision."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Water Rights Legal Proceedings",
+      "text": "Also in 2014, ADWR submitted a proposal for the next projects that it believes should be undertaken in the case, including the development of procedures for \"cone of depression\" analyses to determine whether a well located outside of the subflow zone creates a cone of depression that intersects the subflow zone and causes a 0.1 foot drawdown. Based on the cone of depression analyses, wells outside of the subflow zone could be subject to the jurisdiction of the adjudication court. In the absence of a valid surface water claim to support the pumping, owners of wells deemed to be depleting the subflow zone through their cones of depression may be required to refrain from pumping or pay damages."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Water Rights Legal Proceedings",
+      "text": "On January 27, 2017, ADWR issued a report containing its recommended cone of depression test, and on January 31, 2017, the Special Master issued an order initiating proceedings on the Cone of Depression Test Methodology developed by ADWR. Parties filed preliminary objections to the proposed methodology contained in ADWR's report on March 6, 2017. On March 15, 2017, the Special Master held a status conference to determine the timing and scope of proceedings necessary to resolve the objections, including the submission of supplemental objections and expert reports. Following the status conference, the Special Master established a discovery schedule leading up to a trial in March 2018 concerning ADWR's recommended cone of depression test. During the course of these proceedings, it has been established that ADWR's current recommended cone of depression test is for the purpose of establishing which wells are subject to the jurisdiction of the adjudication court. This phase of current cone of depression testing will not satisfy the burden of proving that a well is pumping subflow, nor will it establish how much of a well's production is subflow versus groundwater. These matters will be determined by a subsequent \"subflow depletion test,\" which has not yet been formulated. The Special Master has ordered ADWR to produce an initial report on the subflow depletion test by November 16, 2018. The parties' comments to ADWR's initial report are due on January 18, 2019."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Water Rights Legal Proceedings",
+      "text": "As part of the Gila River adjudication, the U.S. has asserted numerous claims for express and implied \"reserved\" surface water and groundwater rights on Indian and non-Indian federal lands throughout Arizona. These claims are related to reservations of federal land for specific purposes (e.g., Indian reservations, national parks, military bases and wilderness areas). Unlike state law-based water rights, federal reserved water rights are given priority in the prior appropriation system based on the date the land was reserved, not the date that water was first used on the land. In addition, federal reserved water rights, if recognized by the court, may enjoy greater protection from groundwater pumping than is accorded to state law-based water rights."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Water Rights Legal Proceedings",
+      "text": "Because federal reserved water rights have not yet been quantified, the task of determining how much water each federal reservation may use has been left to the Gila River adjudication court. Several \"contested cases\" to quantify reserved water rights for particular federal reservations in Arizona are currently pending in the adjudication. For instance, In re Aravaipa Canyon Wilderness Area is a contested case to resolve the U.S.'s claims to water for the Aravaipa Canyon Wilderness Area. These claims went to trial in 2015 and the parties are awaiting a decision. In Re Fort Huachuca concerns the U.S.'s claims to water for an Army base. Trial concluded in February 2017, and the parties are awaiting a decision. In Re Redfield Canyon Wilderness Area is a contested case concerning U.S. claims for another wilderness area. Trial occurred in May 2017, and the matter will be taken under advisement following the completion of post-trial briefings. In Re San Pedro Riparian National Conservation Area involves U.S. claims for a national conservation area, and the case is scheduled for trial in April and May 2018."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Water Rights Legal Proceedings",
+      "text": "In multiple instances, the U.S. asserts a right to all water in a particular watershed that was not effectively appropriated under state law prior to the establishment of the federal reservation. This creates risks for both surface water users and groundwater users because such expansive claims may severely impede current and future uses of water within the same watershed. Federal reserved rights present additional risks to water users aside from the significant quantities of water claimed by the U.S. Of particular significance, federal reserved rights enjoy greater protection from groundwater pumping than is accorded to state law-based water rights."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Water Rights Legal Proceedings",
+      "text": "Because there are numerous federal reservations in watersheds across Arizona, the reserved water right claims of the U.S. pose a significant risk to multiple operations, including Morenci and Safford in the Upper Gila River watershed, and Sierrita in the Santa Cruz watershed. Because federal reserved water rights may adversely affect water uses at each of these operations, we have been actively involved in litigation over these claims."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Water Rights Legal Proceedings",
+      "text": "Given the legal and technical complexity of these adjudications, their long history, and their long-term legal, economic and political implications, it is difficult to predict the timing or the outcome of these proceedings. If we are unable to satisfactorily resolve the issues being addressed in the adjudications, our ability to pump groundwater could be diminished or curtailed, and our operations at Morenci, Safford and Sierrita mines could be adversely affected unless we are able to acquire alternative resources."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": null
+   },
+   {
+    "characters": 40360,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 55,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Environmental. FCX subsidiaries are subject to various national, state and local environmental laws and regulations that govern emissions of air pollutants; discharges of water pollutants; generation, handling, storage and disposal of hazardous substances, hazardous wastes and other toxic materials; and remediation, restoration and reclamation of environmental contamination. FCX subsidiaries that operate in the U.S. also are subject to potential liabilities arising under CERCLA and similar state laws that impose responsibility on current and previous owners and operators of a facility for the remediation of hazardous substances released from the facility into the environment, including damages to natural resources, in some cases irrespective of when the damage to the environment occurred or who caused it. Remediation liability also extends to persons who arranged for the disposal of hazardous substances or transported the hazardous substances to a disposal site selected by the transporter. These liabilities are often shared on a joint and several basis, meaning that each responsible party is fully responsible for the remediation, if some or all of the other historical owners or operators no longer exist, do not have the financial ability to respond or cannot be found. As a result, because of FCX's acquisition of FMC in 2007, many of the subsidiary companies FCX now owns are responsible for a wide variety of environmental remediation projects throughout the U.S., and FCX expects to spend substantial sums annually for many years to address those remediation issues. Certain FCX subsidiaries have been advised by the U.S. Environmental Protection Agency (EPA), the Department of the Interior, the Department of Agriculture and various state agencies that, under CERCLA or similar state laws and regulations, they may be liable for costs of responding to environmental conditions at a number of sites that have been or are being investigated to determine whether releases of hazardous substances have occurred and, if so, to develop and implement remedial actions to address environmental concerns. FCX is also subject to claims where the release of hazardous substances is alleged to have damaged natural resources (NRD) and to litigation by individuals allegedly exposed to hazardous substances. As of December 31, 2017, FCX had more than 100 active remediation projects, including NRD claims, in 26 U.S. states."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "A summary of changes in estimated environmental obligations for the years ended December 31 follows:"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "2017 | 2016 | 2015\nBalance at beginning of year | $ | 1,221 | $ | 1,215 | $ | 1,174\nAccretion expensea | 84 | 81 | 78\nAdditions | 241 | 26 | 33\nReductionsb | (43 | ) | (43 | ) | (3 | )\nSpending | (64 | ) | (58 | ) | (67 | )\nBalance at end of year | 1,439 | 1,221 | 1,215\nLess current portion | (134 | ) | (129 | ) | (100 | )\nLong-term portion | $ | 1,305 | $ | 1,092 | $ | 1,115"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "a. | Represents accretion of the fair value of environmental obligations assumed in the 2007 acquisition of FMC, which were determined on a discounted cash flow basis."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "b. | Reductions primarily reflect revisions for changes in the anticipated scope and timing of projects and other noncash adjustments."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "Estimated future environmental cash payments (on an undiscounted and unescalated basis) total $134 million in 2018, $132 million in 2019, $117 million in 2020, $119 million in 2021, $88 million in 2022 and $2.7 billion thereafter. The amount and timing of these estimated payments will change as a result of changes in regulatory requirements, changes in scope and timing of remediation activities, the settlement of environmental matters and as actual spending occurs."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "At December 31, 2017, FCX's environmental obligations totaled $1.4 billion, including $1.3 billion recorded on a discounted basis for those obligations assumed in the FMC acquisition at fair value. On an undiscounted and unescalated basis, these obligations totaled $3.3 billion. FCX estimates it is reasonably possible that these obligations could range between $2.8 billion and $3.7 billion on an undiscounted and unescalated basis."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "At December 31, 2017, the most significant environmental obligations were associated with the Pinal Creek site in Arizona; the Newtown Creek site in New York City; historical smelter sites principally located in Arizona, Indiana, Kansas, Missouri, New Jersey, Oklahoma and Pennsylvania; and uranium mining sites in the western U.S. The recorded environmental obligations for these sites totaled $1.3 billion at December 31, 2017. FCX may also be subject to litigation brought by private parties, regulators and local governmental authorities related to these historical sites. A discussion of these sites follows."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "",
+      "text": "Pinal Creek. The Pinal Creek site was listed under the Arizona Department of Environmental Quality's (ADEQ) Water Quality Assurance Revolving Fund program in 1989 for contamination in the shallow alluvial aquifers within the Pinal Creek drainage near Miami, Arizona. Since that time, environmental remediation was performed by members of the Pinal Creek Group, consisting of FM Miami, Inc. (Miami), a wholly owned subsidiary of FCX, and two other companies. Pursuant to a 2010 settlement agreement, Miami agreed to take full responsibility for future groundwater remediation at the Pinal Creek site, with limited exceptions. Remediation work mainly consisting of groundwater extraction and treatment continues and is expected to continue for many years in the future."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "",
+      "text": "Newtown Creek. From the 1930s until 1964, Phelps Dodge Refining Corporation (PDRC), a subsidiary of FCX, operated a copper smelter, and from the 1930s until 1984 operated a copper refinery, on the banks of Newtown Creek (the creek), which is a 3.5-mile-long waterway that forms part of the boundary between Brooklyn and Queens in New York City. Heavy industrialization along the banks of the creek and discharges from the City of New York's sewer system over more than a century resulted in significant environmental contamination of the waterway. In 2010, EPA notified PDRC, four other companies and the City of New York that EPA considers them to be PRPs under CERCLA. The notified parties began working with EPA to identify other PRPs, and EPA proposed that the notified parties perform a remedial investigation/feasibility study (RI/FS) at their expense and reimburse EPA for its oversight costs. EPA is not expected to propose a remedy until after the RI/FS is completed. Additionally, in 2010, EPA designated the creek as a Superfund site, and in 2011, PDRC and five other parties entered an Administrative Order on Consent (AOC) to perform the RI/FS to assess the nature and extent of environmental contamination in the creek and identify potential remedial options. The parties' RI/FS work under the AOC and their efforts to identify other PRPs are ongoing. EPA recently identified eight additional parties as PRPs for the creek. The draft RI was submitted to EPA in November 2016, and the draft FS is expected to be submitted to EPA by the end of 2020. EPA's remedial decision could be made in 2021 and remedial design could begin in 2022, with the actual remediation construction starting several years later. The actual costs of fulfilling this remedial obligation and the allocation of costs among PRPs are uncertain and subject to change based on the results of the RI/FS, the remediation remedy ultimately selected by EPA and related allocation determinations. The overall cost and the portion ultimately allocated to PDRC could be material to FCX. During 2017, FCX recorded charges of $138 million for revised cost estimates for the Newtown Creek environmental obligation."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "",
+      "text": "Historical Smelter Sites. FCX subsidiaries and their predecessors at various times owned or operated copper, zinc and lead smelters or refineries in states including Arizona, Indiana, Kansas, Missouri, New Jersey, Oklahoma and Pennsylvania. For some of these former processing sites, certain FCX subsidiaries have been advised by EPA or state agencies that they may be liable for costs of investigating and, if appropriate, remediating environmental conditions associated with these former processing facilities. At other sites, certain FCX subsidiaries have entered into state voluntary remediation programs to investigate and, if appropriate, remediate onsite and offsite conditions associated with the facilities. The historical processing sites are in various stages of assessment and remediation. At some of these sites, disputes with local residents and elected officials regarding alleged health effects or the effectiveness of remediation efforts have resulted in litigation of various types, and similar litigation at other sites is possible."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "",
+      "text": "From 1920 until 1986, United States Metal Refining Company (USMR), an indirect wholly owned subsidiary of Cyprus Amax Minerals Company, owned and operated a copper smelter and refinery in the Borough of Carteret, New Jersey. Since the early 1980s, the site has been the subject of environmental investigation and remediation, primarily under the supervision of the New Jersey Department of Environmental Protection. On January 30, 2017, a class action titled Juan Duarte, Betsy Duarte and N.D., Infant, by Parents and Natural Guardians Juan Duarte and Betsy Duarte, Leroy Nobles and Betty Nobles, on behalf of themselves and all others similarly situated v. United States Metals Refining Company, Freeport-McMoRan Copper & Gold Inc. and Amax Realty Development, Inc., Docket No. 734-17, was filed in the Superior Court of New Jersey against USMR, FCX, and Amax Realty Development, Inc. The defendants have removed this litigation to the U.S. District Court for the District of New Jersey, where it remains pending. Pursuant to an amendment of the complaint in December of 2017, FCX is no longer a party to the lawsuit and FMC has been added to the lawsuit. The suit alleges that USMR generated and disposed of smelter waste at the site and allegedly released contaminants onsite and offsite through discharges to surface water and air emissions over a period of decades and seeks unspecified damages for economic losses, including loss of property value, medical monitoring, punitive damages and other damages. FCX intends to vigorously defend this matter."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "",
+      "text": "As a result of recent off-site soil sampling in public and private areas near the former Carteret smelter, FCX increased its associated environmental obligation for known and potential off-site environmental remediation by recording a $59 million charge to operating income in 2017. Additional sampling is ongoing and could result in additional adjustments to the related environmental remediation obligation."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "",
+      "text": "Uranium Mining Sites. During a period between 1940 and the early 1970s, certain FCX subsidiaries and their predecessors were involved in uranium exploration and mining in the western U.S., primarily on federal and tribal lands in the Four Corners region of the southwest. Similar exploration and mining activities by other companies have also caused environmental impacts warranting remediation. In January 2017, the Department of Justice, EPA, Navajo Nation, and two FCX-related subsidiaries reached an agreement regarding the financial contribution of the U.S. Government and the FCX subsidiaries and the scope of the environmental investigation and remediation work for the cleanup of 94 former uranium mining sites on tribal lands. The settlement terms are outlined in a Consent Decree that was filed on January 17, 2017, in the U.S. District Court for the District of Arizona. Under the Consent Decree, which the government valued at over $600 million, FCX subsidiaries are in the process of performing the environmental investigation and remediation work at 94 sites, and the United States contributed $335 million into a trust fund to cover the government's initial share of the costs. The program is expected to take more than 20 years to complete. Based on updated cash flow and timing estimates, FCX reduced its associated obligation for that contingency by recording a $41 million credit to operating income in second-quarter 2017 after receiving court approval of the Consent Decree. In addition to uranium activities on tribal lands, FCX is conducting site surveys of historical uranium mining claims associated with FCX subsidiaries on non-tribal federal lands in the Four Corners region. Under a memorandum of understanding with the U.S. Bureau of Land Management (BLM), site surveys are being performed on over 5,000 mining claims, ranging from undisturbed claims to claims with mining features. Based on these surveys, BLM may provide no further action determinations for undisturbed claims or requests for additional assessment or closure activities for others."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "",
+      "text": "AROs. FCX's ARO estimates are reflected on a third-party cost basis and are based on FCX's legal obligation to retire tangible, long-lived assets. A summary of changes in FCX's AROs for the years ended December 31 follows:"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "",
+      "text": "2017 | 2016 | 2015\nBalance at beginning of year | $ | 2,635 | $ | 2,771 | $ | 2,744\nLiabilities incurred | 14 | 12 | 97\nSettlements and revisions to cash flow estimates, net | (112 | ) | 529 | a | (69 | )\nAccretion expense | 124 | 137 | 131\nDispositions | (10 | ) | (626 | ) | b | -\nSpending | (71 | ) | (188 | ) | (132 | )\nBalance at end of year | 2,580 | 2,635 | 2,771\nLess current portion | (254 | ) | (240 | ) | (172 | )\nLong-term portion | $ | 2,326 | $ | 2,395 | $ | 2,599"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "",
+      "text": "a. | Revisions to cash flow estimates were primarily related to revised estimates for an overburden stockpile in Indonesia and at certain oil and gas properties."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "",
+      "text": "b. | Primarily reflects the sale of certain oil and gas properties."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "",
+      "text": "ARO costs may increase or decrease significantly in the future as a result of changes in regulations, changes in engineering designs and technology, permit modifications or updates, changes in mine plans, settlements, inflation or other factors and as reclamation spending occurs. ARO activities and expenditures for mining operations generally are made over an extended period of time commencing near the end of the mine life; however, certain reclamation activities may be accelerated if legally required or if determined to be economically beneficial. The methods used or required to plug and abandon non-producing oil and gas wellbores; remove platforms, tanks, production equipment and flow lines; and restore wellsites could change over time."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "",
+      "text": "Financial Assurance. New Mexico, Arizona, Colorado and other states, as well as federal regulations governing mine operations on federal land, require financial assurance to be provided for the estimated costs of mine reclamation and closure, including groundwater quality protection programs. FCX has satisfied financial assurance requirements by using a variety of mechanisms, primarily involving parent company performance guarantees and financial capability demonstrations, but also including trust funds, surety bonds, letters of credit and other collateral. The applicable regulations specify financial strength tests that are designed to confirm a company's or guarantor's financial capability to fund estimated reclamation and closure costs. The amount of financial assurance FCX is required to provide will vary with changes in laws, regulations, reclamation and closure requirements, and cost estimates. At December 31, 2017, FCX's financial assurance obligations associated with these U.S. mine closure and reclamation/restoration costs totaled $1.2 billion, of which $703 million was in the form of guarantees issued by FCX and FMC. At December 31, 2017, FCX had trust assets totaling $180 million (included in other assets), which are legally restricted to be used to satisfy its financial assurance obligations for its mining properties in New Mexico. In addition, FCX has financial assurance obligations for its oil and gas properties associated with plugging and abandoning wells and facilities totaling $614 million. Where oil and gas guarantees associated with the Bureau of Ocean Energy Management do not include a stated cap, the amounts reflect management's estimates of the potential exposure."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "",
+      "text": "New Mexico Environmental and Reclamation Programs. FCX's New Mexico operations are regulated under the New Mexico Water Quality Act and regulations adopted by the Water Quality Control Commission (WQCC). In connection with discharge permits, the New Mexico Environment Department (NMED) has required each of these operations to submit closure plans for NMED's approval. The closure plans must include measures to assure meeting applicable groundwater quality standards following the closure of discharging facilities and to abate groundwater or surface water contamination to meet applicable standards. In 2013, the WQCC adopted Supplemental Permitting Requirements for Copper Mining Facilities, which became effective on December 1, 2013, and specify closure requirements for copper mine facilities. The rules were adopted after an extensive stakeholder process in which FCX participated and were jointly supported by FCX and NMED. The rules are currently being challenged in the New Mexico Supreme Court by certain environmental organizations and the New Mexico Attorney General. Finalized closure plan requirements, including those resulting from application of the 2013 rules or the application of different standards if the rules are invalidated by the New Mexico Supreme Court, could result in material increases in closure costs for FCX's New Mexico operations."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "",
+      "text": "FCX's New Mexico operations also are subject to regulation under the 1993 New Mexico Mining Act (the Mining Act) and the related rules that are administered by the Mining and Minerals Division (MMD) of the New Mexico Energy, Minerals and Natural Resources Department. Under the Mining Act, mines are required to obtain approval of plans describing the reclamation to be performed following cessation of mining operations. At December 31, 2017, FCX had accrued reclamation and closure costs of $453 million for its New Mexico operations. As stated above, additional accruals may be required based on the state's periodic review of FCX's updated closure plans and any resulting permit conditions, and the amount of those accruals could be material."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "",
+      "text": "Arizona Environmental and Reclamation Programs. FCX's Arizona properties are subject to regulatory oversight in several areas. ADEQ has adopted regulations for its aquifer protection permit (APP) program that require permits for, among other things, certain facilities, activities and structures used for mining, leaching, concentrating and smelting, and require compliance with aquifer water quality standards at an applicable point of compliance well or location during both operations and closure. The APP program also may require mitigation and discharge reduction or elimination of some discharges."
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "",
+      "text": "An application for an APP requires a proposed closure strategy that will meet applicable groundwater protection requirements following cessation of operations and an estimate of the cost to implement the closure strategy. An APP may specify closure requirements, which may include post-closure monitoring and maintenance. A more detailed closure plan must be submitted within 90 days after a permitted entity notifies ADEQ of its intent to cease operations. A permit applicant must demonstrate its financial ability to meet the closure costs approved by ADEQ. In 2014, the state enacted legislation requiring closure costs for facilities covered by APPs to be updated no more frequently than every five years and financial assurance mechanisms to be updated no more frequently than every two years. While some closure cost updates have occurred in the normal course as modifications to APPs, ADEQ has not yet formally notified FCX regarding the timetable for updating other closure cost estimates and financial assurance mechanisms for FCX's Arizona mine sites. In 2016, ADEQ approved a closure plan update for Sierrita, which resulted in increased closure costs. FCX may be required to begin updating its closure cost estimates at other Arizona sites in 2018."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "",
+      "text": "Portions of Arizona mining facilities that operated after January 1, 1986, also are subject to the Arizona Mined Land Reclamation Act (AMLRA). AMLRA requires reclamation to achieve stability and safety consistent with post-mining land use objectives specified in a reclamation plan. Reclamation plans must be approved by the State Mine Inspector and must include an estimate of the cost to perform the reclamation measures specified in the plan along with financial assurance. During 2016, Safford submitted an update to its reclamation plan, which increased its reclamation costs. FCX will continue to evaluate options for future reclamation and closure activities at its operating and non-operating sites, which are likely to result in adjustments to FCX's ARO liabilities, and those adjustments could be material. At December 31, 2017, FCX had accrued reclamation and closure costs of $346 million for its Arizona operations."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "",
+      "text": "Colorado Reclamation Programs. FCX's Colorado operations are regulated by the Colorado Mined Land Reclamation Act (Reclamation Act) and regulations promulgated thereunder. Under the Reclamation Act, mines are required to obtain approval of plans for reclamation of lands affected by mining operations to be performed during mining or upon cessation of mining operations. During 2016, at the request of the Colorado Division of Reclamation Mining & Safety, the Climax mine submitted a revised cost estimate for its current reclamation plan, which did not materially change the closure plan cost. As of December 31, 2017, FCX had accrued reclamation and closure costs of $56 million for its Colorado operations."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "",
+      "text": "Chilean Reclamation and Closure Programs. In July 2011, the Chilean senate passed legislation regulating mine closure, which established new requirements for closure plans. FCX's El Abra operation submitted updated closure cost estimates based on the existing approved closure plan in November 2014, which were approved in August 2015. At December 31, 2017, FCX had accrued reclamation and closure costs of $58 million for its El Abra operation."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "",
+      "text": "Peruvian Reclamation and Closure Programs. Cerro Verde is subject to regulation under the Mine Closure Law administered by the Peruvian Ministry of Energy and Mines. Under the closure regulations, mines must submit a closure plan that includes the reclamation methods, closure cost estimates, methods of control and verification, closure and post-closure plans, and financial assurance. The latest closure plan and cost estimate for the Cerro Verde mine expansion were submitted to the Peruvian regulatory authorities in November 2013 and approved in August 2014. At December 31, 2017, Cerro Verde had accrued reclamation and closure costs of $108 million."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "",
+      "text": "Indonesian Reclamation and Closure Programs. The ultimate amount of reclamation and closure costs to be incurred at PT-FI's operations will be determined based on applicable laws and regulations and PT-FI's assessment of appropriate remedial activities in the circumstances, after consultation with governmental authorities, affected local residents and other affected parties and cannot currently be projected with precision. Some reclamation costs will be incurred during mining activities, while the remaining reclamation costs will be incurred at the end of mining activities, which are currently estimated to continue for approximately 24 years. At the end of 2016, PT-FI revised its estimates for an overburden stockpile to address ongoing erosion that occurred during 2016, a design change that increased the volume and updated cost estimates reflecting more recent productivity and costs at the overburden stockpile, which resulted in an increase in the ARO of $372 million. At December 31, 2017, PT-FI had accrued reclamation and closure costs of $977 million."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "",
+      "text": "In December 2009, PT-FI submitted its revised mine closure plan to the Department of Energy and Mineral Resources for review and addressed comments received during the course of this review process. In December 2010, the Indonesian government issued a regulation regarding mine reclamation and closure, which requires a company to provide a mine closure guarantee in the form of a time deposit placed in a state-owned bank in Indonesia. In accordance with its COW, PT-FI continues to work with the Department of Energy and Mineral Resources to review the application of these requirements, including discussion of other options for satisfaction of the mine closure guarantee. During 2017, PT-FI funded $22 million into a restricted time deposit account for mine closure guarantees and $7 million for reclamation guarantees."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "",
+      "text": "In October 2017, Indonesia's Ministry of Environment and Forestry (the Ministry) notified PT-FI of administrative sanctions related to certain activities the Ministry indicated are not reflected in its environmental permit. The Ministry also notified PT-FI that certain operational activities were inconsistent with factors set forth in its environmental permitting studies and that additional monitoring and improvements need to be undertaken related to air quality, water drainage, treatment and handling of certain wastes, and tailings management. PT-FI has been engaged in a process to update its permits through submissions and dialogue with the Ministry, which began in late 2014. PT-FI believes that it has submitted the required documentation to update its permits and is in the process of addressing other points raised by the Ministry."
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "",
+      "text": "Oil and Gas Properties. Substantially all of FM O&G's oil and gas leases require that, upon termination of economic production, the working interest owners plug and abandon non-producing wellbores, remove equipment and facilities from leased acreage, and restore land in accordance with applicable local, state and federal laws. Following several sales transactions in 2016 and 2017, FM O&G's remaining operating areas include the GOM shelf, offshore California, the Gulf Coast and the Rocky Mountain area as of December 31, 2017. FM O&G AROs cover approximately 250 wells and 140 platforms and other structures. At December 31, 2017, FM O&G had accrued $553 million associated with its AROs."
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "",
+      "text": "Litigation. FCX is involved in numerous legal proceedings that arise in the ordinary course of business or are associated with environmental issues arising from legacy operations conducted over the years by FMC and its affiliates as discussed in this note under \"Environmental.\" FCX is also involved periodically in reviews, inquiries, investigations and other proceedings initiated by or involving government agencies, some of which may result in adverse judgments, settlements, fines, penalties, injunctions or other relief. Management does not believe, based on currently available information, that the outcome of any legal proceeding will have a material adverse effect on FCX's financial condition, although individual outcomes could be material to FCX's operating results for a particular period, depending on the nature and magnitude of the outcome and the operating results for the period."
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "",
+      "text": "Asbestos Claims. Since approximately 1990, FMC and various subsidiaries have been named as defendants in a large number of lawsuits that claim personal injury either from exposure to asbestos allegedly contained in electrical wire products produced or marketed many years ago or from asbestos contained in buildings and facilities located at properties owned or operated by FMC affiliates, or from alleged asbestos in talc products. Many of these suits involve a large number of codefendants. Based on litigation results to date and facts currently known, FCX believes there is a reasonable possibility that losses may have been incurred related to these matters; however, FCX also believes that the amounts of any such losses, individually or in the aggregate, are not material to its consolidated financial statements. There can be no assurance, however, that future developments will not alter this conclusion."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "",
+      "text": "Tax and Other Matters. FCX's operations are in multiple jurisdictions where uncertainties arise in the application of complex tax regulations. Some of these tax regimes are defined by contractual agreements with the local government, while others are defined by general tax laws and regulations. FCX and its subsidiaries are subject to reviews of its income tax filings and other tax payments, and disputes can arise with the taxing authorities over the interpretation of its contracts or laws. The final taxes paid may be dependent upon many factors, including negotiations with taxing authorities. In certain jurisdictions, FCX must pay a portion of the disputed amount to the local government in order to formally appeal the assessment. Such payment is recorded as a receivable if FCX believes the amount is collectible."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "",
+      "text": "Cerro Verde Royalty Dispute. SUNAT, the Peru national tax authority, has assessed mining royalties on ore processed by the Cerro Verde concentrator, which commenced operations in late 2006, for the period December 2006 to December 2011. Cerro Verde contested these assessments because it believes that its 1998 stability agreement exempts from royalties all minerals extracted from its mining concession, irrespective of the method used for processing those minerals. No assessments have been issued for the period from January 2012 through December 2013, and no assessments can be issued for years after 2013, as Cerro Verde began paying royalties on all of its production in January 2014 under its new 15-year stability agreement. Since 2014, Cerro Verde has been paying the disputed assessments for the period from December 2006 through December 2008 under an installment program ($142 million paid by Cerro Verde through December 31, 2017)."
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "",
+      "text": "In October 2017, the Peruvian Supreme Court issued a ruling in favor of SUNAT that the assessments of royalties for the year 2008 on ore processed by the Cerro Verde concentrator were proper under Peruvian law."
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "",
+      "text": "As a result of the unfavorable Peruvian Supreme Court ruling on the 2008 royalty dispute, Cerro Verde recorded pre-tax charges totaling $348 million ($355 million including net tax charges and $186 million net of noncontrolling interests) in 2017, consisting of $244 million in royalty assessments, $151 million of penalties and interest related to the December 2006 to December 2008 assessments, and $89 million for related items (primarily associated with the special mining tax and net assets tax) that Cerro Verde would have incurred under the view that its concentrator was not stabilized."
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "",
+      "text": "A summary of the charges recorded in 2017 for the Cerro Verde royalty dispute follows (in millions):"
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "",
+      "text": "Royalty and related assessment charges:\nProduction and delivery | $ | 203 | a\nInterest expense, net | 145\nProvision for income taxes | 7 | b\nNet loss attributable to noncontrolling interests | (169 | )\n$ | 186"
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "",
+      "text": "a. Includes $175 million related to disputed royalty assessments for the period from December 2006 to September 2011 (when royalties were determined based on revenues), $6 million of penalties related to the December 2006 to December 2008 royalty assessments and $22 million of related charges primarily associated with the net assets tax."
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "",
+      "text": "b. Includes tax charges of $136 million for disputed royalties ($69 million) and other related mining taxes ($67 million) for the period October 2011 through the year 2013 when royalties were determined based on operating income, mostly offset by a tax benefit of $129 million associated with disputed royalties and other related mining taxes for the period December 2006 through December 2013."
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "",
+      "text": "Cerro Verde acted in good faith in applying the provisions of its 1998 stability agreement and continues to evaluate alternatives to defend its rights. Cerro Verde intends to seek a waiver available under Peruvian law of penalties and interest associated with this matter and has not recorded charges for potential penalties and interest totaling $385 million ($206 million net of noncontrolling interests) at December 31, 2017, as FCX believes that Cerro Verde can obtain a waiver under Peruvian law and a loss is not probable. Cerro Verde also intends to file a reimbursement claim with SUNAT for penalties and interest paid under the installment plan for the December 2006 to December 2008 assessments, and may have claims for reimbursement of payments it would not have made in the absence of the stabilization agreement, such as the overpayments made for a special (voluntary) levy (GEM), import duties and civil association contributions. No amounts have been recorded for these potential gain contingencies at December 31, 2017."
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "",
+      "text": "Other Peruvian Tax Matters. Cerro Verde has also received assessments from SUNAT for additional taxes, penalties and interest related to various audit exceptions for income and other taxes. Cerro Verde has filed or will file objections to the assessments because it believes it has properly determined and paid its taxes. A summary of these assessments follows:"
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "",
+      "text": "Tax Year | Tax Assessment | Penalty and Interest Assessment | Total\n2003 to 2005 | $ | 16 | $ | 54 | $ | 70\n2006 | 7 | 59 | 66\n2007 to 2008 | 33 | 31 | 64\n2009 | 59 | 49 | 108\n2010 | 66 | 107 | 173\n2011, 2014 to 2017 | 72 | 64 | 136\n$ | 253 | $ | 364 | $ | 617"
+     },
+     {
+      "heading": false,
+      "ord": 45,
+      "subheading": "",
+      "text": "As of December 31, 2017, Cerro Verde had paid $288 million on these disputed tax assessments. A reserve has been applied against these payments totaling $103 million, resulting in a net receivable of $185 million (included in other assets), which Cerro Verde believes is collectible."
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "",
+      "text": "Indonesia Tax Matters. PT-FI has received assessments from the Indonesian tax authorities for additional taxes and interest related to various audit exceptions for income and other taxes. PT-FI has filed objections to the assessments because it believes it has properly determined and paid its taxes. Excluding surface water and withholding tax assessments discussed below and the Indonesian government's imposition of a 7.5 percent export duty (refer to Note 13), a summary of these assessments follows:"
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "",
+      "text": "Tax Year | Tax Assessment | Interest Assessment | Total\n2005 | $ | 77 | $ | 37 | $ | 114\n2007 | 48 | 24 | 72\n2008, 2010 to 2011 | 56 | 37 | 93\n2012 | 125 | 1 | 126\n2013 | 160 | 80 | 240\n2014 | 160 | 7 | 167\n2015 | 169 | - | 169\n$ | 795 | $ | 186 | $ | 981"
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "",
+      "text": "As of December 31, 2017, PT-FI had paid $417 million (included in other assets) on disputed tax assessments, which it believes is collectible."
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "",
+      "text": "In December 2009, PT-FI was notified by Indonesian tax authorities that it was obligated to pay value-added taxes on certain goods imported after the year 2000. In December 2014, PT-FI paid $269 million for value-added taxes for the period from November 2005 through the year 2009 and sought a refund. In March 2016, PT-FI collected a cash refund of $196 million and $38 million was offset against other tax liabilities. The remaining balance of the amount originally paid was reduced by currency exchange and other losses."
+     },
+     {
+      "heading": false,
+      "ord": 50,
+      "subheading": "",
+      "text": "PT-FI received assessments from the local regional tax authority in Papua, Indonesia, for additional taxes and penalties related to surface water taxes for the period from January 2011 through December 2017. PT-FI has filed or will file appeals with the Indonesia Tax Court. During 2017, the Indonesia Tax Court issued rulings against PT-FI with respect to assessments for additional taxes and penalties for the period from January 2011 through December 2015 in the amount of $400 million (based on the exchange rate as of December 31, 2017, and including $239 million in penalties). The aggregate amount of assessments received from January 2016 through December 2017 was an additional $130 million (based on the exchange rate as of December 31, 2017, and including $65 million in penalties). No charges have been recorded for these assessments as of December 31, 2017, because PT-FI believes its COW exempts it from these payments and that it has the right to contest these assessments in the Indonesia Tax Court and ultimately the Indonesia Supreme Court. FCX estimates the total exposure based on the exchange rate as of December 31, 2017, totals $530 million, including penalties. As of February 20, 2018, PT-FI has not paid and does not intend to pay these assessments unless there is a mechanism established to secure a refund for any such payments upon the final court decision. Additionally, PT-FI is seeking to address this matter in connection with the ongoing negotiations with the Indonesian government to resolve PT-FI's long-term mining rights. If the local regional tax authority were to force PT-FI to make these payments through the threat of expropriation of assets or other measures, such amounts may not be recoverable from the local regional tax authority and may result in a charge to operating income. At this time, PT-FI does not believe that the threat of seizure of PT-FI assets is imminent."
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "",
+      "text": "In November 2017, PT-FI received an Indonesia Supreme Court decision that overturned a Tax Court case previously decided in favor of PT-FI related to 2005 assessments of less than $1 million for employee withholding taxes. PT-FI has other pending cases at the Indonesia Supreme Court related to withholding taxes for employees and other service providers for the year 2005 and the year 2007, which total approximately $66 million (based on the December 31, 2017, exchange rate), including penalties and interest. PT-FI believes the ruling in the case regarding the 2005 assessments is inconsistent with a ruling by the Indonesia Supreme Court in a similar case and is also inconsistent with PT-FI's COW. PT-FI plans to continue to defend the outstanding cases and has not recorded charges for those cases because it does not believe a loss is probable. Because of a 2013 Ministry of Finance ruling that definitively defines withholding tax rates for employees and other service providers, and the statute of limitations, PT-FI does not believe it has exposure in any years after 2007."
+     },
+     {
+      "heading": false,
+      "ord": 52,
+      "subheading": "",
+      "text": "Letters of Credit, Bank Guarantees and Surety Bonds. Letters of credit and bank guarantees totaled $283 million at December 31, 2017, primarily for environmental and asset retirement obligations, the Cerro Verde royalty dispute (refer to discussion above), workers' compensation insurance programs, tax and customs obligations, and other commercial obligations. In addition, FCX had surety bonds totaling $326 million at December 31, 2017, primarily associated with environmental and asset retirement obligations."
+     },
+     {
+      "heading": false,
+      "ord": 53,
+      "subheading": "",
+      "text": "Insurance. FCX purchases a variety of insurance products to mitigate potential losses, which typically have specified deductible amounts or self-insured retentions and policy limits. FCX generally is self-insured for U.S. workers' compensation, but purchases excess insurance up to statutory limits. An actuarial analysis is performed twice a year on the various casualty insurance programs covering FCX's U.S.-based mining operations, including workers' compensation, to estimate expected losses. At December 31, 2017, FCX's liability for expected losses under these insurance programs totaled $57 million, which consisted of a current portion of $10 million (included in accounts payable and accrued liabilities) and a long-term portion of $47 million (included in other liabilities). In addition, FCX has receivables of $16 million (a current portion of $2 million included in other accounts receivable and a long-term portion of $14 million included in other assets) for expected claims associated with these losses to be filed with insurance carriers."
+     },
+     {
+      "heading": false,
+      "ord": 54,
+      "subheading": "",
+      "text": "FCX's oil and gas operations are subject to all of the risks normally incident to the production of oil and gas, including well blowouts, cratering, explosions, oil spills, releases of gas or well fluids, fires, pollution and releases of toxic gas, each of which could result in damage to or destruction of oil and gas wells, production facilities or other property, or injury to persons. While FCX is not fully insured against all risks related to its oil and gas operations, its insurance policies provide limited coverage for losses or liabilities relating to pollution, with broader coverage for sudden and accidental occurrences. FCX is self-insured for named windstorms in the GOM."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "NOTE 12. CONTINGENCIES",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125918000008/a2017form10-k.htm"
+ },
+ "terms_not_found": [
+  "$148000",
+  "$169000",
+  "148",
+  "enlozada",
+  "hyuarondo",
+  "nov",
+  "oefa",
+  "violation"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "Peru Agency for Environmental Assessment and Enforcement (OEFA)",
+  "filings_with_mention": 1,
+  "first_mention": {
+   "accession": "0000831259-17-000032",
+   "filed_date": "2017-11-07",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "In September 2017, Cerro Verde paid approximately $148,000, including interest, in connection with final resolution of a Notice of Violation (NOV) issued in December 2006 by Peru's Agency for Environmental Assessment and Enforcement (OEFA) alleging a spill of dry tailings from a pipeline near the Enlozada tailings dam and findings of dissolved oxidized copper in excess of permissible limits near the Hyuarondo dam. In September 2017, Cerro Verde also paid approximately $169,000, including interest, in connection with final resolution of an NOV issued in October 2008 by OEFA alleging findings of dissolved oxidized copper in excess of permissible limits, that sprinklers were not being used to moisten stockpiles or the conveyer belt at a concentrator plant, and that the uncleanliness of septic tanks at the transfer station resulted in findings of raw sewage in the treated water used for landscaping around administrative buildings.",
+   "paragraph_id": "par_82581418522a65c7",
+   "paragraph_text": "In September 2017, Cerro Verde paid approximately $148,000, including interest, in connection with final resolution of a Notice of Violation (NOV) issued in December 2006 by Peru's Agency for Environmental Assessment and Enforcement (OEFA) alleging a spill of dry tailings from a pipeline near the Enlozada tailings dam and findings of dissolved oxidized copper in excess of permissible limits near the Hyuarondo dam. In September 2017, Cerro Verde also paid approximately $169,000, including interest, in connection with final resolution of an NOV issued in October 2008 by OEFA alleging findings of dissolved oxidized copper in excess of permissible limits, that sprinklers were not being used to moisten stockpiles or the conveyer belt at a concentrator plant, and that the uncleanliness of septic tanks at the transfer station resulted in findings of raw sewage in the treated water used for landscaping around administrative buildings.",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125917000032/fcxq31710-q.htm"
+  },
+  "id": "inq_03498f2981d4a5db",
+  "last_mention": [
+   {
+    "accession": "0000831259-17-000032",
+    "filed_date": "2017-11-07",
+    "form": "10-Q",
+    "kind": "legal_proceedings",
+    "matter_text": "In September 2017, Cerro Verde paid approximately $148,000, including interest, in connection with final resolution of a Notice of Violation (NOV) issued in December 2006 by Peru's Agency for Environmental Assessment and Enforcement (OEFA) alleging a spill of dry tailings from a pipeline near the Enlozada tailings dam and findings of dissolved oxidized copper in excess of permissible limits near the Hyuarondo dam. In September 2017, Cerro Verde also paid approximately $169,000, including interest, in connection with final resolution of an NOV issued in October 2008 by OEFA alleging findings of dissolved oxidized copper in excess of permissible limits, that sprinklers were not being used to moisten stockpiles or the conveyer belt at a concentrator plant, and that the uncleanliness of septic tanks at the transfer station resulted in findings of raw sewage in the treated water used for landscaping around administrative buildings.",
+    "paragraph_id": "par_82581418522a65c7",
+    "paragraph_text": "In September 2017, Cerro Verde paid approximately $148,000, including interest, in connection with final resolution of a Notice of Violation (NOV) issued in December 2006 by Peru's Agency for Environmental Assessment and Enforcement (OEFA) alleging a spill of dry tailings from a pipeline near the Enlozada tailings dam and findings of dissolved oxidized copper in excess of permissible limits near the Hyuarondo dam. In September 2017, Cerro Verde also paid approximately $169,000, including interest, in connection with final resolution of an NOV issued in October 2008 by OEFA alleging findings of dissolved oxidized copper in excess of permissible limits, that sprinklers were not being used to moisten stockpiles or the conveyer belt at a concentrator plant, and that the uncleanliness of septic tanks at the transfer station resulted in findings of raw sewage in the treated water used for landscaping around administrative buildings.",
+    "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125917000032/fcxq31710-q.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 1,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "OEFA (Peru): Cerro Verde notices of violation"
+ },
+ "ticker": "FCX",
+ "truncated": false,
+ "verify_version": "1"
+}

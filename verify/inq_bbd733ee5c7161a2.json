@@ -1,0 +1,343 @@
+{
+ "cik": "0000062709",
+ "company_name": "MARSH & MCLENNAN COMPANIES, INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "carpenter"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "guy"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Our activities are regulated under the laws of the United States and its various states, United Kingdom, the European Union and its member states, and the many other jurisdictions in which the Company operates."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "kingdom"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "*From 2014, Marsh Ltd. was engaged by Greensill Capital (UK) Limited as its insurance broker."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "This preliminary estimate by JLT reflected projected redress amounts based on the limited number of files examined as part of the Skilled Person's review and report."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "In connection with its acquisition of U.K.-based Sedgwick Group in 1998, the Company acquired several insurance underwriting businesses that were already in run-off, including River Thames Insurance Company Limited (\"River Thames\"), which the Company sold in 2001."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "limited"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Sedgwick guaranteed payment of claims on certain policies underwritten through the Institute of London Underwriters (the \"ILU\") by River Thames."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "london"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "*In January 2019, the Company received a notice that the Administrative Council for Economic Defense anti-trust agency in Brazil had commenced an administrative proceeding against a number of insurance brokers, including both Marsh and JLT, and insurers \"to investigate an alleged sharing of sensitive commercial and competitive confidential information\" in the aviation insurance and reinsurance sector."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "*From 2014, Marsh Ltd. was engaged by Greensill Capital (UK) Limited as its insurance broker."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "Marsh Ltd. placed a number of trade credit insurance policies for Greensill."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "marsh"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "On April 1, 2019, the Company completed its previously announced acquisition of all of the outstanding shares of JLT."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Upon the consummation of the acquisition of JLT, the Company assumed the legal liabilities and became responsible for JLT's litigation and regulatory exposures as of April 1, 2019."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "*In January 2019, the Company received a notice that the Administrative Council for Economic Defense anti-trust agency in Brazil had commenced an administrative proceeding against a number of insurance brokers, including both Marsh and JLT, and insurers \"to investigate an alleged sharing of sensitive commercial and competitive confidential information\" in the aviation insurance and reinsurance sector."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "*In 2017, JLT identified payments to a third-party introducer that had been directed to unapproved bank accounts."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "In early 2018, JLT voluntarily reported this matter to law enforcement authorities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "In February and March 2020, money laundering charges were filed in the United States against a former employee of JLT, the principals of the third-party introducer and a former official of the state-owned insurer."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "These individuals, including the former JLT employee, have since pleaded guilty to criminal charges."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "In December 2021, the U.S. Department of Justice (DOJ) notified JLT of its intention to decline to pursue any charges against any JLT entity and to seek disgorgement of $29 million in alleged gross profits on this account."
+    }
+   ],
+   "sentences_with_term": 14,
+   "term": "jlt"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "specialty"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000062709-22-000009",
+  "filed_date": "2022-02-16",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 475,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 2,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We and our subsidiaries are party to a variety of other legal, administrative, regulatory and government proceedings, claims and inquiries arising in the normal course of business."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Additional information regarding certain legal proceedings and related matters is set forth in Note 16, Claims, Lawsuits and Other Contingencies, in the notes to the consolidated financial statements appearing under Part II, Item 8 (\"Financial Statements and Supplementary Data\") of this report."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": "Note 16"
+   },
+   {
+    "characters": 9600,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 18,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Acquisition of Jardine Lloyd Thompson Group plc"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Acquisition of Jardine Lloyd Thompson Group plc",
+      "text": "On April 1, 2019, the Company completed its previously announced acquisition of all of the outstanding shares of JLT. See Note 5, Acquisitions and Dispositions, for additional information. Upon the consummation of the acquisition of JLT, the Company assumed the legal liabilities and became responsible for JLT's litigation and regulatory exposures as of April 1, 2019."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Nature of Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Nature of Contingencies",
+      "text": "The Company and its subsidiaries are subject to a significant number of claims, lawsuits and proceedings in the course of our business. Such claims and lawsuits consist principally of alleged errors and omissions in connection with the performance of professional services, including the placement of insurance, the provision of actuarial services for corporate and public sector clients, the provision of investment advice and investment management services to pension plans, the provision of advice relating to pension buy-out transactions and the provision of consulting services relating to the drafting and interpretation of trust deeds and other documentation governing pension plans. These claims often seek damages, including punitive and treble damages, in amounts that could be significant. In establishing liabilities for errors and omissions claims in accordance with FASB guidance on Contingencies - Loss Contingencies, the Company uses case level reviews by inside and outside counsel, and internal actuarial analysis by Oliver Wyman, a subsidiary of the Company, and other methods to estimate potential losses. A liability is established when a loss is both probable and reasonably estimable. The liability is reviewed quarterly and adjusted as developments warrant. In many cases, the Company has not recorded a liability, other than for legal fees to defend the claim, because we are unable, at the present time, to make a determination that a loss is both probable and reasonably estimable. To the extent that expected losses exceed our deductible in any policy year, the Company also records an asset for the amount that we expect to recover under any available third-party insurance programs. The Company has varying levels of third-party insurance coverage, with policy limits and coverage terms varying significantly by policy year."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Nature of Contingencies",
+      "text": "Our activities are regulated under the laws of the United States and its various states, United Kingdom, the European Union and its member states, and the many other jurisdictions in which the Company operates. The Company also receives subpoenas in the ordinary course of business, and from time, to time requests for information in connection with government investigations."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Current Matters"
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Risk and Insurance Services Segment"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Risk and Insurance Services Segment",
+      "text": "*In January 2019, the Company received a notice that the Administrative Council for Economic Defense anti-trust agency in Brazil had commenced an administrative proceeding against a number of insurance brokers, including both Marsh and JLT, and insurers \"to investigate an alleged sharing of sensitive commercial and competitive confidential information\" in the aviation insurance and reinsurance sector."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Risk and Insurance Services Segment",
+      "text": "*In 2017, JLT identified payments to a third-party introducer that had been directed to unapproved bank accounts. These payments related to reinsurance placements made on behalf of an Ecuadorian state-owned insurer between 2014 and 2017. In early 2018, JLT voluntarily reported this matter to law enforcement authorities. In February and March 2020, money laundering charges were filed in the United States against a former employee of JLT, the principals of the third-party introducer and a former official of the state-owned insurer. These individuals, including the former JLT employee, have since pleaded guilty to criminal charges. In December 2021, the U.S. Department of Justice (DOJ) notified JLT of its intention to decline to pursue any charges against any JLT entity and to seek disgorgement of $29 million in alleged gross profits on this account. JLT has agreed in principle to this resolution, and the Company recorded a charge for this amount in the fourth quarter 2021. We are cooperating with all ongoing investigations related to this matter."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Risk and Insurance Services Segment",
+      "text": "*From 2014, Marsh Ltd. was engaged by Greensill Capital (UK) Limited as its insurance broker. Marsh Ltd. placed a number of trade credit insurance policies for Greensill. On March 1, 2021, Greensill filed an action against certain of its trade credit insurers in Australia seeking a mandatory injunction compelling these insurers to renew coverage under expiring policies. Later that day, the Australian court denied Greensill's application. Since then, a number of Greensill entities have filed for, or been subject to, insolvency proceedings, and several litigations and investigations have been commenced in the U.K., Australia, Germany, Switzerland and the U.S."
+     },
+     {
+      "heading": true,
+      "ord": 10,
+      "text": "Consulting Segment"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Consulting Segment",
+      "text": "*In 2014, the FCA conducted an industry-wide review of the suitability of financial advice provided to individuals by a number of companies, including JLT, relating to enhanced transfer value (\"ETV\") defined benefit pension transfers. In January 2015, the FCA notified JLT that it was commissioning a Skilled Person review of ETV pension transfer advice given by JLT and a business acquired by JLT in 2012. Following the Skilled Person review which took place between 2015 and 2018, JLT engaged a compliance consulting firm to conduct an analysis of approximately 14,000 individual files to assess the suitability of the advice provided and, where appropriate, the amount of redress to be paid. In February 2019, prior to the completion of its acquisition by the Company, JLT recorded a gross liability of £59 million (or $77 million). This preliminary estimate by JLT reflected projected redress amounts based on the limited number of files examined as part of the Skilled Person's review and report. Thereafter, the FCA expanded the scope of the review. As of December 31, 2020, the updated redress liability, including the projected costs of completing the review, increased to £155 million (or $210 million) resulting from the expansion in the scope of the review, and the significant progress made in completing the individual suitability reviews. Payments of redress and expenses during 2021, together with a reduction of the actuarial estimates of future redress payments, reduced the recorded liability to £16 million (or $22 million) as of December 31, 2021. We expect to finalize the suitability review and redress calculations and to make substantially all redress payments by the end of the first quarter of 2022. This gross liability has been, and we anticipate will continue to be, partially offset by a contractual indemnity obligation and insurance recoveries from third-party E&O insurers."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Consulting Segment",
+      "text": "At this time, we are unable to predict the likely timing, outcome or ultimate impact of the foregoing matters. Adverse determinations in one or more of these matters could have a material impact on the Company's consolidated results of operations, financial condition or cash flows in a future period."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Other Contingencies-Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Other Contingencies-Guarantees",
+      "text": "In connection with its acquisition of U.K.-based Sedgwick Group in 1998, the Company acquired several insurance underwriting businesses that were already in run-off, including River Thames Insurance Company Limited (\"River Thames\"), which the Company sold in 2001. Sedgwick guaranteed payment of claims on certain policies underwritten through the Institute of London Underwriters (the \"ILU\") by River Thames. The policies covered by this guarantee are partly reinsured by a related party of River Thames. Payment of claims under the reinsurance agreement is collateralized by funds withheld by River Thames from the reinsurer. To the extent River Thames or the reinsurer is unable to meet its obligations under those policies, a claimant may seek to recover from the Company under the guarantee."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Other Contingencies-Guarantees",
+      "text": "From 1980 to 1983, the Company owned indirectly the English & American Insurance Company (\"E&A\"), which was a member of the ILU. The ILU required the Company to guarantee a portion of E&A's obligations. After E&A became insolvent in 1993, the ILU agreed to discharge the guarantee in exchange for the Company's agreement to post an evergreen letter of credit that is available to pay claims by policyholders on certain E&A policies issued through the ILU and incepting between July 3, 1980 and October 6, 1983. Certain claims have been paid under the letter of credit and the Company anticipates that additional claimants may seek to recover against the letter of credit."
+     },
+     {
+      "heading": true,
+      "ord": 16,
+      "text": "* * * *"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "* * *",
+      "text": "The pending proceedings described above and other matters not explicitly described in this Note 16 on Claims, Lawsuits and Other Contingencies may expose the Company or its subsidiaries to liability for significant monetary damages, fines, penalties or other forms of relief. Where a loss is both probable and reasonably estimable, the Company establishes liabilities in accordance with FASB guidance on Contingencies - Loss Contingencies. Except as described above, the Company is not able at this time to provide a reasonable estimate of the range of possible loss attributable to these matters or the impact they may have on the Company's consolidated results of operations, financial position or cash flows. This is primarily because these matters are still developing and involve complex issues subject to inherent uncertainty. Adverse determinations in one or more of these matters could have a material impact on the Company's consolidated results of operations, financial condition or cash flows in a future period."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270922000009/mmc-20211231.htm"
+ },
+ "terms_not_found": [
+  "carpenter",
+  "guy",
+  "specialty"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "UK FCA",
+  "filings_with_mention": 16,
+  "first_mention": {
+   "accession": "0000062709-17-000015",
+   "filed_date": "2017-04-28",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "The U.K. Financial Conduct Authority (the \"FCA\") recently launched a civil competition investigation into the aviation insurance and reinsurance sector. In connection with that investigation, the FCA conducted an on-site inspection on April 4, 2017 at the London office of Marsh Limited, our Marsh and Guy Carpenter operating subsidiary in the United Kingdom. The FCA indicated that it had reasonable grounds for suspecting that Marsh Limited and others have been sharing competitively sensitive information within the aviation insurance and reinsurance sector. We are cooperating fully with the FCA's ongoing investigation and are conducting our own review with the assistance of outside counsel. As the FCA's investigation is at an early stage, we are unable to predict the timing or ultimate impact of this matter at this time.",
+   "paragraph_id": "par_a30ba2820a9bca86",
+   "paragraph_text": "The U.K. Financial Conduct Authority (the \"FCA\") recently launched a civil competition investigation into the aviation insurance and reinsurance sector. In connection with that investigation, the FCA conducted an on-site inspection on April 4, 2017 at the London office of Marsh Limited, our Marsh and Guy Carpenter operating subsidiary in the United Kingdom. The FCA indicated that it had reasonable grounds for suspecting that Marsh Limited and others have been sharing competitively sensitive information within the aviation insurance and reinsurance sector. We are cooperating fully with the FCA's ongoing investigation and are conducting our own review with the assistance of outside counsel. As the FCA's investigation is at an early stage, we are unable to predict the timing or ultimate impact of this matter at this time.",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270917000015/mmc0331201710q.htm"
+  },
+  "id": "inq_bbd733ee5c7161a2",
+  "last_mention": [
+   {
+    "accession": "0000062709-21-000008",
+    "filed_date": "2021-02-17",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "*In April 2017, the Financial Conduct Authority in the United Kingdom (the \"FCA\") commenced a civil competition investigation into the aviation insurance and reinsurance sector. In connection with that investigation, the FCA carried out an on-site inspection at the London offices of Marsh Limited, our Marsh and Guy Carpenter operating subsidiary in the United Kingdom, and JLT Specialty Ltd., JLT's U.K. operating subsidiary. The FCA indicated that it had reasonable grounds for suspecting that Marsh Limited, JLT Specialty Ltd. and other participants in the market had been sharing competitively sensitive information within the aviation insurance and reinsurance broking sector.",
+    "paragraph_id": "par_7d8e5b4efdccf57a",
+    "paragraph_text": "*In April 2017, the Financial Conduct Authority in the United Kingdom (the \"FCA\") commenced a civil competition investigation into the aviation insurance and reinsurance sector. In connection with that investigation, the FCA carried out an on-site inspection at the London offices of Marsh Limited, our Marsh and Guy Carpenter operating subsidiary in the United Kingdom, and JLT Specialty Ltd., JLT's U.K. operating subsidiary. The FCA indicated that it had reasonable grounds for suspecting that Marsh Limited, JLT Specialty Ltd. and other participants in the market had been sharing competitively sensitive information within the aviation insurance and reinsurance broking sector.",
+    "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270921000008/mmc-20201231.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 16,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "UK FCA: aviation insurance and reinsurance competition investigation"
+ },
+ "ticker": "MRSH",
+ "truncated": false,
+ "verify_version": "1"
+}

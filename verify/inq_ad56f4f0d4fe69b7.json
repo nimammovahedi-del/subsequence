@@ -1,0 +1,549 @@
+{
+ "cik": "0001858681",
+ "company_name": "Apollo Global Management, Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "allianceone"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Separately, Athene had commitments to make investments, primarily capital contributions to investment funds, inclusive of related party commitments discussed previously, of $17.8 billion as of December 31, 2022."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "Athene is a member of the FHLB and, through its membership, has issued funding agreements to the FHLB in exchange for cash advances."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "As of December 31, 2022, Athene had $3.7 billion of FHLB funding agreements outstanding."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "Athene is required to provide collateral in excess of the funding agreement amounts outstanding, considering any discounts to the securities posted and prepayment penalties."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Athene has a FABN program, which allows Athene Global Funding, a special purpose, unaffiliated statutory trust, to offer its senior secured medium-term notes."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Athene Global Funding uses the net proceeds from each sale to purchase one or more funding agreements from Athene."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "As of December 31, 2022, Athene had $21.0 billion of board-authorized FABN funding agreements outstanding."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Athene had $13.5 billion of board-authorized FABN capacity remaining as of December 31, 2022."
+    }
+   ],
+   "sentences_with_term": 16,
+   "term": "athene"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "atlantic"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "aviva"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "california"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "cdi"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "dxc"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "See a summary of the Company's legal proceedings set forth in note 18 to our consolidated financial statements, which is incorporated by reference herein."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "Athene's total restricted assets included on the consolidated statements of financial condition are as follows:"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 22,
+     "sentence": "The fair value of the liability related to AGM's guarantee is not material to the Company's consolidated financial statements."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "financial"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Athene has a FABN program, which allows Athene Global Funding, a special purpose, unaffiliated statutory trust, to offer its senior secured medium-term notes."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Athene Global Funding uses the net proceeds from each sale to purchase one or more funding agreements from Athene."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "On December 21, 2017, several entities referred to collectively as \"Harbinger\" commenced an action in New York Supreme Court captioned Harbinger Capital Partners II LP et al. v. Apollo Global Management LLC, et al. (No. 657515/2017)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "On June 8, 2020, Harbinger refiled its litigation in New York Supreme Court, captioned Harbinger Capital Partners II, LP et al. v. Apollo Global Management, LLC et al. (No. 652342/2020)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 29,
+     "sentence": "In March 2020, Frank Funds, which claims to be a former shareholder of MPM Holdings, Inc. (\"MPM\"), commenced an action in the Delaware Court of Chancery, captioned Frank Funds v. Apollo Global Management, Inc., et al., C.A. No. 2020-0130, against AAM, certain former MPM directors (including three Apollo officers and employees), and members of the consortium that acquired MPM in a May 2019 merger."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 30,
+     "sentence": "On August 4, 2020, a putative class action complaint was filed in the United States District Court for the District of Nevada against PlayAGS Inc. (\"PlayAGS\"), all of the members of PlayAGS's board of directors (including three directors who are affiliated with Apollo), certain underwriters of PlayAGS (including Apollo Global Securities, LLC), as well as AAM, Apollo Investment Fund VIII, L.P., Apollo Gaming Holdings, L.P., and Apollo Gaming Voteco, LLC (these last four parties, together, the \"Apollo Defendants\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 30,
+     "sentence": "On December 2, 2022, the Court dismissed all claims against the underwriters (including Apollo Global Securities, LLC) and the Apollo Defendants, but allowed a claim against PlayAGS and two of the Company's executives to proceed."
+    }
+   ],
+   "sentences_with_term": 7,
+   "term": "global"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 25,
+     "sentence": "In 2000 and 2001, two insurance companies which were subsequently merged into AAIA, a wholly owned subsidiary of Athene, purchased broad based variable corporate-owned life insurance (\"COLI\") policies from American General Life Insurance Company (\"American General\")."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "insurance"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 26,
+     "sentence": "On January 6, 2020, the Florida court granted in part Apollo's motion to dismiss, dismissing McEvoy's Investment Advisers Act claim with prejudice, and denying without prejudice Apollo's motion with respect to the remaining claims, and directing the parties to conduct limited discovery, and submit new briefing, solely with respect to the statute of limitations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "On December 21, 2017, several entities referred to collectively as \"Harbinger\" commenced an action in New York Supreme Court captioned Harbinger Capital Partners II LP et al. v. Apollo Global Management LLC, et al. (No. 657515/2017)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "On June 8, 2020, Harbinger refiled its litigation in New York Supreme Court, captioned Harbinger Capital Partners II, LP et al. v. Apollo Global Management, LLC et al. (No. 652342/2020)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "The complaint adds eight new defendants and three new claims relating to Harbinger's contention that the new defendants induced Harbinger to buy CCTV One Four Holdings, LLC (\"CCTV\") to support SkyTerra's network even though they allegedly knew that the network had material defects."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "On March 31, 2021, Defendants filed their motions to dismiss the New York Supreme Court action."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 29,
+     "sentence": "This new consolidated action is captioned In Re MPM Holdings Inc. Appraisal and Stockholder Litigation, C.A. No. 2019-0519 (Del Ch.)."
+    }
+   ],
+   "sentences_with_term": 6,
+   "term": "new"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "nysdfs"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "tdi"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "The complaint alleged that during the period of Harbinger's various equity and debt investments in SkyTerra from 2004 to 2010, the defendants concealed from Harbinger material defects in SkyTerra technology."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "technology"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "texas"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "usa"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "On December 21, 2017, several entities referred to collectively as \"Harbinger\" commenced an action in New York Supreme Court captioned Harbinger Capital Partners II LP et al. v. Apollo Global Management LLC, et al. (No. 657515/2017)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "On June 8, 2020, Harbinger refiled its litigation in New York Supreme Court, captioned Harbinger Capital Partners II, LP et al. v. Apollo Global Management, LLC et al. (No. 652342/2020)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "On March 31, 2021, Defendants filed their motions to dismiss the New York Supreme Court action."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "york"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001858681-23-000007",
+  "filed_date": "2023-03-01",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 154,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "See a summary of the Company's legal proceedings set forth in note 18 to our consolidated financial statements, which is incorporated by reference herein."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 18"
+   },
+   {
+    "characters": 24443,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 32,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Investment Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Investment Commitments",
+      "text": "The Company has unfunded capital commitments of $0.6 billion as of December 31, 2022 related to the funds it manages. Separately, Athene had commitments to make investments, primarily capital contributions to investment funds, inclusive of related party commitments discussed previously, of $17.8 billion as of December 31, 2022. The Company expects most of the current commitments will be invested over the next five years; however, these commitments could become due any time upon counterparty request."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Contingent Obligations"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Contingent Obligations",
+      "text": "Performance allocations with respect to certain funds are subject to reversal in the event of future losses to the extent of the cumulative revenues recognized in income to date. If all of the existing investments became worthless, the amount of cumulative revenues that have been recognized by Apollo through December 31, 2022 and that could be reversed approximates $4.6 billion. Performance allocations are affected by changes in the fair values of the underlying investments in the funds that Apollo manages. Valuations, on an unrealized basis, can be significantly affected by a variety of external factors including, but not limited to, bond yields and industry trading multiples. Movements in these items can affect valuations quarter to quarter even if the underlying business fundamentals remain stable. Management views the possibility of all of the investments becoming worthless as remote."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Contingent Obligations",
+      "text": "Additionally, at the end of the life of certain funds, Apollo may be obligated as general partner, to repay the funds' performance allocations received in excess of what was ultimately earned. This obligation amount, if any, will depend on final realized values of investments at the end of the life of each fund or as otherwise set forth in the partnership agreement of the fund."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Contingent Obligations",
+      "text": "Certain funds may not generate performance allocations as a result of unrealized and realized losses that are recognized in the current and prior reporting periods. In certain cases, performance allocations will not be generated until additional unrealized and realized gains occur. Any appreciation would first cover the deductions for invested capital, unreturned organizational expenses, operating expenses, management fees and priority returns based on the terms of the respective fund agreements."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Contingent Obligations",
+      "text": "One of Apollo's subsidiaries, AGS, provides underwriting commitments in connection with securities offerings of related parties of Apollo, including portfolio companies of the funds Apollo manages, as well as third parties. As of December 31, 2022, there were no open underwriting commitments."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Contingent Obligations",
+      "text": "The Company, along with a third-party institutional investor, has committed to provide financing to a consolidated VIE that invests across Apollo's capital markets platform (such VIE, the \"Apollo Capital Markets Partnership\"). Pursuant to these arrangements, the Company has committed equity financing to the Apollo Capital Markets Partnership. The Apollo Capital Markets Partnership also has a revolving credit facility with Sumitomo Mitsui Banking Corporation, as lead arranger, administrative agent and letter of credit issuer, Mizuho Bank Ltd., and other lenders party thereto, pursuant to which it may borrow up to $2.25 billion. The revolving credit facility, which has a final maturity date of April 1, 2025, is non-recourse to the Company, except that the Company provided customary comfort letters with respect to its capital contributions to the Apollo Capital Markets Partnership. As of December 31, 2022, the Apollo Capital Markets Partnership had funded commitments of $518 million, on a net basis, to transactions across Apollo's capital markets platform, all of which were funded through the revolving credit facility and other asset-based financing. No capital had been funded by the Company to the Apollo Capital Markets Partnership pursuant to its commitment."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Contingent Obligations",
+      "text": "Whether the commitments of the Apollo Capital Markets Partnership are actually funded, in whole or in part, depends on the contractual terms of such commitments, including the satisfaction or waiver of any conditions to closing or funding. It is expected that between the time the Apollo Capital Markets Partnership makes a commitment and funding of such commitment, efforts will be made to syndicate such commitment to, among others, third parties, which should reduce its risk when committing to certain transactions. The Apollo Capital Markets Partnership may also, with respect to a particular transaction, enter into other arrangements with third parties which reduce its commitment risk."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Contingent Obligations",
+      "text": "In connection with the acquisition of Stone Tower in 2012, Apollo agreed to pay its former owners a specified percentage of future performance revenues earned from certain of its funds, CLOs, and strategic investment accounts. This obligation liability was determined based on the present value of estimated future performance revenue payments and is recorded in other liabilities. The fair value of the remaining contingent obligation was $55 million and $126 million as of December 31, 2022 and December 31, 2021, respectively. This contingent consideration obligation is remeasured to fair value at each reporting period until the obligations are satisfied. The changes in the fair value of the Stone Tower contingent consideration obligation is reflected in profit sharing expense in the consolidated statements of operations."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Contingent Obligations",
+      "text": "In connection with the acquisition of Griffin Capital's U.S. asset management business on May 3, 2022, Apollo agreed to pay its former owners certain share-based consideration contingent on specified AUM and capital raising thresholds. This obligation was determined based on the present value of estimated future performance relative to such thresholds and is recorded in other liabilities. The fair value of the contingent obligation liabilities were approximately $31 million and $36 million as of December 31, 2022 and the date of acquisition, respectively. This contingent consideration obligation is remeasured to fair value at each reporting period until the respective thresholds are met such that the contingencies are satisfied. The changes in the fair value of the Griffin Capital contingent consideration obligation are reflected in other income (loss) in the consolidated statements of income."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "Funding Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Funding Agreements",
+      "text": "Athene is a member of the FHLB and, through its membership, has issued funding agreements to the FHLB in exchange for cash advances. As of December 31, 2022, Athene had $3.7 billion of FHLB funding agreements outstanding. Athene is required to provide collateral in excess of the funding agreement amounts outstanding, considering any discounts to the securities posted and prepayment penalties."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Funding Agreements",
+      "text": "Athene has a FABN program, which allows Athene Global Funding, a special purpose, unaffiliated statutory trust, to offer its senior secured medium-term notes. Athene Global Funding uses the net proceeds from each sale to purchase one or more funding agreements from Athene. As of December 31, 2022, Athene had $21.0 billion of board-authorized FABN funding agreements outstanding. Athene had $13.5 billion of board-authorized FABN capacity remaining as of December 31, 2022."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Funding Agreements",
+      "text": "Athene established a secured funding agreement backed repurchase agreement (\"FABR\") program, in which a special-purpose, unaffiliated entity enters into repurchase agreements with a bank and the proceeds of the repurchase agreements are used by the special purpose entity to purchase funding agreements from Athene. As of December 31, 2022, Athene had $3.0 billion of FABR funding agreements outstanding."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "Pledged Assets and Funds in Trust (Restricted Assets)"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Pledged Assets and Funds in Trust (Restricted Assets)",
+      "text": "Athene's total restricted assets included on the consolidated statements of financial condition are as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Pledged Assets and Funds in Trust (Restricted Assets)",
+      "text": "(In millions) | December 31, 2022\nAFS securities | $ | 15,366\nTrading securities | 55\nEquity securities | 38\nMortgage loans | 8,849\nInvestment funds | 103\nDerivative assets | 65\nShort-term investments | 120\nOther investments | 170\nRestricted cash and cash equivalents | 628\nTotal restricted assets | $ | 25,394"
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Pledged Assets and Funds in Trust (Restricted Assets)",
+      "text": "The restricted assets are primarily related to reinsurance trusts established in accordance with coinsurance agreements and the FHLB and FABR funding agreements described above."
+     },
+     {
+      "heading": true,
+      "ord": 19,
+      "text": "Letters of Credit"
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Letters of Credit",
+      "text": "Athene has undrawn letters of credit totaling $1.4 billion as of December 31, 2022. These letters of credit were issued for Athene's reinsurance program and have expirations through July 28, 2025."
+     },
+     {
+      "heading": true,
+      "ord": 21,
+      "text": "Atlas"
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Atlas",
+      "text": "On February 8, 2023 and February 23, 2023, the Company and CS undertook the first two closes of their previously announced transaction whereby Atlas acquired certain assets of the CS Securitized Products Group. A subsidiary of the Company has issued an assurance letter to CS to guarantee the full five year deferred purchase obligation of Atlas in the amount of $3.3 billion. The fair value of the liability related to AGM's guarantee is not material to the Company's consolidated financial statements."
+     },
+     {
+      "heading": true,
+      "ord": 23,
+      "text": "Litigation and Regulatory Matters"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Litigation and Regulatory Matters",
+      "text": "The Company is party to various legal actions arising from time to time in the ordinary course of business, including claims and lawsuits, arbitrations, reviews, investigations or proceedings by governmental and self-regulatory agencies regarding the Company's business."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Litigation and Regulatory Matters",
+      "text": "In 2000 and 2001, two insurance companies which were subsequently merged into AAIA, a wholly owned subsidiary of Athene, purchased broad based variable corporate-owned life insurance (\"COLI\") policies from American General Life Insurance Company (\"American General\"). In January 2012, the COLI policy administrator delivered to AAIA a supplement to the existing COLI policies and advised that American General and ZC Resource Investment Trust (\"ZC Trust\") had unilaterally implemented changes set forth in the supplement that, if effective, would: (1) potentially negatively impact the crediting rate for the policies and (2) change the exit and surrender protocols set forth in the policies. In March 2013, AAIA filed suit against American General, ZC Trust, and ZC Resource LLC in Chancery Court in Delaware, seeking, among other relief, a declaration that the changes set forth in the supplement were ineffectual and in breach of the parties' agreement. The parties filed cross motions for judgment as a matter of law, and the court granted defendants' motion and dismissed without prejudice on ripeness grounds. The issue that negatively impacts the crediting rate for one of the COLI policies has subsequently been triggered and, on April 3, 2018, AAIA filed suit against the same defendants in Chancery Court in Delaware seeking substantially similar relief. Defendants moved to dismiss and the court heard oral arguments on February 13, 2019. The court issued an opinion on July 31, 2019 that did not address the merits, but found that the Chancery Court did not have jurisdiction over AAIA's claims and directed AAIA to either amend our complaint or transfer the matter to Delaware Superior Court. The matter was transferred to the Delaware Superior Court. Defendants renewed their motion to dismiss and the Superior Court heard oral arguments on December 18, 2019. The Superior Court issued an opinion on May 18, 2020 in which it granted in part and denied in part defendants' motion. The Superior Court denied defendants' motion with respect to the issue that negatively impacts the crediting rate for one of the COLI policies, which issue proceeded to discovery. The Superior Court granted defendants' motion and dismissed without prejudice on ripeness grounds claims related to the exit and surrender protocols set forth in the policies, and dismissed defendant ZC Resource LLC. If the supplement were to have been deemed effective, the purported changes to the policies could have impaired AAIA's ability to access the value of guarantees associated with the policies. The parties engaged in discovery as well as discussions concerning whether the matter could be resolved without further litigation and, at the request of the parties, on August 11, 2021, the court entered an Amended Scheduling Order setting the trial date for June 2023. On December 27, 2021, the parties agreed in principle to a settlement, pursuant to which AAIA will be able to surrender the policies at any time and receive proceeds within six months. During the year ended December 31, 2021, Athene recorded an impairment of the COLI asset of $53 million, and an adjustment to deferred tax liabilities of $47 million, to reflect the terms of the settlement. The Superior Court formally dismissed the matter on December 28, 2022. Athene surrendered the policies effective December 30, 2022."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Litigation and Regulatory Matters",
+      "text": "On August 3, 2017, a complaint was filed in the United States District Court for the Middle District of Florida against AAM, a senior partner of Apollo and a former principal of Apollo by Michael McEvoy on behalf of a purported class of employees of subsidiaries of CEVA Group, LLC (\"CEVA Group\") who purchased shares in CEVA Investment Limited (\"CIL\"), the former parent company of CEVA Group. The complaint alleged that the defendants breached fiduciary duties to and defrauded the plaintiffs by inducing them to purchase shares in CIL and subsequently participating in a debt restructuring of CEVA Group in which shareholders of CIL did not receive a recovery. The complaint was determined by a bankruptcy court to be void ab initio because it asserted claims that were property of CIL's bankruptcy estate. McEvoy subsequently revised his complaint to attempt to assert claims that do not belong to CIL. The amended complaint no longer named any individual defendants, but Apollo Management VI, L.P. and CEVA Group were added as defendants. The amended complaint sought damages of approximately €30 million and asserts, among other things, claims for violations of the Investment Advisers Act, breach of fiduciary duties, and breach of contract. On December 7, 2018, McEvoy filed his amended complaint in the District Court for the Middle District of Florida. On January 6, 2020, the Florida court granted in part Apollo's motion to dismiss, dismissing McEvoy's Investment Advisers Act claim with prejudice, and denying without prejudice Apollo's motion with respect to the remaining claims, and directing the parties to conduct limited discovery, and submit new briefing, solely with respect to the statute of limitations. On July 30, 2020, Apollo and CEVA filed a joint motion for summary judgment on statute of limitations grounds. On June 29, 2021, the district court issued a decision denying the defendants' joint motion for summary judgment on statute of limitations grounds, and set deadlines on July 23, 2021 for the plaintiff to file an amended complaint and August 20, 2021 for defendants to answer or move to dismiss the amended complaint. Plaintiff filed his second amended complaint on July 23, 2021 which added alleged grounds for tolling the statute of limitations. Also on July 23, 2021, the defendants filed a joint motion for reconsideration with respect to aspects of the district court's June 29, 2021 decision. On March 10, 2022, the court granted defendants' motion for reconsideration and thereafter entered judgment in defendants' favor. On April 7, 2022, Plaintiff filed a motion to alter or amend the court's order of March 10. The defendants, including Apollo, opposed that motion on April 28, 2022. The court denied Plaintiff's motion on May 26, 2022. Plaintiff has appealed the court's decisions to the Eleventh Circuit; the appeal is fully briefed and pending as of this date. Apollo believes that Plaintiff's appeal is without merit. No reasonable estimate of possible loss, if any, can be made at this time."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Litigation and Regulatory Matters",
+      "text": "On December 21, 2017, several entities referred to collectively as \"Harbinger\" commenced an action in New York Supreme Court captioned Harbinger Capital Partners II LP et al. v. Apollo Global Management LLC, et al. (No. 657515/2017). The complaint named as defendants AAM, and funds managed by Apollo that invested in SkyTerra Communications, Inc. (\"SkyTerra\"), among others. The complaint alleged that during the period of Harbinger's various equity and debt investments in SkyTerra from 2004 to 2010, the defendants concealed from Harbinger material defects in SkyTerra technology. The complaint further alleged that Harbinger would not have made investments in SkyTerra totaling approximately $1.9 billion had it known of the defects, and that the public disclosure of these defects ultimately led to SkyTerra filing for bankruptcy in 2012 (after it had been renamed LightSquared). The complaint sought $1.9 billion in damages, as well as punitive damages, interest, costs, and fees. On June 12, 2019, Harbinger voluntarily discontinued the state action without prejudice. On June 8, 2020, Harbinger refiled its litigation in New York Supreme Court, captioned Harbinger Capital Partners II, LP et al. v. Apollo Global Management, LLC et al. (No. 652342/2020). The complaint adds eight new defendants and three new claims relating to Harbinger's contention that the new defendants induced Harbinger to buy CCTV One Four Holdings, LLC (\"CCTV\") to support SkyTerra's network even though they allegedly knew that the network had material defects. On November 23, 2020, Defendants refiled a bankruptcy motion, and on November 24, 2020, filed in the state court a motion to stay the state court proceedings pending a ruling by the bankruptcy court on the bankruptcy motion. On February 1, 2021, the bankruptcy court denied the bankruptcy motion. On March 31, 2021, Defendants filed their motions to dismiss the New York Supreme Court action. Hearings were held on the motions to dismiss on February 15, 2022 and February 18, 2022, and the motions remain pending. Apollo believes the claims in this action are without merit. Because this action is in the early stages, no reasonable estimate of possible loss, if any, can be made at this time."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Litigation and Regulatory Matters",
+      "text": "On November 1, 2019, plaintiff Benjamin Fongers filed a putative class action in Illinois Circuit Court, Cook County, against CareerBuilder, LLC (\"CareerBuilder\") and AAM. Plaintiff alleges that in March 2019, CareerBuilder changed its compensation plan so that sales representatives such as Fongers would (i) receive reduced commissions; and (ii) only be able to receive commissions for accounts they originated that were not reassigned to anyone else, a departure from the earlier plan. Plaintiff also claims that the plan applied retroactively to deprive sales representatives of commissions to which they were earlier entitled. Plaintiff alleges that AAM exercises complete control over CareerBuilder and thus, CareerBuilder acts as AAM's agent. Based on these allegations, Plaintiff alleges claims against both defendants for breach of written contract, breach of implied contract, unjust enrichment, violation of the Illinois Sales Representative Act, and violation of the Illinois Wage and Payment Collection Act. The defendants removed the action to the Northern District of Illinois on December 5, 2019, and Plaintiff moved to remand on January 6, 2020. On October 21, 2020, the district court granted the motion to remand. On January 11, 2021, the district court ordered the clerk of court to take the necessary steps to transfer the case back to Illinois Circuit Court, Cook County. On March 8, 2021, Plaintiff filed a motion under 28 U.S.C. § 1447(c) to recover attorneys' fees of approximately $35,000 for the remand briefing. Defendants filed their opposition on March 31, 2021, and Plaintiff replied on April 14, 2021. Defendants filed motions to dismiss the complaint in the Illinois Circuit Court, Cook County on June 11, which were fully briefed on August 13, 2021. CareerBuilder has also filed a Motion for a Protective Order and to Stay Discovery pending the outcome of the motions to dismiss. On February 7, 2022, the court held a hearing on the motions to dismiss and the request to stay discovery. At the hearing, the court took the motions to dismiss under advisement and granted CareerBuilder's motion to stay discovery. On March 11, 2022, the parties filed a Notice of Settlement notifying the court that the parties have reached an agreement to resolve the case in full, and the court approved the settlement on November 14, 2022. The settlement required no payment from any Apollo-affiliated defendants."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Litigation and Regulatory Matters",
+      "text": "In March 2020, Frank Funds, which claims to be a former shareholder of MPM Holdings, Inc. (\"MPM\"), commenced an action in the Delaware Court of Chancery, captioned Frank Funds v. Apollo Global Management, Inc., et al., C.A. No. 2020-0130, against AAM, certain former MPM directors (including three Apollo officers and employees), and members of the consortium that acquired MPM in a May 2019 merger. The complaint asserts, on behalf of a putative class of former MPM shareholders, a claim against Apollo for breach of its fiduciary duties as MPM's alleged controlling shareholder in connection with the May 2019 merger. Frank Funds seeks unspecified compensatory damages. On July 23, 2019, a group of former MPM shareholders filed an appraisal petition in Delaware Chancery Court seeking the fair value of their MPM shares that were purchased through MPM's May 15, 2019 merger, in an action captioned In re Appraisal of MPM Holdings, Inc., C.A. No. 2019-0519 (Del. Ch.). On June 3, 2020, petitioners moved for leave to file a verified amended appraisal petition and class-action complaint that included claims for breach of fiduciary duty and/or aiding and abetting breaches of fiduciary duty against AAM, the Apollo-affiliated fund that owned MPM's shares before the merger, certain former MPM directors (including three Apollo employees), and members of the consortium that acquired MPM, based on alleged actions related to the May 2019 merger. The petitioners also sought to consolidate their appraisal proceeding with the Frank Funds action. On November 13, 2020, the Chancery Court granted the parties' stipulated order to consolidate the two matters, and on December 21, 2020, the Chancery Court granted petitioners' motion for leave to file the proposed amended complaint. This new consolidated action is captioned In Re MPM Holdings Inc. Appraisal and Stockholder Litigation, C.A. No. 2019-0519 (Del Ch.). On January 13, 2022, the Chancery Court denied Apollo's motion to dismiss. Apollo believes the claims in this action are without merit. Because this action is in the early stages, no reasonable estimate of possible loss, if any, can be made at this time."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Litigation and Regulatory Matters",
+      "text": "On August 4, 2020, a putative class action complaint was filed in the United States District Court for the District of Nevada against PlayAGS Inc. (\"PlayAGS\"), all of the members of PlayAGS's board of directors (including three directors who are affiliated with Apollo), certain underwriters of PlayAGS (including Apollo Global Securities, LLC), as well as AAM, Apollo Investment Fund VIII, L.P., Apollo Gaming Holdings, L.P., and Apollo Gaming Voteco, LLC (these last four parties, together, the \"Apollo Defendants\"). The complaint asserts claims against all defendants arising under the Securities Act of 1933 in connection with certain secondary offerings of PlayAGS stock conducted in August 2018 and March 2019, alleging that the registration statements issued in connection with those offerings did not fully disclose certain business challenges facing PlayAGS. The complaint further asserts a control person claim under Section 20(a) of the Exchange Act against the Apollo Defendants and the director defendants (including the directors affiliated with Apollo), alleging such defendants were responsible for certain misstatements and omissions by PlayAGS about its business. On December 2, 2022, the Court dismissed all claims against the underwriters (including Apollo Global Securities, LLC) and the Apollo Defendants, but allowed a claim against PlayAGS and two of the Company's executives to proceed. No reasonable estimate of possible loss, if any, can be made at this time."
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Litigation and Regulatory Matters",
+      "text": "Certain of Apollo's investment adviser subsidiaries have received a request for information and documents from the SEC in connection with an investigation concerning compliance with record retention requirements relating to business communications sent or received via electronic messaging channels. As has been publicly reported, the SEC is conducting similar investigations of other investment advisers."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868123000007/apo-20221231.htm"
+ },
+ "terms_not_found": [
+  "allianceone",
+  "atlantic",
+  "aviva",
+  "california",
+  "cdi",
+  "dxc",
+  "nysdfs",
+  "tdi",
+  "texas",
+  "usa"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "NYSDFS; California DOI; Texas DOI",
+  "filings_with_mention": 3,
+  "first_mention": {
+   "accession": "0001858681-22-000029",
+   "filed_date": "2022-05-10",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "From 2015 to 2018, Athene's U.S. insurance subsidiaries experienced increased complaints related to the conversion and administration of the block of life insurance business acquired in connection with Athene's acquisition of Aviva USA and reinsured to affiliates of Global Atlantic. The life insurance policies included in this block have been and are currently being administered by AllianceOne Inc. (\"AllianceOne\"), a subsidiary of DXC Technology Company, which was retained by such Global Atlantic affiliates to provide third party administration services on such policies. AllianceOne also administers a small block of annuity policies that were on Aviva USA's legacy policy administration systems that were also converted in connection with the acquisition of Aviva USA and have experienced some similar service and administration issues, but to a lesser degree. As a result of the difficulties experienced with respect to the administration of such policies, Athene has received notifications from several state regulators, including but not limited to New York State Department of Financial Services (\"NYSDFS\"), the California Department of Insurance (\"CDI\") and the Texas Department of Insurance (\"TDI\"), indicating, in each case, that the respective regulator planned to undertake a market conduct examination or enforcement proceeding of the applicable U.S. insurance subsidiary relating to the treatment of policyholders subject to Athene's reinsurance agreements with affiliates of Global Atlantic and the conversion of the life and annuity policies, including the administration of such blocks by AllianceOne. Athene or one or more of its subsidiaries have entered into consent orders with several state regulators, including the NYSDFS, the CDI and the TDI, to resolve underlying matters in the respective states. All fines and costs, including those associated with remediation plans, paid in connection with the consent orders are subject to indemnification by Global Atlantic or affiliates of Global Atlantic. Pursuant to the terms of the reinsurance agreements between Athene and the relevant affiliates of Global Atlantic, the applicable affiliates of Global Atlantic have financial responsibility for the ceded life block and are subject to significant administrative service requirements, including compliance with applicable law. The agreements also provide for indemnification to Athene, including for administration issues. In addition to the examinations and proceedings initiated to date, it is possible that other regulators may pursue similar formal examinations, inquiries or enforcement proceedings and that any examinations, inquiries and/or enforcement proceedings may result in fines, administrative penalties and payments to policyholders.",
+   "paragraph_id": "par_8b730323e9dc379b",
+   "paragraph_text": "From 2015 to 2018, Athene's U.S. insurance subsidiaries experienced increased complaints related to the conversion and administration of the block of life insurance business acquired in connection with Athene's acquisition of Aviva USA and reinsured to affiliates of Global Atlantic. The life insurance policies included in this block have been and are currently being administered by AllianceOne Inc. (\"AllianceOne\"), a subsidiary of DXC Technology Company, which was retained by such Global Atlantic affiliates to provide third party administration services on such policies. AllianceOne also administers a small block of annuity policies that were on Aviva USA's legacy policy administration systems that were also converted in connection with the acquisition of Aviva USA and have experienced some similar service and administration issues, but to a lesser degree. As a result of the difficulties experienced with respect to the administration of such policies, Athene has received notifications from several state regulators, including but not limited to New York State Department of Financial Services (\"NYSDFS\"), the California Department of Insurance (\"CDI\") and the Texas Department of Insurance (\"TDI\"), indicating, in each case, that the respective regulator planned to undertake a market conduct examination or enforcement proceeding of the applicable U.S. insurance subsidiary relating to the treatment of policyholders subject to Athene's reinsurance agreements with affiliates of Global Atlantic and the conversion of the life and annuity policies, including the administration of such blocks by AllianceOne. Athene or one or more of its subsidiaries have entered into consent orders with several state regulators, including the NYSDFS, the CDI and the TDI, to resolve underlying matters in the respective states. All fines and costs, including those associated with remediation plans, paid in connection with the consent orders are subject to indemnification by Global Atlantic or affiliates of Global Atlantic. Pursuant to the terms of the reinsurance agreements between Athene and the relevant affiliates of Global Atlantic, the applicable affiliates of Global Atlantic have financial responsibility for the ceded life block and are subject to significant administrative service requirements, including compliance with applicable law. The agreements also provide for indemnification to Athene, including for administration issues. In addition to the examinations and proceedings initiated to date, it is possible that other regulators may pursue similar formal examinations, inquiries or enforcement proceedings and that any examinations, inquiries and/or enforcement proceedings may result in fines, administrative penalties and payments to policyholders.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868122000029/apo-20220331.htm"
+  },
+  "id": "inq_ad56f4f0d4fe69b7",
+  "last_mention": [
+   {
+    "accession": "0001858681-22-000053",
+    "filed_date": "2022-11-08",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "From 2015 to 2018, Athene's U.S. insurance subsidiaries experienced increased complaints related to the conversion and administration of the block of life insurance business acquired in connection with Athene's acquisition of Aviva USA and reinsured to affiliates of Global Atlantic. The life insurance policies included in this block have been and are currently being administered by AllianceOne Inc. (\"AllianceOne\"), a subsidiary of DXC Technology Company, which was retained by such Global Atlantic affiliates to provide third party administration services on such policies. AllianceOne also administers a small block of annuity policies that were on Aviva USA's legacy policy administration systems that were also converted in connection with the acquisition of Aviva USA and have experienced some similar service and administration issues, but to a lesser degree. As a result of the difficulties experienced with respect to the administration of such policies, Athene has received notifications from several state regulators, including but not limited to New York State Department of Financial Services (\"NYSDFS\"), the California Department of Insurance (\"CDI\") and the Texas Department of Insurance (\"TDI\"), indicating, in each case, that the respective regulator planned to undertake a market conduct examination or enforcement proceeding of the applicable U.S. insurance subsidiary relating to the treatment of policyholders subject to Athene's reinsurance agreements with affiliates of Global Atlantic and the conversion of the life and annuity policies, including the administration of such blocks by AllianceOne. Athene or one or more of its subsidiaries have entered into consent orders with several state regulators, including the NYSDFS, the CDI and the TDI, to resolve underlying matters in the respective states. All fines and costs, including those associated with remediation plans, paid in connection with the consent orders are subject to indemnification by Global Atlantic or affiliates of Global Atlantic. Pursuant to the terms of the reinsurance agreements between Athene and the relevant affiliates of Global Atlantic, the applicable affiliates of Global Atlantic have financial responsibility for the ceded life block and are subject to significant administrative service requirements, including compliance with applicable law. The agreements also provide for indemnification to Athene, including for administration issues. In addition to the examinations and proceedings initiated to date, it is possible that other regulators may pursue similar formal examinations, inquiries or enforcement proceedings and that any examinations, inquiries and/or enforcement proceedings may result in fines, administrative penalties and payments to policyholders.",
+    "paragraph_id": "par_615e20345a5047cc",
+    "paragraph_text": "From 2015 to 2018, Athene's U.S. insurance subsidiaries experienced increased complaints related to the conversion and administration of the block of life insurance business acquired in connection with Athene's acquisition of Aviva USA and reinsured to affiliates of Global Atlantic. The life insurance policies included in this block have been and are currently being administered by AllianceOne Inc. (\"AllianceOne\"), a subsidiary of DXC Technology Company, which was retained by such Global Atlantic affiliates to provide third party administration services on such policies. AllianceOne also administers a small block of annuity policies that were on Aviva USA's legacy policy administration systems that were also converted in connection with the acquisition of Aviva USA and have experienced some similar service and administration issues, but to a lesser degree. As a result of the difficulties experienced with respect to the administration of such policies, Athene has received notifications from several state regulators, including but not limited to New York State Department of Financial Services (\"NYSDFS\"), the California Department of Insurance (\"CDI\") and the Texas Department of Insurance (\"TDI\"), indicating, in each case, that the respective regulator planned to undertake a market conduct examination or enforcement proceeding of the applicable U.S. insurance subsidiary relating to the treatment of policyholders subject to Athene's reinsurance agreements with affiliates of Global Atlantic and the conversion of the life and annuity policies, including the administration of such blocks by AllianceOne. Athene or one or more of its subsidiaries have entered into consent orders with several state regulators, including the NYSDFS, the CDI and the TDI, to resolve underlying matters in the respective states. All fines and costs, including those associated with remediation plans, paid in connection with the consent orders are subject to indemnification by Global Atlantic or affiliates of Global Atlantic. Pursuant to the terms of the reinsurance agreements between Athene and the relevant affiliates of Global Atlantic, the applicable affiliates of Global Atlantic have financial responsibility for the ceded life block and are subject to significant administrative service requirements, including compliance with applicable law. The agreements also provide for indemnification to Athene, including for administration issues. In addition to the examinations and proceedings initiated to date, it is possible that other regulators may pursue similar formal examinations, inquiries or enforcement proceedings and that any examinations, inquiries and/or enforcement proceedings may result in fines, administrative penalties and payments to policyholders.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868122000053/apo-20220930.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 3,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "State insurance regulators: Athene policy administration examinations"
+ },
+ "ticker": "APO",
+ "truncated": false,
+ "verify_version": "1"
+}

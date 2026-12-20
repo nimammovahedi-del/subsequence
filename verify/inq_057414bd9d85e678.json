@@ -1,0 +1,282 @@
+{
+ "cik": "0001562401",
+ "company_name": "American Homes 4 Rent",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "georgia"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "conducting"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "customary"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "discussing"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "landlord-tenant"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "negotiated"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "notice"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "relevant"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "We believe these matters will not have a materially adverse effect on our financial position or results of operations upon resolution."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "resolution"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "The Company leases office space from third parties for our corporate and property management operations under non-cancelable operating lease agreements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "The Company has a wholly owned captive insurance company, American Dream Insurance, LLC, which provides general liability insurance coverage for losses below the deductible under the Company's third-party liability insurance policy."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "third"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001562401-25-000013",
+  "filed_date": "2025-02-21",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 271,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "For a description of the Company's legal proceedings, see \"Note 14. Commitments and Contingencies\" to our consolidated financial statements included as a separate section in Part IV, \"Item 15. Exhibit and Financial Statement Schedules\" of this Annual Report on Form 10-K."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 14"
+   },
+   {
+    "characters": 3413,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 17,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Operating Leases"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Operating Leases",
+      "text": "The Company leases office space from third parties for our corporate and property management operations under non-cancelable operating lease agreements. Our operating leases have remaining lease terms of one to seven years before any unexercised options to extend. For the years ended December 31, 2024, 2023 and 2022, operating lease costs were as follows (amounts in thousands):"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Operating Leases",
+      "text": "For the Years Ended December 31,\n2024 | 2023 | 2022\nLease costs | $ | 4,018 | $ | 4,014 | $ | 3,897"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Operating Leases",
+      "text": "Other information related to our operating lease terms and discount rates were as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Operating Leases",
+      "text": "December 31, 2024 | December 31, 2023\nWeighted-average remaining lease term | 5.3 years | 5.9 years\nWeighted-average discount rate | 3.2 | % | 2.9 | %"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Operating Leases",
+      "text": "Future lease obligations for our operating leases as of December 31, 2024 were as follows (amounts in thousands):"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Operating Leases",
+      "text": "Operating Lease Obligations\n2025 | $ | 4,081\n2026 | 3,329\n2027 | 2,888\n2028 | 2,361\n2029 | 2,231\nThereafter | 2,884\nTotal lease payments | 17,774\nLess: imputed interest | (1,465)\nOperating lease liabilities | $ | 16,309"
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Other Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Other Commitments",
+      "text": "As of December 31, 2024, the Company had commitments to acquire one single-family property through our traditional acquisition channel for a purchase price of $0.3 million as well as $81.1 million in purchase commitments for land relating to our AMH Development Program, which includes certain land deals expected to close beyond twelve months when development is ready to commence. Purchase commitments exclude option contracts where we have acquired the right to purchase land for our AMH Development Program or single-family properties because the contracts do not contain provisions requiring our specific performance."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Other Commitments",
+      "text": "As of December 31, 2024, the Company had sales in escrow for 158 of our single-family properties and 663 of our land lots for an aggregate selling price of $121.4 million."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Other Commitments",
+      "text": "As of December 31, 2024, the Company, as a condition for entering into some of its development contracts, had outstanding surety bonds of approximately $233.6 million."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "401(k) Retirement Savings Plan"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "401(k) Retirement Savings Plan",
+      "text": "We have a retirement savings plan pursuant to Section 401(k) of the Code whereby our employees may contribute a portion of their compensation to their respective retirement accounts in an amount not to exceed the maximum allowed under the Code. In addition to employee contributions, we have elected to provide company contributions (subject to statutory limitations), which amounted to approximately $3.8 million, $3.6 million and $3.1 million for the years ended December 31, 2024, 2023 and 2022, respectively."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Captive Insurance Company"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Captive Insurance Company",
+      "text": "The Company has a wholly owned captive insurance company, American Dream Insurance, LLC, which provides general liability insurance coverage for losses below the deductible under the Company's third-party liability insurance policy. The Company created American Dream Insurance, LLC as part of its overall risk management program and to stabilize its insurance costs, manage exposure and recoup expenses through the functions of the captive program. The captive insurance company's impact on the Company's consolidated financial statements is immaterial."
+     },
+     {
+      "heading": true,
+      "ord": 15,
+      "text": "Legal Matters"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Legal Matters",
+      "text": "We are involved in various legal and administrative proceedings that are incidental to our business. We believe these matters will not have a materially adverse effect on our financial position or results of operations upon resolution."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1562401/000156240125000013/amh-20241231.htm"
+ },
+ "terms_not_found": [
+  "georgia",
+  "conducting",
+  "customary",
+  "discussing",
+  "landlord-tenant",
+  "negotiated",
+  "notice",
+  "relevant"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "Georgia Attorney General",
+  "filings_with_mention": 16,
+  "first_mention": {
+   "accession": "0001562401-20-000148",
+   "filed_date": "2020-11-06",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "During the third quarter of 2020, we received a notice from the Georgia Attorney General's Office seeking certain information relevant to an investigation they are conducting about our customary landlord-tenant matters. We are cooperating with the Georgia Attorney General's Office on this matter.",
+   "paragraph_id": "par_9f0f8f1253b9652c",
+   "paragraph_text": "During the third quarter of 2020, we received a notice from the Georgia Attorney General's Office seeking certain information relevant to an investigation they are conducting about our customary landlord-tenant matters. We are cooperating with the Georgia Attorney General's Office on this matter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1562401/000156240120000148/amh-20200930.htm"
+  },
+  "id": "inq_057414bd9d85e678",
+  "last_mention": [
+   {
+    "accession": "0001562401-24-000069",
+    "filed_date": "2024-08-02",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "During the third quarter of 2020, we received a notice from the Georgia Attorney General's Office (the \"Georgia AG\") seeking certain information relevant to an investigation they are conducting about our customary landlord-tenant matters. We have been cooperating with the Georgia AG and have been discussing a possible negotiated resolution with the Georgia AG.",
+    "paragraph_id": "par_fcc256ea3fe483ce",
+    "paragraph_text": "During the third quarter of 2020, we received a notice from the Georgia Attorney General's Office (the \"Georgia AG\") seeking certain information relevant to an investigation they are conducting about our customary landlord-tenant matters. We have been cooperating with the Georgia AG and have been discussing a possible negotiated resolution with the Georgia AG.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1562401/000156240124000069/amh-20240630.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 16,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Georgia AG: landlord-tenant practices investigation"
+ },
+ "ticker": "AMH",
+ "truncated": false,
+ "verify_version": "1"
+}

@@ -1,0 +1,500 @@
+{
+ "cik": "0000101829",
+ "company_name": "RTX Corp",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "connecticut"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "As previously disclosed, in December 2013 and January 2014, UTC made voluntary disclosures to the United States Department of Justice (DOJ), the Securities and Exchange Commission (SEC) Division of Enforcement and the United Kingdom's Serious Fraud Office to report the status of its internal investigation regarding a non-employee sales representative retained by United Technologies International Operations, Inc. (UTIO) and IAE for the sale of Pratt & Whitney and IAE engines and aftermarket services, respectively, in China."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "pratt"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "As previously disclosed, in December 2013 and January 2014, UTC made voluntary disclosures to the United States Department of Justice (DOJ), the Securities and Exchange Commission (SEC) Division of Enforcement and the United Kingdom's Serious Fraud Office to report the status of its internal investigation regarding a non-employee sales representative retained by United Technologies International Operations, Inc. (UTIO) and IAE for the sale of Pratt & Whitney and IAE engines and aftermarket services, respectively, in China."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "whitney"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "civil"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "closed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "conducted"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "conform"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "contract"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "On January 2, 2018, a purported shareowner filed a second amended complaint in the United States District Court for the Southern District of New York under the federal securities laws against the Company and certain of its current and former executives (Frankfurt-Trust Investment Luxemburg AG v. United Technologies Corporation et al.), which further amends a previously disclosed complaint that was filed on May 10, 2017."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "current"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "defense"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "On January 2, 2018, a purported shareowner filed a second amended complaint in the United States District Court for the Southern District of New York under the federal securities laws against the Company and certain of its current and former executives (Frankfurt-Trust Investment Luxemburg AG v. United Technologies Corporation et al.), which further amends a previously disclosed complaint that was filed on May 10, 2017."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "As previously disclosed, UTC Fire & Security Americas Corporation, Inc. (UTCFS) was named as a defendant in numerous putative class actions that were filed on behalf of purported classes of persons who alleged that third-party entities placed \"robocalls\" and/or placed calls to numbers listed on the \"Do Not Call Registry\" on behalf of UTCFS in contravention of the Telephone Consumer Protection Act (TCPA)."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "As previously disclosed, in December 2013 and January 2014, UTC made voluntary disclosures to the United States Department of Justice (DOJ), the Securities and Exchange Commission (SEC) Division of Enforcement and the United Kingdom's Serious Fraud Office to report the status of its internal investigation regarding a non-employee sales representative retained by United Technologies International Operations, Inc. (UTIO) and IAE for the sale of Pratt & Whitney and IAE engines and aftermarket services, respectively, in China."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "As previously disclosed, following inspections carried out by the Russian Federal Anti-monopoly Service (FAS) at the offices of Mos Otis and the production of documents by Mos Otis, in October 2014 FAS notified Mos Otis that it had found indications of violations of Russian competition law in the market for maintenance of unified dispatch systems, which remotely monitor elevators and dispatch service technicians in Moscow."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "disclosed"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "As previously disclosed, in December 2013 and January 2014, UTC made voluntary disclosures to the United States Department of Justice (DOJ), the Securities and Exchange Commission (SEC) Division of Enforcement and the United Kingdom's Serious Fraud Office to report the status of its internal investigation regarding a non-employee sales representative retained by United Technologies International Operations, Inc. (UTIO) and IAE for the sale of Pratt & Whitney and IAE engines and aftermarket services, respectively, in China."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "division"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "As previously disclosed, in December 2013 and January 2014, UTC made voluntary disclosures to the United States Department of Justice (DOJ), the Securities and Exchange Commission (SEC) Division of Enforcement and the United Kingdom's Serious Fraud Office to report the status of its internal investigation regarding a non-employee sales representative retained by United Technologies International Operations, Inc. (UTIO) and IAE for the sale of Pratt & Whitney and IAE engines and aftermarket services, respectively, in China."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "engines"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "estimate"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "UTC continues to cooperate fully with the investigations and provide documents and information related to UTC's aerospace and commercial businesses worldwide."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "fully"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "given"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "grand"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "informed"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "inspector"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "As previously disclosed, in December 2013 and January 2014, UTC made voluntary disclosures to the United States Department of Justice (DOJ), the Securities and Exchange Commission (SEC) Division of Enforcement and the United Kingdom's Serious Fraud Office to report the status of its internal investigation regarding a non-employee sales representative retained by United Technologies International Operations, Inc. (UTIO) and IAE for the sale of Pratt & Whitney and IAE engines and aftermarket services, respectively, in China."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "The SEC issued a second subpoena on March 9, 2015 seeking documents related to internal allegations of violations of anti-bribery laws from UTC's aerospace and commercial businesses, including but not limited to Otis businesses in China."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "internal"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "military"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "On April 7, 2014, the SEC notified UTC that it was conducting a formal investigation and issued a subpoena to UTC."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "As previously disclosed, following inspections carried out by the Russian Federal Anti-monopoly Service (FAS) at the offices of Mos Otis and the production of documents by Mos Otis, in October 2014 FAS notified Mos Otis that it had found indications of violations of Russian competition law in the market for maintenance of unified dispatch systems, which remotely monitor elevators and dispatch service technicians in Moscow."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "notified"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "potentially"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "On January 2, 2018, a purported shareowner filed a second amended complaint in the United States District Court for the Southern District of New York under the federal securities laws against the Company and certain of its current and former executives (Frankfurt-Trust Investment Luxemburg AG v. United Technologies Corporation et al.), which further amends a previously disclosed complaint that was filed on May 10, 2017."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "As previously disclosed, UTC Fire & Security Americas Corporation, Inc. (UTCFS) was named as a defendant in numerous putative class actions that were filed on behalf of purported classes of persons who alleged that third-party entities placed \"robocalls\" and/or placed calls to numbers listed on the \"Do Not Call Registry\" on behalf of UTCFS in contravention of the Telephone Consumer Protection Act (TCPA)."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "As previously disclosed, in December 2013 and January 2014, UTC made voluntary disclosures to the United States Department of Justice (DOJ), the Securities and Exchange Commission (SEC) Division of Enforcement and the United Kingdom's Serious Fraud Office to report the status of its internal investigation regarding a non-employee sales representative retained by United Technologies International Operations, Inc. (UTIO) and IAE for the sale of Pratt & Whitney and IAE engines and aftermarket services, respectively, in China."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 7,
+     "sentence": "As previously disclosed, following inspections carried out by the Russian Federal Anti-monopoly Service (FAS) at the offices of Mos Otis and the production of documents by Mos Otis, in October 2014 FAS notified Mos Otis that it had found indications of violations of Russian competition law in the market for maintenance of unified dispatch systems, which remotely monitor elevators and dispatch service technicians in Moscow."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "previously"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "procedural"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "procured"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "This action is in a preliminary stage and the Company is unable to predict the outcome, or the possible loss or range of loss, if any, which could result from this action."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "range"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "reasonably"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "referred"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "remedies"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "review"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "specifications"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "As previously disclosed, in December 2013 and January 2014, UTC made voluntary disclosures to the United States Department of Justice (DOJ), the Securities and Exchange Commission (SEC) Division of Enforcement and the United Kingdom's Serious Fraud Office to report the status of its internal investigation regarding a non-employee sales representative retained by United Technologies International Operations, Inc. (UTIO) and IAE for the sale of Pratt & Whitney and IAE engines and aftermarket services, respectively, in China."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "status"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "suppliers"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "titanium"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "underlying"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "withdrawing"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000101829-18-000005",
+  "filed_date": "2018-02-09",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 5215,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 10,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Federal Securities Laws Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Federal Securities Laws Litigation",
+      "text": "On January 2, 2018, a purported shareowner filed a second amended complaint in the United States District Court for the Southern District of New York under the federal securities laws against the Company and certain of its current and former executives (Frankfurt-Trust Investment Luxemburg AG v. United Technologies Corporation et al.), which further amends a previously disclosed complaint that was filed on May 10, 2017. In the second amended complaint, the plaintiff purports to represent a class of shareowners who purchased the Company's stock between December 11, 2014 and July 20, 2015. The second amended complaint alleges violations of Sections 10(b) and 20(a) of the Securities Exchange Act of 1934, and Rule 10b-5 thereunder, related to alleged false and misleading statements and omissions of material fact made in connection with the Company's 2015 earnings expectations. This action is in a preliminary stage and the Company is unable to predict the outcome, or the possible loss or range of loss, if any, which could result from this action."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Telephone Consumer Protection Act"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Telephone Consumer Protection Act",
+      "text": "As previously disclosed, UTC Fire & Security Americas Corporation, Inc. (UTCFS) was named as a defendant in numerous putative class actions that were filed on behalf of purported classes of persons who alleged that third-party entities placed \"robocalls\" and/or placed calls to numbers listed on the \"Do Not Call Registry\" on behalf of UTCFS in contravention of the Telephone Consumer Protection Act (TCPA). In each putative class action suit, plaintiffs sought injunctive relief and monetary damages. Each violation under the TCPA provides for $500 in statutory damages or up to $1,500 for any willful violation. In August 2016, UTCFS moved for summary judgment in the Northern District of West Virginia, the court in which all of the pending TCPA cases has been consolidated, arguing that the third parties who placed the calls in alleged violation of the TCPA were not acting as UTCFS' agents and, therefore, UTCFS could not be vicariously liable for those calls under the TCPA. On December 22, 2016, the district court granted UTCFS' summary judgment motion and dismissed the claims against UTCFS. The plaintiffs appealed the decision on February 14, 2017. Oral arguments on the appeal were presented before the United States Court of Appeals for the Fourth Circuit on January 24, 2018."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "DOJ/SEC Investigations"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "DOJ/SEC Investigations",
+      "text": "As previously disclosed, in December 2013 and January 2014, UTC made voluntary disclosures to the United States Department of Justice (DOJ), the Securities and Exchange Commission (SEC) Division of Enforcement and the United Kingdom's Serious Fraud Office to report the status of its internal investigation regarding a non-employee sales representative retained by United Technologies International Operations, Inc. (UTIO) and IAE for the sale of Pratt & Whitney and IAE engines and aftermarket services, respectively, in China. On April 7, 2014, the SEC notified UTC that it was conducting a formal investigation and issued a subpoena to UTC. The SEC issued a second subpoena on March 9, 2015 seeking documents related to internal allegations of violations of anti-bribery laws from UTC's aerospace and commercial businesses, including but not limited to Otis businesses in China. UTC continues to cooperate fully with the investigations and provide documents and information related to UTC's aerospace and commercial businesses worldwide. Because the investigations are ongoing, we cannot predict the outcome or the consequences thereof at this time."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Mos Otis FAS Investigation"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Mos Otis FAS Investigation",
+      "text": "As previously disclosed, following inspections carried out by the Russian Federal Anti-monopoly Service (FAS) at the offices of Mos Otis and the production of documents by Mos Otis, in October 2014 FAS notified Mos Otis that it had found indications of violations of Russian competition law in the market for maintenance of unified dispatch systems, which remotely monitor elevators and dispatch service technicians in Moscow. Mos Otis is an indirectly owned and controlled joint venture between Otis and the City of Moscow. FAS has not pursued an administrative action against Mos Otis, and the statute of limitations has run with regard to any such potential action related to this matter."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Mos Otis FAS Investigation",
+      "text": "In addition, we are subject to a number of other lawsuits, investigations and claims (some of which involve substantial amounts). For a discussion of contingencies related to certain other legal proceedings, see Note 18 to the Consolidated Financial Statements in our 2017 Annual Report. Except as indicated herein or in Note 18 to the Consolidated Financial Statements in our 2017 Annual Report, we do not believe that these matters will have a material adverse effect upon our competitive position, results of operations, cash flows or financial condition."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Mos Otis FAS Investigation",
+      "text": "A further discussion of government contracts and related investigations, as well as a discussion of our environmental liabilities, can be found under the heading \"Other Matters Relating to Our Business as a Whole - Compliance with Environmental and Other Government Regulations\" in Item 1, \"Business,\" and in Item 1A, \"Risk Factors,\" in this Form 10-K."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182918000005/a2017-12x31form10xk.htm"
+ },
+ "terms_not_found": [
+  "connecticut",
+  "civil",
+  "closed",
+  "conducted",
+  "conform",
+  "contract",
+  "defense",
+  "estimate",
+  "given",
+  "grand",
+  "informed",
+  "inspector",
+  "military",
+  "potentially",
+  "procedural",
+  "procured",
+  "reasonably",
+  "referred",
+  "remedies",
+  "review",
+  "specifications",
+  "suppliers",
+  "titanium",
+  "underlying",
+  "withdrawing"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "DOJ; DoD OIG; HHS-OIG",
+  "filings_with_mention": 3,
+  "first_mention": {
+   "accession": "0000101829-16-000050",
+   "filed_date": "2016-02-11",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "As previously disclosed, Pratt & Whitney received a subpoena in May 2012 issued by a federal grand jury in Connecticut, requesting documents related to Pratt & Whitney's use in certain military engines of titanium procured from suppliers that potentially did not conform to underlying contract specifications. Pratt & Whitney conducted an internal investigation and continues to cooperate fully with the government's investigation. We cannot reasonably estimate the range of loss, if any, that may result from this matter given the current procedural status of the investigation.",
+   "paragraph_id": "par_cc1667fa53d3ced1",
+   "paragraph_text": "As previously disclosed, Pratt & Whitney received a subpoena in May 2012 issued by a federal grand jury in Connecticut, requesting documents related to Pratt & Whitney's use in certain military engines of titanium procured from suppliers that potentially did not conform to underlying contract specifications. Pratt & Whitney conducted an internal investigation and continues to cooperate fully with the government's investigation. We cannot reasonably estimate the range of loss, if any, that may result from this matter given the current procedural status of the investigation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182916000050/a2015-12x31form10xk.htm"
+  },
+  "id": "inq_0a0d693fe7b768ac",
+  "last_mention": [
+   {
+    "accession": "0000101829-17-000016",
+    "filed_date": "2017-04-28",
+    "form": "10-Q",
+    "kind": "legal_proceedings",
+    "matter_text": "In January 2017, the U.S. Attorney's office in Connecticut informed the Company that the grand jury investigation was closed and that the matter was referred to its civil division for further review. In connection with that review, Pratt & Whitney received a civil subpoena from the Department of Defense, Office of Inspector General, seeking the documents requested by the grand jury subpoena. On March 13, 2017, the U.S. Attorney's office informed the Company that it had ended the investigation and would not seek civil remedies against Pratt & Whitney as a result of the investigation. On March 23, 2017 the Department of Defense, Office of Inspector General, notified the Company that it was withdrawing the civil subpoena.",
+    "paragraph_id": "par_e4dfecc3817f8595",
+    "paragraph_text": "As previously disclosed, Pratt & Whitney received a subpoena in May 2012 issued by a federal grand jury in Connecticut, requesting documents related to Pratt & Whitney's use in certain military engines of titanium procured from suppliers that potentially did not conform to underlying contract specifications. In January 2017, the U.S. Attorney's office in Connecticut informed the Company that the grand jury investigation was closed and that the matter was referred to its civil division for further review. In connection with that review, Pratt & Whitney received a civil subpoena from the Department of Defense, Office of Inspector General, seeking the documents requested by the grand jury subpoena. On March 13, 2017, the U.S. Attorney's office informed the Company that it had ended the investigation and would not seek civil remedies against Pratt & Whitney as a result of the investigation. On March 23, 2017 the Department of Defense, Office of Inspector General, notified the Company that it was withdrawing the civil subpoena.",
+    "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182917000016/a2017-03x3110xq.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 3,
+  "merged_from": [
+   "inq_9c77d12b5e73c0a6"
+  ],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "DOJ: Pratt & Whitney titanium grand jury subpoena"
+ },
+ "ticker": "RTX",
+ "truncated": false,
+ "verify_version": "1"
+}

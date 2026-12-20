@@ -1,0 +1,709 @@
+{
+ "cik": "0001506307",
+ "company_name": "KINDER MORGAN, INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$175000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$570000"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 59,
+     "sentence": "On December 18, 2015, Vintage Assets, Inc. filed a petition in the 25th Judicial District Court for Plaquemines Parish, Louisiana alleging that its 5,000 acre property is composed of coastal wetlands, and that SNG, TGP, and certain other defendants failed to maintain pipeline canals and banks, causing widening of the canals, land loss, and damage to the ecology and hydrology of the marsh, in breach of right of way agreements, prudent operating practices, and Louisiana law."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "000"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 39,
+     "sentence": "The First Amended Complaint sought $175 million in damages from approximately 70 defendants."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "175"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "570"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "breeze"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "See Note 17 \"Litigation, Environmental and Other Contingencies\" to our consolidated financial statements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "Environmental Matters"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 33,
+     "sentence": "We and our subsidiaries are subject to environmental cleanup and enforcement actions from time to time."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 33,
+     "sentence": "Although we believe our operations are in substantial compliance with applicable environmental laws and regulations, risks of additional costs and liabilities are inherent in pipeline, terminal and CO2 field and oil field operations, and there can be no assurance that we will not incur significant costs and liabilities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 33,
+     "sentence": "Moreover, it is possible that other developments, such as increasingly stringent environmental laws, regulations and enforcement policies under the terms of authority of those laws, and claims for damages to property or persons resulting from our operations, could result in substantial costs and liabilities to us."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 34,
+     "sentence": "We are currently involved in several governmental proceedings involving alleged violations of environmental and safety regulations, including alleged violations of the Risk Management Program and leak detection and repair requirements of the Clean Air Act."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "Environmental reserves have been established for those sites where our contribution is probable and reasonably estimable."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 47,
+     "sentence": "On September 3, 2014, EPNG filed a complaint in the U.S. District Court for the District of Arizona (Case No. 3:14-08165-DGC) seeking cost recovery and contribution from the applicable federal government agencies toward the cost of environmental activities associated with the mines, given the pervasive control of such federal agencies over all aspects of the nuclear weapons program."
+    }
+   ],
+   "sentences_with_term": 10,
+   "term": "environmental"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 37,
+     "sentence": "In December 2000, the EPA issued General Notice letters to potentially responsible parties including GATX Terminals Corporation (n/k/a KMLT)."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 37,
+     "sentence": "A group of potentially responsible parties formed what is known as the Lower Willamette Group (LWG), of which KMLT is a non-voting member and pays a minimal fee to be part of the group."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 37,
+     "sentence": "KMLT and 90 other parties are involved in a non-judicial allocation process to determine each party's respective share of the cleanup costs."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 37,
+     "sentence": "We are participating in the allocation process on behalf of KMLT and KMBT in connection with their current or former ownership or operation of four facilities located in Portland Harbor."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "kmlt"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "nov"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "padep"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "pennsylvania"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "philadelphia"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "point"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 33,
+     "sentence": "Our operations are also subject to federal, state and local laws and regulations relating to protection of the environment."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 52,
+     "sentence": "Southeast Louisiana Flood Protection Litigation"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 53,
+     "sentence": "On July 24, 2013, the Board of Commissioners of the Southeast Louisiana Flood Protection Authority - East (SLFPA) filed a petition for damages and injunctive relief in state district court for Orleans Parish, Louisiana (Case No. 13-6911) against TGP, SNG and approximately 100 other energy companies, alleging that defendants' drilling, dredging, pipeline and industrial operations since the 1930's have caused direct land loss and increased erosion and submergence resulting in alleged increased storm surge risk, increased flood protection costs and unspecified damages to the plaintiff."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 53,
+     "sentence": "Among other relief, the petition seeks unspecified monetary damages, attorney fees, interest, and injunctive relief in the form of abatement and restoration of the alleged coastal land loss including but not limited to backfilling and re-vegetation of canals, wetlands and reef creation, land bridge construction, hydrologic restoration, shoreline protection, structural protection, and bank stabilization."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 57,
+     "sentence": "A hearing on this motion has been continued until a decision has been reached by the U.S. Court of Appeals for the Fifth Circuit in the Southeast Louisiana Flood Protection Litigation discussed above."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "protection"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "On March 1, 2016, Gulf LNG Energy, LLC and Gulf LNG Pipeline, LLC (GLNG) received a Notice of Disagreement and Disputed Statements and a Notice of Arbitration from Eni USA Gas Marketing LLC (Eni USA), one of two companies that entered into a terminal use agreement for capacity of the Gulf LNG Facility in Mississippi for an initial term that is not scheduled to expire until the year 2031."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "Pursuant to its Notice of Arbitration, Eni USA seeks declaratory and monetary relief based upon its assertion that (i) the terminal use agreement should be terminated because changes in the U.S. natural gas market since the execution of the agreement in December 2007 have \"frustrated the essential purpose\" of the agreement and (ii) activities allegedly undertaken by affiliates of Gulf LNG Holdings Group LLC \"in connection with a plan to convert the LNG Facility into a liquefaction/export facility have given rise to a contractual right on the part of Eni USA to terminate\" the agreement."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 17,
+     "sentence": "As set forth in the terminal use agreement, disputes are meant to be resolved by final and binding arbitration."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 33,
+     "sentence": "Although we believe our operations are in substantial compliance with applicable environmental laws and regulations, risks of additional costs and liabilities are inherent in pipeline, terminal and CO2 field and oil field operations, and there can be no assurance that we will not incur significant costs and liabilities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 39,
+     "sentence": "The claims now presented against KMEP and SFPP are related to alleged releases from a specific parcel within the SFPP Phoenix Terminal and the alleged impact of such releases on water wells owned by the plaintiffs and located in the vicinity of the Terminal."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 40,
+     "sentence": "Mission Valley Terminal Lawsuit"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 41,
+     "sentence": "In August 2007, the City of San Diego, on its own behalf and purporting to act on behalf of the People of the State of California, filed a lawsuit against us and several affiliates seeking injunctive relief and unspecified damages allegedly resulting from hydrocarbon and methyl tertiary butyl ether (MTBE) impacted soils and groundwater beneath the City's stadium property in San Diego arising from historic operations at the Mission Valley terminal facility."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 44,
+     "sentence": "The settlement provides for a $20 million payment to the City, a waiver and release by the City of all claims which were asserted or could have been asserted in the litigation, and an agreement by defendants to indemnify the City for additional, incremental costs, if any, incurred by the City in the redevelopment of the stadium property or the development of groundwater beneath the stadium property, that would not have been incurred but for the historical releases from the Mission Valley Terminal."
+    }
+   ],
+   "sentences_with_term": 9,
+   "term": "terminal"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 55,
+     "sentence": "On November 8, 2013, the Parish of Plaquemines, Louisiana filed a petition for damages in the state district court for Plaquemines Parish, Louisiana (Docket No. 60-999) against TGP and 17 other energy companies, alleging that defendants' oil and gas exploration, production and transportation operations in the Bastian Bay, Buras, Empire and Fort Jackson oil and gas fields of Plaquemines Parish caused substantial damage to the coastal waters and nearby lands (Coastal Zone) within the Parish, including the erosion of marshes and the discharge of oil waste and other pollutants which detrimentally affected the quality of state waters and plant and animal life, in violation of the State and Local [TRUNCATED: 699 of 771 characters shown]"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 57,
+     "sentence": "On July 28, 2016, the District Attorney for the 15th Judicial District of Louisiana, purporting to act on behalf of Vermilion Parish and the State of Louisiana, filed suit in the state district court for Vermilion Parish, Louisiana against TGP and 52 other energy companies, alleging that the defendants' oil and gas and transportation operations associated with the development of several fields in Vermilion Parish (Operational Areas) were conducted in violation of the Coastal Zone Management Act."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "violation"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001506307-17-000008",
+  "filed_date": "2017-02-10",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 105,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "See Note 17 \"Litigation, Environmental and Other Contingencies\" to our consolidated financial statements."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": "Note 17"
+   },
+   {
+    "characters": 45800,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 62,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We and our subsidiaries are parties to various legal, regulatory and other matters arising from the day-to-day operations of our businesses or certain predecessor operations that may result in claims against the Company. Although no assurance can be given, we believe, based on our experiences to date and taking into account established reserves and insurance, that the ultimate resolution of such items will not have a material adverse impact on our business, financial position, results of operations or dividends to our shareholders. We believe we have meritorious defenses to the matters to which we are a party and intend to vigorously defend the Company. When we determine a loss is probable of occurring and is reasonably estimable, we accrue an undiscounted liability for such contingencies based on our best estimate using information available at that time. If the estimated loss is a range of potential outcomes and there is no better estimate within the range, we accrue the amount at the low end of the range. We disclose contingencies where an adverse outcome may be material, or in the judgment of management, we conclude the matter should otherwise be disclosed."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Federal Energy Regulatory Commission Proceedings"
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "SFPP"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "SFPP",
+      "text": "The tariffs and rates charged by SFPP are subject to a number of ongoing proceedings at the FERC, including the complaints and protests of various shippers the most recent of which was filed in late 2015 with the FERC (docketed at OR16-6) challenging SFPP's filed East Line rates. In general, these complaints and protests allege the rates and tariffs charged by SFPP are not just and reasonable under the Interstate Commerce Act (ICA). In some of these proceedings shippers have challenged the overall rate being charged by SFPP, and in others the shippers have challenged SFPP's index-based rate increases. If the shippers prevail on their arguments or claims, they are entitled to seek reparations (which may reach back up to two years prior to the filing date of their complaints) or refunds of any excess rates paid, and SFPP may be required to reduce its rates going forward. These proceedings tend to be protracted, with decisions of the FERC often appealed to the federal courts. The issues involved in these proceedings include, among others, whether indexed rate increases are justified, and the appropriate level of return and income tax allowance SFPP may include in its rates. On March 22, 2016, the D.C. Circuit issued a decision in United Airlines, Inc. v. FERC remanding to FERC for further consideration of two issues: (1) the appropriate data to be used to determine the return on equity for SFPP in the underlying docket, and (2) the just and reasonable return to be provided to a tax pass-through entity that includes an income tax allowance in its underlying cost of service. With respect to the various SFPP related complaints and protest proceedings at the FERC, we estimate that the shippers are seeking approximately $40 million in annual rate reductions and approximately $190 million in refunds. Management believes SFPP has meritorious arguments supporting SFPP's rates and intends to vigorously defend SFPP against these complaints and protests. However, to the extent the shippers are successful in one or more of the complaints or protest proceedings, SFPP estimates that applying the principles of FERC precedent, as applicable, to pending SFPP cases would result in rate reductions and refunds substantially lower than those sought by the shippers."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "EPNG"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "EPNG",
+      "text": "The tariffs and rates charged by EPNG are subject to two ongoing FERC proceedings (the \"2008 rate case\" and the \"2010 rate case\"). With respect to the 2008 rate case, the FERC issued its decision (Opinion 517-A) in July 2015. The FERC generally upheld its prior determinations, ordered refunds to be paid within 60 days, and stated that it will apply its findings in Opinion 517-A to the same issues in the 2010 rate case. EPNG has sought federal appellate review of Opinion 517-A and oral argument is scheduled for February 15, 2017. With respect to the 2010 rate case, the FERC issued its decision (Opinion 528-A) on February 18, 2016. The FERC generally upheld its prior determinations, affirmed prior findings of an Administrative Law Judge that certain shippers qualify for lower rates, and required EPNG to file revised pro forma recalculated rates consistent with the terms of Opinions 517-A and 528-A. EPNG and two intervenors sought rehearing of certain aspects of the decision, and the judicial review sought by certain intervenors has been delayed until the FERC issues an order on rehearing. All refund obligations related to the 2008 rate case were satisfied during calendar year 2015. With respect to the 2010 rate case, EPNG believes it has an appropriate reserve related to the findings in Opinions 517-A and 528-A."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "NGPL and WIC"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "NGPL and WIC",
+      "text": "On January 19, 2017, NGPL and WIC were notified by the FERC of rate proceedings against them pursuant to section 5 of the Natural Gas Act (the \"Orders\"). Each respective proceeding will set the matter for hearing and determine whether NGPL's and WIC's current rates remain just and reasonable. A proceeding under section 5 of the Natural Gas Act is prospective in nature such that a change in rates charged to customers, if any, would likely only occur after the FERC has issued a final order. Unless a settlement is reached sooner, an initial Administrative Law Judge decision is anticipated in late February, 2018, with a final FERC decision anticipated by the third quarter, 2018. We do not believe that the ultimate resolution of these proceedings will have a material adverse impact on our results of operations or cash flows from operations."
+     },
+     {
+      "heading": true,
+      "ord": 8,
+      "text": "Other Commercial Matters"
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Union Pacific Railroad Company Easements & Related Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Union Pacific Railroad Company Easements & Related Litigation",
+      "text": "SFPP and Union Pacific Railroad Company (UPRR) are engaged in a proceeding to determine the extent, if any, to which the rent payable by SFPP for the use of pipeline easements on rights-of-way held by UPRR should be adjusted pursuant to existing contractual arrangements for the ten-year period beginning January 1, 2004 (Union Pacific Railroad Company v. Santa Fe Pacific Pipelines, Inc., SFPP, L.P., Kinder Morgan Operating L.P. \"D\", Kinder Morgan G.P., Inc., et al., Superior Court of the State of California for the County of Los Angeles, filed July 28, 2004). In September 2011, the trial judge determined that the annual rent payable as of January 1, 2004 was $14 million, subject to annual consumer price index increases. SFPP appealed the judgment."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Union Pacific Railroad Company Easements & Related Litigation",
+      "text": "By notice dated October 25, 2013, UPRR demanded the payment of $22.3 million in rent for the first year of the next ten-year period beginning January 1, 2014, which SFPP rejected."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Union Pacific Railroad Company Easements & Related Litigation",
+      "text": "On November 5, 2014, the Court of Appeals issued an opinion which reversed the judgment, including the award of prejudgment interest, and remanded the matter to the trial court for a determination of UPRR's property interest in its right-of-way, including whether UPRR has sufficient interest to grant SFPP's easements. UPRR filed a petition for review to the California Supreme Court which was denied. The trial court has not set a date for the retrial."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Union Pacific Railroad Company Easements & Related Litigation",
+      "text": "After the above-referenced decision by the California Court of Appeals which held that UPRR does not own the subsurface rights to grant certain easements and may not be able to collect rent from those easements, a purported class action lawsuit was filed in 2015 in the U.S. District Court for the Southern District of California by private landowners in California who claim to be the lawful owners of subsurface real property allegedly used or occupied by UPRR or SFPP. Substantially similar follow-on lawsuits were filed and are pending in federal courts by landowners in Nevada, Arizona and New Mexico. These suits, which are brought purportedly as class actions on behalf of all landowners who own land in fee adjacent to and underlying the railroad easement under which the SFPP pipeline is located in those respective states, assert claims against UPRR, SFPP, KMGP, and Kinder Morgan Operating L.P. \"D\" for declaratory judgment, trespass, ejectment, quiet title, unjust enrichment, accounting, and alleged unlawful business acts and practices arising from defendants' alleged improper use or occupation of subsurface real property. SFPP views these cases as primarily a dispute between UPRR and the plaintiffs. UPRR purported to grant SFPP a network of subsurface pipeline easements along UPRR's railroad right-of-way. SFPP relied on the validity of those easements and paid rent to UPRR for the value of those easements. We believe we have recorded a right-of-way liability sufficient to cover our potential obligation, if any, for back rent."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Union Pacific Railroad Company Easements & Related Litigation",
+      "text": "SFPP and UPRR have engaged in multiple disputes over the circumstances under which SFPP must pay for relocations of its pipeline within the UPRR right-of-way and the safety standards that govern relocations. In 2006, following a bench trial regarding the circumstances under which SFPP must pay for relocations, the judge determined that SFPP must pay for any relocations resulting from any legitimate business purpose of the UPRR. The decision was affirmed on appeal. In addition, UPRR contends that SFPP must comply with the more expensive American Railway Engineering and Maintenance-of-Way Association (AREMA) standards in determining when relocations are necessary and in completing relocations. Each party has sought declaratory relief with respect to its positions regarding the application of these standards with respect to relocations. In 2011, a jury verdict was reached that SFPP was obligated to comply with AREMA standards in connection with a railroad project in Beaumont Hills, California. In 2014, the trial court entered judgment against SFPP, consistent with the jury's verdict. On June 29, 2015, the parties entered into a confidential settlement of all of the claims relating to the project in Beaumont Hills and the case was dismissed."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Union Pacific Railroad Company Easements & Related Litigation",
+      "text": "Since SFPP does not know UPRR's plans for projects or other activities that would cause pipeline relocations, it is difficult to quantify the effects of the outcome of these cases on SFPP. Even if SFPP is successful in advancing its positions, significant relocations for which SFPP must nonetheless bear the cost (i.e., for railroad purposes, with the standards in the federal Pipeline Safety Act applying) could have an adverse effect on our financial position, results of operations, cash flows, and our dividends to our shareholders. These effects could be even greater in the event SFPP is unsuccessful in one or more of these lawsuits."
+     },
+     {
+      "heading": true,
+      "ord": 16,
+      "text": "Gulf LNG Facility Arbitration"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Gulf LNG Facility Arbitration",
+      "text": "On March 1, 2016, Gulf LNG Energy, LLC and Gulf LNG Pipeline, LLC (GLNG) received a Notice of Disagreement and Disputed Statements and a Notice of Arbitration from Eni USA Gas Marketing LLC (Eni USA), one of two companies that entered into a terminal use agreement for capacity of the Gulf LNG Facility in Mississippi for an initial term that is not scheduled to expire until the year 2031. Eni USA is an indirect subsidiary of Eni S.p.A., a multi-national integrated energy company headquartered in Milan, Italy. Pursuant to its Notice of Arbitration, Eni USA seeks declaratory and monetary relief based upon its assertion that (i) the terminal use agreement should be terminated because changes in the U.S. natural gas market since the execution of the agreement in December 2007 have \"frustrated the essential purpose\" of the agreement and (ii) activities allegedly undertaken by affiliates of Gulf LNG Holdings Group LLC \"in connection with a plan to convert the LNG Facility into a liquefaction/export facility have given rise to a contractual right on the part of Eni USA to terminate\" the agreement. As set forth in the terminal use agreement, disputes are meant to be resolved by final and binding arbitration. A three-member arbitration panel conducted an arbitration hearing in January 2017. We expect the arbitration panel will issue its decision within approximately six months. Eni USA has indicated that it will continue to pay the amounts claimed to be due pending resolution of the dispute. The successful assertion by Eni USA of its claim to terminate or amend its payment obligations under the agreement prior to the expiration of its initial term could have an adverse effect on the business, financial position, results of operations, or cash flows of GLNG and distributions to KMI, a 50% shareholder of GLNG. We view the demand for arbitration to be without merit, and we intend to contest it vigorously."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Gulf LNG Facility Arbitration",
+      "text": "Plains Gas Solutions, LLC v. Tennessee Gas Pipeline Company, L.L.C. et al."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Gulf LNG Facility Arbitration",
+      "text": "On October 16, 2013, Plains Gas Solutions, LLC (Plains) filed a petition in the 151st Judicial District Court for Harris County, Texas (Case No. 62528) against TGP, Kinetica Partners, LLC and two other Kinetica entities. The suit arose from the sale by TGP of the Cameron System in Louisiana to Kinetica Partners, LLC on September 1, 2013. Plains alleged that defendants breached a straddle agreement requiring that gas on the Cameron System be committed to Plains' Grand Chenier gas-processing facility, that requisite daily volume reports were not provided, that TGP improperly assigned its obligations under the straddle agreement to Kinetica, and that defendants interfered with Plains' contracts with producers. The petition alleged damages of at least $100 million. Under the Amended and Restated Purchase and Sale Agreement with Kinetica, Kinetica is obligated to defend and indemnify TGP in connection with the gas commitment and reporting claims. After agreeing initially to defend and indemnify TGP against such claims, Kinetica withdrew its defense, disputed its indemnity obligation, and settled with Plains. On January 20, 2017, Plains and TGP agreed to release and dismiss their claims and causes of action in the lawsuit with prejudice."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Gulf LNG Facility Arbitration",
+      "text": "Brinckerhoff v. El Paso Pipeline GP Company, LLC., et al."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Gulf LNG Facility Arbitration",
+      "text": "In December 2011 (Brinckerhoff I), March 2012, (Brinckerhoff II), May 2013 (Brinckerhoff III) and June 2014 (Brinckerhoff IV), derivative lawsuits were filed in Delaware Chancery Court against El Paso Corporation, El Paso Pipeline GP Company, L.L.C., the general partner of EPB, and the directors of the general partner at the time of the relevant transactions. EPB was named in these lawsuits as a \"Nominal Defendant.\" The lawsuits arise from the March 2010, November 2010, May 2012 and June 2011 drop-down transactions involving EPB's purchase of SLNG, Elba Express, CPG and interests in SNG and CIG. The lawsuits allege various conflicts of interest and that the consideration paid by EPB was excessive. Brinckerhoff I and II were consolidated into one proceeding. Motions to dismiss were filed in Brinckerhoff III and Brinckerhoff IV, and such motions remain pending. On June 12, 2014, defendants' motion for summary judgment was granted in Brinckerhoff I, dismissing the case in its entirety. Defendants' motion for summary judgment in Brinckerhoff II was granted in part, dismissing certain claims and allowing the matter to go to trial in late 2014 on the remaining claims. On April 20, 2015, the Court issued a post-trial memorandum opinion (Memorandum Opinion) in Brinckerhoff II entering judgment in favor of all of the defendants other than the general partner of EPB, but finding the general partner liable for breach of contract in connection with EPB's purchase of 49% interests in Elba and SLNG and a 15% interest in SNG in a $1.13 billion drop-down transaction that closed on November 19, 2010 (Fall Dropdown), prior to our acquisition of El Paso Corporation in 2012. In its Memorandum Opinion, the Court determined that EPB suffered damages of $171 million from the Fall Dropdown, which the Court determined to be the amount that EPB overpaid for Elba. We believe the claim is derivative in nature and was extinguished by our acquisition on November 26, 2014, pursuant to a merger agreement, of all of the outstanding common units of EPB that we did not already own. On December 2, 2015, the Court denied our motion to dismiss the remaining claims in Brinckerhoff II based upon our acquisition of all of the outstanding common units of EPB, and held that damages should be calculated by considering the unaffiliated unitholders' ownership percentage as of the effective date of the merger. Based on this ruling, the Court entered judgment on February 4, 2016 in the amount of $100.2 million plus interest at the legal rate for the period from November 15, 2010 until the date of payment, if any payment is ultimately required. We filed an appeal to the Delaware Supreme Court and Brinckerhoff filed a cross-appeal challenging the dismissal of Brinckerhoff I. On December 20, 2016, the Delaware Supreme Court issued an opinion reversing the trial court's December 2, 2015 decision, finding that the claims were derivative in nature and that Brinckerhoff lost standing to continue both the appeal and cross-appeal when the merger closed. Because its holding terminates the litigation, the Supreme Court did not reach the other issues raised by the parties. On January 5, 2017, the Supreme Court issued a mandate to the trial court reversing the February 4, 2016 judgment in its entirety. On January 30, 2017, the trial court dismissed the case. We continue to believe the transactions at issue were appropriate and in the best interests of EPB. We believe the remaining lawsuits (Brinckerhoff III and IV) should be dismissed on the same grounds, among others, as Brinckerhoff I and II and we intend to continue to defend such lawsuits vigorously."
+     },
+     {
+      "heading": true,
+      "ord": 22,
+      "text": "Price Reporting Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Price Reporting Litigation",
+      "text": "Beginning in 2003, several lawsuits were filed by purchasers of natural gas against El Paso Corporation, El Paso Marketing L.P. and numerous other energy companies based on a claim under state antitrust law that such defendants conspired to manipulate the price of natural gas by providing false price information to industry trade publications that published gas indices. Several of the cases have been settled or dismissed. The remaining cases, which are pending in Nevada federal court, were dismissed, but the dismissal was reversed by the 9th Circuit Court of Appeals. The U.S. Supreme Court affirmed the 9th Circuit Court of Appeals in a decision dated April 21, 2015, and the cases were then remanded to the Nevada federal court for further consideration and trial, if necessary, of numerous remaining issues. On May 24, 2016, the Court granted a motion for summary judgment dismissing a lawsuit brought by an industrial consumer in Kansas in which approximately $500 million in damages has been alleged. That ruling has been appealed to the 9th Circuit Court of Appeals. Tentative settlements have been reached in class actions originally filed in Kansas and Missouri, which settlements are subject to court approval. In the remaining case, a Wisconsin class action, approximately $300 million in damages have been alleged against all defendants. There remains significant uncertainty regarding the validity of the causes of action, the damages asserted and the level of damages, if any, which may be allocated to us in the remaining lawsuits and therefore, our legal exposure, if any, and costs are not currently determinable."
+     },
+     {
+      "heading": true,
+      "ord": 24,
+      "text": "Kinder Morgan, Inc. Corporate Reorganization Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Kinder Morgan, Inc. Corporate Reorganization Litigation",
+      "text": "Certain unitholders of KMP and EPB filed five putative class action lawsuits in the Court of Chancery of the State of Delaware in connection with our November 26, 2014 acquisition, pursuant to three separate merger agreements, of all of the outstanding common units of KMP and EPB and all of the outstanding shares of KMR that we did not already own. The lawsuits were consolidated under the caption In re Kinder Morgan, Inc. Corporate Reorganization Litigation (Consolidated Case No. 10093-VCL). On December 12, 2014, the plaintiffs filed a Verified Second Consolidated Amended Class Action Complaint, which purported to assert claims on behalf of both the former EPB unitholders and the former KMP unitholders. The EPB plaintiff alleged that (i) El Paso Pipeline GP Company, L.L.C. (EPGP), the general partner of EPB, and the directors of EPGP breached duties under the EPB partnership agreement, including the implied covenant of good faith and fair dealing, by entering into the EPB Transaction; (ii) EPB, E Merger Sub LLC, KMI and individual defendants aided and abetted such breaches; and (iii) EPB, E Merger Sub LLC, KMI, and individual defendants tortiously interfered with the EPB partnership agreement by causing EPGP to breach its duties under the EPB partnership agreement."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Kinder Morgan, Inc. Corporate Reorganization Litigation",
+      "text": "The KMP plaintiffs alleged that (i) KMR, KMGP, and individual defendants breached duties under the KMP partnership agreement, including the implied duty of good faith and fair dealing, by entering into the KMP Transaction and by failing to adequately disclose material facts related to the transaction; (ii) KMI aided and abetted such breach; and (iii) KMI, KMP, KMR, P Merger Sub LLC, and individual defendants tortiously interfered with the rights of the plaintiffs and the putative class under the KMP partnership agreement by causing KMGP to breach its duties under the KMP partnership agreement. The complaint sought declaratory relief that the transactions were unlawful and unenforceable, reformation, rescission, rescissory or compensatory damages, interest, and attorneys' and experts' fees and costs. On December 30, 2014, the defendants moved to dismiss the complaint. On April 2, 2015, the EPB plaintiff and the defendants submitted a stipulation and proposed order of dismissal, agreeing to dismiss all claims brought by the EPB plaintiff with prejudice as to the EPB lead plaintiff and without prejudice to all other members of the putative EPB class. The Court entered such order on April 2, 2015."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Kinder Morgan, Inc. Corporate Reorganization Litigation",
+      "text": "On August 24, 2015, the Court issued an order granting the defendants' motion to dismiss the remaining counts of the complaint for failure to state a claim. On September 21, 2015, plaintiffs filed a notice of appeal to the Supreme Court of the State of Delaware, captioned Haynes Family Trust et al. v. Kinder Morgan G.P., Inc. et al. (Case No. 515). On March 10, 2016, the Delaware Supreme Court affirmed the dismissal of all claims on appeal and this matter is now concluded."
+     },
+     {
+      "heading": true,
+      "ord": 28,
+      "text": "Pipeline Integrity and Releases"
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Pipeline Integrity and Releases",
+      "text": "From time to time, despite our best efforts, our pipelines experience leaks and ruptures. These leaks and ruptures may cause explosions, fire, and damage to the environment, damage to property and/or personal injury or death. In connection with these incidents, we may be sued for damages caused by an alleged failure to properly mark the locations of our pipelines and/or to properly maintain our pipelines. Depending upon the facts and circumstances of a particular incident, state and federal regulatory authorities may seek civil and/or criminal fines and penalties."
+     },
+     {
+      "heading": true,
+      "ord": 30,
+      "text": "General"
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "General",
+      "text": "As of December 31, 2016 and 2015, our total reserve for legal matters was $407 million and $463 million, respectively. The reserve primarily relates to various claims from regulatory proceedings arising in our products and natural gas pipeline segments and certain corporate matters."
+     },
+     {
+      "heading": true,
+      "ord": 32,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Environmental Matters",
+      "text": "We and our subsidiaries are subject to environmental cleanup and enforcement actions from time to time. In particular, CERCLA generally imposes joint and several liability for cleanup and enforcement costs on current and predecessor owners and operators of a site, among others, without regard to fault or the legality of the original conduct, subject to the right of a liable party to establish a \"reasonable basis\" for apportionment of costs. Our operations are also subject to federal, state and local laws and regulations relating to protection of the environment. Although we believe our operations are in substantial compliance with applicable environmental laws and regulations, risks of additional costs and liabilities are inherent in pipeline, terminal and CO2 field and oil field operations, and there can be no assurance that we will not incur significant costs and liabilities. Moreover, it is possible that other developments, such as increasingly stringent environmental laws, regulations and enforcement policies under the terms of authority of those laws, and claims for damages to property or persons resulting from our operations, could result in substantial costs and liabilities to us."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Environmental Matters",
+      "text": "We are currently involved in several governmental proceedings involving alleged violations of environmental and safety regulations, including alleged violations of the Risk Management Program and leak detection and repair requirements of the Clean Air Act. As we receive notices of non-compliance, we attempt to negotiate and settle such matters where appropriate. These alleged violations may result in fines and penalties, but we do not believe any such fines and penalties, individually or in the aggregate, will be material. We are also currently involved in several governmental proceedings involving groundwater and soil remediation efforts under administrative orders or related state remediation programs. We have established a reserve to address the costs associated with the cleanup."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Environmental Matters",
+      "text": "In addition, we are involved with and have been identified as a potentially responsible party in several federal and state superfund sites. Environmental reserves have been established for those sites where our contribution is probable and reasonably estimable. In addition, we are from time to time involved in civil proceedings relating to damages alleged to have occurred as a result of accidental leaks or spills of refined petroleum products, NGL, natural gas and CO2."
+     },
+     {
+      "heading": true,
+      "ord": 36,
+      "text": "Portland Harbor Superfund Site, Willamette River, Portland, Oregon"
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "Portland Harbor Superfund Site, Willamette River, Portland, Oregon",
+      "text": "In December 2000, the EPA issued General Notice letters to potentially responsible parties including GATX Terminals Corporation (n/k/a KMLT). At that time, GATX owned two liquids terminals along the lower reach of the Willamette River, an industrialized area known as Portland Harbor. Portland Harbor is listed on the National Priorities List and is designated as a Superfund Site under CERCLA. A group of potentially responsible parties formed what is known as the Lower Willamette Group (LWG), of which KMLT is a non-voting member and pays a minimal fee to be part of the group. The LWG agreed to conduct the remedial investigation and feasibility study (RI/FS) leading to the proposed remedy for cleanup of the Portland Harbor site. After a dispute with the EPA concerning certain provision of the FS, the parties agreed that the EPA would complete the FS and that the LWG may dispute the FS within 14 days of the publication of the proposed remedy for cleanup. EPA issued the FS and the Proposed Plan on June 8, 2016. The EPA's Proposed Plan included a combination of dredging, capping, and enhanced natural recovery. Comments on the FS and the Proposed Plan were submitted by the LWG and on our own behalf on September 7, 2016. On January 6, 2017, the EPA issued its Record of Decision (ROD) for the final cleanup plan. The final remedy is more stringent than the remedy proposed in the EPA's Proposed Plan. The estimated cost has increased from approximately $750 million to approximately $1.1 billion and active cleanup is now expected to take as long as 13 years to complete. KMLT and 90 other parties are involved in a non-judicial allocation process to determine each party's respective share of the cleanup costs. We are participating in the allocation process on behalf of KMLT and KMBT in connection with their current or former ownership or operation of four facilities located in Portland Harbor. Our share of responsibility for Portland Harbor Superfund Site costs will not be determined until the ongoing non-judicial allocation process is concluded in several years or a lawsuit is filed that results in a judicial decision allocating responsibility. Until the allocation process is completed, we are unable to reasonably estimate the extent of our liability for the costs related to the design of the proposed remedy and cleanup of the site."
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "Portland Harbor Superfund Site, Willamette River, Portland, Oregon",
+      "text": "Roosevelt Irrigation District v. Kinder Morgan G.P., Inc., Kinder Morgan Energy Partners, L.P. , U.S. District Court, Arizona"
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Portland Harbor Superfund Site, Willamette River, Portland, Oregon",
+      "text": "The Roosevelt Irrigation District sued KMGP, KMEP and others under CERCLA for alleged contamination of the water purveyor's wells. The First Amended Complaint sought $175 million in damages from approximately 70 defendants. On August 6, 2013 plaintiffs filed their Second Amended Complaint seeking monetary damages in unspecified amounts and reducing the number of defendants to 26 including KMEP and SFPP. The claims now presented against KMEP and SFPP are related to alleged releases from a specific parcel within the SFPP Phoenix Terminal and the alleged impact of such releases on water wells owned by the plaintiffs and located in the vicinity of the Terminal. We have filed an answer, general denial, and affirmative defenses in response to the Second Amended Complaint and fact discovery is proceeding."
+     },
+     {
+      "heading": true,
+      "ord": 40,
+      "text": "Mission Valley Terminal Lawsuit"
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "Mission Valley Terminal Lawsuit",
+      "text": "In August 2007, the City of San Diego, on its own behalf and purporting to act on behalf of the People of the State of California, filed a lawsuit against us and several affiliates seeking injunctive relief and unspecified damages allegedly resulting from hydrocarbon and methyl tertiary butyl ether (MTBE) impacted soils and groundwater beneath the City's stadium property in San Diego arising from historic operations at the Mission Valley terminal facility. The case was filed in the Superior Court of California, San Diego County and was removed in 2007 to the U.S. District Court, Southern District of California (Case No. 07CV1883WCAB). The City disclosed in discovery that it was seeking approximately $170 million in damages for alleged lost value/lost profit from the redevelopment of the City's property and alleged lost use of the water resources underlying the property. Later, in 2010, the City amended its initial disclosures to add claims for restoration of the site as well as a number of other claims that increased its claim for damages to approximately $365 million."
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "Mission Valley Terminal Lawsuit",
+      "text": "On November 29, 2012, the Court issued a Notice of Tentative Rulings on the parties' summary adjudication motions. The Court tentatively granted our partial motions for summary judgment on the City's claims for water and real estate damages and the State's claims for violations of California Business and Professions Code § 17200, tentatively denied the City's motion for summary judgment on its claims of liability for nuisance and trespass, and tentatively granted our cross motion for summary judgment on such claims. On January 25, 2013, the Court rendered judgment in favor of all defendants on all claims asserted by the City."
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "Mission Valley Terminal Lawsuit",
+      "text": "On February 20, 2013, the City of San Diego filed a notice of appeal to the U.S. Court of Appeals for the Ninth Circuit. On May 21, 2015, the Court of Appeals issued a memorandum decision which affirmed the District Court's summary judgment in our favor with respect to the City's claim under California Safe Drinking Water and Toxic Enforcement Act, but reversed both the District Court's summary judgment decision in our favor on the City's remaining claims and the District Court's decision to exclude the City's expert testimony. The Court of Appeals issued a mandate returning the case to the U.S. District Court."
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "Mission Valley Terminal Lawsuit",
+      "text": "On June 17, 2016, the parties entered into a settlement resolving all claims related to the historical contamination at the City's stadium property. The settlement provides for a $20 million payment to the City, a waiver and release by the City of all claims which were asserted or could have been asserted in the litigation, and an agreement by defendants to indemnify the City for additional, incremental costs, if any, incurred by the City in the redevelopment of the stadium property or the development of groundwater beneath the stadium property, that would not have been incurred but for the historical releases from the Mission Valley Terminal. By Order dated June 17, 2016, the District Court granted dismissal of the litigation."
+     },
+     {
+      "heading": false,
+      "ord": 45,
+      "subheading": "Mission Valley Terminal Lawsuit",
+      "text": "This site remains under the regulatory oversight and order of the California Regional Water Quality Control Board (RWQCB). SFPP completed the soil and groundwater remediation at the City of San Diego's stadium property site and conducted quarterly sampling and monitoring through 2015 as part of the compliance evaluation required by the RWQCB. The RWQCB issued a notice of no further action with respect to the stadium property site on May 4, 2016. SFPP's remediation effort is now focused on its adjacent Mission Valley Terminal site."
+     },
+     {
+      "heading": true,
+      "ord": 46,
+      "text": "Uranium Mines in Vicinity of Cameron, Arizona"
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "Uranium Mines in Vicinity of Cameron, Arizona",
+      "text": "In the 1950s and 1960s, Rare Metals Inc., a historical subsidiary of EPNG, mined approximately twenty uranium mines in the vicinity of Cameron, Arizona, many of which are located on the Navajo Indian Reservation. The mining activities were in response to numerous incentives provided to industry by the U.S. to locate and produce domestic sources of uranium to support the Cold War-era nuclear weapons program. In May 2012, EPNG received a general notice letter from the EPA notifying EPNG of the EPA's investigation of certain sites and its determination that the EPA considers EPNG to be a potentially responsible party within the meaning of CERCLA. In August 2013, EPNG and the EPA entered into an Administrative Order on Consent and Scope of Work pursuant to which EPNG is conducting a radiological assessment of the surface of the mines. On September 3, 2014, EPNG filed a complaint in the U.S. District Court for the District of Arizona (Case No. 3:14-08165-DGC) seeking cost recovery and contribution from the applicable federal government agencies toward the cost of environmental activities associated with the mines, given the pervasive control of such federal agencies over all aspects of the nuclear weapons program. Defendants filed an answer and counterclaims seeking contribution and recovery of response costs allegedly incurred by the federal agencies in investigating uranium impacts on the Navajo Reservation. The counterclaim of defendant EPA has been settled, and no viable claims for reimbursement by the other defendants are known to exist."
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "Uranium Mines in Vicinity of Cameron, Arizona",
+      "text": "Lower Passaic River Study Area of the Diamond Alkali Superfund Site, Essex, Hudson, Bergen and Passaic Counties, New Jersey"
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "Uranium Mines in Vicinity of Cameron, Arizona",
+      "text": "EPEC Polymers, Inc. (EPEC Polymers) and EPEC Oil Company Liquidating Trust (EPEC Oil Trust), former El Paso Corporation entities now owned by KMI, are involved in an administrative action under CERCLA known as the Lower Passaic River Study Area Superfund Site (Site) concerning the lower 17-mile stretch of the Passaic River. It has been alleged that EPEC Polymers and EPEC Oil Trust may be potentially responsible parties (PRPs) under CERCLA based on prior ownership and/or operation of properties located along the relevant section of the Passaic River. EPEC Polymers and EPEC Oil Trust entered into two Administrative Orders on Consent (AOCs) which obligate them to investigate and characterize contamination at the Site. They are also part of a joint defense group (JDG) of approximately 70 cooperating parties which have entered into AOCs and are directing and funding the work required by the EPA. Under the first AOC, draft remedial investigation and feasibility studies (RI/FS) of the Site were submitted to the EPA in 2015, and comments from the EPA remain pending. Under the second AOC, the JDG members conducted a CERCLA removal action at the Passaic River Mile 10.9, and the group is currently conducting EPA-directed post-remedy monitoring in the removal area. We have established a reserve for the anticipated cost of compliance with the AOCs."
+     },
+     {
+      "heading": false,
+      "ord": 50,
+      "subheading": "Uranium Mines in Vicinity of Cameron, Arizona",
+      "text": "On April 11, 2014, the EPA announced the issuance of its Focused Feasibility Study (FFS) for the lower eight miles of the Passaic River Study Area, and its proposed plan for remedial alternatives to address the dioxin sediment contamination from the mouth of Newark Bay to River Mile 8.3. The EPA estimates the cost for the alternatives will range from $365 million to $3.2 billion. The EPA's preferred alternative would involve dredging the river bank-to-bank and installing an engineered cap at an estimated cost of $1.7 billion. On March 4, 2016, the EPA issued its ROD for the lower 8.3 miles of the Passaic River Study area. The final cleanup plan in the ROD is substantially similar to the EPA's preferred alternative announced on April 11, 2014. On October 5, 2016, the EPA entered into an AOC with one member of the PRP group requiring such member to spend $165 million to perform engineering and design work necessary to begin the cleanup of the lower 8.3 miles of the Passaic River. The design work is expected to take four years to complete and the cleanup is expected to take six years to complete."
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "Uranium Mines in Vicinity of Cameron, Arizona",
+      "text": "In addition to the AOC with one member of the PRP group described above, the EPA has notified over 80 other PRPs, including EPEC Polymers and EPEC Oil Trust (the Notice), that the EPA intends to pursue additional agreements with other \"major PRPs\" and initiate negotiations over cash buyouts with parties whom the EPA does not consider \"major PRPs.\" The Notice creates significant uncertainty as to the implementation and associated costs of the remedy set forth in the FFS and ROD, and provides no guidance as to the EPA's definition of a \"major PRP\" or the potential amount or range of cash buyouts. There is also uncertainty as to the impact of the RI/FS that the CPG is currently preparing for portions of the Site. The draft RI/FS was submitted by the CPG earlier in 2015 and proposes a different remedy than the FFS announced by the EPA. Therefore, the scope of potential EPA claims for the lower eight miles of the Passaic River is not reasonably estimable at this time."
+     },
+     {
+      "heading": true,
+      "ord": 52,
+      "text": "Southeast Louisiana Flood Protection Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 53,
+      "subheading": "Southeast Louisiana Flood Protection Litigation",
+      "text": "On July 24, 2013, the Board of Commissioners of the Southeast Louisiana Flood Protection Authority - East (SLFPA) filed a petition for damages and injunctive relief in state district court for Orleans Parish, Louisiana (Case No. 13-6911) against TGP, SNG and approximately 100 other energy companies, alleging that defendants' drilling, dredging, pipeline and industrial operations since the 1930's have caused direct land loss and increased erosion and submergence resulting in alleged increased storm surge risk, increased flood protection costs and unspecified damages to the plaintiff. The SLFPA asserts claims for negligence, strict liability, public nuisance, private nuisance, and breach of contract. Among other relief, the petition seeks unspecified monetary damages, attorney fees, interest, and injunctive relief in the form of abatement and restoration of the alleged coastal land loss including but not limited to backfilling and re-vegetation of canals, wetlands and reef creation, land bridge construction, hydrologic restoration, shoreline protection, structural protection, and bank stabilization. On August 13, 2013, the suit was removed to the U.S. District Court for the Eastern District of Louisiana. On February 13, 2015, the Court granted defendants' motion to dismiss the suit for failure to state a claim, and issued an order dismissing the SLFPA's claims with prejudice. The SLFPA filed a notice of appeal on February 20, 2015. The U.S. Court of Appeals for the Fifth Circuit heard oral argument on February 29, 2016 and we await the Court's decision."
+     },
+     {
+      "heading": true,
+      "ord": 54,
+      "text": "Plaquemines Parish Louisiana Coastal Zone Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 55,
+      "subheading": "Plaquemines Parish Louisiana Coastal Zone Litigation",
+      "text": "On November 8, 2013, the Parish of Plaquemines, Louisiana filed a petition for damages in the state district court for Plaquemines Parish, Louisiana (Docket No. 60-999) against TGP and 17 other energy companies, alleging that defendants' oil and gas exploration, production and transportation operations in the Bastian Bay, Buras, Empire and Fort Jackson oil and gas fields of Plaquemines Parish caused substantial damage to the coastal waters and nearby lands (Coastal Zone) within the Parish, including the erosion of marshes and the discharge of oil waste and other pollutants which detrimentally affected the quality of state waters and plant and animal life, in violation of the State and Local Coastal Resources Management Act of 1978 (Coastal Zone Management Act). As a result of such alleged violations of the Coastal Zone Management Act, Plaquemines Parish seeks, among other relief, unspecified monetary relief, attorney fees, interest, and payment of costs necessary to restore the allegedly affected Coastal Zone to its original condition, including costs to clear, vegetate and detoxify the Coastal Zone. In connection with this suit, TGP has made two tenders for defense and indemnity: (1) to Anadarko, as successor to the entity that purchased TGP's oil and gas assets in Bastian Bay, and (2) to Kinetica, which purchased TGP's pipeline assets in Bastian Bay in 2013. Anadarko has accepted TGP's tender (limited to oil and gas assets), and Kinetica rejected TGP's tender. TGP responded to Kinetica by reasserting TGP's demand for defense and indemnity and reserving its rights. On November 12, 2015, the Plaquemines Parish Council adopted a resolution directing its legal counsel in all its Coastal Zone cases to take all actions necessary to cause the dismissal of all such cases. On April 14, 2016, following interventions in the suit by the Louisiana Department of Natural Resources and Attorney General, the Parish Council passed a resolution rescinding its November 12, 2015 resolution that had directed its counsel to dismiss the suit. We intend to continue to vigorously defend the suit."
+     },
+     {
+      "heading": true,
+      "ord": 56,
+      "text": "Vermilion Parish Louisiana Coastal Zone Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 57,
+      "subheading": "Vermilion Parish Louisiana Coastal Zone Litigation",
+      "text": "On July 28, 2016, the District Attorney for the 15th Judicial District of Louisiana, purporting to act on behalf of Vermilion Parish and the State of Louisiana, filed suit in the state district court for Vermilion Parish, Louisiana against TGP and 52 other energy companies, alleging that the defendants' oil and gas and transportation operations associated with the development of several fields in Vermilion Parish (Operational Areas) were conducted in violation of the Coastal Zone Management Act. The suit alleges such operations caused substantial damage to the coastal waters and nearby lands (Coastal Zone) of Vermilion Parish, resulting in the release of pollutants and contaminants into the environment, improper discharge of oil field wastes, the improper use of waste pits and failure to close such pits, and the dredging of canals, which resulted in degradation of the Operational Areas, including erosion of marshes and degradation of terrestrial and aquatic life therein. As a result of such alleged violations of the Coastal Zone Management Act, the suit seeks a judgment against the defendants awarding all appropriate damages, the payment of costs to clear, revegetate, detoxify and otherwise restore the Vermilion Parish Coastal Zone, actual restoration of the affected Coastal Zone to its original condition, and reasonable costs and attorney fees. On September 2, 2016, the case was removed to the United States District Court for the Western District of Louisiana. On September 20, 2016, the plaintiffs filed a motion to remand the case back to the state district court. A hearing on this motion has been continued until a decision has been reached by the U.S. Court of Appeals for the Fifth Circuit in the Southeast Louisiana Flood Protection Litigation discussed above."
+     },
+     {
+      "heading": true,
+      "ord": 58,
+      "text": "Vintage Assets, Inc. Coastal Erosion Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 59,
+      "subheading": "Vintage Assets, Inc. Coastal Erosion Litigation",
+      "text": "On December 18, 2015, Vintage Assets, Inc. filed a petition in the 25th Judicial District Court for Plaquemines Parish, Louisiana alleging that its 5,000 acre property is composed of coastal wetlands, and that SNG, TGP, and certain other defendants failed to maintain pipeline canals and banks, causing widening of the canals, land loss, and damage to the ecology and hydrology of the marsh, in breach of right of way agreements, prudent operating practices, and Louisiana law. The suit also claims that defendants' alleged failure to maintain pipeline canals and banks constitutes negligence and has resulted in encroachment of the canals, constituting trespass. The suit seeks in excess of $80 million in money damages, including recovery of litigation costs, damages for trespass, and money damages associated with an alleged loss of natural resources and projected reconstruction cost of replacing or restoring wetlands. The suit was removed to the U.S. District Court for the Eastern District of Louisiana. The SNG assets at issue were sold to Highpoint Gas Transmission, LLC in 2011, which was subsequently purchased by American Midstream Partners, LP. In response to SNG's demand for defense and indemnity, American Midstream Partners agreed to pay 50% of joint defense costs and expenses, with a percentage of indemnity to be determined upon final resolution of the suit. On October 20, 2016, plaintiffs filed an amended complaint naming Highpoint Gas Transmission, LLC as an additional defendant. A non-jury trial is scheduled to begin on September 11, 2017 and we intend to vigorously defend the suit."
+     },
+     {
+      "heading": true,
+      "ord": 60,
+      "text": "General"
+     },
+     {
+      "heading": false,
+      "ord": 61,
+      "subheading": "General",
+      "text": "Although it is not possible to predict the ultimate outcomes, we believe that the resolution of the environmental matters set forth in this note, and other matters to which we and our subsidiaries are a party, will not have a material adverse effect on our business, financial position, results of operations or cash flows. As of December 31, 2016 and 2015, we have accrued a total reserve for environmental liabilities in the amount of $302 million and $284 million, respectively. In addition, as of December 31, 2016 and 2015, we have recorded a receivable of $13 million for expected cost recoveries that have been deemed probable."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "17. Litigation, Environmental and Other Contingencies",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630717000008/kmi-2016x10k.htm"
+ },
+ "terms_not_found": [
+  "$175000",
+  "$570000",
+  "570",
+  "breeze",
+  "nov",
+  "padep",
+  "pennsylvania",
+  "philadelphia",
+  "point"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "Pennsylvania DEP",
+  "filings_with_mention": 1,
+  "first_mention": {
+   "accession": "0001506307-16-000072",
+   "filed_date": "2016-02-16",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "On August 7, 2015, KMLT's Philadelphia Terminal received a Notice of Violation (NOV) from the Pennsylvania Department of Environmental Protection (PADEP) related to an alleged ethanol release from an above ground storage tank at the facility. The NOV alleged a failure to investigate and confirm a suspected release within the regulatory time period and failure of emergency containment to contain a release from a tank. On July 30, 2015, KMLT's Point Breeze Terminal received a NOV from the PADEP relating to an alleged violation of a regulatory requirement to remove storm water from the emergency containment areas surrounding above ground storage tanks at the facility prior to capacity of containment being reduced by ten percent (10%) or more. Following an informal administrative hearing with the PADEP on October 14, 2015 with respect to both matters, the NOV related to the Philadelphia Terminal was settled for $570,000 and the NOV related to the Point Breeze Terminal was settled for $175,000.",
+   "paragraph_id": "par_7017f1f2bf5cb2a3",
+   "paragraph_text": "On August 7, 2015, KMLT's Philadelphia Terminal received a Notice of Violation (NOV) from the Pennsylvania Department of Environmental Protection (PADEP) related to an alleged ethanol release from an above ground storage tank at the facility. The NOV alleged a failure to investigate and confirm a suspected release within the regulatory time period and failure of emergency containment to contain a release from a tank. On July 30, 2015, KMLT's Point Breeze Terminal received a NOV from the PADEP relating to an alleged violation of a regulatory requirement to remove storm water from the emergency containment areas surrounding above ground storage tanks at the facility prior to capacity of containment being reduced by ten percent (10%) or more. Following an informal administrative hearing with the PADEP on October 14, 2015 with respect to both matters, the NOV related to the Philadelphia Terminal was settled for $570,000 and the NOV related to the Point Breeze Terminal was settled for $175,000.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630716000072/kmi-2015x10k.htm"
+  },
+  "id": "inq_cb3868eacd46e734",
+  "last_mention": [
+   {
+    "accession": "0001506307-16-000072",
+    "filed_date": "2016-02-16",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "On August 7, 2015, KMLT's Philadelphia Terminal received a Notice of Violation (NOV) from the Pennsylvania Department of Environmental Protection (PADEP) related to an alleged ethanol release from an above ground storage tank at the facility. The NOV alleged a failure to investigate and confirm a suspected release within the regulatory time period and failure of emergency containment to contain a release from a tank. On July 30, 2015, KMLT's Point Breeze Terminal received a NOV from the PADEP relating to an alleged violation of a regulatory requirement to remove storm water from the emergency containment areas surrounding above ground storage tanks at the facility prior to capacity of containment being reduced by ten percent (10%) or more. Following an informal administrative hearing with the PADEP on October 14, 2015 with respect to both matters, the NOV related to the Philadelphia Terminal was settled for $570,000 and the NOV related to the Point Breeze Terminal was settled for $175,000.",
+    "paragraph_id": "par_7017f1f2bf5cb2a3",
+    "paragraph_text": "On August 7, 2015, KMLT's Philadelphia Terminal received a Notice of Violation (NOV) from the Pennsylvania Department of Environmental Protection (PADEP) related to an alleged ethanol release from an above ground storage tank at the facility. The NOV alleged a failure to investigate and confirm a suspected release within the regulatory time period and failure of emergency containment to contain a release from a tank. On July 30, 2015, KMLT's Point Breeze Terminal received a NOV from the PADEP relating to an alleged violation of a regulatory requirement to remove storm water from the emergency containment areas surrounding above ground storage tanks at the facility prior to capacity of containment being reduced by ten percent (10%) or more. Following an informal administrative hearing with the PADEP on October 14, 2015 with respect to both matters, the NOV related to the Philadelphia Terminal was settled for $570,000 and the NOV related to the Point Breeze Terminal was settled for $175,000.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630716000072/kmi-2015x10k.htm"
+   }
+  ],
+  "matter_type": "other",
+  "mentions": 1,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "PADEP: Philadelphia and Point Breeze terminal notices of violation"
+ },
+ "ticker": "KMI",
+ "truncated": false,
+ "verify_version": "1"
+}

@@ -1,0 +1,346 @@
+{
+ "cik": "0000033185",
+ "company_name": "EQUIFAX INC",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "In July 2023, we received a Civil Investigative Demand (a \"CID\") from the CFPB as part of its investigation into data accuracy and dispute handling at our Workforce Solutions business unit in order to determine whether we have followed the FCRA's requirements."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "We received a second CID from the CFPB in March 2024 and a third CID in August 2024 as part of the same investigation."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "cid"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "In July 2023, we received a Civil Investigative Demand (a \"CID\") from the CFPB as part of its investigation into data accuracy and dispute handling at our Workforce Solutions business unit in order to determine whether we have followed the FCRA's requirements."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "fcra"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 1,
+     "sentence": "Equifax has been named as a defendant in four related class action lawsuits pending in federal courts across the country concerning inquiry disputes on consumers' credit files."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "We will from time to time issue standby letters of credit, performance or surety bonds or other guarantees in the normal course of business."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 10,
+     "sentence": "The aggregate notional amount of all standby letters of credit, performance bonds and surety bonds is not material at December 31, 2025 and these instruments generally have a remaining maturity of one year or less."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Certain of our credit agreements include provisions which require us to make payments to preserve an expected economic return to the lenders if that economic return is diminished due to certain changes in law or regulations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "In certain of these credit agreements, we also bear the risk of certain changes in tax laws that would be subject to payments to non-U.S. lenders to withholding taxes."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "credit"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "fair"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "reporting"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "usis"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000033185-26-000010",
+  "filed_date": "2026-02-19",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 2161,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 7,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Antitrust Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Antitrust Litigation",
+      "text": "On May 28, 2024, a lawsuit alleging violations of certain antitrust laws in connection with our Workforce Solutions business unit was filed against us in the Eastern District of Pennsylvania. The complaint seeks certification of a class of all persons who purchased electronic verification of income and employment services from May 28, 2020 to present and unspecified monetary damages, costs and attorneys' fees. We dispute the allegations in the complaint and intend to defend against the claims."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "CFPB Matters"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "CFPB Matters",
+      "text": "In July 2023, we received a Civil Investigative Demand (a \"CID\") from the CFPB as part of its investigation into data accuracy and dispute handling at our Workforce Solutions business unit in order to determine whether we have followed the FCRA's requirements. We received a second CID from the CFPB in March 2024 and a third CID in August 2024 as part of the same investigation. The CIDs request the production of documents and answers to written questions. We are cooperating with the CFPB in its investigation and providing responses and information on an ongoing basis. At this time, we are unable to predict the outcome of the CFPB's investigation, including whether the investigation will result in any actions or proceedings against us."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "Other"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Other",
+      "text": "Equifax has been named as a defendant in various other legal actions, including administrative claims, regulatory matters, government investigations, class actions and other litigation arising in connection with our business. Some of the legal actions include claims for substantial compensatory or punitive damages or claims for indeterminate amounts of damages. We believe we have defenses to and, where appropriate, will contest many of these matters. Given the number of these matters, some are likely to result in adverse judgments, penalties, injunctions, fines or other relief. We may explore potential settlements before a case is taken through trial because of the uncertainty and risks inherent in the litigation process."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Other",
+      "text": "For information regarding our accounting for legal contingencies, see Note 6 of the Notes to Consolidated Financial Statements in Item 8 of this report."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 10639,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 23,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Legal Settlement"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Legal Settlement",
+      "text": "Equifax has been named as a defendant in four related class action lawsuits pending in federal courts across the country concerning inquiry disputes on consumers' credit files. In January 2026, Equifax and the plaintiffs' attorneys who filed the lawsuits reached an agreement in principle to settle the claims at issue on a nationwide and class-wide basis. The parties have filed a notice of settlement with one federal court and expect to provide the same notice in other pending lawsuits. If the final terms of a settlement agreement cannot be agreed upon, or if the settlement is not ultimately approved by the court, Equifax believes it has valid defenses to each of these actions and will continue to defend against them. We accrued an estimate of $30.0 million related to these matters in the fourth quarter of 2025, which represents our best estimate of the liability related to global settlement of these matters."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Data Processing, Outsourcing Services and Other Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Data Processing, Outsourcing Services and Other Agreements",
+      "text": "We have separate agreements with Google and others to outsource portions of our network and security infrastructure, computer data processing operations, applications development, business continuity and recovery services, help desk service and desktop support functions, operation of our voice and data networks, maintenance and related functions and to provide certain other administrative and operational services. The agreements expire between 2026 and 2033. The estimated aggregate minimum contractual obligation remaining under these agreements is approximately $1.1 billion as of December 31, 2025, with no future year's minimum contractual obligation expected to exceed approximately $507.4 million. Annual payment obligations in regard to these agreements vary due to factors such as the volume of data processed; changes in our servicing needs as a result of new product offerings, acquisitions or divestitures; the introduction of significant new technologies; foreign currency; or the general rate of inflation. In certain circumstances (e.g., a change in control or for our convenience), we may terminate these data processing and outsourcing agreements, and, in doing so, certain of these agreements require us to pay significant termination fees."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Data Processing, Outsourcing Services and Other Agreements",
+      "text": "Under our agreement with Google, we have agreed to purchase cloud platform services and cloud marketplace software and we have outsourced certain areas of our network and security infrastructure. The estimated future minimum contractual obligation under the agreement is approximately $656 million for the remaining term, with no individual year's minimum expected to exceed approximately $228 million. We may terminate certain portions of this agreement without penalty in the event that Google is in material breach of the terms of the agreement. During 2025, 2024 and 2023, we paid approximately $207 million, $198 million and $171 million, respectively, for these services."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Change in Control Agreements"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Change in Control Agreements",
+      "text": "In February 2019, we adopted the Equifax Inc. Change in Control Severance Plan (the \"CIC Plan\") for certain key executives. The CIC Plan does not apply to Mark W. Begor, our Chief Executive Officer, whose severance benefits in a change of control are contained in his employment agreement with the Company. The CIC Plan and Mr. Begor's agreement provide for, among other things, certain payments and benefits in the event of a qualifying termination of employment (i.e., termination of employment by the executive for \"good reason\" or termination of employment by the Company without \"cause,\" each as defined in the applicable document) following a change in control of the Company. In the event of a qualifying termination, the executive will become entitled to continuation of certain employee benefits for two years, as well as a lump sum severance payment, all of which differs by executive."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Change in Control Agreements",
+      "text": "Change in control events potentially triggering benefits under the CIC Plan and Mr. Begor's agreement would occur, subject to certain exceptions, if (1) any person acquires 20% or more of our voting stock; (2) upon a merger or other business combination, our shareholders receive less than two-thirds of the common stock and combined voting power of the new company; (3) members of the current Board of Directors ceasing to constitute a majority of the Board of Directors, except for new directors that are regularly elected; (4) we sell or otherwise dispose of all or substantially all of our assets; or (5) we liquidate or dissolve. If these change in control benefits had been triggered as of December 31, 2025, payments of approximately $36.0 million would have been made."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Change in Control Agreements",
+      "text": "Under the Company's existing employee stock benefit plans, upon a change in control, outstanding awards will continue to vest in accordance with the terms. However, if outstanding awards are not assumed or continued in the change in control transaction or if the executive incurs a qualifying termination in connection with the change in control, then all outstanding stock options and nonvested stock awards will vest. With respect to unvested performance based share awards dependent upon the Company's three-year relative total shareholder return, if at least one calendar year of performance during the performance period has been completed prior to the change in control event, the awards will be paid out based on the Company's performance at that time; otherwise the payout of shares will be at 100% of the target award. Under the Company's existing director stock benefit plans, upon a change in control, all outstanding nonvested stock awards will vest."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Guarantees"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Guarantees",
+      "text": "We will from time to time issue standby letters of credit, performance or surety bonds or other guarantees in the normal course of business. The aggregate notional amount of all standby letters of credit, performance bonds and surety bonds is not material at December 31, 2025 and these instruments generally have a remaining maturity of one year or less. We may issue other guarantees in the ordinary course of business. The maximum potential future payments we could be required to make under the guarantees is not material at December 31, 2025. We have agreed to guarantee the liabilities and performance obligations (some of which have limitations) of a certain debt collections and recovery management subsidiary under its commercial agreements. We cannot reasonably estimate our potential future payments under the guarantees and related provisions described above because we cannot predict when and under what circumstances these provisions may be triggered. We had no accruals related to guarantees on our Consolidated Balance Sheets at December 31, 2025."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "General Indemnifications"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "General Indemnifications",
+      "text": "Many of our commercial agreements contain commercially standard indemnification obligations related to tort, material breach or other liabilities that arise during the course of performance under the agreement. These indemnification obligations are typically mutual."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "General Indemnifications",
+      "text": "We are the lessee under many real estate leases. It is common in these commercial lease transactions for us, as the lessee, to agree to indemnify the lessor and other related third parties for tort, environmental and other liabilities that arise out of or relate to our use or occupancy of the leased premises. This type of indemnity would typically make us responsible to indemnified parties for liabilities arising out of the conduct of, among others, contractors, licensees and invitees at or in connection with the use or occupancy of the leased premises. This indemnity often extends to related liabilities arising from the negligence of the indemnified parties, but usually excludes any liabilities caused by either their sole or gross negligence and their willful misconduct."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "General Indemnifications",
+      "text": "Certain of our credit agreements include provisions which require us to make payments to preserve an expected economic return to the lenders if that economic return is diminished due to certain changes in law or regulations. In certain of these credit agreements, we also bear the risk of certain changes in tax laws that would be subject to payments to non-U.S. lenders to withholding taxes."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "General Indemnifications",
+      "text": "In conjunction with certain transactions, such as sales or purchases of operating assets or services in the ordinary course of business, or the disposition of certain assets or businesses, we sometimes provide routine indemnifications, the terms of which range in duration and sometimes are not limited."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "General Indemnifications",
+      "text": "The Company has entered into indemnification agreements with its directors and executive officers. Under these agreements, the Company has agreed to indemnify such individuals to the fullest extent permitted by law against liabilities that arise by reason of their status as directors or officers and to advance expenses incurred by such individuals in connection with the related legal proceedings. The Company maintains directors and officers liability insurance coverage to reduce its exposure to such obligations."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "General Indemnifications",
+      "text": "We cannot reasonably estimate our potential future payments under the indemnities and related provisions described above because we cannot predict when and under what circumstances these provisions may be triggered. We have no accrual related to indemnifications on our Consolidated Balance Sheets at December 31, 2025 and 2024."
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "Subsidiary Dividend and Fund Transfer Limitations"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Subsidiary Dividend and Fund Transfer Limitations",
+      "text": "The ability of some of our subsidiaries and associated companies to transfer funds to us is limited, in some cases, by certain restrictions imposed by foreign governments, which do not, individually or in the aggregate, materially limit our ability to service our indebtedness, meet our current obligations or pay dividends."
+     },
+     {
+      "heading": true,
+      "ord": 20,
+      "text": "Contingencies"
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Contingencies",
+      "text": "We are involved in legal and regulatory matters, government investigations, claims and litigation arising in the ordinary course of business. We periodically assess our exposure related to these matters based on the information which is available. We have recorded accruals in our Consolidated Financial Statements for those matters in which it is probable that we have incurred a loss and the amount of the loss, or range of loss, can be reasonably estimated. For certain of these matters, it is reasonably possible that we will incur losses, however it is not possible at this time to estimate the amount of loss or range of possible losses that might result from their resolution. The Company will continue to evaluate information as it becomes known and will record an estimate for losses at the time when it is both probable that a loss has been incurred and the amount of the loss is reasonably estimable."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Contingencies",
+      "text": "We accrue for unpaid legal fees for services performed to date."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/33185/000003318526000010/efx-20251231.htm"
+ },
+ "terms_not_found": [
+  "fair",
+  "reporting",
+  "usis"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "CFPB",
+  "filings_with_mention": 14,
+  "first_mention": {
+   "accession": "0000033185-22-000014",
+   "filed_date": "2022-02-24",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "In December 2021, we received a Civil Investigative Demand (a \"CID\") from the CFPB as part of its investigation into our consumer disputes process in order to determine whether we have followed the FCRA's requirements for the proper handling of consumer disputes. The CID requests the production of documents and answers to written questions. We are cooperating with the CFPB in its investigation and are in discussions with the CFPB regarding our response to the CID. At this time, we are unable to predict the outcome of this CFPB investigation, including whether the investigation will result in any action or proceeding against us.",
+   "paragraph_id": "par_e1b5aac998076a69",
+   "paragraph_text": "In December 2021, we received a Civil Investigative Demand (a \"CID\") from the CFPB as part of its investigation into our consumer disputes process in order to determine whether we have followed the FCRA's requirements for the proper handling of consumer disputes. The CID requests the production of documents and answers to written questions. We are cooperating with the CFPB in its investigation and are in discussions with the CFPB regarding our response to the CID. At this time, we are unable to predict the outcome of this CFPB investigation, including whether the investigation will result in any action or proceeding against us.",
+   "url": "https://www.sec.gov/Archives/edgar/data/33185/000003318522000014/efx-20211231.htm"
+  },
+  "id": "inq_12309daaa5c002b1",
+  "last_mention": [
+   {
+    "accession": "0000033185-25-000042",
+    "filed_date": "2025-04-22",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In December 2021, we received a Civil Investigative Demand (a \"CID\") from the Consumer Financial Protection Bureau (the \"CFPB\") as part of its investigation into our consumer disputes process at our USIS business unit in order to determine whether we have followed Fair Credit Reporting Act (\"FCRA\") requirements for the proper handling of consumer disputes. The CID requested the production of documents and answers to written questions.",
+    "paragraph_id": "par_35cd3c0e3638c7cc",
+    "paragraph_text": "In December 2021, we received a Civil Investigative Demand (a \"CID\") from the Consumer Financial Protection Bureau (the \"CFPB\") as part of its investigation into our consumer disputes process at our USIS business unit in order to determine whether we have followed Fair Credit Reporting Act (\"FCRA\") requirements for the proper handling of consumer disputes. The CID requested the production of documents and answers to written questions. In January 2023, the CFPB informed us that its enforcement division would be investigating our previously-disclosed coding issue identified within a legacy server environment in the U.S. that impacted how some credit scores were calculated during a three-week period in 2022. In January 2025, we entered into a consent order with the CFPB to settle the investigation into our consumer disputes process at our USIS business unit and the investigation into our previously-disclosed coding issue. The consent order resolved these investigations and required the payment of a civil money penalty of $15 million. As part of the settlement, the Company agreed to modify certain business practices.",
+    "url": "https://www.sec.gov/Archives/edgar/data/33185/000003318525000042/efx-20250331.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 17,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "CFPB: consumer disputes process CID"
+ },
+ "ticker": "EFX",
+ "truncated": false,
+ "verify_version": "1"
+}

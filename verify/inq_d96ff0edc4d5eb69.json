@@ -1,0 +1,823 @@
+{
+ "cik": "0001666700",
+ "company_name": "DuPont de Nemours, Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "GenX is a polymerization processing aid and a replacement for PFOA introduced by Historical EID which Chemours continues to manufacture at its Fayetteville Works facility in Bladen County, North Carolina."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "bladen"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "There are several actions pending in federal court against Historical EID and Chemours, relating to discharges of PFCs, including GenX, into the Cape Fear River."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "One of these actions is a consolidated putative class action that asserts claims for damages and other relief on behalf of putative classes of property owners and residents in areas near or who draw drinking water from the Cape Fear River."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "Another action is a consolidated action brought by various North Carolina water authorities, including the Cape Fear Public Utility Authority and Brunswick County, that seek actual and punitive damages as well as injunctive relief."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "cape"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "GenX is a polymerization processing aid and a replacement for PFOA introduced by Historical EID which Chemours continues to manufacture at its Fayetteville Works facility in Bladen County, North Carolina."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "Another action is a consolidated action brought by various North Carolina water authorities, including the Cape Fear Public Utility Authority and Brunswick County, that seek actual and punitive damages as well as injunctive relief."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "In addition, an action is pending in North Carolina state court on behalf of about 100 plaintiffs who own wells and property near the Fayetteville Works facility."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 34,
+     "sentence": "The majority of these cases have been transferred, or will be transferred, to a multi-district litigation docket in federal district court in South Carolina (the \"SC MDL\")."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "carolina"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "d:eastern north carolina"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 6,
+     "sentence": "DuPont, Denka, EPA, DOJ and DEQ are continuing these discussions, which include potential settlement options."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "On March 25, 2019, the New Jersey Department of Environmental Protection (\"NJDEP\") issued a Directive and Notice to Insurers to a number of companies, including Chemours, DowDuPont, Historical EID, and certain DuPont subsidiaries."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Related to the foregoing, at December 31, 2019, DuPont has recorded (i) a liability of $35 million (although it is reasonably possible that the ultimate cost could range up to $108 million above the amount accrued) for retained or assumed environmental liabilities, (ii) a liability of $3 million for retained or assumed litigation liabilities, and (iii) an indemnification liability related to legal and environmental matters of $58 million."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 3,
+     "sentence": "Meigs, Alabama Matter, Union Carbide Matter and Union Carbide - Seadrift, Texas and, with indemnity from DuPont and Corteva, the Sabine Plant, Orange Texas-EPA Multimedia Inspection."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Under the Separation and Distribution Agreement and the Letter Agreement between Corteva and DuPont, DDOB liabilities of Historical EID primarily related to Historical EID's agriculture business were allocated to or retained by Corteva and those primarily related to Historical EID's specialty products business were allocated to or retained by the Company."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Non-PFAS Stray Liabilities in excess of such specified amounts and any Non-PFAS Stray Liabilities not listed in the schedules to the Separation and Distribution Agreement or Letter Agreement are borne by Corteva and/or DuPont up to separate, aggregate thresholds of $200 million each to the extent Corteva or DuPont, as applicable, incurs an Indemnifiable Loss."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Once Corteva's or DuPont's $200 million threshold is met, the other would generally bear all Non-PFAS Stray Liabilities until meeting its $200 million threshold."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "After the respective $200 million thresholds are met, DuPont will bear 71 percent of such losses and Corteva will bear 29 percent of such losses."
+    }
+   ],
+   "sentences_with_term": 23,
+   "term": "dupont"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "GenX is a polymerization processing aid and a replacement for PFOA introduced by Historical EID which Chemours continues to manufacture at its Fayetteville Works facility in Bladen County, North Carolina."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "In addition, an action is pending in North Carolina state court on behalf of about 100 plaintiffs who own wells and property near the Fayetteville Works facility."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "fayetteville"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "There are several actions pending in federal court against Historical EID and Chemours, relating to discharges of PFCs, including GenX, into the Cape Fear River."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "One of these actions is a consolidated putative class action that asserts claims for damages and other relief on behalf of putative classes of property owners and residents in areas near or who draw drinking water from the Cape Fear River."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "Another action is a consolidated action brought by various North Carolina water authorities, including the Cape Fear Public Utility Authority and Brunswick County, that seek actual and punitive damages as well as injunctive relief."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "fear"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "There are several actions pending in federal court against Historical EID and Chemours, relating to discharges of PFCs, including GenX, into the Cape Fear River."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "GenX is a polymerization processing aid and a replacement for PFOA introduced by Historical EID which Chemours continues to manufacture at its Fayetteville Works facility in Bladen County, North Carolina."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "genx"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "GenX is a polymerization processing aid and a replacement for PFOA introduced by Historical EID which Chemours continues to manufacture at its Fayetteville Works facility in Bladen County, North Carolina."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "Another action is a consolidated action brought by various North Carolina water authorities, including the Cape Fear Public Utility Authority and Brunswick County, that seek actual and punitive damages as well as injunctive relief."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "In addition, an action is pending in North Carolina state court on behalf of about 100 plaintiffs who own wells and property near the Fayetteville Works facility."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "north"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "NJDEP's allegations relate to former operations of Historical EID involving poly- and perfluoroalkyl substances, (\"PFAS\"), including PFOA and PFOA- replacement products."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "* Generally, Corteva and the Company will each bear 50 percent of the first $300 million (up to $150 million each) for Indemnifiable Losses arising out of actions to the extent related to or resulting from the development, testing, manufacture or sale of per- or polyfluoroalkyl substances, which include collectively perfluorooctanoic acids and its salts (\"PFOA\"), perfluorooctanesulfonic acid (\"PFOS\") and perfluorinated chemicals and compounds (\"PFCs\") (all such substances, \"PFAS\" and such Stray Liabilities referred to as \"PFAS Stray Liabilities\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "In 2017, Historical EID and Chemours amended the Chemours Separation Agreement to provide for a limited sharing of potential future PFOA liabilities for a five-year period that began on July 6, 2017."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "The amended agreement provides that during that five-year period, Chemours will annually pay the first $25 million of future PFOA liabilities and, if that amount is exceeded, Historical EID will pay any excess amount up to the next $25 million, with Chemours annually bearing any excess liabilities above that amount."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "If Historical EID were required to pay PFOA liabilities pursuant to the amended agreement, fifty percent of such obligation would be borne by the Company in accordance with the Letter Agreement."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "In connection with the foregoing, the Company has not recorded or paid a PFOA liability."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "Historical EID is a party to legal proceedings relating to the use of PFOA and PFCs by its former Performance Chemicals segment."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "In 2004, Historical EID settled a West Virginia state court class action, Leach v. DuPont, which alleged that PFOA from Historical EID's former Washington Works facility had contaminated area drinking water supplies and affected the health of area residents."
+    }
+   ],
+   "sentences_with_term": 14,
+   "term": "pfoa"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "There are several actions pending in federal court against Historical EID and Chemours, relating to discharges of PFCs, including GenX, into the Cape Fear River."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "One of these actions is a consolidated putative class action that asserts claims for damages and other relief on behalf of putative classes of property owners and residents in areas near or who draw drinking water from the Cape Fear River."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "river"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 23,
+     "sentence": "In 2004, Historical EID settled a West Virginia state court class action, Leach v. DuPont, which alleged that PFOA from Historical EID's former Washington Works facility had contaminated area drinking water supplies and affected the health of area residents."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "GenX is a polymerization processing aid and a replacement for PFOA introduced by Historical EID which Chemours continues to manufacture at its Fayetteville Works facility in Bladen County, North Carolina."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "In addition, an action is pending in North Carolina state court on behalf of about 100 plaintiffs who own wells and property near the Fayetteville Works facility."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "works"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "On March 25, 2019, the New Jersey Department of Environmental Protection (\"NJDEP\") issued a Directive and Notice to Insurers to a number of companies, including Chemours, DowDuPont, Historical EID, and certain DuPont subsidiaries."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "Chemours Suit"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "On July 1, 2015, Historical EID completed the separation of Historical EID's Performance Chemicals segment through the spinoff of all the issued and outstanding stock of The Chemours Company (\"Chemours\") to holders of Historical EID common stock."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "In connection with the spin, Historical EID and Chemours entered into a Separation Agreement (as amended, the \"Chemours Separation Agreement\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Pursuant to the Chemours Separation Agreement, Chemours is obligated to indemnify Historical EID, including its current or former affiliates, against certain litigation, environmental and other liabilities that arose prior to the Chemours Separation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "In 2017, Historical EID and Chemours amended the Chemours Separation Agreement to provide for a limited sharing of potential future PFOA liabilities for a five-year period that began on July 6, 2017."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "The amended agreement provides that during that five-year period, Chemours will annually pay the first $25 million of future PFOA liabilities and, if that amount is exceeded, Historical EID will pay any excess amount up to the next $25 million, with Chemours annually bearing any excess liabilities above that amount."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "At the end of the five-year period, this limited sharing agreement will expire, and Chemours' indemnification obligations under the Chemours Separation Agreement will continue unchanged."
+    }
+   ],
+   "sentences_with_term": 27,
+   "term": "chemours"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 6,
+     "sentence": "Historical EID sold the neoprene business, including this manufacturing facility, to Denka in the fourth quarter of 2015."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 6,
+     "sentence": "Subsequent to this inspection, the U.S. Environmental Protection Agency (\"EPA)\", the U.S. Department of Justice (\"DOJ\"), the Louisiana Department of Environmental Quality (\"DEQ\"), the Company (originally through Historical EID), and Denka began discussions in the spring of 2017 relating to the inspection conclusions and allegations of noncompliance arising under the Clean Air Act, including leak detection and repair."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "On March 25, 2019, the New Jersey Department of Environmental Protection (\"NJDEP\") issued a Directive and Notice to Insurers to a number of companies, including Chemours, DowDuPont, Historical EID, and certain DuPont subsidiaries."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 8,
+     "sentence": "NJDEP's allegations relate to former operations of Historical EID involving poly- and perfluoroalkyl substances, (\"PFAS\"), including PFOA and PFOA- replacement products."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Liabilities associated with discontinued and/or divested operations and businesses of Historical Dow generally were allocated to or retained by Dow."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "The allocation of liabilities associated with the discontinued and/or divested operations and businesses of Historical EID is discussed below."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "Discontinued and/or Divested Operations and Businesses (\"DDOB\") Liabilities of Historical EID"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Under the Separation and Distribution Agreement and the Letter Agreement between Corteva and DuPont, DDOB liabilities of Historical EID primarily related to Historical EID's agriculture business were allocated to or retained by Corteva and those primarily related to Historical EID's specialty products business were allocated to or retained by the Company."
+    }
+   ],
+   "sentences_with_term": 34,
+   "term": "historical"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "* Generally, Corteva and the Company will each bear 50 percent of the first $300 million (up to $150 million each) for Indemnifiable Losses arising out of actions to the extent related to or resulting from the development, testing, manufacture or sale of per- or polyfluoroalkyl substances, which include collectively perfluorooctanoic acids and its salts (\"PFOA\"), perfluorooctanesulfonic acid (\"PFOS\") and perfluorinated chemicals and compounds (\"PFCs\") (all such substances, \"PFAS\" and such Stray Liabilities referred to as \"PFAS Stray Liabilities\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 18,
+     "sentence": "Historical EID is a party to legal proceedings relating to the use of PFOA and PFCs by its former Performance Chemicals segment."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "There are several actions pending in federal court against Historical EID and Chemours, relating to discharges of PFCs, including GenX, into the Cape Fear River."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "The plaintiffs seek damages for nuisance allegedly caused by releases of certain PFCs from the site."
+    }
+   ],
+   "sentences_with_term": 4,
+   "term": "pfcs"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001666700-20-000006",
+  "filed_date": "2020-02-14",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 2816,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 9,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The Company and its subsidiaries are subject to various litigation matters, including, but not limited to, product liability, patent infringement, antitrust claims, and claims for third party property damage or personal injury stemming from alleged environmental torts. Information regarding certain of these matters is set forth below and in Note 16 to the Consolidated Financial Statements, which also includes discussion of the allocation of liabilities in connection with the Distributions."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Litigation",
+      "text": "See Note 16 to the Consolidated Financial Statements."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Environmental Proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Environmental Proceedings",
+      "text": "The Company believes it is remote that the following matters will have a material impact on its financial position, liquidity or results of operations. The description is included per Regulation S-K, Item 103(5)(c) of the Securities Exchange Act of 1934."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Divested Neoprene Facility, La Place, Louisiana - EPA Compliance Inspection"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Divested Neoprene Facility, La Place, Louisiana - EPA Compliance Inspection",
+      "text": "In 2016, the EPA conducted a focused compliance investigation at the Denka Performance Elastomer LLC (\"Denka\") neoprene manufacturing facility in La Place, Louisiana. Historical EID sold the neoprene business, including this manufacturing facility, to Denka in the fourth quarter of 2015. Subsequent to this inspection, the U.S. Environmental Protection Agency (\"EPA)\", the U.S. Department of Justice (\"DOJ\"), the Louisiana Department of Environmental Quality (\"DEQ\"), the Company (originally through Historical EID), and Denka began discussions in the spring of 2017 relating to the inspection conclusions and allegations of noncompliance arising under the Clean Air Act, including leak detection and repair. DuPont, Denka, EPA, DOJ and DEQ are continuing these discussions, which include potential settlement options."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "New Jersey Directive PFAS"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "New Jersey Directive PFAS",
+      "text": "On March 25, 2019, the New Jersey Department of Environmental Protection (\"NJDEP\") issued a Directive and Notice to Insurers to a number of companies, including Chemours, DowDuPont, Historical EID, and certain DuPont subsidiaries. NJDEP's allegations relate to former operations of Historical EID involving poly- and perfluoroalkyl substances, (\"PFAS\"), including PFOA and PFOA- replacement products. The NJDEP seeks past and future costs of investigating, monitoring, testing, treating, and remediating New Jersey's drinking water and waste systems, private drinking water wells and natural resources including groundwater, surface water, soil, sediments and biota. The Directive seeks certain information as to future costs and information related to the historic uses of PFAS and replacement chemicals including \"information ranging from use and discharge of the chemicals through wastewater treatment plants, air emissions, and sales of products containing the chemicals to current development, manufacture, use and release of newer chemicals in the state.\""
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 21940,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 49,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Litigation and Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Litigation and Environmental Matters",
+      "text": "As of December 31, 2019, the Company had recorded liabilities of $20 million associated with litigation matters and $77 million associated with environmental matters. These recorded liabilities include the Company's indemnification obligations to each of Dow and Corteva."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Litigation and Environmental Matters",
+      "text": "Under the Separation and Distribution Agreement, liabilities, including cost and expenses, associated with litigation and environmental matters that primarily related to the materials science business, the agriculture business or the specialty products business were generally allocated to or retained by Dow, Corteva or the Company, respectively, through retention, assumption or indemnification. Related to the foregoing, at December 31, 2019, DuPont has recorded (i) a liability of $35 million (although it is reasonably possible that the ultimate cost could range up to $108 million above the amount accrued) for retained or assumed environmental liabilities, (ii) a liability of $3 million for retained or assumed litigation liabilities, and (iii) an indemnification liability related to legal and environmental matters of $58 million. Liabilities associated with discontinued and/or divested operations and businesses of Historical Dow generally were allocated to or retained by Dow. The allocation of liabilities associated with the discontinued and/or divested operations and businesses of Historical EID is discussed below."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Litigation and Environmental Matters",
+      "text": "The liabilities allocated to and assumed by Dow and Corteva are reflected as discontinued operations of the Company at December 31, 2018. Such liabilities assumed by Dow as of the consummation of the Dow Distribution on April 1, 2019 include the following: Asbestos-Related Matters of Union Carbide Corporation, Urethane Matters, Rocky Flats Matter, Dow Silicones Chapter 11 Related Matters, Midland Off-Site Environmental Matters, Dow Silicones Midland, Michigan, Freeport, Texas, Plaquemine, Louisiana and St. Charles, Louisiana Steam-Assisted Flares Matters, Freeport, Texas, Facility Matter, Mt. Meigs, Alabama Matter, Union Carbide Matter and Union Carbide - Seadrift, Texas and, with indemnity from DuPont and Corteva, the Sabine Plant, Orange Texas-EPA Multimedia Inspection. Such liabilities assumed by Corteva as of the consummation of the Corteva Distribution on June 1, 2019, include the following: La Porte Plant, La Porte, Texas - Crop Protection-Release Incident Investigation and La Porte Plant, La Porte, Texas - EPA Multimedia Inspection."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Litigation and Environmental Matters",
+      "text": "Discontinued and/or Divested Operations and Businesses (\"DDOB\") Liabilities of Historical EID"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Litigation and Environmental Matters",
+      "text": "Under the Separation and Distribution Agreement and the Letter Agreement between Corteva and DuPont, DDOB liabilities of Historical EID primarily related to Historical EID's agriculture business were allocated to or retained by Corteva and those primarily related to Historical EID's specialty products business were allocated to or retained by the Company. Historical EID DDOB liabilities not primarily related to Historical EID's agriculture business or specialty products business (\"Stray Liabilities\"), are allocated as follows"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Litigation and Environmental Matters",
+      "text": "* Generally, indemnifiable losses as defined in the Separation and Distribution Agreement, (\"Indemnifiable Losses\") for Stray Liabilities, to the extent they do not arise out of actions related to or resulting from the development, testing, manufacture or sale of PFAS, defined below, (\"Non-PFAS Stray Liabilities\") that are known as of April 1, 2019 are borne by Corteva up to a specified amount set forth in the schedules to the Separation and Distribution Agreement and/or Letter Agreement. Non-PFAS Stray Liabilities in excess of such specified amounts and any Non-PFAS Stray Liabilities not listed in the schedules to the Separation and Distribution Agreement or Letter Agreement are borne by Corteva and/or DuPont up to separate, aggregate thresholds of $200 million each to the extent Corteva or DuPont, as applicable, incurs an Indemnifiable Loss. Once Corteva's or DuPont's $200 million threshold is met, the other would generally bear all Non-PFAS Stray Liabilities until meeting its $200 million threshold. After the respective $200 million thresholds are met, DuPont will bear 71 percent of such losses and Corteva will bear 29 percent of such losses."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Litigation and Environmental Matters",
+      "text": "* Generally, Corteva and the Company will each bear 50 percent of the first $300 million (up to $150 million each) for Indemnifiable Losses arising out of actions to the extent related to or resulting from the development, testing, manufacture or sale of per- or polyfluoroalkyl substances, which include collectively perfluorooctanoic acids and its salts (\"PFOA\"), perfluorooctanesulfonic acid (\"PFOS\") and perfluorinated chemicals and compounds (\"PFCs\") (all such substances, \"PFAS\" and such Stray Liabilities referred to as \"PFAS Stray Liabilities\"). Indemnifiable Losses to the extent related to PFAS Stray Liabilities in excess of $300 million generally will be borne 71 percent by the Company and 29 percent by Corteva, unless either Corteva or DuPont has met its $200 million threshold. In that event, the other company would bear all PFAS Stray Liabilities until that company meets its $200 million threshold, at which point DuPont will bear 71 percent of such losses and Corteva will bear 29 percent of such losses."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Litigation and Environmental Matters",
+      "text": "* Indemnifiable Losses incurred by the companies in relation to PFAS Stray Liabilities up to $300 million (e.g., up to $150 million each) will be applied to each company's respective $200 million threshold."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Non-PFAS Stray Liabilities"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Non-PFAS Stray Liabilities",
+      "text": "While DuPont believes it is probable that it will incur a liability related to Non-PFAS Stray Liabilities, such liability is not reasonably estimable at December 31, 2019. Therefore, at December 31, 2019, DuPont has not recorded an accrual related to Non-PFAS Liabilities."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "PFAS Stray Liabilities"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "PFAS Stray Liabilities",
+      "text": "DuPont expects to continue to incur costs and expenses such as attorneys' fees and expenses and court costs in connection with the matters described below, which the Company will expense as incurred in accordance with its accounting policy for litigation matters."
+     },
+     {
+      "heading": true,
+      "ord": 13,
+      "text": "Chemours Suit"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Chemours Suit",
+      "text": "On July 1, 2015, Historical EID completed the separation of Historical EID's Performance Chemicals segment through the spinoff of all the issued and outstanding stock of The Chemours Company (\"Chemours\") to holders of Historical EID common stock. In connection with the spin, Historical EID and Chemours entered into a Separation Agreement (as amended, the \"Chemours Separation Agreement\"). Pursuant to the Chemours Separation Agreement, Chemours is obligated to indemnify Historical EID, including its current or former affiliates, against certain litigation, environmental and other liabilities that arose prior to the Chemours Separation. The term of this indemnification is generally indefinite and includes defense costs and expenses, as well as monetary and non-monetary settlements and judgments."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Chemours Suit",
+      "text": "In 2017, Historical EID and Chemours amended the Chemours Separation Agreement to provide for a limited sharing of potential future PFOA liabilities for a five-year period that began on July 6, 2017. The amended agreement provides that during that five-year period, Chemours will annually pay the first $25 million of future PFOA liabilities and, if that amount is exceeded, Historical EID will pay any excess amount up to the next $25 million, with Chemours annually bearing any excess liabilities above that amount. If Historical EID were required to pay PFOA liabilities pursuant to the amended agreement, fifty percent of such obligation would be borne by the Company in accordance with the Letter Agreement. In connection with the foregoing, the Company has not recorded or paid a PFOA liability. At the end of the five-year period, this limited sharing agreement will expire, and Chemours' indemnification obligations under the Chemours Separation Agreement will continue unchanged."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Chemours Suit",
+      "text": "On May 13, 2019, Chemours filed suit in the Delaware Court of Chancery against Historical EID, Corteva and the Company in an attempt to limit its responsibility for the litigation and environmental liabilities allocated to and assumed by Chemours under the Chemours Separation Agreement. Chemours is asking the court to rewrite the Chemours Separation Agreement by either limiting Chemours' liabilities or, alternatively, ordering the return to Chemours of all or a portion of a $3.91 billion dividend that Chemours paid to Historical EID, Chemours' then-sole-shareholder, just prior to the spin of Chemours. DuPont and Corteva, acting jointly, have filed a motion to dismiss the lawsuit for lack of subject matter jurisdiction and have initiated an arbitration of the dispute as required under the Chemours Separation Agreement. In December 2019, following argument, the Delaware Court of Chancery stayed arbitration pending resolution of the motion to dismiss. The court is expected to rule on the motion in the first quarter of 2020. Indemnifiable Losses related to the Chemours suit are PFAS Stray Liabilities subject to the sharing arrangement between DuPont and Corteva, described above. The Company believes the probability of a final unappealable judgment of liability with respect to the Chemours suit to be remote; the defendants continue to vigorously defend full indemnity rights as set forth in the Chemours Separation Agreement."
+     },
+     {
+      "heading": true,
+      "ord": 17,
+      "text": "PFAS Matters"
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "PFAS Matters",
+      "text": "Historical EID is a party to legal proceedings relating to the use of PFOA and PFCs by its former Performance Chemicals segment. Indemnifiable Losses related to PFAS liabilities allocated to and assumed by Chemours under the Chemours Separation Agreement generally are PFAS Stray Liabilities subject to the sharing arrangement between DuPont and Corteva, described above."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "PFAS Matters",
+      "text": "Generally, Chemours, with reservations, including as to alleged fraudulent conveyance and voidable transactions, is defending and indemnifying Historical EID in the PFAS Matters discussed below. Although Chemours has refused the tender of the Company's defense in the limited actions in which the Company has been named, DuPont believes it is remote that it will ultimately incur a liability in connection with these PFAS Matters."
+     },
+     {
+      "heading": true,
+      "ord": 20,
+      "text": "Personal Injury and Other PFAS Actions"
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Personal Injury and Other PFAS Actions",
+      "text": "DuPont, which was formed after the spinoff of Chemours, is not named in the personal injury and other PFAS actions discussed below."
+     },
+     {
+      "heading": true,
+      "ord": 22,
+      "text": "Personal Injury"
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Personal Injury",
+      "text": "In 2004, Historical EID settled a West Virginia state court class action, Leach v. DuPont, which alleged that PFOA from Historical EID's former Washington Works facility had contaminated area drinking water supplies and affected the health of area residents. Historical EID has residual liabilities under the Leach settlement related to providing PFOA water treatment to six area water districts and private well users and to fund, through an escrow account, up to $235 million for a medical monitoring program for eligible class members."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Personal Injury",
+      "text": "Members of the Leach class have standing to pursue personal injury claims for just six health conditions that an expert panel appointed under the Leach settlement reported in 2012 had a \"probable link\" (as defined in the settlement) with PFOA: pregnancy-induced hypertension, including preeclampsia; kidney cancer; testicular cancer; thyroid disease; ulcerative colitis; and diagnosed high cholesterol. In 2017, Chemours and Historical EID each paid $335 million to settle the multi-district litigation in the U.S. District Court for the Southern District of Ohio (\"Ohio MDL\"), thereby resolving claims of about 3,550 plaintiffs alleging injury from exposure to PFOA in drinking water. The 2017 settlement did not resolve claims of Leach class members who did not have claims in the Ohio MDL or whose claims are based on diseases first diagnosed after February 11, 2017. To date several dozen claims alleging personal injury, including kidney and testicular cancer claims, have been filed since the 2017 settlement. These claims are currently pending in the Ohio MDL. Trial of a kidney cancer claim and a testicular cancer claim began in the first quarter of 2020 and trial of additional cancer claims are scheduled to begin in June 2020."
+     },
+     {
+      "heading": true,
+      "ord": 25,
+      "text": "Natural Resource Damage Claims and Other Claims for Environmental Damages"
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Natural Resource Damage Claims and Other Claims for Environmental Damages",
+      "text": "In addition to the actions described above, there are about 100 cases alleging damages to natural resources, the environment and/or property as well as various other allegations. DuPont which is named in certain of these actions as discussed below, is increasingly named in suits filed since May 2019."
+     },
+     {
+      "heading": true,
+      "ord": 27,
+      "text": "Drinking Water"
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Drinking Water",
+      "text": "Since May 2017, a number of municipal water districts and state attorneys general have filed lawsuits against Historical EID, Chemours, 3M, and others, claiming contamination of public water systems by certain PFAS compounds. Such actions are currently pending in Ohio, Michigan, New Jersey, New Hampshire, New York, and Vermont. Generally, the states seek economic impact damages for alleged harm to natural resources, punitive damages, and present and future costs to cleanup contamination from certain PFAS compounds and to abate the alleged nuisance."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Drinking Water",
+      "text": "DuPont is a named party in the New Jersey suit related to its site in Parlin, New Jersey. In addition, the New Jersey Attorney General and New Jersey State Department of Environmental Protection filed two directives, one of which names DuPont. The directives seek information on the historical and current use of PFAS. DuPont is also a named party to the Vermont suit and the Michigan suit. The amended complaints in the New Jersey and Vermont cases and the complaint filed by Michigan include additional causes of action based on allegations that the transfer by Historical EID of certain PFAS liabilities to Chemours prior to spinning off Chemours resulted in a fraudulent conveyance or voidable transaction."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Drinking Water",
+      "text": "Lawsuits have been filed by residents and several water districts against Historical EID and Chemours in New York federal and state courts, including a putative class action, alleging exposure to PFOA from third-party defendant manufacturing operations and seeking compensatory, consequential and punitive damages, medical monitoring and attorneys' fees, expenses and interest."
+     },
+     {
+      "heading": true,
+      "ord": 31,
+      "text": "Other PFAS Actions"
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Other PFAS Actions",
+      "text": "There are several actions pending in federal court against Historical EID and Chemours, relating to discharges of PFCs, including GenX, into the Cape Fear River. GenX is a polymerization processing aid and a replacement for PFOA introduced by Historical EID which Chemours continues to manufacture at its Fayetteville Works facility in Bladen County, North Carolina. One of these actions is a consolidated putative class action that asserts claims for damages and other relief on behalf of putative classes of property owners and residents in areas near or who draw drinking water from the Cape Fear River. Another action is a consolidated action brought by various North Carolina water authorities, including the Cape Fear Public Utility Authority and Brunswick County, that seek actual and punitive damages as well as injunctive relief. In addition, an action is pending in North Carolina state court on behalf of about 100 plaintiffs who own wells and property near the Fayetteville Works facility. The plaintiffs seek damages for nuisance allegedly caused by releases of certain PFCs from the site."
+     },
+     {
+      "heading": true,
+      "ord": 33,
+      "text": "Aqueous Film Forming Foam"
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Aqueous Film Forming Foam",
+      "text": "As of January 2020, more than 200 cases have been filed in various federal and state courts alleging contamination of neighboring drinking and groundwater from the use of aqueous film forming foam to fight fires on military installations, air force bases, commercial airports and refineries. The majority of these cases have been transferred, or will be transferred, to a multi-district litigation docket in federal district court in South Carolina (the \"SC MDL\"). Historical EID and Chemours are named in about 150 of these cases, approximately 100 of which also name the Company. The number of cases filed that name as a defendant, the Company, among others including Historical EID and Chemours, has increased significantly since May 2019. In addition, most of these more recent cases were filed directly in the SC MDL and include allegations that exposure to PFAS caused kidney, testicular and other cancers principally in firefighters. 3M and several foam manufacturers are also named defendants in the SC MDL cases. The claims against Historical EID and Chemours involve alleged sales of PFOA and PFOS products to foam manufacturers, including 3M, who are also defendants in the SC MDL. Historical EID and the Company have never made or sold aqueous film forming foam, PFOS or PFOS containing products."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Aqueous Film Forming Foam",
+      "text": "Additionally, a case filed by a former firefighter is pending in the Southern District of Ohio seeking certification of a nationwide class of individuals who have detectable levels of PFAS in their blood serum. The suit was filed against 3M and several other defendants in addition to Chemours and Historical EID. The complaint specifically seeks, among other things, the creation of a \"PFAS Science Panel\" to study the effects of PFAS, but expressly states that the class does not seek compensatory damages for personal injuries. In February 2020, the court denied the defendants' motion to transfer this case to the SC MDL."
+     },
+     {
+      "heading": true,
+      "ord": 36,
+      "text": "Other Litigation Matters"
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "Other Litigation Matters",
+      "text": "In addition to the specific matters described above, the Company is party to other claims and lawsuits arising out of the normal course of business with respect to product liability, patent infringement, governmental regulation, contract and commercial litigation, and other actions. Certain of these actions may purport to be class actions and seek damages in very large amounts. It is the opinion of the Company's management that the possibility is remote that the aggregate of all such other claims and lawsuits will have a material adverse impact on the results of operations, financial condition and cash flows of the Company."
+     },
+     {
+      "heading": true,
+      "ord": 38,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 39,
+      "subheading": "Environmental Matters",
+      "text": "Accruals for environmental matters are recorded when it is probable that a liability has been incurred and the amount of the liability can be reasonably estimated based on current law and existing technologies. At December 31, 2019, the Company had accrued obligations of $77 million for probable environmental remediation and restoration costs, inclusive of $35 million retained and assumed following the Distributions and $42 million of indemnified liabilities. These obligations are included in \"Accrued and other current liabilities\" and \"Other noncurrent obligations\" in the Consolidated Balance Sheets. This is management's best estimate of the costs for remediation and restoration with respect to environmental matters for which the Company has accrued liabilities, although it is reasonably possible that the ultimate cost with respect to these particular matters could range up to $170 million above the amount accrued at December 31, 2019. Consequently, it is reasonably possible that environmental remediation and restoration costs in excess of amounts accrued could have a material impact on the Company's results of operations, financial condition and cash flows. Inherent uncertainties exist in these estimates primarily due to unknown conditions, changing governmental regulations and legal standards regarding liability, and emerging remediation technologies for handling site remediation and restoration. At December 31, 2018, the Company had accrued obligations of $51 million for probable environmental remediation and restoration costs."
+     },
+     {
+      "heading": false,
+      "ord": 40,
+      "subheading": "Environmental Matters",
+      "text": "Pursuant to the Separation and Distribution Agreement, the Company is required to indemnify certain clean-up responsibilities and associated remediation costs. The accrued environmental obligations of $77 million as of December 31, 2019 includes amount for which the Company indemnifies Dow and Corteva. At December 31, 2019, the Company has indemnified Dow and Corteva $8 million and $34 million, respectively."
+     },
+     {
+      "heading": true,
+      "ord": 41,
+      "text": "Guarantees"
+     },
+     {
+      "heading": true,
+      "ord": 42,
+      "text": "Obligations for Equity Affiliates & Others"
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "Obligations for Equity Affiliates & Others",
+      "text": "The Company has directly guaranteed various debt obligations under agreements with third parties related to equity affiliates and customers. At December 31, 2019 and December 31, 2018, the Company had directly guaranteed $187 million and $199 million, respectively, of such obligations. These amounts represent the maximum potential amount of future (undiscounted) payments that the Company could be required to make under the guarantees. The Company would be required to perform on these guarantees in the event of default by the guaranteed party."
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "Obligations for Equity Affiliates & Others",
+      "text": "The Company assesses the payment/performance risk by assigning default rates based on the duration of the guarantees. These default rates are assigned based on the external credit rating of the counterparty or through internal credit analysis and historical default history for counterparties that do not have published credit ratings. For counterparties without an external rating or available credit history, a cumulative average default rate is used."
+     },
+     {
+      "heading": false,
+      "ord": 45,
+      "subheading": "Obligations for Equity Affiliates & Others",
+      "text": "In certain cases, the Company has recourse to assets held as collateral, as well as personal guarantees from customers. Assuming liquidation, these assets are estimated to cover approximately 19 percent of the $22 million of guaranteed obligations of customers. The following table provides a summary of the final expiration year and maximum future payments for each type of guarantee:"
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "Obligations for Equity Affiliates & Others",
+      "text": "Guarantees at December 31, 2019 | Final Expiration Year | Maximum Future Payments\nIn millions\nObligations for customers 1:\nBank borrowings | 2020 | $ | 22\nObligations for non-consolidated affiliates2:\nBank borrowings | 2020 | 165\nTotal guarantees | $ | 187"
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "Obligations for Equity Affiliates & Others",
+      "text": "1. Existing guarantees for select customers, as part of contractual agreements. The terms of the guarantees are equivalent to the terms of the customer loans that are primarily made to finance customer invoices. Of the total maximum future payments, $22 million had terms less than a year."
+     },
+     {
+      "heading": false,
+      "ord": 48,
+      "subheading": "Obligations for Equity Affiliates & Others",
+      "text": "2. Existing guarantees for non-consolidated affiliates' liquidity needs in normal operations."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670020000006/dupont201910-k.htm"
+ },
+ "terms_not_found": [
+  "d:eastern north carolina"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "U.S. Attorney's Office, E.D.N.C.",
+  "filings_with_mention": 7,
+  "first_mention": {
+   "accession": "0001666700-17-000026",
+   "filed_date": "2017-11-06",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "In August 2017, the U.S. Attorney's Office for the Eastern District of North Carolina served DuPont with a subpoena for testimony and the production of documents to a grand jury. The subpoena seeks documents related to alleged discharges of PFOA and/or GenX, (the replacement product for PFOA) from the Fayetteville Works facility into the Cape Fear River in Bladen County, North Carolina.",
+   "paragraph_id": "par_ea74eee521904922",
+   "paragraph_text": "In August 2017, the U.S. Attorney's Office for the Eastern District of North Carolina served DuPont with a subpoena for testimony and the production of documents to a grand jury. The subpoena seeks documents related to alleged discharges of PFOA and/or GenX, (the replacement product for PFOA) from the Fayetteville Works facility into the Cape Fear River in Bladen County, North Carolina.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670017000026/dowdupont3q17093017.htm"
+  },
+  "id": "inq_d96ff0edc4d5eb69",
+  "last_mention": [
+   {
+    "accession": "0001666700-19-000019",
+    "filed_date": "2019-05-03",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In August 2017, the U.S. Attorney's Office for the Eastern District of North Carolina served Historical DuPont with a grand jury subpoena for testimony and documents related to these discharges. Historical DuPont was served with additional subpoenas relating to the same issue and in the second quarter of 2018, received a subpoena expanding the scope to any PFCs discharged from the Fayetteville Works facility into the Cape Fear River. It is possible that these ongoing inquiries and investigations, including the grand jury subpoena, could result in penalties or sanctions, or that additional litigation will be instituted against Chemours, Historical DuPont, or both.",
+    "paragraph_id": "par_1d0dfd427896f5cf",
+    "paragraph_text": "In August 2017, the U.S. Attorney's Office for the Eastern District of North Carolina served Historical DuPont with a grand jury subpoena for testimony and documents related to these discharges. Historical DuPont was served with additional subpoenas relating to the same issue and in the second quarter of 2018, received a subpoena expanding the scope to any PFCs discharged from the Fayetteville Works facility into the Cape Fear River. It is possible that these ongoing inquiries and investigations, including the grand jury subpoena, could result in penalties or sanctions, or that additional litigation will be instituted against Chemours, Historical DuPont, or both.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670019000019/dowdupont1q19033119.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 11,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "U.S. Attorney E.D.N.C.: Fayetteville Works discharges grand jury subpoena"
+ },
+ "ticker": "DD",
+ "truncated": false,
+ "verify_version": "1"
+}

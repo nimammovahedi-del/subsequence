@@ -1,0 +1,345 @@
+{
+ "cik": "0001489393",
+ "company_name": "LyondellBasell Industries N.V.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Item 103 of the SEC's Regulation S-K requires disclosure of certain environmental matters when a governmental authority is a party to the proceedings and the proceedings involve potential monetary sanctions that we reasonably believe could exceed $100,000."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "We reasonably believe that EPA Region V may assert a penalty demand in excess of $100,000."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "We reasonably believe that resolution of this matter will involve payment of a monetary sanction in excess of $100,000."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "$100000"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Item 103 of the SEC's Regulation S-K requires disclosure of certain environmental matters when a governmental authority is a party to the proceedings and the proceedings involve potential monetary sanctions that we reasonably believe could exceed $100,000."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "We reasonably believe that EPA Region V may assert a penalty demand in excess of $100,000."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "We reasonably believe that resolution of this matter will involve payment of a monetary sanction in excess of $100,000."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 4,
+     "sentence": "In March 2018, the Cologne, Germany local court issued a regulatory fine notice of €1,800,000 arising from a pipeline leak near our Wesseling, Germany facility."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 5,
+     "sentence": "In October 2019, IAG made a $225,000 civil penalty demand."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "000"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Item 103 of the SEC's Regulation S-K requires disclosure of certain environmental matters when a governmental authority is a party to the proceedings and the proceedings involve potential monetary sanctions that we reasonably believe could exceed $100,000."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "We reasonably believe that EPA Region V may assert a penalty demand in excess of $100,000."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "We reasonably believe that resolution of this matter will involve payment of a monetary sanction in excess of $100,000."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "100"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "In July 2014, we received a Clean Air Act section 114 information request regarding flares at four U.S. facilities."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "114"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "In July 2014, we received a Clean Air Act section 114 information request regarding flares at four U.S. facilities."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "air"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "charles"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "In July 2014, we received a Clean Air Act section 114 information request regarding flares at four U.S. facilities."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "clean"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "lake"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "louisiana"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001489393-20-000009",
+  "filed_date": "2020-02-20",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 2760,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 9,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Environmental Matters",
+      "text": "From time to time we and our joint ventures receive notices or inquiries from government entities regarding alleged violations of environmental laws and regulations pertaining to, among other things, the disposal, emission and storage of chemical and petroleum substances, including hazardous wastes. Item 103 of the SEC's Regulation S-K requires disclosure of certain environmental matters when a governmental authority is a party to the proceedings and the proceedings involve potential monetary sanctions that we reasonably believe could exceed $100,000. The matters below are disclosed solely pursuant to that requirement."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Environmental Matters",
+      "text": "In September 2013, the Environmental Protection Agency (\"EPA\") Region V issued a Notice and Finding of Violation alleging violations at our Morris, Illinois facility related to flaring activity. The Notice generally alleges failures to monitor steam usage and improper flare operations. We reasonably believe that EPA Region V may assert a penalty demand in excess of $100,000."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Environmental Matters",
+      "text": "The EPA has been conducting an enforcement initiative regarding flare emissions at petrochemical plants. In July 2014, we received a Clean Air Act section 114 information request regarding flares at four U.S. facilities. In response to the information we provided and subsequent discussions, the EPA and Department of Justice (the \"DOJ\") have indicated that they are seeking a consent decree that would require certain corrective measures. We reasonably believe that resolution of this matter will involve payment of a monetary sanction in excess of $100,000. We continue to work with the EPA and DOJ to resolve this matter."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Environmental Matters",
+      "text": "In March 2018, the Cologne, Germany local court issued a regulatory fine notice of €1,800,000 arising from a pipeline leak near our Wesseling, Germany facility. We expect the Cologne prosecutor to issue a corresponding payment request, which will resolve the matter."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Environmental Matters",
+      "text": "In September 2019, the Illinois Environmental Protection Agency referred three emission events that occurred at our Tuscoal facility in August and September 2018 to the Illinois Attorney General's Office (\"IAG\") for enforcement. In October 2019, IAG made a $225,000 civil penalty demand. The parties are currently engaged in settlement discussions."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Environmental Matters",
+      "text": "In November 2019, the Channelview facility received a Proposed Agreed Order from the Texas Commission on Environmental Quality alleging violations of leak detection and repair requirements, and assessing an administrative penalty in the amount of $279,336. We are currently engaged in discussions with the commission to resolve this matter."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Litigation and Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Litigation and Other Matters",
+      "text": "Information regarding our litigation and other legal proceedings can be found in Note 19 to the Consolidated Financial Statements."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings.",
+    "xref": null
+   },
+   {
+    "characters": 5228,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 11,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Commitments-We have various purchase commitments for materials, supplies and services incidental to the ordinary conduct of business, generally for quantities required for our businesses and at prevailing market prices. These commitments are designed to assure sources of supply and are not expected to be in excess of normal requirements. As of December 31, 2019, we had capital expenditure commitments which we incurred in our normal course of business, including commitments of approximately $449 million related to building our new PO/TBA plant on the Texas Gulf Coast."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "Financial Assurance Instruments-We have obtained letters of credit, performance and surety bonds and have issued financial and performance guarantees to support trade payables, potential liabilities and other obligations. Considering the frequency of claims made against the financial instruments we use to support our obligations, and the magnitude of those financial instruments in light of our current financial position, management does not expect that any claims against or draws on these instruments would have a material adverse effect on our Consolidated Financial Statements. We have not experienced any unmanageable difficulty in obtaining the required financial assurance instruments for our current operations."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Environmental Remediation-Our accrued liability for future environmental remediation costs at current and former plant sites and other remediation sites totaled $132 million and $90 million as of December 31, 2019 and 2018, respectively. At December 31, 2019, the accrued liabilities for individual sites range from less than $1 million to $17 million. The remediation expenditures are expected to occur over a number of years, and not concentrated in any single year. In our opinion, it is reasonably possible that losses in excess of the liabilities recorded may have been incurred. However, we cannot estimate any amount or range of such possible additional losses. New information about sites, new technology or future developments such as involvement in investigations by regulatory agencies, could require us to reassess our potential exposure related to environmental matters."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "The following table summarizes the activity in our accrued environmental liability included in \"Accrued liabilities\" and \"Other liabilities:\""
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "Year Ended December 31,\nMillions of dollars | 2019 | 2018\nBeginning balance | $ | 90 | $ | 102\nAdditional provisions | 44 | -\nChanges in estimates | 15 | 4\nAmounts paid | (16 | ) | (13 | )\nForeign exchange effects | (1 | ) | (3 | )\nEnding balance | $ | 132 | $ | 90"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "Additional provisions recognized during the year ended December 31, 2019 are primarily associated with our acquisition of A. Schulman in August 2018."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "Indemnification-We are parties to various indemnification arrangements, including arrangements entered into in connection with acquisitions, divestitures and the formation and dissolution of joint ventures. Pursuant to these arrangements, we provide indemnification to and/or receive indemnification from other parties in connection with liabilities that may arise in connection with the transactions and in connection with activities prior to completion of the transactions. These indemnification arrangements typically include provisions pertaining to third party claims relating to environmental and tax matters and various types of litigation. As of December 31, 2019, we had not accrued any significant amounts for our indemnification obligations, and we are not aware of other circumstances that would likely lead to significant future indemnification obligations. We cannot determine with certainty the potential amount of future payments under the indemnification arrangements until events arise that would trigger a liability under the arrangements."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "As part of our technology licensing contracts, we give indemnifications to our licensees for liabilities arising from possible patent infringement claims with respect to certain proprietary licensed technologies. Such indemnifications have a stated maximum amount and generally cover a period of 5 to 10 years."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "",
+      "text": "Legal Proceedings-We are subject to various lawsuits and claims, including but not limited to, matters involving contract disputes, environmental damages, personal injury and property damage. We vigorously defend ourselves and prosecute these matters as appropriate."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "",
+      "text": "Our legal organization applies its knowledge, experience and professional judgment to the specific characteristics of our cases, employing a litigation management process to manage and monitor legal proceedings in which we are a party. Our process facilitates the early evaluation and quantification of potential exposures in individual cases. This process also enables us to track those cases that have been scheduled for trial, mediation or other resolution. We regularly assesses the adequacy of legal accruals based on our professional judgment, experience and the information available regarding our cases."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "",
+      "text": "Based on a consideration of all relevant facts and circumstances, we do not believe the ultimate outcome of any currently pending lawsuit against us will have a material adverse effect upon our operations, financial condition or financial statements."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1489393/000148939320000009/a2019q410k.htm"
+ },
+ "terms_not_found": [
+  "charles",
+  "lake",
+  "louisiana"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "EPA",
+  "filings_with_mention": 1,
+  "first_mention": {
+   "accession": "0001489393-19-000022",
+   "filed_date": "2019-04-26",
+   "form": "10-Q",
+   "kind": "legal_proceedings",
+   "matter_text": "On July 17, 2018, our Lake Charles, Louisiana facility received a Clean Air Act Section 114 information request from U.S. Environmental Protection Agency Region VI relating to flare operations at the facility. On August 30, 2018, we provided our response. In March 2019, we met with Region VI to discuss potential violations and are currently engaged in settlement negotiations. We reasonably expect monetary penalties could exceed $100,000.",
+   "paragraph_id": "par_e11852dbf4d081c0",
+   "paragraph_text": "On July 17, 2018, our Lake Charles, Louisiana facility received a Clean Air Act Section 114 information request from U.S. Environmental Protection Agency Region VI relating to flare operations at the facility. On August 30, 2018, we provided our response. In March 2019, we met with Region VI to discuss potential violations and are currently engaged in settlement negotiations. We reasonably expect monetary penalties could exceed $100,000.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1489393/000148939319000022/a2019q110-qdocument.htm"
+  },
+  "id": "inq_05f447f3cbcdf815",
+  "last_mention": [
+   {
+    "accession": "0001489393-19-000022",
+    "filed_date": "2019-04-26",
+    "form": "10-Q",
+    "kind": "legal_proceedings",
+    "matter_text": "On July 17, 2018, our Lake Charles, Louisiana facility received a Clean Air Act Section 114 information request from U.S. Environmental Protection Agency Region VI relating to flare operations at the facility. On August 30, 2018, we provided our response. In March 2019, we met with Region VI to discuss potential violations and are currently engaged in settlement negotiations. We reasonably expect monetary penalties could exceed $100,000.",
+    "paragraph_id": "par_e11852dbf4d081c0",
+    "paragraph_text": "On July 17, 2018, our Lake Charles, Louisiana facility received a Clean Air Act Section 114 information request from U.S. Environmental Protection Agency Region VI relating to flare operations at the facility. On August 30, 2018, we provided our response. In March 2019, we met with Region VI to discuss potential violations and are currently engaged in settlement negotiations. We reasonably expect monetary penalties could exceed $100,000.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1489393/000148939319000022/a2019q110-qdocument.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 1,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "EPA Region VI: Lake Charles flare information request"
+ },
+ "ticker": "LYB",
+ "truncated": false,
+ "verify_version": "1"
+}

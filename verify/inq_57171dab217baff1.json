@@ -1,0 +1,908 @@
+{
+ "cik": "0000783325",
+ "company_name": "WEC ENERGY GROUP, INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "aquifer"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "dnr"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 0,
+     "sentence": "We and our subsidiaries have significant commitments and contingencies arising from our operations, including those related to unconditional purchase obligations, environmental matters, and enforcement and litigation matters."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Environmental Matters"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Consistent with other companies in the energy industry, we face significant ongoing environmental compliance and remediation obligations related to current and past operations."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Specific environmental issues affecting us include, but are not limited to, current and future regulation of air emissions such as SO2, NOx, fine particulates, mercury, and GHGs; water intake and discharges; management of coal combustion products such as fly ash; and remediation of impacted properties, including former manufactured gas plant sites."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "We have continued to pursue a proactive strategy to manage our environmental compliance obligations, including:"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 41,
+     "sentence": "In August 2014, the EPA issued a final regulation under Section 316(b) of the Clean Water Act that requires the location, design, construction, and capacity of cooling water intake structures at existing power plants reflect the BTA for minimizing adverse environmental impacts."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 50,
+     "sentence": "In January 2022, the Supreme Court granted certiorari in a case, Sackett v. Environmental Protection Agency, to evaluate the proper test for determining whether wetlands are WOTUS."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 54,
+     "sentence": "Our natural gas utilities are responsible for the environmental remediation of these sites, some of which are in the EPA Superfund Alternative Approach Program."
+    }
+   ],
+   "sentences_with_term": 9,
+   "term": "environmental"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "field"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Our electric utilities have obligations to distribute and sell electricity to their customers, and our natural gas utilities have obligations to distribute and sell natural gas to their customers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Payments Due By Period\n(in millions) | Date Contracts Extend Through | Total Amounts Committed | 2023 | 2024 | 2025 | 2026 | 2027 | Later Years\nElectric utility:\nNuclear | 2033 | $ | 6,829.1 | $ | 548.5 | $ | 600.3 | $ | 634.5 | $ | 681.6 | $ | 730.4 | $ | 3,633.8\nCoal supply and transportation | 2030 | 936.1 | 393.3 | 279.2 | 207.9 | 24.7 | 7.6 | 23.4\nPurchased power | 2051 | 256.2 | 63.4 | 54.2 | 47.8 | 44.2 | 19.6 | 27.0\nNatural gas utility:\nSupply and transportation | 2048 | 1,938.8 | 382.1 | 344.2 | 228.4 | 173.7 | 158.8 | 651.6\nNon-utility energy infrastructure:\nPurchased power | 2049 | 495.0 | 26.2 | 26.1 | 26.7 | 27.3 | 27.8 | 360.9\nNatural gas storage and transportation | 2048 | [TRUNCATED: 696 of 831 characters shown]"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Specific environmental issues affecting us include, but are not limited to, current and future regulation of air emissions such as SO2, NOx, fine particulates, mercury, and GHGs; water intake and discharges; management of coal combustion products such as fly ash; and remediation of impacted properties, including former manufactured gas plant sites."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "*the retirement of older coal-fired power plants and conversion to modern, efficient, natural gas generation, super-critical pulverized coal generation, and/or replacement with renewable generation;"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "*the remediation of former manufactured gas plant sites;"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "*the reduction of methane emissions across our natural gas distribution system by upgrading infrastructure; and"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "We note that, to the extent we use RICE engines for natural gas distribution operations, those engines may be subject to the emission limits and operational requirements of the rule beginning in 2026."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 34,
+     "sentence": "The EPA released proposed regulations for the Greenhouse Gas Reporting Rule, 40 CFR Part 98, in June 2022."
+    }
+   ],
+   "sentences_with_term": 21,
+   "term": "gas"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 25,
+     "sentence": "In June 2021, the EPA published its final action to revise the nonattainment area designations and/or boundaries for 13 counties associated with six nonattainment areas, including several in Illinois and Wisconsin."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "illinois"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "mahomet"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Although the results of these additional legal proceedings cannot be predicted with certainty, management believes, after consultation with legal counsel, that the ultimate resolution of these proceedings will not have a material impact on our financial statements."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Specific environmental issues affecting us include, but are not limited to, current and future regulation of air emissions such as SO2, NOx, fine particulates, mercury, and GHGs; water intake and discharges; management of coal combustion products such as fly ash; and remediation of impacted properties, including former manufactured gas plant sites."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 65,
+     "sentence": "Although we are unable to predict the outcome of these matters, management believes that appropriate reserves have been established and that final settlement of these actions will not have a material impact on our financial condition or results of operations."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "management"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "manlove"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Our electric utilities have obligations to distribute and sell electricity to their customers, and our natural gas utilities have obligations to distribute and sell natural gas to their customers."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Payments Due By Period\n(in millions) | Date Contracts Extend Through | Total Amounts Committed | 2023 | 2024 | 2025 | 2026 | 2027 | Later Years\nElectric utility:\nNuclear | 2033 | $ | 6,829.1 | $ | 548.5 | $ | 600.3 | $ | 634.5 | $ | 681.6 | $ | 730.4 | $ | 3,633.8\nCoal supply and transportation | 2030 | 936.1 | 393.3 | 279.2 | 207.9 | 24.7 | 7.6 | 23.4\nPurchased power | 2051 | 256.2 | 63.4 | 54.2 | 47.8 | 44.2 | 19.6 | 27.0\nNatural gas utility:\nSupply and transportation | 2048 | 1,938.8 | 382.1 | 344.2 | 228.4 | 173.7 | 158.8 | 651.6\nNon-utility energy infrastructure:\nPurchased power | 2049 | 495.0 | 26.2 | 26.1 | 26.7 | 27.3 | 27.8 | 360.9\nNatural gas storage and transportation | 2048 | [TRUNCATED: 696 of 831 characters shown]"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 13,
+     "sentence": "*the retirement of older coal-fired power plants and conversion to modern, efficient, natural gas generation, super-critical pulverized coal generation, and/or replacement with renewable generation;"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 16,
+     "sentence": "*the reduction of methane emissions across our natural gas distribution system by upgrading infrastructure; and"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 21,
+     "sentence": "We note that, to the extent we use RICE engines for natural gas distribution operations, those engines may be subject to the emission limits and operational requirements of the rule beginning in 2026."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 34,
+     "sentence": "The proposed revisions could impact the reporting required of our local natural gas distribution companies and underground natural gas storage facilities with updates to emission factors for equipment counts and increased disclosure for large release events."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 35,
+     "sentence": "Our ESG Progress Plan includes the retirement of older, fossil-fueled generation, to be replaced with zero-carbon-emitting renewables and clean natural gas-fueled generation."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 36,
+     "sentence": "We also continue to reduce methane emissions by improving our natural gas distribution system and have set a target across our natural gas distribution operations to achieve net-zero methane emissions by the end of 2030."
+    }
+   ],
+   "sentences_with_term": 11,
+   "term": "natural"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 68,
+     "sentence": "In November 2009, the EPA issued an NOV to WPS, which alleged violations of the CAA's New Source Review requirements relating to certain projects completed at the Weston and Pulliam power plants from 1994 to 2009."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 68,
+     "sentence": "WPS entered into a Consent Decree with the EPA resolving this NOV."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 70,
+     "sentence": "In December 2009, the EPA issued an NOV to Wisconsin Power and Light Company, the operator of the Columbia and Edgewater plants, and the other joint owners of these plants, including Madison Gas and Electric Company, WE (former co-owner of an Edgewater unit), and WPS."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 70,
+     "sentence": "The NOV alleged violations of the CAA's New Source Review requirements related to certain projects completed at those plants."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 70,
+     "sentence": "WPS, along with Wisconsin Power and Light Company, Madison Gas and Electric Company, and WE, entered into a Consent Decree with the EPA resolving this NOV."
+    }
+   ],
+   "sentences_with_term": 5,
+   "term": "nov"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "oil"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "pgl"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "*the protection of wetlands and waterways, biodiversity including threatened and endangered species, and cultural resources associated with utility construction projects;"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 50,
+     "sentence": "In January 2022, the Supreme Court granted certiorari in a case, Sackett v. Environmental Protection Agency, to evaluate the proper test for determining whether wetlands are WOTUS."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "protection"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "resource"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "*the protection of wetlands and waterways, biodiversity including threatened and endangered species, and cultural resources associated with utility construction projects;"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 61,
+     "sentence": "In 2005, Wisconsin enacted Act 141, which established a goal that 10% of all electricity consumed in Wisconsin be generated by renewable resources annually."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "resources"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Payments Due By Period\n(in millions) | Date Contracts Extend Through | Total Amounts Committed | 2023 | 2024 | 2025 | 2026 | 2027 | Later Years\nElectric utility:\nNuclear | 2033 | $ | 6,829.1 | $ | 548.5 | $ | 600.3 | $ | 634.5 | $ | 681.6 | $ | 730.4 | $ | 3,633.8\nCoal supply and transportation | 2030 | 936.1 | 393.3 | 279.2 | 207.9 | 24.7 | 7.6 | 23.4\nPurchased power | 2051 | 256.2 | 63.4 | 54.2 | 47.8 | 44.2 | 19.6 | 27.0\nNatural gas utility:\nSupply and transportation | 2048 | 1,938.8 | 382.1 | 344.2 | 228.4 | 173.7 | 158.8 | 651.6\nNon-utility energy infrastructure:\nPurchased power | 2049 | 495.0 | 26.2 | 26.1 | 26.7 | 27.3 | 27.8 | 360.9\nNatural gas storage and transportation | 2048 | [TRUNCATED: 696 of 831 characters shown]"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 34,
+     "sentence": "The proposed revisions could impact the reporting required of our local natural gas distribution companies and underground natural gas storage facilities with updates to emission factors for equipment counts and increased disclosure for large release events."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "storage"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 32,
+     "sentence": "In October 2021, the Supreme Court agreed to review the D.C. Circuit Court's ruling vacating the EPA's ACE rule and in June 2022, the Supreme Court issued its decision."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "agreed"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 3,
+     "sentence": "The plaintiffs allege that WEC Energy Group, members of its Board of Directors, and others breached their fiduciary duties with respect to the operation and oversight of the Employee Retirement Saving Plan (the \"Plan\") in violation of the Employee Retirement Income Security Act of 1974, as amended."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 26,
+     "sentence": "The amended regulations adopted the standard and incorporated by reference the federal air pollution monitoring requirements related to the standard."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "amended"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 43,
+     "sentence": "Existing technology at the PWGS may satisfy the BTA requirements; however, a final determination will not be made until the WPDES permit is renewed for this facility, which is expected in the first half of 2023."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 47,
+     "sentence": "The new NOPP deadline will be 90 days after publication in the Federal Register, which is anticipated during the first quarter of 2023."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "first"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "gmz"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "iepa"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 43,
+     "sentence": "We have received interim BTA determinations for PWGS, OCPP Units 5-8 and Weston Units 2, 3, and 4."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "interim"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000107815-23-000100",
+  "filed_date": "2023-02-23",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 1590,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 4,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The following should be read in conjunction with Note 24, Commitments and Contingencies, and Note 26, Regulatory Environment, in this report for additional information on material legal proceedings and matters related to us and our subsidiaries."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "In addition to those legal proceedings discussed in Note 24, Commitments and Contingencies, Note 26, Regulatory Environment, and below, we are currently, and from time to time, subject to claims and suits arising in the ordinary course of business. Although the results of these additional legal proceedings cannot be predicted with certainty, management believes, after consultation with legal counsel, that the ultimate resolution of these proceedings will not have a material impact on our financial statements."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Employee Retirement Savings Plan Matter"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Employee Retirement Savings Plan Matter",
+      "text": "In May 2022, a putative class action, Munt, et al. v. WEC Energy Group, Inc., et al., was filed in the United States District Court for the Eastern District of Wisconsin - Milwaukee Division. The plaintiffs allege that WEC Energy Group, members of its Board of Directors, and others breached their fiduciary duties with respect to the operation and oversight of the Employee Retirement Saving Plan (the \"Plan\") in violation of the Employee Retirement Income Security Act of 1974, as amended. The class is alleged to be participants in the Plan from May 10, 2016 through the date of judgment. The complaint seeks injunctive relief, damages, interest, costs, and attorneys' fees. The Company is vigorously defending against the allegations made in this lawsuit and intends to continue to do so."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": null
+   },
+   {
+    "characters": 24184,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 71,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We and our subsidiaries have significant commitments and contingencies arising from our operations, including those related to unconditional purchase obligations, environmental matters, and enforcement and litigation matters."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Unconditional Purchase Obligations"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Unconditional Purchase Obligations",
+      "text": "Our electric utilities have obligations to distribute and sell electricity to their customers, and our natural gas utilities have obligations to distribute and sell natural gas to their customers. The utilities expect to recover costs related to these obligations in future customer rates. In order to meet these obligations, we routinely enter into long-term purchase and sale commitments for various quantities and lengths of time."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Unconditional Purchase Obligations",
+      "text": "The generation facilities that are part of our non-utility energy infrastructure segment have obligations to distribute and sell electricity through long-term offtake agreements with their customers for all of the energy produced. In order to support these sales obligations, these companies enter into easements and other service agreements associated with the generating facilities."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Unconditional Purchase Obligations",
+      "text": "The following table shows our minimum future commitments related to these purchase obligations as of December 31, 2022, including those of our subsidiaries:"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Unconditional Purchase Obligations",
+      "text": "Payments Due By Period\n(in millions) | Date Contracts Extend Through | Total Amounts Committed | 2023 | 2024 | 2025 | 2026 | 2027 | Later Years\nElectric utility:\nNuclear | 2033 | $ | 6,829.1 | $ | 548.5 | $ | 600.3 | $ | 634.5 | $ | 681.6 | $ | 730.4 | $ | 3,633.8\nCoal supply and transportation | 2030 | 936.1 | 393.3 | 279.2 | 207.9 | 24.7 | 7.6 | 23.4\nPurchased power | 2051 | 256.2 | 63.4 | 54.2 | 47.8 | 44.2 | 19.6 | 27.0\nNatural gas utility:\nSupply and transportation | 2048 | 1,938.8 | 382.1 | 344.2 | 228.4 | 173.7 | 158.8 | 651.6\nNon-utility energy infrastructure:\nPurchased power | 2049 | 495.0 | 26.2 | 26.1 | 26.7 | 27.3 | 27.8 | 360.9\nNatural gas storage and transportation | 2048 | 5.8 | 4.9 | 0.1 | - | - | - | 0.8\nTotal | $ | 10,461.0 | $ | 1,418.4 | $ | 1,304.1 | $ | 1,145.3 | $ | 951.5 | $ | 944.2 | $ | 4,697.5"
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Environmental Matters",
+      "text": "Consistent with other companies in the energy industry, we face significant ongoing environmental compliance and remediation obligations related to current and past operations. Specific environmental issues affecting us include, but are not limited to, current and future regulation of air emissions such as SO2, NOx, fine particulates, mercury, and GHGs; water intake and discharges; management of coal combustion products such as fly ash; and remediation of impacted properties, including former manufactured gas plant sites."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Environmental Matters",
+      "text": "We have continued to pursue a proactive strategy to manage our environmental compliance obligations, including:"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Environmental Matters",
+      "text": "*the development of additional sources of renewable electric energy supply;"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Environmental Matters",
+      "text": "*the addition of improvements for water quality matters such as treatment technologies to meet regulatory discharge limits and improvements to our cooling water intake systems;"
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Environmental Matters",
+      "text": "*the addition of emission control equipment to existing facilities to comply with ambient air quality standards and federal clean air rules;"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Environmental Matters",
+      "text": "*the protection of wetlands and waterways, biodiversity including threatened and endangered species, and cultural resources associated with utility construction projects;"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Environmental Matters",
+      "text": "*the retirement of older coal-fired power plants and conversion to modern, efficient, natural gas generation, super-critical pulverized coal generation, and/or replacement with renewable generation;"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Environmental Matters",
+      "text": "*the beneficial use of ash and other products from coal-fired and biomass generating units;"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Environmental Matters",
+      "text": "*the remediation of former manufactured gas plant sites;"
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Environmental Matters",
+      "text": "*the reduction of methane emissions across our natural gas distribution system by upgrading infrastructure; and"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Environmental Matters",
+      "text": "*the reporting of GHG emissions to comply with federal clean air rules."
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "Air Quality"
+     },
+     {
+      "heading": true,
+      "ord": 19,
+      "text": "Cross State Air Pollution Rule - Good Neighbor Plan"
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Cross State Air Pollution Rule - Good Neighbor Plan",
+      "text": "The proposed rule to address the 2015 ozone NAAQS, resulting in more stringent regulation of ozone-season NOx emissions from electric utility generating units in 26 states, is expected to take effect in 2023. Based on a review of our existing units' 2020 and 2021 actual ozone season emissions and projected future emissions versus proposed NOx ozone season allocations, we anticipate that we should be able to comply with the expanded rule requirements without procuring additional allowances on the open market."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Cross State Air Pollution Rule - Good Neighbor Plan",
+      "text": "Our RICE units in the Upper Peninsula of Michigan and planned RICE units in Wisconsin are not subject to this rule as proposed as each unit is less than 25 MW. We note that, to the extent we use RICE engines for natural gas distribution operations, those engines may be subject to the emission limits and operational requirements of the rule beginning in 2026. In June 2022, we submitted comments on this proposed rule seeking clarification of its applicability, as well as other items, and we will closely monitor the final rule for any changes from the proposed rule."
+     },
+     {
+      "heading": true,
+      "ord": 22,
+      "text": "National Ambient Air Quality Standards"
+     },
+     {
+      "heading": true,
+      "ord": 23,
+      "text": "Ozone"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Ozone",
+      "text": "After completing its review of the 2008 ozone standard, the EPA released a final rule in October 2015, creating a more stringent standard than the 2008 NAAQS. The 2015 ozone standard lowered the 8-hour limit for ground-level ozone. In November 2022, the EPA's 2022 CASAC Ozone Review Panel issued a draft report supporting a previously issued EPA staff-written Integrated Science Assessment for ozone which supported the reconsideration of the 2015 standard. The EPA had planned a proposed rule in April 2023, but the CASAC review is expected to slow the process."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Ozone",
+      "text": "In June 2021, the EPA published its final action to revise the nonattainment area designations and/or boundaries for 13 counties associated with six nonattainment areas, including several in Illinois and Wisconsin. Under the new designations, all of Milwaukee and Ozaukee counties are now listed as nonattainment and portions of Racine, Waukesha, and Washington counties have been added to the \"Milwaukee\" nonattainment area. Additionally, the Chicago, IL-IN-WI nonattainment area now includes an expanded portion of Kenosha County, and the partial nonattainment areas of Sheboygan, Door, and Manitowoc counties were also expanded."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Ozone",
+      "text": "In February 2022, revisions to the Wisconsin Administrative Code to adopt the 2015 standard were finalized. The amended regulations adopted the standard and incorporated by reference the federal air pollution monitoring requirements related to the standard. The WDNR submitted the rule updates as a SIP revision to the EPA in April 2022, which the EPA proposed to approve in August 2022."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Ozone",
+      "text": "In April 2022, the EPA proposed to find that the Milwaukee and Chicago, IL-IN-WI nonattainment areas did not meet the marginal attainment deadline of August 2021 and will be adjusted to \"moderate\" nonattainment status for the 2015 standard. In October 2022, the EPA published its final reclassifications from \"marginal\" to \"moderate\" for these areas, effective November 7, 2022. Accordingly, the WDNR must submit a SIP revision to address the moderate nonattainment status. We also expect the moderate nonattainment designation to impact emission offset ratios for major construction permitting in these areas."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Ozone",
+      "text": "We believe that we are well positioned to meet the requirements associated with the 2015 ozone standard and do not expect to incur significant costs to comply with the associated state and federal rules."
+     },
+     {
+      "heading": true,
+      "ord": 29,
+      "text": "Particulate Matter"
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Particulate Matter",
+      "text": "In December 2020, the EPA completed its 5-year review of the 2012 annual and 24-hour standards for fine PM and determined that no revisions were necessary to the current annual standard of 12 μg/m3 or the 24-hour standard of 35 μg/m3. Under the Biden Administration's policy review, the EPA concluded that the scientific evidence and information from the December 2020 determination supports revising the level of the annual standard for the PM NAAQS to below the current level of 12 μg/m3, while retaining the 24-hour standard. In January 2023, the EPA announced its proposed decision to revise the primary (health-based) annual PM2.5 standard from its current level of 12 μg/m3 to within the range of 9 to 10 μg/m3. The EPA also proposed not to change the current secondary (welfare-based) annual PM2.5 standard, primary and secondary 24-hour PM2.5 standards, and primary and secondary PM10 standards. The EPA is also taking comments on the full range (between 8 and 11 μg/m3) included in the CASAC's latest report. We anticipate the final rule to be released in late 2023. All counties within our service territories are in attainment with the current 2012 standards. If the EPA lowers the annual standard to 10 or 11 μg/m3, our generating facilities within our service territories should remain in attainment. If the EPA lowers it to below 10 μg/m3, there could be some nonattainment areas that may affect permitting of some smaller ancillary equipment located at our facilities. After finalization of the rule, the WDNR will need to draft a SIP and submit for the EPA's approval."
+     },
+     {
+      "heading": true,
+      "ord": 31,
+      "text": "Climate Change"
+     },
+     {
+      "heading": false,
+      "ord": 32,
+      "subheading": "Climate Change",
+      "text": "The ACE rule, which replaced the Clean Power Plan, was vacated by the D.C. Circuit Court of Appeals in January 2021. In October 2021, the Supreme Court agreed to review the D.C. Circuit Court's ruling vacating the EPA's ACE rule and in June 2022, the Supreme Court issued its decision. The Supreme Court found that the EPA may regulate GHGs under section 111 of the CAA but cannot rely on generation shifting to lower carbon emitting sources to do so. We expect a new GHG replacement rule for existing sources to be proposed in March 2023."
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Climate Change",
+      "text": "In January 2021, the EPA finalized a rule to revise the NSPS for GHG emissions from new, modified, and reconstructed fossil-fueled power plants; however, it was vacated by the D.C. Circuit Court of Appeals in April 2021. Based on an updated EPA regulatory timeline, we expect a new rule to be proposed in March 2023. We continue to move forward on the ESG Progress Plan, which is heavily focused on reducing GHG emissions."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Climate Change",
+      "text": "The EPA released proposed regulations for the Greenhouse Gas Reporting Rule, 40 CFR Part 98, in June 2022. The proposed revisions could impact the reporting required of our local natural gas distribution companies and underground natural gas storage facilities with updates to emission factors for equipment counts and increased disclosure for large release events. We expect the final rule in 2023, pending the EPA's review and consideration of public comments."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Climate Change",
+      "text": "Our ESG Progress Plan includes the retirement of older, fossil-fueled generation, to be replaced with zero-carbon-emitting renewables and clean natural gas-fueled generation. We have already retired more than 1,800 MW of coal-fired generation since the beginning of 2018. Through our ESG Progress Plan, we expect to retire approximately 1,600 MW of additional fossil-fueled generation by the end of 2026, which includes the planned retirements in 2024-2025 of OCPP Units 5-8 and the planned retirement by June 2026 of jointly-owned Columbia Units 1-2. See Note 7, Property, Plant, and Equipment, for more information on the timing of the retirements. In May 2021, we announced goals to achieve reductions in carbon emissions from our electric generation fleet by 60% by the end of 2025 and by 80% by the end of 2030, both from a 2005 baseline. We expect to achieve these goals by making operating refinements, retiring less efficient generating units, and executing our capital plan. Over the longer term, the target for our generation fleet is net-zero CO2 emissions by 2050."
+     },
+     {
+      "heading": false,
+      "ord": 36,
+      "subheading": "Climate Change",
+      "text": "We also continue to reduce methane emissions by improving our natural gas distribution system and have set a target across our natural gas distribution operations to achieve net-zero methane emissions by the end of 2030. We plan to achieve our net-zero goal through an effort that includes both continuous operational improvements and equipment upgrades, as well as the use of RNG throughout our utility systems."
+     },
+     {
+      "heading": false,
+      "ord": 37,
+      "subheading": "Climate Change",
+      "text": "We are required to report our CO2 equivalent emissions from the electric generating facilities we operate under the EPA Greenhouse Gases Reporting Program. Based upon our preliminary analysis of the data, we estimate that we will report CO2 equivalent emissions of approximately 19.5 million metric tonnes to the EPA for 2022. The level of CO2 and other GHG emissions varies from year to year and is dependent on the level of electric generation and mix of fuel sources, which is determined primarily by demand, the availability of the generating units, the unit cost of fuel consumed, and how our units are dispatched by MISO."
+     },
+     {
+      "heading": false,
+      "ord": 38,
+      "subheading": "Climate Change",
+      "text": "We are also required to report CO2 equivalent emissions related to the natural gas that our natural gas utilities distribute and sell. Based upon our preliminary analysis of the data, we estimate that we will report CO2 equivalent emissions of approximately 29.3 million metric tonnes to the EPA for 2022."
+     },
+     {
+      "heading": true,
+      "ord": 39,
+      "text": "Water Quality"
+     },
+     {
+      "heading": true,
+      "ord": 40,
+      "text": "Clean Water Act Cooling Water Intake Structure Rule"
+     },
+     {
+      "heading": false,
+      "ord": 41,
+      "subheading": "Clean Water Act Cooling Water Intake Structure Rule",
+      "text": "In August 2014, the EPA issued a final regulation under Section 316(b) of the Clean Water Act that requires the location, design, construction, and capacity of cooling water intake structures at existing power plants reflect the BTA for minimizing adverse environmental impacts. The federal rule became effective in October 2014 and applies to all of our existing generating facilities with cooling water intake structures, except for the ERGS units, which were permitted and received a final BTA determination under the rules governing new facilities."
+     },
+     {
+      "heading": false,
+      "ord": 42,
+      "subheading": "Clean Water Act Cooling Water Intake Structure Rule",
+      "text": "In 2016, the WDNR initiated a state rulemaking process to incorporate the federal Section 316(b) requirements into the Wisconsin Administrative Code. This new state rule, NR 111, became effective in June 2020, and the WDNR will apply it when establishing BTA requirements for cooling water intake structures at existing facilities. These BTA requirements are incorporated into WPDES permits for WE and WPS facilities."
+     },
+     {
+      "heading": false,
+      "ord": 43,
+      "subheading": "Clean Water Act Cooling Water Intake Structure Rule",
+      "text": "We have received a final BTA determination for VAPP. We have received interim BTA determinations for PWGS, OCPP Units 5-8 and Weston Units 2, 3, and 4. Existing technology at the PWGS may satisfy the BTA requirements; however, a final determination will not be made until the WPDES permit is renewed for this facility, which is expected in the first half of 2023. We believe that existing technology installed at the OCPP facility meets the BTA requirements; however, depending on the timing of the permit reissuance, all four generating units may be retired prior to the WDNR making a final BTA decision anticipated in 2025. In addition, we believe that existing technology installed at the Weston facility will result in a final BTA determination during the WPDES permit reissuance in 2023."
+     },
+     {
+      "heading": false,
+      "ord": 44,
+      "subheading": "Clean Water Act Cooling Water Intake Structure Rule",
+      "text": "As a result of past capital investments completed to address Section 316(b) compliance at WE and WPS, we believe our fleet overall is well positioned to continue to meet this regulation and do not expect to incur significant additional compliance costs."
+     },
+     {
+      "heading": true,
+      "ord": 45,
+      "text": "Steam Electric Effluent Limitation Guidelines"
+     },
+     {
+      "heading": false,
+      "ord": 46,
+      "subheading": "Steam Electric Effluent Limitation Guidelines",
+      "text": "The EPA's final 2015 ELG rule took effect in January 2016 and was modified in 2020 to revise the treatment technology requirements related to BATW and wet FGD wastewaters at existing facilities. This rule created new requirements for several types of power plant wastewaters. The two new requirements that affect WE and WPS relate to discharge limits for BATW and wet FGD wastewater. Our power plant facilities already have advanced wastewater treatment technologies installed that meet many of the discharge limits established by this rule. There will, however, need to be facility modifications to meet water permit requirements for the BATW system at Weston Unit 3, which is expected to be completed by December 2023. Modifications to OC 7 and OC 8 BATW systems were completed and placed in-service in mid-2021. Wastewater treatment system modifications also will be required for wet FGD discharges and site wastewater from the ERGS units. Based on existing contracts and engineering cost estimates, we expect that compliance with the ELG rule will require $100 million in capital investment. In December 2021, the PSCW issued a Certificate of Authority approving the ERGS FGD wastewater treatment system modification. The BATW modifications do not require PSCW approval prior to construction. All of these ELG required projects are either in-service or are on track for completion by the WPDES permit deadline in December 2023."
+     },
+     {
+      "heading": false,
+      "ord": 47,
+      "subheading": "Steam Electric Effluent Limitation Guidelines",
+      "text": "In July 2021, the EPA announced its intention to initiate a \"supplemental rulemaking\" to revise the ELG Reconsideration Rule that was finalized in late 2020. The EPA has stated that the 2020 ELG Rule will continue to be implemented and enforced while the agency pursues this rulemaking process. As part of their regulatory agenda, the EPA Office of Water included plans to issue a direct final rule reopening the NOPP deadline to enter the cessation of the coal subcategory (i.e. unit retirements or conversions to natural gas by the end of December 2028 instead of making capital investments to add more treatment technology) established in the 2020 ELG Rule. The new NOPP deadline will be 90 days after publication in the Federal Register, which is anticipated during the first quarter of 2023. The EPA will publish the direct final rule at the same time as the proposed ELG supplemental rulemaking."
+     },
+     {
+      "heading": true,
+      "ord": 48,
+      "text": "Waters of the United States"
+     },
+     {
+      "heading": false,
+      "ord": 49,
+      "subheading": "Waters of the United States",
+      "text": "In January 2023, the EPA and the United States Army Corps of Engineers together released a final rule revising the definition of WOTUS. This rule will be effective March 20, 2023. The final rule states that it is based on the pre-2015 definition of \"waters of the United States.\" The pre-2015 approach involves applying factors established through case law and agency precedents to determine whether a wetland or surface drainage feature is subject to federal jurisdiction."
+     },
+     {
+      "heading": false,
+      "ord": 50,
+      "subheading": "Waters of the United States",
+      "text": "The recent rulemaking could be affected by a significant pending Supreme Court case involving WOTUS determination. In January 2022, the Supreme Court granted certiorari in a case, Sackett v. Environmental Protection Agency, to evaluate the proper test for determining whether wetlands are WOTUS. A decision by the Supreme Court is expected in spring 2023."
+     },
+     {
+      "heading": false,
+      "ord": 51,
+      "subheading": "Waters of the United States",
+      "text": "At this point, our projects requiring federal permits are moving ahead, but we are monitoring these recent developments to better understand potential future impacts. The Sackett case, once decided, should provide some clarity regarding the definition of WOTUS. We will continue to monitor this litigation and any subsequent agency action."
+     },
+     {
+      "heading": true,
+      "ord": 52,
+      "text": "Land Quality"
+     },
+     {
+      "heading": true,
+      "ord": 53,
+      "text": "Manufactured Gas Plant Remediation"
+     },
+     {
+      "heading": false,
+      "ord": 54,
+      "subheading": "Manufactured Gas Plant Remediation",
+      "text": "We have identified sites at which our utilities or a predecessor company owned or operated a manufactured gas plant or stored manufactured gas. We have also identified other sites that may have been impacted by historical manufactured gas plant activities. Our natural gas utilities are responsible for the environmental remediation of these sites, some of which are in the EPA Superfund Alternative Approach Program. We are also working with various state jurisdictions in our investigation and remediation planning. These sites are at various stages of investigation, monitoring, remediation, and closure."
+     },
+     {
+      "heading": false,
+      "ord": 55,
+      "subheading": "Manufactured Gas Plant Remediation",
+      "text": "In addition, we are coordinating the investigation and cleanup of some of these sites subject to the jurisdiction of the EPA under what is called a \"multisite\" program. This program involves prioritizing the work to be done at the sites, preparation and approval of documents common to all of the sites, and use of a consistent approach in selecting remedies. At this time, we cannot estimate future remediation costs associated with these sites beyond those described below."
+     },
+     {
+      "heading": false,
+      "ord": 56,
+      "subheading": "Manufactured Gas Plant Remediation",
+      "text": "The future costs for detailed site investigation, future remediation, and monitoring are dependent upon several variables including, among other things, the extent of remediation, changes in technology, and changes in regulation. Historically, our regulators have allowed us to recover incurred costs, net of insurance recoveries and recoveries from potentially responsible parties, associated with the remediation of manufactured gas plant sites. Accordingly, we have established regulatory assets for costs associated with these sites."
+     },
+     {
+      "heading": false,
+      "ord": 57,
+      "subheading": "Manufactured Gas Plant Remediation",
+      "text": "We have established the following regulatory assets and reserves for manufactured gas plant sites as of December 31:"
+     },
+     {
+      "heading": false,
+      "ord": 58,
+      "subheading": "Manufactured Gas Plant Remediation",
+      "text": "(in millions) | 2022 | 2021\nRegulatory assets | $ | 610.7 | $ | 630.9\nReserves for future environmental remediation | 499.6 | 532.6"
+     },
+     {
+      "heading": true,
+      "ord": 59,
+      "text": "Renewables, Efficiency, and Conservation"
+     },
+     {
+      "heading": true,
+      "ord": 60,
+      "text": "Wisconsin Legislation"
+     },
+     {
+      "heading": false,
+      "ord": 61,
+      "subheading": "Wisconsin Legislation",
+      "text": "In 2005, Wisconsin enacted Act 141, which established a goal that 10% of all electricity consumed in Wisconsin be generated by renewable resources annually. WE and WPS have achieved their required renewable energy percentages of 8.27% and 9.74%, respectively, by constructing various wind parks, solar parks, a biomass facility, and by also relying on renewable energy purchases. WE and WPS continue to review their renewable energy portfolios and acquire cost-effective renewables as needed to meet their requirements on an ongoing basis. The PSCW administers the renewable program related to Act 141, and each utility funds the program based on 1.2% of its annual retail operating revenues."
+     },
+     {
+      "heading": true,
+      "ord": 62,
+      "text": "Michigan Legislation"
+     },
+     {
+      "heading": false,
+      "ord": 63,
+      "subheading": "Michigan Legislation",
+      "text": "In December 2016, Michigan enacted Act 342, which required 12.5% of the state's electric energy to come from renewables for 2019 and 2020, and energy optimization (efficiency) targets up to 1% annually. The renewable requirement increased to 15.0% for 2021 and beyond. UMERC was in compliance with its requirements under this statute as of December 31, 2022. The legislation continues to allow recovery of costs incurred to meet the standards and provides for ongoing review and revision to assure the measures taken are cost-effective."
+     },
+     {
+      "heading": true,
+      "ord": 64,
+      "text": "Enforcement and Litigation Matters"
+     },
+     {
+      "heading": false,
+      "ord": 65,
+      "subheading": "Enforcement and Litigation Matters",
+      "text": "We and our subsidiaries are involved in legal and administrative proceedings before various courts and agencies with respect to matters arising in the ordinary course of business. Although we are unable to predict the outcome of these matters, management believes that appropriate reserves have been established and that final settlement of these actions will not have a material impact on our financial condition or results of operations."
+     },
+     {
+      "heading": true,
+      "ord": 66,
+      "text": "Consent Decrees"
+     },
+     {
+      "heading": true,
+      "ord": 67,
+      "text": "Wisconsin Public Service Corporation - Weston and Pulliam Power Plants"
+     },
+     {
+      "heading": false,
+      "ord": 68,
+      "subheading": "Wisconsin Public Service Corporation - Weston and Pulliam Power Plants",
+      "text": "In November 2009, the EPA issued an NOV to WPS, which alleged violations of the CAA's New Source Review requirements relating to certain projects completed at the Weston and Pulliam power plants from 1994 to 2009. WPS entered into a Consent Decree with the EPA resolving this NOV. This Consent Decree was entered by the United States District Court for the Eastern District of Wisconsin in March 2013. With the retirement of Pulliam Units 7 and 8 in October 2018, WPS completed the mitigation projects required by the Consent Decree and received a completeness letter from the EPA in October 2018. See Note 6, Regulatory Assets and Liabilities, for more information about the retirement. We are working with the EPA on a closeout process for the Consent Decree and expect that process to begin in 2023."
+     },
+     {
+      "heading": true,
+      "ord": 69,
+      "text": "Joint Ownership Power Plants - Columbia and Edgewater"
+     },
+     {
+      "heading": false,
+      "ord": 70,
+      "subheading": "Joint Ownership Power Plants - Columbia and Edgewater",
+      "text": "In December 2009, the EPA issued an NOV to Wisconsin Power and Light Company, the operator of the Columbia and Edgewater plants, and the other joint owners of these plants, including Madison Gas and Electric Company, WE (former co-owner of an Edgewater unit), and WPS. The NOV alleged violations of the CAA's New Source Review requirements related to certain projects completed at those plants. WPS, along with Wisconsin Power and Light Company, Madison Gas and Electric Company, and WE, entered into a Consent Decree with the EPA resolving this NOV. This Consent Decree was entered by the United States District Court for the Western District of Wisconsin in June 2013. As a result of the continued implementation of the Consent Decree related to the jointly owned Columbia and Edgewater plants, the Edgewater 4 generating unit was retired in September 2018. See Note 6, Regulatory Assets and Liabilities, for more information about the retirement. Wisconsin Power and Light Company started the process to close out this Consent Decree in early 2023."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781523000100/wec-20221231.htm"
+ },
+ "terms_not_found": [
+  "aquifer",
+  "dnr",
+  "field",
+  "mahomet",
+  "manlove",
+  "oil",
+  "pgl",
+  "resource",
+  "gmz",
+  "iepa"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "Illinois AG; Illinois DNR",
+  "filings_with_mention": 20,
+  "first_mention": {
+   "accession": "0000107815-18-000134",
+   "filed_date": "2018-02-28",
+   "form": "10-K",
+   "kind": "legal_proceedings",
+   "matter_text": "In September 2017, the Illinois Department of Natural Resources (DNR), Office of Oil and Gas Resource Management, issued a NOV to PGL related to a leak of natural gas that PGL identified at its Manlove Gas Storage Field in December 2016. PGL quickly contained the leak after it was discovered. The leak resulted in the migration of natural gas from a well located at the facility to the Mahomet Aquifer located in central Illinois, which may have impacted residential freshwater wells. PGL has been working with the potentially impacted homeowners and other residents that may have been impacted by the natural gas leak, as well as the Illinois DNR and other state agencies to investigate and remediate the impacts of the gas leak to the Mahomet Aquifer. In October 2017, the Illinois Attorney General (AG) filed a complaint against PGL alleging certain violations of the Illinois Environmental Protection Act and the Oil and Gas Act. PGL entered into an interim order with the State of Illinois in October 2017 whereby PGL agreed, among other things, to continue actions it was already undertaking proactively. In addition, in December 2017, the Illinois Environmental Protection Agency served a NOV to PGL alleging the same violations as the AG.",
+   "paragraph_id": "par_0e1f4650e7c6dd8c",
+   "paragraph_text": "In September 2017, the Illinois Department of Natural Resources (DNR), Office of Oil and Gas Resource Management, issued a NOV to PGL related to a leak of natural gas that PGL identified at its Manlove Gas Storage Field in December 2016. PGL quickly contained the leak after it was discovered. The leak resulted in the migration of natural gas from a well located at the facility to the Mahomet Aquifer located in central Illinois, which may have impacted residential freshwater wells. PGL has been working with the potentially impacted homeowners and other residents that may have been impacted by the natural gas leak, as well as the Illinois DNR and other state agencies to investigate and remediate the impacts of the gas leak to the Mahomet Aquifer. In October 2017, the Illinois Attorney General (AG) filed a complaint against PGL alleging certain violations of the Illinois Environmental Protection Act and the Oil and Gas Act. PGL entered into an interim order with the State of Illinois in October 2017 whereby PGL agreed, among other things, to continue actions it was already undertaking proactively. In addition, in December 2017, the Illinois Environmental Protection Agency served a NOV to PGL alleging the same violations as the AG.",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781518000134/a2017wec10k.htm"
+  },
+  "id": "inq_57171dab217baff1",
+  "last_mention": [
+   {
+    "accession": "0000107815-22-000307",
+    "filed_date": "2022-11-03",
+    "form": "10-Q",
+    "kind": "legal_proceedings",
+    "matter_text": "In September 2017, the Illinois Department of Natural Resources, Office of Oil and Gas Resource Management, issued a VN to PGL related to a leak of natural gas from a well located at the PGL Manlove Gas Storage Field in December 2016. PGL quickly shut down and permanently plugged the well to contain the leak after it was discovered. The leak resulted in the migration of natural gas from the well to the Mahomet Aquifer located in central Illinois and impacted residential freshwater wells. PGL has been working with residents potentially impacted by the natural gas leak and the Illinois state agencies, to investigate and remediate the impacts of the natural gas leak to the Mahomet Aquifer. In October 2017, the Illinois AG filed a complaint against PGL alleging certain violations of the Illinois Environmental Protection Act and the Oil and Gas Act. PGL entered into an Agreed Interim Order with the State of Illinois in October 2017 and a First Amended Agreed Interim Order in September 2019 whereby PGL agreed, among other things, to continue actions it was already undertaking proactively, including the submittal of a GMZ application to the IEPA. A supplemental filing was sent to the IEPA in December 2019. In September 2020, the IEPA sent PGL a letter conditionally approving the GMZ application. PGL has taken steps to implement the requirements of the approved GMZ project.",
+    "paragraph_id": "par_a6ca4786fb39f1f6",
+    "paragraph_text": "In September 2017, the Illinois Department of Natural Resources, Office of Oil and Gas Resource Management, issued a VN to PGL related to a leak of natural gas from a well located at the PGL Manlove Gas Storage Field in December 2016. PGL quickly shut down and permanently plugged the well to contain the leak after it was discovered. The leak resulted in the migration of natural gas from the well to the Mahomet Aquifer located in central Illinois and impacted residential freshwater wells. PGL has been working with residents potentially impacted by the natural gas leak and the Illinois state agencies, to investigate and remediate the impacts of the natural gas leak to the Mahomet Aquifer. In October 2017, the Illinois AG filed a complaint against PGL alleging certain violations of the Illinois Environmental Protection Act and the Oil and Gas Act. PGL entered into an Agreed Interim Order with the State of Illinois in October 2017 and a First Amended Agreed Interim Order in September 2019 whereby PGL agreed, among other things, to continue actions it was already undertaking proactively, including the submittal of a GMZ application to the IEPA. A supplemental filing was sent to the IEPA in December 2019. In September 2020, the IEPA sent PGL a letter conditionally approving the GMZ application. PGL has taken steps to implement the requirements of the approved GMZ project.",
+    "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781522000307/wec-20220930.htm"
+   }
+  ],
+  "matter_type": "litigation",
+  "mentions": 20,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "Illinois AG and DNR: Manlove gas storage field leak"
+ },
+ "ticker": "WEC",
+ "truncated": false,
+ "verify_version": "1"
+}

@@ -1,0 +1,360 @@
+{
+ "cik": "0000029534",
+ "company_name": "DOLLAR GENERAL CORP",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "$100000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "000"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "100"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "The land and buildings of the Company's DCs in Missouri, Mississippi and California are subject to operating lease agreements and the leased Oklahoma DC is subject to a financing arrangement."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "* California Wage/Hour Litigation: Plaintiffs allege, on behalf of themselves and other similarly situated current and former \"key carriers\", that the Company failed to comply with California law, including the Private Attorney General Act (the \"PAGA\"), in one or more of the following ways: failure to provide meal and rest periods, failure to pay for all time worked, failure to pay timely wages, and failure to provide accurate wage statements and termination pay."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "* California Suitable Seating Litigation: The plaintiff alleges that the Company failed to provide her and other current and former California store employees with \"suitable seats\" in violation of California law."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "california"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "das"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001558370-18-002366",
+  "filed_date": "2018-03-23",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 200,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The information contained in Note 7 to the consolidated financial statements under the heading \"Legal proceedings\" contained in Part II, Item 8 of this report is incorporated herein by this reference."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 7"
+   },
+   {
+    "characters": 18232,
+    "kind": "contingencies",
+    "method": "note_heading",
+    "paragraph_count": 36,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Leases"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Leases",
+      "text": "As of February 2, 2018, the Company was committed under operating lease agreements for most of its retail stores. Many of the Company's stores are subject to build-to-suit arrangements with landlords which typically carry a primary lease term of up to 15 years with multiple renewal options. The Company also has stores subject to shorter-term leases and many of these leases have renewal options. Certain of the Company's leased stores have provisions for contingent rent based upon a specified percentage of defined sales volume."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Leases",
+      "text": "The land and buildings of the Company's DCs in Missouri, Mississippi and California are subject to operating lease agreements and the leased Oklahoma DC is subject to a financing arrangement. Certain leases contain restrictive covenants, and as of February 2, 2018, the Company is not aware of any material violations of such covenants."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Leases",
+      "text": "The Company is accounting for the Oklahoma DC as a financing obligation as a result of, among other things, the lessor's ability to put the property back to the Company under certain circumstances. The property and equipment, along with the related lease obligation associated with this transaction are recorded in the consolidated balance sheets. The Company is the owner of a secured promissory note (the \"Ardmore Note\") which represents debt issued by the third party entity from which the Company leases the Oklahoma DC and therefore the Company holds the debt instrument pertaining to its lease financing obligation. Because a legal right of offset exists, the Company is accounting for the Ardmore Note as a reduction of its outstanding financing obligation in its consolidated balance sheets."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Leases",
+      "text": "Future minimum payments as of February 2, 2018 for operating leases are as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Leases",
+      "text": "(In thousands)\n2018 | $ | 1,088,538\n2019 | 1,041,729\n2020 | 969,829\n2021 | 897,913\n2022 | 825,846\nThereafter | 4,284,309\nTotal minimum payments | $ | 9,108,164"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Leases",
+      "text": "As of February 2, 2018, total future minimum payments for capital leases were $15.2 million, with a present value of $12.3 million. The gross amount of property and equipment recorded under capital leases and financing obligations at February 2, 2018 and February 3, 2017, was $36.2 million and $29.8 million, respectively. Accumulated depreciation on property and equipment under capital leases and financing obligations at February 2, 2018 and February 3, 2017, was $12.4 million and $14.3 million, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Leases",
+      "text": "Rent expense under all operating leases is as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Leases",
+      "text": "(In thousands) | 2017 | 2016 | 2015\nMinimum rentals | $ | 1,075,984 | $ | 935,663 | $ | 849,115\nContingent rentals | 5,532 | 6,748 | 7,793\n$ | 1,081,516 | $ | 942,411 | $ | 856,908"
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Legal proceedings"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Legal proceedings",
+      "text": "From time to time, the Company is a party to various legal matters involving claims incidental to the conduct of its business, including actions by employees, consumers, suppliers, government agencies, or others. The Company has recorded accruals with respect to these matters, where appropriate, which are reflected in the Company's consolidated financial statements. For some matters, a liability is not probable or the amount cannot be reasonably estimated and therefore an accrual has not been made."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Legal proceedings",
+      "text": "Except as described below, the Company believes, based upon information currently available, that such matters, both individually and in the aggregate, will be resolved without a material adverse effect on the Company's consolidated financial statements as a whole. However, litigation and other legal matters involve an element of uncertainty. Future developments could cause these actions or claims to have a material adverse effect on the Company's results of operations, cash flows, or financial position. In addition, certain of these matters, if decided adversely to the Company or settled by the Company, may result in liability material to the Company's financial position or may negatively affect operating results if changes to the Company's business operation are required."
+     },
+     {
+      "heading": true,
+      "ord": 12,
+      "text": "Wage and Hour Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Wage and Hour Litigation",
+      "text": "The Company is defending the following wage and hour matters (collectively the \"Wage/Hour Litigation\"):"
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Wage and Hour Litigation",
+      "text": "* California Wage/Hour Litigation: Plaintiffs allege, on behalf of themselves and other similarly situated current and former \"key carriers\", that the Company failed to comply with California law, including the Private Attorney General Act (the \"PAGA\"), in one or more of the following ways: failure to provide meal and rest periods, failure to pay for all time worked, failure to pay timely wages, and failure to provide accurate wage statements and termination pay. The plaintiffs seek to recover alleged unpaid wages, injunctive relief, consequential damages, pre-judgment interest, statutory penalties and attorneys' fees and costs."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Wage and Hour Litigation",
+      "text": "* Pennsylvania Wage/Hour Litigation: Plaintiff alleges that he and other similarly situated current and former hourly employees were subjected to unlawful policies and practices and were denied regular and overtime wages in violation of federal and Pennsylvania law. The plaintiff seeks to proceed on a nationwide collective basis under federal law and a statewide class basis under Pennsylvania law and to recover alleged unpaid wages, liquidated damages, statutory damages, and attorneys' fees and costs."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Wage and Hour Litigation",
+      "text": "* Tennessee Wage/Hour Litigation: Plaintiffs allege that they and other similarly situated current and former \"key holders\" were not paid for all hours worked in violation of federal, Illinois and Tennessee law. The plaintiffs seek to proceed on a nationwide collective basis under federal law and a statewide class basis under Tennessee and Illinois law and to recover alleged unpaid wages, statutory and common law damages, liquidated damages, pre- and post-judgment interest and attorneys' fees and costs. The Company has reached a preliminary agreement with the plaintiffs, which must be submitted to and approved by the Court, to resolve this matter for an amount not material to the Company's financial statements as a whole."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Wage and Hour Litigation",
+      "text": "The Company is vigorously defending the Wage/Hour Litigation and believes that its policies and practices comply with federal and state laws and that these actions are not appropriate for class or similar treatment. At this time, it is not possible to predict whether these matters will be permitted to proceed as a class or other similar action, or the size of any putative class or classes. Likewise, except as to the resolution of the Tennessee Wage/Hour Litigation, at this time it is not possible to estimate the value of the claims asserted, and no assurances can be given that the Company will be successful in its defense of these matters on the merits or otherwise. For these reasons, except as to the resolution of the Tennessee Wage/Hour Litigation, the Company is unable to estimate any potential loss or range of loss in these matters; however, if the Company is not successful in its defense efforts, the resolution of these actions could have a material adverse effect on the Company's consolidated financial statements as a whole."
+     },
+     {
+      "heading": true,
+      "ord": 18,
+      "text": "Other Employment Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Other Employment Litigation",
+      "text": "The Company is defending the following employment-related matters (collectively the \"Employment Litigation\"):"
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Other Employment Litigation",
+      "text": "* California Suitable Seating Litigation: The plaintiff alleges that the Company failed to provide her and other current and former California store employees with \"suitable seats\" in violation of California law. The plaintiff seeks to recover penalties under the PAGA, injunctive relief, and attorneys' fees and costs."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Other Employment Litigation",
+      "text": "* EEOC Litigation: The United States Equal Employment Opportunity Commission (\"EEOC\") filed suit against the Company alleging the Company's use of post offer, pre-employment physical assessments, as applied to candidates for the general warehouse position in the Bessemer, Alabama distribution center, violates the Americans with Disabilities Act and the Genetic Information Nondiscrimination Act."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "Other Employment Litigation",
+      "text": "The Company is vigorously defending the Employment Litigation and believes that its employment policies and practices comply with federal and state law and that these matters are not appropriate for class or similar treatment. At this time, it is not possible to predict whether these matters will be permitted to proceed as a class or in a similar fashion, or the size of any putative class or classes. Likewise, at this time, it is not possible to estimate the value of the claims asserted, and no assurances can be given that the Company will be successful in its defense of these matters on the merits or otherwise. For these reasons, the Company is unable to estimate any potential loss or range of loss in these matters; however if the Company is not successful in its defense efforts, the resolution of these matters could have a material adverse effect on the Company's consolidated financial statements as a whole."
+     },
+     {
+      "heading": true,
+      "ord": 23,
+      "text": "Consumer/Product Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Consumer/Product Litigation",
+      "text": "In December 2015 the Company was first notified of several lawsuits in which the plaintiffs allege violation of state consumer protection laws relating to the labeling, marketing and sale of certain Dollar General private-label motor oil. Each of these lawsuits, as well as additional, similar lawsuits filed after December 2015, was filed in, or removed to, various federal district courts of the United States (collectively \"the Motor Oil Lawsuits\")."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Consumer/Product Litigation",
+      "text": "On June 2, 2016, the United States Judicial Panel on Multidistrict Litigation (\"JPML\") granted the Company's motion to centralize the Motor Oil Lawsuits in a matter styled In re Dollar General Corp. Motor Oil Litigation, Case MDL No. 2709, before the United States District Court for the Western District of Missouri (\"Motor Oil MDL\"). Subsequently, the plaintiffs in the Motor Oil MDL filed a consolidated amended complaint, in which they seek to certify two nationwide classes and multiple statewide sub-classes and for each putative class member some or all of the following relief: compensatory damages, injunctive relief, statutory damages, punitive damages and attorneys' fees. The Company's motion to dismiss the allegations raised in the consolidated amended complaint was granted in part and denied in part. To the extent additional consumer lawsuits alleging violation of laws relating to the labeling, marketing and sale of Dollar General private-label motor oil have been or will be filed, the Company expects that such lawsuits will be transferred to the Motor Oil MDL."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Consumer/Product Litigation",
+      "text": "In May 2017, the Company received a Notice of Proposed Action from the Office of the New Mexico Attorney General (the \"New Mexico AG\") which alleges that the Company's labeling, marketing and sale of certain Dollar General private-label motor oil violated New Mexico law (the \"New Mexico Motor Oil Matter\"). The State is represented in connection with this matter by counsel for the plaintiffs in the Motor Oil MDL."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Consumer/Product Litigation",
+      "text": "On May 25, 2017, in response to the Notice of Proposed Action, the Company filed an action in New Mexico federal court seeking a declaratory judgment that the New Mexico AG is prohibited by, among other things, the United States Constitution, from pursuing the New Mexico Motor Oil Matter and an order enjoining the New Mexico AG from pursuing such an action. (Dollar General Corporation v. Hector H. Balderas, D.N.M., Case No. 1:17-cv-00588). Thereafter, on June 20, 2017, the New Mexico AG filed an action in the First Judicial District Court, County of Santa Fe, New Mexico pertaining to the New Mexico Motor Oil Matter. (Hector H. Balderas v. Dolgencorp, LLC, Case No. D-101-cv-2017-01562). The Company removed this matter to New Mexico federal court on July 26, 2017, and filed a motion to dismiss the action. The matter was transferred to the Motor Oil MDL and the New Mexico AG has moved to remand it to state court. (Hector H. Balderas v. Dolgencorp, LLC, D.N.M., Case No. 1:17-cv-772). The Company's and the New Mexico AG's above-referenced motions are pending."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Consumer/Product Litigation",
+      "text": "On September 1, 2017, the Mississippi Attorney General (the \"Mississippi AG\"), who also is represented by the counsel for the plaintiffs in the Motor Oil MDL, filed an action in the Chancery Court of the First Judicial District of Hinds County, Mississippi which alleges that the Company's labeling, marketing and sale of certain Dollar General private-label motor oil violated Mississippi law. (Jim Hood v. Dollar General Corporation, Case No. G2017-1229 T/1) (the \"Mississippi Motor Oil Matter\"). The Company removed this matter to Mississippi federal court on October 5, 2017, and filed a motion to dismiss the action. The matter was transferred to the Motor Oil MDL and the Mississippi AG moved to remand it to state court. (Jim Hood v. Dollar General Corporation, N.D. Miss., Case No. 3:17-cv-801-LG-LRA). The Company's and the Mississippi AG's above-referenced motions are pending."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Consumer/Product Litigation",
+      "text": "On January 30, 2018, the Company received a Civil Investigative Demand (\"CID\") from the Office of the Louisiana Attorney General (\"Louisiana AG\") requesting information concerning the Company's labeling, marketing and sale of certain Dollar General private-label motor oil (the \"Louisiana Motor Oil Matter\"). In response to the CID, the Company filed a petition for a protective order on February 20, 2018 in the 19th Judicial District Court for the Parish of East Baton Rouge, Louisiana seeking to set aside the Louisiana AG's CID. (In re Dollar General Corp. and Dolgencorp, LLC, Case No. 666499). The Company's petition is pending."
+     },
+     {
+      "heading": false,
+      "ord": 30,
+      "subheading": "Consumer/Product Litigation",
+      "text": "A mediation held in the Motor Oil MDL on February 26, 2018, was unsuccessful."
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Consumer/Product Litigation",
+      "text": "The Company is vigorously defending these matters and believes that the labeling, marketing and sale of its private-label motor oil comply with applicable federal and state requirements and are not misleading. The Company further believes that these matters are not appropriate for class or similar treatment. At this time, however, it is not possible to predict whether these matters will be permitted to proceed as a class or in a similar fashion, whether on a statewide or nationwide basis, or the size of any putative class or classes. Likewise, at this time, it is not possible to estimate the value of the claims asserted, and no assurances can be given that the Company will be successful in its defense of these matters on the merits or otherwise. For these reasons, the Company is unable to estimate the potential loss or range of loss in these matters; however, if the Company is not successful in its defense efforts, the resolution of the Motor Oil MDL, the New Mexico Motor Oil Matter, the Mississippi Motor Oil Matter or the Louisiana Motor Oil Matter could have a material adverse effect on the Company's consolidated financial statements as a whole."
+     },
+     {
+      "heading": true,
+      "ord": 32,
+      "text": "Shareholder Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Shareholder Litigation",
+      "text": "The Company is defending litigation filed in January and February 2017 in which the plaintiffs, on behalf of themselves and a putative class of shareholders, allege that between March 10, 2016 and December 1, 2016, the Company and certain of its officers (the \"Individual Defendants\") violated federal securities laws by misrepresenting the impact to sales of changes to certain federal programs that provide supplemental nutritional assistance to individuals. (Iron Workers Local Union No. 405 Annuity Fund v. Dollar General Corporation, et al., M.D. Tenn., Case No. 3:17-cv-00063; Julia Askins v. Dollar General Corporation, et al., M.D. Tenn., Case No. 3:17-cv-00276; Bruce Velan v. Dollar General Corporation, et al., M.D. Tenn., Case No. 3:17-cv-00275) (collectively \"the Shareholder Litigation\"). The plaintiffs in the Shareholder Litigation seek the following relief: compensatory damages, unspecified equitable relief, pre- and post-judgment interest and attorneys' fees and expenses. The court has consolidated the cases, appointed a lead plaintiff and entered a preliminary scheduling order. On March 8, 2018, the court granted the Company's and the Individual Defendants' motion to dismiss the Shareholder Litigation and entered judgment in the Company's and the Individual Defendants' favor. The plaintiffs have 30 days from the entry of the dismissal order within which to file an appeal with the federal appeals court."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Shareholder Litigation",
+      "text": "The Company believes that the statements at issue in the Shareholder Litigation complied with the federal securities laws and intends to vigorously defend this matter. At this time, it is not possible to predict whether the Shareholder Litigation will be permitted to proceed as a class or the size of any putative class. Likewise, at this time, it is not possible to estimate the value of the claims asserted in this action, and no assurances can be given that the Company will be successful in its defense on the merits or otherwise. For these reasons, the Company is unable to estimate the potential loss or range of loss in this matter; however if the Company is not successful in its defense efforts, the resolution of the Shareholder Litigation could have a material adverse effect on the Company's consolidated financial statements as a whole."
+     },
+     {
+      "heading": false,
+      "ord": 35,
+      "subheading": "Shareholder Litigation",
+      "text": "The Company is also defending shareholder derivative actions filed in April, July and August 2017, in which each plaintiff asserts, purportedly on behalf of the Company, some or all of the following claims against the Company's board of directors and certain of its officers based upon factual allegations substantially similar to those in the Shareholder Litigation: alleged breach of fiduciary duties, unjust enrichment, violation of federal securities laws, abuse of control, and gross mismanagement. (Robert Anderson v. Todd Vasos, et al., M.D. Tenn., Case No. 3:17-cv-00693; Sharon Shaver v. Todd J. Vasos, et al., Chancery Court for the Twentieth Judicial District of Davidson County, Tennessee, Case No. 17-797-I; Glenn Saito v. Todd Vasos, et al., M.D. Tenn., Case No. 3:17-cv-01138) (collectively \"the Derivative Litigation\"). The plaintiffs in the Derivative Litigation seek, purportedly on behalf of the Company, some or all of the following relief: compensatory damages, injunctive relief, disgorgement, restitution and attorneys' fees and expenses. The Anderson and Saito cases have been consolidated and stayed pending resolution of the motion to dismiss in the Shareholder Litigation, and a similar stay has been ordered in the Shaver action. At this time, the stays in the Derivative Litigation have not been lifted."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "7. Commitments and contingencies",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/29534/000155837018002366/dg-20180202x10k.htm"
+ },
+ "terms_not_found": [
+  "$100000",
+  "000",
+  "100",
+  "das"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "California District Attorneys",
+  "filings_with_mention": 3,
+  "first_mention": {
+   "accession": "0001558370-16-010321",
+   "filed_date": "2016-12-01",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "In February 2014, certain California District Attorneys' Offices (\"California DAs\"), representing California's county environmental authorities, informed the Company that they were investigating the Company's hazardous waste handling and disposal practices in certain of its California stores and its California distribution center. On September 22, 2016, the California DAs provided a settlement demand to the Company that included a proposed civil penalty and certain injunctive relief. The Company does not believe that the resolution of this matter is likely to have a material adverse effect on the Company's consolidated financial statements as a whole. Nonetheless, SEC regulations require disclosures of certain environmental matters when a governmental authority is a party to the proceeding unless the Company reasonably believes the proceeding will result in no monetary sanctions or in monetary sanctions, exclusive of interest and costs, of less than $100,000. As noted above, it now appears that this matter is likely to result in monetary sanctions, which the Company expects to exceed $100,000.",
+   "paragraph_id": "par_3784abc983c38461",
+   "paragraph_text": "In February 2014, certain California District Attorneys' Offices (\"California DAs\"), representing California's county environmental authorities, informed the Company that they were investigating the Company's hazardous waste handling and disposal practices in certain of its California stores and its California distribution center. On September 22, 2016, the California DAs provided a settlement demand to the Company that included a proposed civil penalty and certain injunctive relief. The Company does not believe that the resolution of this matter is likely to have a material adverse effect on the Company's consolidated financial statements as a whole. Nonetheless, SEC regulations require disclosures of certain environmental matters when a governmental authority is a party to the proceeding unless the Company reasonably believes the proceeding will result in no monetary sanctions or in monetary sanctions, exclusive of interest and costs, of less than $100,000. As noted above, it now appears that this matter is likely to result in monetary sanctions, which the Company expects to exceed $100,000.",
+   "url": "https://www.sec.gov/Archives/edgar/data/29534/000155837016010321/dg-20161028x10q.htm"
+  },
+  "id": "inq_551c9bbf7cf8d766",
+  "last_mention": [
+   {
+    "accession": "0001558370-17-004622",
+    "filed_date": "2017-06-01",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "In February 2014, certain California District Attorneys' Offices (\"California DAs\"), representing California's county environmental authorities, informed the Company that they were investigating the Company's hazardous waste handling and disposal practices in certain of its California stores and its California distribution center. On September 22, 2016, the California DAs provided a settlement demand to the Company that included a proposed civil penalty and certain injunctive relief. In April 2017, the parties reached an agreement to settle this matter for an amount greater than $100,000 but not material to the Company's consolidated financial statements as a whole, and the settlement has received final approval by the Court.",
+    "paragraph_id": "par_f508b6d3c9bccc51",
+    "paragraph_text": "In February 2014, certain California District Attorneys' Offices (\"California DAs\"), representing California's county environmental authorities, informed the Company that they were investigating the Company's hazardous waste handling and disposal practices in certain of its California stores and its California distribution center. On September 22, 2016, the California DAs provided a settlement demand to the Company that included a proposed civil penalty and certain injunctive relief. In April 2017, the parties reached an agreement to settle this matter for an amount greater than $100,000 but not material to the Company's consolidated financial statements as a whole, and the settlement has received final approval by the Court.",
+    "url": "https://www.sec.gov/Archives/edgar/data/29534/000155837017004622/dg-20170505x10q.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 3,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "California DAs: hazardous waste handling investigation"
+ },
+ "ticker": "DG",
+ "truncated": false,
+ "verify_version": "1"
+}

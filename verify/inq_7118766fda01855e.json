@@ -1,0 +1,422 @@
+{
+ "cik": "0000107263",
+ "company_name": "WILLIAMS COMPANIES, INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "alaska"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "conservation"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Environmental"
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 1,
+     "sentence": "Williams' threshold for disclosing material environmental legal proceedings involving a governmental authority where potential monetary sanctions are involved is $1 million."
+    },
+    {
+     "kind": "legal_proceedings",
+     "ord": 2,
+     "sentence": "Other environmental matters called for by this Item are described under the caption \"Environmental Matters\" in Note 18 - Contingencies and Commitments included under Part II, Item 8 Financial Statements of this report, which information is incorporated by reference into this Item."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Environmental Matters"
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "Williams is a participant in certain environmental activities in various stages including assessment studies, cleanup operations, and/or remedial processes at certain sites, some of which Williams currently does not own."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "Williams is monitoring these sites in a coordinated effort with other potentially responsible parties, the U.S. Environmental Protection Agency (EPA), or other governmental authorities."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 9,
+     "sentence": "In addition, these subsidiaries have incurred, or are alleged to have incurred, various other hazardous materials removal or remediation obligations under environmental laws."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 12,
+     "sentence": "These activities have involved the EPA and various state environmental authorities, resulting in Williams' identification as a potentially responsible party at various Superfund waste sites."
+    }
+   ],
+   "sentences_with_term": 19,
+   "term": "environmental"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "james"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "north"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "pfoa"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "pfos"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "pole"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "west"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0000107263-25-000031",
+  "filed_date": "2025-02-25",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 1176,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 5,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Environmental"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Environmental",
+      "text": "Certain reportable legal proceedings involving governmental authorities under federal, state, and local laws regulating the discharge of materials into the environment are described below. While it is not possible for Williams to predict the final outcome of the proceedings that are still pending, it does not anticipate a material effect on its consolidated financial position if it received an unfavorable outcome in any one or more of such proceedings. Williams' threshold for disclosing material environmental legal proceedings involving a governmental authority where potential monetary sanctions are involved is $1 million."
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Environmental",
+      "text": "Other environmental matters called for by this Item are described under the caption \"Environmental Matters\" in Note 18 - Contingencies and Commitments included under Part II, Item 8 Financial Statements of this report, which information is incorporated by reference into this Item."
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Other Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Other Litigation",
+      "text": "The additional information called for by this Item is provided in Note 18 - Contingencies and Commitments included under Part II, Item 8 Financial Statements of this report, which information is incorporated by reference into this Item."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 18"
+   },
+   {
+    "characters": 15830,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 35,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "Royalty Matters"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "Royalty Matters",
+      "text": "Certain customers, including Expand Energy Corporation (formerly Chesapeake Energy Corporation or Chesapeake), have been named in various lawsuits alleging underpayment of royalties and claiming, among other things, violations of anti-trust laws and the Racketeer Influenced and Corrupt Organizations Act. Williams has also been named as a defendant in certain of these cases filed in Pennsylvania based on allegations that Williams improperly participated with Chesapeake in causing the alleged royalty underpayments. Williams believes that the claims asserted are subject to indemnity obligations owed to Williams by Chesapeake, which obligations survived Chesapeake's bankruptcy proceedings. Prior to its bankruptcy, Chesapeake reached a settlement to resolve substantially all Pennsylvania royalty cases pending. During the pendency of the bankruptcy, that settlement was renegotiated. The settlement applies to both Chesapeake and Williams and does not require any contribution from Williams. On August 23, 2021, after referral to the United States District Court for the Southern District of Texas by the bankruptcy court, the court approved the settlement. Two objectors filed an appeal with the United States Court of Appeals for the Fifth Circuit. On June 8, 2023, the Court of Appeals vacated the settlement approval and remanded to the United States District Court for the Southern District of Texas with instructions to dismiss the settlement proceedings for lack of jurisdiction. On August 31, 2023, the bankruptcy court entered an order finding the settlement agreements to be null and void. Certain plaintiffs have filed a notice of dismissal of their claims against Chesapeake that arose prior to February 8, 2021, in the United States District Court for the Middle District of Pennsylvania lawsuits. The notice states that plaintiffs are not releasing their claims against the other defendants, including Williams, or claims against Chesapeake that arose after February 9, 2021. Williams continues to believe the claims against Williams are subject to indemnity obligations owed to Williams by Chesapeake."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "Rate Matters"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Rate Matters",
+      "text": "On August 30, 2024, Transco filed a general rate case (Docket No. RP24-1035) with the FERC for an overall increase in rates and to comply with the terms of the settlement of its prior rate case to file a rate case no later than August 30, 2024. On September 30, 2024, the FERC issued an order accepting and suspending Transco's general rate filing to be effective March 1, 2025, subject to refund and the outcome of hearing procedures established by the FERC except that rates for certain services that were proposed as overall rate decreases were accepted, without suspension, to be effective October 1, 2024. The decreased rates will not be subject to refund but may be subject to decrease prospectively under Section 5 of the Natural Gas Act of 1938 as amended."
+     },
+     {
+      "heading": true,
+      "ord": 4,
+      "text": "Construction Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Construction Litigation",
+      "text": "In February 2025, Transco received an adverse judgment related to litigation in the United States Bankruptcy Court for the District of Delaware involving the contractor for the construction of Transco's Atlantic Sunrise project completed in 2018. The total award to the contractor, estimated at $110 million, included amounts for unpaid invoices, interest, and attorney fees. Management estimates the probable loss from the judgment to be substantially less and Transco has filed a notice of appeal. Transco has capitalized the amount considered probable within noncurrent assets and expects any additional probable loss would also be capitalized. Transco also expects to recover approximately 29 percent of any amount paid from the counterparty on the project."
+     },
+     {
+      "heading": true,
+      "ord": 6,
+      "text": "Environmental Matters"
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Williams"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Williams",
+      "text": "Williams is a participant in certain environmental activities in various stages including assessment studies, cleanup operations, and/or remedial processes at certain sites, some of which Williams currently does not own. Williams is monitoring these sites in a coordinated effort with other potentially responsible parties, the U.S. Environmental Protection Agency (EPA), or other governmental authorities. Williams is jointly and severally liable along with unrelated third parties in some of these activities and solely responsible in others. Certain of Williams'"
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Williams",
+      "text": "subsidiaries have been identified as potentially responsible parties at various Superfund and state waste disposal sites. In addition, these subsidiaries have incurred, or are alleged to have incurred, various other hazardous materials removal or remediation obligations under environmental laws. As of December 31, 2024, Williams has accrued liabilities totaling $42 million for these matters, as discussed below. Estimates of the most likely costs of cleanup are generally based on completed assessment studies, preliminary results of studies, or Williams' experience with other similar cleanup operations. At December 31, 2024, certain assessment studies were still in process for which the ultimate outcome may yield different estimates of most likely costs. Therefore, the actual costs incurred will depend on the final amount, type, and extent of contamination discovered at these sites, the final cleanup standards mandated by the EPA or other governmental authorities, and other factors."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Williams",
+      "text": "The EPA, other federal agencies, and various state regulatory agencies routinely propose and promulgate new rules, issue updated guidance to rules, or revise existing rules. These rulemakings include, but are not limited to, reviews and updates to the National Ambient Air Quality Standards, and promulgation of rules for new and existing source performance standards for certain equipment emitting volatile organic compound and methane as well as limitations on emissions of greenhouse gas compounds. Williams continuously monitors these regulatory changes and how they may impact its operations. Implementation of new or revised regulations may result in impacts to Williams' operations and increase the cost of additions to Property, plant, and equipment - net in the balance sheet for both new and existing facilities in affected areas; however, due to regulatory uncertainty on final rule content or guidance and applicability timeframes, Williams is unable to reasonably estimate the cost of these regulatory impacts at this time."
+     },
+     {
+      "heading": true,
+      "ord": 11,
+      "text": "Continuing operations"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Continuing operations",
+      "text": "Williams' interstate gas pipelines are involved in remediation and monitoring activities related to certain facilities and locations for polychlorinated biphenyls, mercury, and other hazardous substances. These activities have involved the EPA and various state environmental authorities, resulting in Williams' identification as a potentially responsible party at various Superfund waste sites. At December 31, 2024, Williams has accrued liabilities of $12 million (see Transco and NWP below) for these costs and expect to recover approximately $4 million through rates."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Continuing operations",
+      "text": "Williams also accrues environmental remediation costs for natural gas underground storage facilities, primarily related to soil and groundwater contamination. At December 31, 2024, Williams has accrued liabilities totaling $7 million for these costs."
+     },
+     {
+      "heading": true,
+      "ord": 14,
+      "text": "Former operations"
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Former operations",
+      "text": "Williams has potential obligations in connection with assets and businesses it no longer operates. These potential obligations include remediation activities at the direction of federal and state environmental authorities and the indemnification of the purchasers of certain of these assets and businesses for environmental and other liabilities existing at the time the sale was consummated. At December 31, 2024, Williams has accrued environmental liabilities of $23 million related to these matters."
+     },
+     {
+      "heading": true,
+      "ord": 16,
+      "text": "Transco"
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Transco",
+      "text": "Transco has had studies underway for many years to test some of its facilities for the presence of toxic and hazardous substances such as polychlorinated biphenyls (PCBs) and mercury to determine to what extent, if any, remediation may be necessary. Transco has also similarly evaluated past on-site disposal of hydrocarbons at a number of its facilities. Transco has worked closely with and responded to data requests from the EPA and state agencies regarding such potential contamination of certain of their sites. Transco is conducting environmental assessments and implementing a variety of remedial measures that may result in increases or decreases in the total estimated costs. Transco also has a program for monitoring certain environmental activities at their Eminence storage facility. At December 31, 2024, Transco has accrued liabilities of approximately $11 million for the expected ongoing remediation and monitoring costs."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Transco",
+      "text": "Transco has been identified as a potentially responsible party (PRP) at various Superfund and state waste disposal sites. Based on present volumetric estimates and other factors, their estimated aggregate exposure for remediation of these sites is less than $1 million. The estimated remediation costs for all of these sites are included in the environmental liabilities discussed above. Liability under the Comprehensive Environmental Response, Compensation and Liability Act and applicable state law can be joint and several with other PRPs. Although volumetric allocation is a factor in assessing liability, it is not necessarily determinative; thus, the ultimate liability could be substantially greater than the amounts described above."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Transco",
+      "text": "Transco considers prudently incurred environmental assessment and remediation costs and the costs associated with compliance with environmental standards to be recoverable through rates. Historically, with limited exceptions, it has been permitted recovery of environmental costs, and it is Transco's intent to continue seeking recovery of such costs through future rate filings."
+     },
+     {
+      "heading": true,
+      "ord": 20,
+      "text": "NWP"
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "NWP",
+      "text": "Beginning in the mid-1980s, NWP evaluated many of its facilities for the presence of toxic and hazardous substances to determine to what extent, if any, remediation might be necessary. NWP identified PCB contamination in air compressor systems, soils, and related properties at certain compressor station sites. Similarly, it identified hydrocarbon impacts at these facilities due to the former use of earthen pits, lubricating oil leaks or spills, and excess pipe coating released to the environment. In addition, heavy metals have been identified at these sites due to the former use of mercury containing meters and paint and welding rods containing lead, cadmium, and arsenic. The PCBs were remediated pursuant to a Consent Decree with the EPA in the late 1980s, and NWP conducted a voluntary clean-up of the hydrocarbon and mercury impacts in the early 1990s. In 2005, the Washington Department of Ecology required NWP to re-evaluate previous clean-ups in Washington. During 2006 to 2015, 129 meter stations were evaluated, of which 82 required remediation. As of December 31, 2024, two meter stations are still being remediated. During 2006 to 2018, 14 compressor stations were evaluated, of which 11 required remediation. As of December 31, 2024, four compressor stations are still being remediated. NWP had accrued liabilities totaling approximately $1 million at December 31, 2024 for the ongoing remediation. NWP is conducting environmental assessments and implementing a variety of remedial measures that may result in increases or decreases in the total estimated costs."
+     },
+     {
+      "heading": false,
+      "ord": 22,
+      "subheading": "NWP",
+      "text": "Environmental expenditures are expensed or capitalized depending on their future economic benefit and potential for rate recovery. NWP believes that, with respect to any expenditures required to meet applicable standards and regulations, the FERC would grant the requisite rate relief so that substantially all of such expenditures would be permitted to be recovered through rates."
+     },
+     {
+      "heading": true,
+      "ord": 23,
+      "text": "Washington State Climate Commitment Act"
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Washington State Climate Commitment Act",
+      "text": "In 2021, the state of Washington passed its Climate Commitment Act establishing a market-based cap-and-invest program to reduce carbon emissions. This program took effect on January 1, 2023, and sets a limit, or cap, on overall carbon emissions in the state and requires businesses like NWP to obtain allowances equal to their annual covered carbon emissions. The state's cap will be reduced over time to meet the state's carbon emissions reduction targets, which means fewer carbon emissions allowances will be available to purchase each year. These allowances can be purchased through quarterly auctions hosted by the state or bought and sold on a secondary market. In 2023, NWP began purchasing allowances for the carbon emissions from nine of its thirteen compressor stations within the state whose annual carbon emissions have exceeded 25,000 metric tons of carbon dioxide equivalent at least once since 2015. NWP also began purchasing allowances for NWP's delivery of natural gas to certain of their customers and certain of their facilities in the state whose annual carbon emissions are insufficient to require their direct participation in the program. NWP's latest rate case settlement allows them to recover the costs of purchasing allowances under the program in their next rate case."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Washington State Climate Commitment Act",
+      "text": "At December 31, 2024 and December 31, 2023, a total of $38 million and $22 million, respectively, were included in Regulatory assets in NWP's Balance Sheet and was comprised of the cost of the purchased allowances held, the estimated difference between the allowances held and the allowances required, and the interest income component of the regulatory asset. At December 31, 2024 and December 31, 2023, $3 million and $4 million, respectively, were recorded in Other current liabilities on NWP's Balance Sheet as the estimated difference. Interest income of $2 million for the year ended December 31, 2024 and $1 million for the year ended December 31, 2023 is reflected in Other income (expense) - net in NWP's Statement of Net Income."
+     },
+     {
+      "heading": true,
+      "ord": 26,
+      "text": "Other Divestiture Indemnifications"
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Other Divestiture Indemnifications",
+      "text": "Pursuant to various purchase and sale agreements relating to divested businesses and assets, Williams has indemnified certain purchasers against liabilities that they may incur with respect to the businesses and assets acquired. The indemnities provided to the purchasers are customary in sale transactions and are contingent upon the purchasers incurring liabilities that are not otherwise recoverable from third parties."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Other Divestiture Indemnifications",
+      "text": "At December 31, 2024, other than as previously disclosed, Williams is not aware of any material claims against it involving the above-described indemnities. Any claim for indemnity brought against Williams in the future may have a material adverse effect on Williams' results of operations in the period in which the claim is made."
+     },
+     {
+      "heading": false,
+      "ord": 29,
+      "subheading": "Other Divestiture Indemnifications",
+      "text": "In addition to the foregoing, various other proceedings are pending against Williams that are incidental to its operations, none of which are expected to be material to Williams' expected future annual results of operations, liquidity, and financial position."
+     },
+     {
+      "heading": true,
+      "ord": 30,
+      "text": "Summary"
+     },
+     {
+      "heading": false,
+      "ord": 31,
+      "subheading": "Summary",
+      "text": "Williams, Transco and NWP have disclosed estimated ranges of reasonably possible losses for certain matters above, as well as all significant matters for which they are unable to reasonably estimate a range of possible loss. Williams, Transco and NWP estimate that for all other matters for which they are able to reasonably estimate a range of loss, the aggregate reasonably possible losses beyond amounts accrued are immaterial to expected future annual results of operations, liquidity, and financial position. These calculations have been made without consideration of any potential recovery from third parties."
+     },
+     {
+      "heading": true,
+      "ord": 32,
+      "text": "Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 33,
+      "subheading": "Commitments",
+      "text": "Commitments for Gas & NGL Marketing Services pipeline transportation capacity and storage capacity are approximately $954 million at December 31, 2024."
+     },
+     {
+      "heading": false,
+      "ord": 34,
+      "subheading": "Commitments",
+      "text": "Commitments for construction and acquisition of property, plant, and equipment for Williams, Transco, and NWP are approximately $155 million, $2 million, and less than $1 million, respectively at December 31, 2024."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726325000031/wmb-20241231.htm"
+ },
+ "terms_not_found": [
+  "alaska",
+  "conservation",
+  "james",
+  "north",
+  "pfoa",
+  "pfos",
+  "pole",
+  "west"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "State of Alaska",
+  "filings_with_mention": 17,
+  "first_mention": {
+   "accession": "0000107263-20-000005",
+   "filed_date": "2020-02-24",
+   "form": "10-K",
+   "kind": "contingencies",
+   "matter_text": "The underlying factual basis and claims in the cases are similar and may duplicate exposure. As such, in February 2017, the three cases were consolidated into one action in state court containing the remaining claims from the James West case and those of the State of Alaska and North Pole. The State of Alaska later announced the discovery of additional contaminants per- and polyfluoralkyl (PFOS and PFOA) offsite of the refinery, and the Court permitted the State of Alaska to amend its complaint to add a claim for offsite PFOS/PFOA contamination. The Court subsequently remanded the offsite PFOS/PFOA claims to the Alaska Department of Environmental Conservation for investigation and stayed the claims pending their potential resolution at the administrative agency. Several trial dates encompassing all three cases have been scheduled and stricken. In the summer of 2019, the Court deconsolidated the cases for purposes of trial. A bench trial on all claims except North Pole's claims began in October 2019.",
+   "paragraph_id": "par_7cc94d500ccffbb8",
+   "paragraph_text": "The underlying factual basis and claims in the cases are similar and may duplicate exposure. As such, in February 2017, the three cases were consolidated into one action in state court containing the remaining claims from the James West case and those of the State of Alaska and North Pole. The State of Alaska later announced the discovery of additional contaminants per- and polyfluoralkyl (PFOS and PFOA) offsite of the refinery, and the Court permitted the State of Alaska to amend its complaint to add a claim for offsite PFOS/PFOA contamination. The Court subsequently remanded the offsite PFOS/PFOA claims to the Alaska Department of Environmental Conservation for investigation and stayed the claims pending their potential resolution at the administrative agency. Several trial dates encompassing all three cases have been scheduled and stricken. In the summer of 2019, the Court deconsolidated the cases for purposes of trial. A bench trial on all claims except North Pole's claims began in October 2019.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726320000005/wmb2019123110k.htm"
+  },
+  "id": "inq_7118766fda01855e",
+  "last_mention": [
+   {
+    "accession": "0000107263-24-000019",
+    "filed_date": "2024-02-21",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "The underlying factual basis and claims in the cases are similar and may duplicate exposure. As such, in February 2017, the three cases were consolidated into one action in state court containing the remaining claims from the James West case and those of the State of Alaska and North Pole. The State of Alaska later announced the discovery of additional contaminants per- and polyfluoralkyl (PFOS and PFOA) offsite of the refinery, and the court permitted the State of Alaska to amend its complaint to add a claim for offsite PFOS/PFOA contamination. The court subsequently remanded the offsite PFOS/PFOA claims to the Alaska Department of Environmental Conservation for investigation and stayed the claims pending their potential resolution at the administrative agency. Several trial dates encompassing all three cases have been scheduled and stricken. In the summer of 2019, the court deconsolidated the cases for purposes of trial. A bench trial on all claims except North Pole's claims began in October 2019.",
+    "paragraph_id": "par_c6c4f49d11b7f301",
+    "paragraph_text": "The underlying factual basis and claims in the cases are similar and may duplicate exposure. As such, in February 2017, the three cases were consolidated into one action in state court containing the remaining claims from the James West case and those of the State of Alaska and North Pole. The State of Alaska later announced the discovery of additional contaminants per- and polyfluoralkyl (PFOS and PFOA) offsite of the refinery, and the court permitted the State of Alaska to amend its complaint to add a claim for offsite PFOS/PFOA contamination. The court subsequently remanded the offsite PFOS/PFOA claims to the Alaska Department of Environmental Conservation for investigation and stayed the claims pending their potential resolution at the administrative agency. Several trial dates encompassing all three cases have been scheduled and stricken. In the summer of 2019, the court deconsolidated the cases for purposes of trial. A bench trial on all claims except North Pole's claims began in October 2019.",
+    "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726324000019/wmb-20231231.htm"
+   }
+  ],
+  "matter_type": "litigation",
+  "mentions": 17,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "State of Alaska: refinery sulfolane contamination litigation"
+ },
+ "ticker": "WMB",
+ "truncated": false,
+ "verify_version": "1"
+}

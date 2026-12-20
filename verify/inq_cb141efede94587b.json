@@ -1,0 +1,223 @@
+{
+ "cik": "0001336920",
+ "company_name": "Leidos Holdings, Inc.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "california"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "d:southern california"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "fraud"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "In August 2022, the Company received a Federal Grand Jury Subpoena in connection with a criminal investigation being conducted by the U.S. Department of Justice Antitrust Division."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "grand"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "In August 2022, the Company received a Federal Grand Jury Subpoena in connection with a criminal investigation being conducted by the U.S. Department of Justice Antitrust Division."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "jury"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001336920-26-000030",
+  "filed_date": "2026-02-17",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 574,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 2,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "We have provided information about legal proceedings in which we are involved in \"Note 21-Commitments and Contingencies\" of the notes to the consolidated financial statements contained within this Annual Report on Form 10-K."
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "In addition, we are routinely subject to investigations and reviews relating to compliance with various laws and regulations. Additional information regarding such investigations and reviews is set forth in \"Note 21-Commitments and Contingencies\" of the notes to the consolidated financial statements contained within this Annual Report on Form 10-K."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 21"
+   },
+   {
+    "characters": 2827,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 13,
+    "paragraphs": [
+     {
+      "heading": true,
+      "ord": 0,
+      "text": "LEGAL PROCEEDINGS"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "LEGAL PROCEEDINGS",
+      "text": "We are involved in various claims and lawsuits arising in the normal conduct of our business, none of which, in the opinion of management, based upon current information, will likely have a material adverse effect on our financial position, results of operations or cash flows."
+     },
+     {
+      "heading": true,
+      "ord": 2,
+      "text": "CONTINGENCIES"
+     },
+     {
+      "heading": true,
+      "ord": 3,
+      "text": "Government Investigations and Reviews"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Government Investigations and Reviews",
+      "text": "We are routinely subject to investigations and reviews relating to compliance with various laws and regulations with respect to our role as a contractor to federal, state and local government customers and in connection with performing services in countries outside of the United States. Adverse findings could have a material effect on our business, financial position, results of operations and cash flows due to our reliance on government contracts."
+     },
+     {
+      "heading": true,
+      "ord": 5,
+      "text": "Defense Contract Audit Agency"
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Defense Contract Audit Agency",
+      "text": "As of January 2, 2026, active indirect cost audits by the DCAA remain open for fiscal 2023 and subsequent fiscal years. Although we have recorded contract revenues based upon an estimate of costs that we believe will be approved upon final audit or review, we cannot predict the outcome of any ongoing or future audits or reviews and adjustments and, if future adjustments exceed estimates, our profitability may be adversely affected. As of January 2, 2026, we believe we have adequately reserved for potential adjustments from audits or reviews of contract costs."
+     },
+     {
+      "heading": true,
+      "ord": 7,
+      "text": "Other Government Investigations and Reviews"
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Other Government Investigations and Reviews",
+      "text": "In August 2022, the Company received a Federal Grand Jury Subpoena in connection with a criminal investigation being conducted by the U.S. Department of Justice Antitrust Division. The subpoena requests that the Company produce a broad range of documents related to three U.S. Government procurements associated with the Company's Intelligence Group in 2021 and 2022. We are fully cooperating with the investigation, and we are conducting our own internal investigation with the assistance of outside counsel. It is not possible at this time to determine whether we will incur, or to reasonably estimate the amount of, any fines, penalties, or further liabilities in connection with the investigation pursuant to which the subpoena was issued."
+     },
+     {
+      "heading": true,
+      "ord": 9,
+      "text": "Commitments"
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Commitments",
+      "text": "As of January 2, 2026, we have outstanding letters of credit of $114 million, principally related to performance guarantees on contracts and outstanding surety bonds with a notional amount of $151 million, principally related to performance and subcontractor payment bonds on contracts. The value of the surety bonds may vary due to changes in the underlying project status and/or contractual modifications."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Commitments",
+      "text": "As of January 2, 2026, the future expirations of the outstanding letters of credit and surety bonds were as follows:"
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Commitments",
+      "text": "Fiscal year ending (in millions)\n2026 | $ | 133\n2027 | 46\n2028 | 73\n2029 | 8\n2030 | -\n2031 and thereafter | 5\n$ | 265"
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1336920/000133692026000030/ldos-20260102.htm"
+ },
+ "terms_not_found": [
+  "california",
+  "d:southern california",
+  "fraud"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": false,
+  "agency_or_court": "DOJ; US Attorney's Office (S.D. Cal.)",
+  "filings_with_mention": 10,
+  "first_mention": {
+   "accession": "0001336920-22-000060",
+   "filed_date": "2022-11-01",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "In September 2022, the Company received a Federal Grand Jury Subpoena related to the criminal investigation by the U.S. Attorney's Office for the Southern District of California, in conjunction with the U.S. Department of Justice's Fraud Division. The subpoena requests documents relating to the conduct that is the subject of the Company's internal investigation. The Company is in the process of responding to the subpoena.",
+   "paragraph_id": "par_eb68c9f38ad55883",
+   "paragraph_text": "Through its internal processes, the Company discovered, in late 2021, activities by its employees, third party representatives and subcontractors, raising concerns related to a portion of our business that conducts international operations. The Company is conducting an internal investigation, overseen by an independent committee of the Board of Directors, with the assistance of external legal counsel, to determine whether the identified conduct may have violated the Company's Code of Conduct and potentially applicable laws, including the U.S. Foreign Corrupt Practices Act (\"FCPA\"). The Company has voluntarily self-reported this investigation to the Department of Justice and the Securities and Exchange Commission and is cooperating with both agencies. Because the investigation is ongoing, the Company cannot anticipate the timing, outcome or possible impact of the investigation, although violations of the FCPA and other applicable laws may result in criminal and civil sanctions, including monetary penalties, and reputational damage. In September 2022, the Company received a Federal Grand Jury Subpoena related to the criminal investigation by the U.S. Attorney's Office for the Southern District of California, in conjunction with the U.S. Department of Justice's Fraud Division. The subpoena requests documents relating to the conduct that is the subject of the Company's internal investigation. The Company is in the process of responding to the subpoena.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1336920/000133692022000060/ldos-20220930.htm"
+  },
+  "id": "inq_cb141efede94587b",
+  "last_mention": [
+   {
+    "accession": "0001336920-25-000006",
+    "filed_date": "2025-02-11",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "In February 2023, a former employee of the Company who was terminated at the outset of the investigation was indicted on wire fraud and other charges by a Federal Grand Jury in the U.S. District Court in the Southern District of California. These charges were later dismissed as a result of the death of the former employee.",
+    "paragraph_id": "par_dc02ccb6d98be701",
+    "paragraph_text": "In February 2023, a former employee of the Company who was terminated at the outset of the investigation was indicted on wire fraud and other charges by a Federal Grand Jury in the U.S. District Court in the Southern District of California. These charges were later dismissed as a result of the death of the former employee.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1336920/000133692025000006/ldos-20250103.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 10,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "DOJ Fraud Division and USAO S.D. Cal.: grand jury subpoena"
+ },
+ "ticker": "LDOS",
+ "truncated": false,
+ "verify_version": "1"
+}

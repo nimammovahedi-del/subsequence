@@ -1,0 +1,305 @@
+{
+ "cik": "0001562401",
+ "company_name": "American Homes 4 Rent",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "bpo"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "bpos"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "capital"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "As of December 31, 2019, the Company had commitments to acquire 289 single-family properties for an aggregate purchase price of $75.1 million, as well as $44.3 million in purchase commitments that relate to both third-party developer agreements and land for our internal construction program."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "As of December 31, 2018, the Company had commitments to acquire 88 single-family properties for an aggregate purchase price of $25.3 million, as well as $58.1 million in purchase commitments that relate to both third-party developer agreements and land for our internal construction program."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "As of December 31, 2019 and 2018, the Company had sales in escrow for approximately 305 and 78, respectively, of our single-family properties for aggregate selling prices of $57.5 million and $13.6 million, respectively."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "family"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Exhibits and Financial Statement Schedules\" of this Annual Report on Form 10-K."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "form"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "grc"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "green"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "group"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "quarterly"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "radian"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "rental"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Exhibits and Financial Statement Schedules\" of this Annual Report on Form 10-K."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "report"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "river"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "securitizations"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "As of December 31, 2019, the Company had commitments to acquire 289 single-family properties for an aggregate purchase price of $75.1 million, as well as $44.3 million in purchase commitments that relate to both third-party developer agreements and land for our internal construction program."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 4,
+     "sentence": "As of December 31, 2018, the Company had commitments to acquire 88 single-family properties for an aggregate purchase price of $25.3 million, as well as $58.1 million in purchase commitments that relate to both third-party developer agreements and land for our internal construction program."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "As of December 31, 2019 and 2018, the Company had sales in escrow for approximately 305 and 78, respectively, of our single-family properties for aggregate selling prices of $57.5 million and $13.6 million, respectively."
+    }
+   ],
+   "sentences_with_term": 3,
+   "term": "single"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001562401-20-000037",
+  "filed_date": "2020-02-28",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 272,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "For a description of the Company's legal proceedings, see \"Note 14. Commitments and Contingencies\" to our consolidated financial statements included as a separate section in Part IV, \"Item 15. Exhibits and Financial Statement Schedules\" of this Annual Report on Form 10-K."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "LEGAL PROCEEDINGS",
+    "xref": "Note 14"
+   },
+   {
+    "characters": 3039,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 10,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "The Company leases office space from third parties for our corporate and property management operations under non-cancelable operating lease agreements. For the years ended December 31, 2019, 2018 and 2017, operating lease costs, which are recognized on a straight-line basis over the lease term and net of amounts capitalized, were as follows (in thousands):"
+     },
+     {
+      "heading": false,
+      "ord": 1,
+      "subheading": "",
+      "text": "For the Years Ended December 31,\n2019 | 2018 | 2017\nLease costs | $ | 2,612 | $ | 2,829 | $ | 2,614\nLess: income from subleases | - | (347 | ) | (418 | )\nNet lease costs | $ | 2,612 | $ | 2,482 | $ | 2,196"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "",
+      "text": "Our operating leases have remaining lease terms of one to five years of which some include options for extension. Future lease obligations under our operating leases as of December 31, 2019 were as follows (in thousands):"
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "",
+      "text": "Operating Lease Obligations\n2020 | $ | 1,792\n2021 | 970\n2022 | 749\n2023 | 367\n2024 | 223\nThereafter | 9\nTotal lease payments | 4,110\nLess: imputed interest | (194 | )\nOperating lease liability | $ | 3,916"
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "",
+      "text": "As of December 31, 2019, the Company had commitments to acquire 289 single-family properties for an aggregate purchase price of $75.1 million, as well as $44.3 million in purchase commitments that relate to both third-party developer agreements and land for our internal construction program. As of December 31, 2018, the Company had commitments to acquire 88 single-family properties for an aggregate purchase price of $25.3 million, as well as $58.1 million in purchase commitments that relate to both third-party developer agreements and land for our internal construction program."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "",
+      "text": "As of December 31, 2019 and 2018, the Company had sales in escrow for approximately 305 and 78, respectively, of our single-family properties for aggregate selling prices of $57.5 million and $13.6 million, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "",
+      "text": "As of December 31, 2019 and 2018, the Company, as a condition for entering into some of its development contracts, had outstanding surety bonds of approximately $14.5 million and $5.1 million, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "",
+      "text": "We have a retirement savings plan pursuant to Section 401(k) of the Code whereby our employees may contribute a portion of their compensation to their respective retirement accounts in an amount not to exceed the maximum allowed under the Code. In addition to employee contributions, we have elected to provide company contributions (subject to statutory limitations), which amounted to approximately $1.6 million, $1.3 million and $0.9 million for the years ended December 31, 2019, 2018 and 2017, respectively."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "",
+      "text": "We are involved in various legal and administrative proceedings that are incidental to our business. We believe these matters will not have a materially adverse effect on our financial position or results of operations upon resolution."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "",
+      "text": "On January 16, 2018, we received a letter from the staff of the SEC stating that it is conducting an investigation captioned \"Trading in Silver Bay Realty Trust Corp.\" On February 4, 2020, we were advised by the SEC that it had concluded its investigation and no further action would be taken."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1562401/000156240120000037/amh12311910k.htm"
+ },
+ "terms_not_found": [
+  "bpo",
+  "bpos",
+  "capital",
+  "grc",
+  "green",
+  "group",
+  "quarterly",
+  "radian",
+  "rental",
+  "river",
+  "securitizations"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "SEC",
+  "filings_with_mention": 6,
+  "first_mention": {
+   "accession": "0001562401-17-000055",
+   "filed_date": "2017-11-03",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "Radian Group Inc. (\"Radian\"), the indirect parent company of Green River Capital LLC (\"GRC\"), which has been a service provider that provided certain broker price opinions (\"BPO\") to us, disclosed in its Quarterly Report on Form 10-Q for the quarterly period ended March 31, 2017, that GRC had received a letter in March 2017 from the staff of the SEC stating that it is conducting an investigation captioned \"In the Matter of Certain Single Family Rental Securitizations\" and requesting information from market participants. Radian disclosed that the letter asked GRC to provide information regarding BPOs that GRC provided on properties included in single family rental securitization transactions (\"Securitizations\"). On September 13, 2017, we received a letter from the staff of the SEC stating that it is conducting an investigation captioned \"In the Matter of Certain Single Family Rental Securitizations. The letter enclosed a subpoena that requests the production of certain documents and communications related to our Securitizations, including, without limitation, those related to BPOs provided by GRC on properties included in Securitizations. The letter does not allege any violation of law and we are cooperating with the SEC. We understand that other transaction parties in Securitizations have received requests in this matter. We do not believe this matter will have a material adverse impact on our financial position or results of operations upon resolution.",
+   "paragraph_id": "par_53597c106fed6259",
+   "paragraph_text": "Radian Group Inc. (\"Radian\"), the indirect parent company of Green River Capital LLC (\"GRC\"), which has been a service provider that provided certain broker price opinions (\"BPO\") to us, disclosed in its Quarterly Report on Form 10-Q for the quarterly period ended March 31, 2017, that GRC had received a letter in March 2017 from the staff of the SEC stating that it is conducting an investigation captioned \"In the Matter of Certain Single Family Rental Securitizations\" and requesting information from market participants. Radian disclosed that the letter asked GRC to provide information regarding BPOs that GRC provided on properties included in single family rental securitization transactions (\"Securitizations\"). On September 13, 2017, we received a letter from the staff of the SEC stating that it is conducting an investigation captioned \"In the Matter of Certain Single Family Rental Securitizations.\" The letter enclosed a subpoena that requests the production of certain documents and communications related to our Securitizations, including, without limitation, those related to BPOs provided by GRC on properties included in Securitizations. The letter does not allege any violation of law and we are cooperating with the SEC. We understand that other transaction parties in Securitizations have received requests in this matter. We do not believe this matter will have a material adverse impact on our financial position or results of operations upon resolution.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1562401/000156240117000055/amh09301710q.htm"
+  },
+  "id": "inq_ca487d082a66f7e6",
+  "last_mention": [
+   {
+    "accession": "0001562401-19-000020",
+    "filed_date": "2019-02-22",
+    "form": "10-K",
+    "kind": "contingencies",
+    "matter_text": "Radian Group Inc. (\"Radian\"), the indirect parent company of Green River Capital LLC (\"GRC\"), which has been a service provider that provided certain broker price opinions (\"BPO\") to us, disclosed in its Quarterly Report on Form 10-Q for the quarterly period ended March 31, 2017, that GRC had received a letter in March 2017 from the staff of the SEC stating that it is conducting an investigation captioned \"In the Matter of Certain Single Family Rental Securitizations\" and requesting information from market participants. Radian disclosed that the letter asked GRC to provide information regarding BPOs that GRC provided on properties included in single family rental securitization transactions (\"Securitizations\"). On September 13, 2017, we received a letter from the staff of the SEC stating that it is conducting an investigation captioned \"In the Matter of Certain Single Family Rental Securitizations. The letter enclosed a subpoena that requests the production of certain documents and communications related to our Securitizations, including, without limitation, those related to BPOs provided by GRC on properties included in Securitizations. The letter did not allege any violation of law and we cooperated with the SEC. On February 7, 2019, the staff of the SEC advised that the investigation was concluded without any further action with respect to the company.",
+    "paragraph_id": "par_cdd2bd520b4faf35",
+    "paragraph_text": "Radian Group Inc. (\"Radian\"), the indirect parent company of Green River Capital LLC (\"GRC\"), which has been a service provider that provided certain broker price opinions (\"BPO\") to us, disclosed in its Quarterly Report on Form 10-Q for the quarterly period ended March 31, 2017, that GRC had received a letter in March 2017 from the staff of the SEC stating that it is conducting an investigation captioned \"In the Matter of Certain Single Family Rental Securitizations\" and requesting information from market participants. Radian disclosed that the letter asked GRC to provide information regarding BPOs that GRC provided on properties included in single family rental securitization transactions (\"Securitizations\"). On September 13, 2017, we received a letter from the staff of the SEC stating that it is conducting an investigation captioned \"In the Matter of Certain Single Family Rental Securitizations.\" The letter enclosed a subpoena that requests the production of certain documents and communications related to our Securitizations, including, without limitation, those related to BPOs provided by GRC on properties included in Securitizations. The letter did not allege any violation of law and we cooperated with the SEC. On February 7, 2019, the staff of the SEC advised that the investigation was concluded without any further action with respect to the company.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1562401/000156240119000020/amh12311810k.htm"
+   }
+  ],
+  "matter_type": "investigation",
+  "mentions": 6,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "SEC: single family rental securitizations investigation"
+ },
+ "ticker": "AMH",
+ "truncated": false,
+ "verify_version": "1"
+}

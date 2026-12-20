@@ -1,0 +1,541 @@
+{
+ "cik": "0001136869",
+ "company_name": "ZIMMER BIOMET HOLDINGS, INC.",
+ "instructions": {
+  "fields": {
+   "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; for 'absent', leave it out or quote the closest paragraph's first words",
+   "absence_note": {
+    "absent": "no paragraph of these sections describes the matter",
+    "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
+    "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+    "reworded_still_present": "a paragraph describes the same matter in other words"
+   },
+   "absence_verified": "true: you read the complete sections in this packet (only then)",
+   "id": "required: the thread id",
+   "note": "optional free-text reasoning, not published",
+   "review": "'model' (default) or 'human'"
+  },
+  "task": "Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and contingencies sections of the first 10-K filed after the thread's last mention. Decide whether the matter of `thread` (see its first and last mention) is described anywhere in them, in any words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is not proof and a miss is not proof either. Record the result as one JSON line in labels/*.jsonl.",
+  "truncation": "if `truncated` is true, some paragraph text was cut; the cut text is marked in place and `paragraphs_omitted` counts paragraphs left out at the end of a section. Do not set absence_verified to true for a truncated packet unless the cut text cannot matter."
+ },
+ "keyword_hits": [
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "areas"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "arrangements"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "beyond"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Our understanding of clinical outcomes with the Durom Cup and other large diameter hip cups continues to evolve."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 5,
+     "sentence": "Among other factors, since our understanding of the clinical outcomes is still evolving, we cannot reasonably estimate the possible loss or range of loss that may result from Durom Cup-related claims in excess of the losses we have accrued."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "clinical"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "consulting"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "development"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "education"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 20,
+     "sentence": "The second amended complaint generally alleges that the defendants violated federal securities laws by making materially false and/or misleading statements and/or omissions about our compliance with U.S. Food and Drug Administration (\"FDA\") regulations and our ability to continue to accelerate our organic revenue growth rate in the second half of 2016."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "false"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 28,
+     "sentence": "We could also be subject to exclusion by the Office of Inspector General of the Department of Health and Human Services (\"OIG\") from participation in federal healthcare programs, including Medicaid and Medicare."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "healthcare"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "improper"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "indicate"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "medical"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "nature"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "otherwise"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "payment"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "present"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "primarily"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 8,
+     "sentence": "Those claims that did not settle via the MDL settlement program have re-commenced litigation in the MDL under a new case management plan, or are in the process of being remanded to their originating jurisdictions."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 24,
+     "sentence": "In addition to responding to the warning letters described above, we are in the process of addressing various FDA Form 483 inspectional observations at certain of our manufacturing facilities, including new observations issued by the FDA following an inspection of the Warsaw North Campus in January 2020."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "process"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "produce"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 2,
+     "sentence": "Durom Cup-related claims: On July 22, 2008, we temporarily suspended marketing and distribution of the Durom Cup in the U.S. Subsequently, a number of product liability lawsuits were filed against us in various U.S. and foreign jurisdictions."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 6,
+     "sentence": "Zimmer M/L Taper, M/L Taper with Kinectiv Technology, and Versys Femoral Head-related claims: We are a defendant in a number of product liability lawsuits relating to our M/L Taper and M/L Taper with Kinectiv Technology hip stems, and Versys Femoral Head implants."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Biomet metal-on-metal hip implant claims: Biomet is a defendant in a number of product liability lawsuits relating to metal-on-metal hip implants, most of which involve the M2a-Magnum hip system."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 7,
+     "sentence": "Cases are currently consolidated in an MDL in the U.S. District Court for the Northern District of Indiana (In Re: Biomet M2a Magnum Hip Implant Product Liability Litigation) and in various state, federal and foreign courts, with the majority of domestic state court cases pending in Indiana and Florida."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 11,
+     "sentence": "Heraeus seeks an injunction on the basis that the continued use of the product names for the European Cements is misleading for customers and thus an act of unfair competition."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 14,
+     "sentence": "Like its suit in Germany, Heraeus seeks an injunction on the basis that the continued use of the product names for the European Cements is misleading for customers and thus an act of unfair competition."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 15,
+     "sentence": "The court awarded damages of 19,500,000 NOK, or approximately $2.3 million, plus attorneys' fees, and issued an injunction, which is not final and thus not currently being enforced, preventing Zimmer Biomet Norway from marketing in Norway bone cements identified with the current product names and bone cements making use of the trade secrets which were acknowledged in the Frankfurt Decision."
+    }
+   ],
+   "sentences_with_term": 7,
+   "term": "product"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "professional"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "contingencies",
+     "ord": 26,
+     "sentence": "Pursuant to the terms of the Order, Biomet resolved claims with the SEC related to violations of the books and records, internal controls and anti-bribery provisions of the FCPA by disgorging profits to the U.S. government in an aggregate amount of approximately $6.5 million, inclusive of pre-judgment interest, and paying a civil penalty in the amount of $6.5 million (collectively, the \"Civil Settlement Payments\")."
+    },
+    {
+     "kind": "contingencies",
+     "ord": 27,
+     "sentence": "In addition, under its Plea Agreement with the DOJ, JERDS pleaded guilty on January 13, 2017 to aiding and abetting a violation of the books and records provision of the FCPA."
+    }
+   ],
+   "sentences_with_term": 2,
+   "term": "records"
+  },
+  {
+   "found": true,
+   "hits": [
+    {
+     "kind": "legal_proceedings",
+     "ord": 0,
+     "sentence": "Information pertaining to certain legal proceedings in which we are involved can be found in Note 20 to our consolidated financial statements included in Part II, Item 8 of this report and is incorporated herein by reference."
+    }
+   ],
+   "sentences_with_term": 1,
+   "term": "reference"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "research"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "spanning"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "submitted"
+  },
+  {
+   "found": false,
+   "hits": [],
+   "sentences_with_term": 0,
+   "term": "variety"
+  }
+ ],
+ "later_annual_report": {
+  "accession": "0001564590-20-005657",
+  "filed_date": "2020-02-21",
+  "form": "10-K",
+  "sections": [
+   {
+    "characters": 225,
+    "kind": "legal_proceedings",
+    "method": "item_heading",
+    "paragraph_count": 1,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "Information pertaining to certain legal proceedings in which we are involved can be found in Note 20 to our consolidated financial statements included in Part II, Item 8 of this report and is incorporated herein by reference."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "Legal Proceedings",
+    "xref": "Note 20"
+   },
+   {
+    "characters": 30643,
+    "kind": "contingencies",
+    "method": "ixbrl:CommitmentsAndContingenciesDisclosureTextBlock",
+    "paragraph_count": 29,
+    "paragraphs": [
+     {
+      "heading": false,
+      "ord": 0,
+      "subheading": "",
+      "text": "On a quarterly and annual basis, we review relevant information with respect to loss contingencies and update our accruals, disclosures and estimates of reasonably possible losses or ranges of loss based on such reviews. We establish liabilities for loss contingencies when it is probable that a loss has been incurred and the amount of the loss can be reasonably estimated. For matters where a loss is believed to be reasonably possible, but not probable, no accrual has been made."
+     },
+     {
+      "heading": true,
+      "ord": 1,
+      "text": "Litigation"
+     },
+     {
+      "heading": false,
+      "ord": 2,
+      "subheading": "Litigation",
+      "text": "Durom Cup-related claims: On July 22, 2008, we temporarily suspended marketing and distribution of the Durom Cup in the U.S. Subsequently, a number of product liability lawsuits were filed against us in various U.S. and foreign jurisdictions. The plaintiffs seek damages for personal injury, and they generally allege that the Durom Cup contains defects that result in complications and premature revision of the device. We have settled the majority of these claims and others are still pending. The majority of the pending U.S. lawsuits are currently in a federal Multidistrict Litigation (\"MDL\") in the District of New Jersey (In Re: Zimmer Durom Hip Cup Products Liability Litigation). Litigation activity in the MDL is stayed pending finalization of the U.S. Durom Cup Settlement Program, an extrajudicial program created to resolve actions and claims of eligible U.S. plaintiffs and claimants. Other lawsuits are pending in various domestic and foreign jurisdictions, and additional claims may be asserted in the future. The majority of claims outside the U.S. are pending in Germany, Netherlands and Italy."
+     },
+     {
+      "heading": false,
+      "ord": 3,
+      "subheading": "Litigation",
+      "text": "Since 2008, we have recognized net expense of $443.0 million for Durom Cup-related claims. In the years ended December 31, 2019 and 2018, we lowered our estimate of the number of Durom Cup-related claims we expect to settle and, as a result, we recognized gains of $9.5 million and $37.2 million, respectively, in selling, general and administrative expense. We recognized $10.3 million in expense for Durom Cup-related claims in 2017."
+     },
+     {
+      "heading": false,
+      "ord": 4,
+      "subheading": "Litigation",
+      "text": "Our estimate as of December 31, 2019 of the remaining liability for all Durom Cup-related claims is $59.9 million. We expect to pay the majority of the Durom Cup-related claims within the next few years."
+     },
+     {
+      "heading": false,
+      "ord": 5,
+      "subheading": "Litigation",
+      "text": "Our understanding of clinical outcomes with the Durom Cup and other large diameter hip cups continues to evolve. We rely on significant estimates in determining the provisions for Durom Cup-related claims, including our estimate of the number of claims that we will receive and the average amount we will pay per claim. The actual number of claims and the actual amount we pay per claim may differ from our estimates. Among other factors, since our understanding of the clinical outcomes is still evolving, we cannot reasonably estimate the possible loss or range of loss that may result from Durom Cup-related claims in excess of the losses we have accrued. Although we are vigorously defending these lawsuits, their ultimate resolution is uncertain."
+     },
+     {
+      "heading": false,
+      "ord": 6,
+      "subheading": "Litigation",
+      "text": "Zimmer M/L Taper, M/L Taper with Kinectiv Technology, and Versys Femoral Head-related claims: We are a defendant in a number of product liability lawsuits relating to our M/L Taper and M/L Taper with Kinectiv Technology hip stems, and Versys Femoral Head implants. The plaintiffs seek damages for personal injury, alleging that defects in the products lead to corrosion at the head/stem junction resulting in, among other things, pain, inflammation and revision surgery. The majority of the cases are consolidated in an MDL created on October 3, 2018 in the U.S. District Court for the Southern District of New York (In Re: Zimmer M/L Taper Hip Prosthesis or M/L Taper Hip Prosthesis with Kinectiv Technology and Versys Femoral Head Products Liability Litigation). Other related cases are pending in various state and federal courts. Additional lawsuits are likely to be filed. Although we are vigorously defending these lawsuits, their ultimate resolution is uncertain."
+     },
+     {
+      "heading": false,
+      "ord": 7,
+      "subheading": "Litigation",
+      "text": "Biomet metal-on-metal hip implant claims: Biomet is a defendant in a number of product liability lawsuits relating to metal-on-metal hip implants, most of which involve the M2a-Magnum hip system. Cases are currently consolidated in an MDL in the U.S. District Court for the Northern District of Indiana (In Re: Biomet M2a Magnum Hip Implant Product Liability Litigation) and in various state, federal and foreign courts, with the majority of domestic state court cases pending in Indiana and Florida."
+     },
+     {
+      "heading": false,
+      "ord": 8,
+      "subheading": "Litigation",
+      "text": "On February 3, 2014, Biomet announced the settlement of the MDL. Lawsuits filed in the MDL by April 15, 2014 were eligible to participate in the settlement. Those claims that did not settle via the MDL settlement program have re-commenced litigation in the MDL under a new case management plan, or are in the process of being remanded to their originating jurisdictions. The settlement does not affect certain other claims relating to Biomet's metal-on-metal hip products that are pending in various state and foreign courts, or other claims that may be filed in the future. Our estimate as of December 31, 2019 of the remaining liability for all Biomet metal-on-metal hip implant claims is $50.1 million. Although we are vigorously defending these lawsuits, their ultimate resolution is uncertain."
+     },
+     {
+      "heading": false,
+      "ord": 9,
+      "subheading": "Litigation",
+      "text": "Heraeus trade secret misappropriation lawsuits: In December 2008, Heraeus Kulzer GmbH (together with its affiliates, \"Heraeus\") initiated legal proceedings in Germany against Biomet, Inc., Biomet Europe BV, certain other entities and certain employees alleging that the defendants misappropriated Heraeus trade secrets when developing Biomet Europe's Refobacin and Biomet Bone Cement line of cements (\"European Cements\"). The lawsuit sought to preclude the defendants from producing, marketing and offering for sale their then-current line of European Cements and to compensate Heraeus for any damages incurred."
+     },
+     {
+      "heading": false,
+      "ord": 10,
+      "subheading": "Litigation",
+      "text": "Germany: On June 5, 2014, the German appeals court in Frankfurt (i) enjoined Biomet, Inc., Biomet Europe BV and Biomet Deutschland GmbH from manufacturing, selling or offering the European Cements to the extent they contain certain raw materials in particular specifications; (ii) held the defendants jointly and severally liable to Heraeus for any damages from the sale of European Cements since 2005; and (iii) ruled that no further review may be sought (the \"Frankfurt Decision\"). The Heraeus and Biomet parties both sought appeal against the Frankfurt Decision. In a decision dated June 16, 2016, the German Supreme Court dismissed the parties' appeals without reaching the merits, rendering that decision final."
+     },
+     {
+      "heading": false,
+      "ord": 11,
+      "subheading": "Litigation",
+      "text": "In December 2016, Heraeus filed papers to restart proceedings against Biomet Orthopaedics Switzerland GmbH, seeking to require that entity to relinquish its CE certificates for the European Cements. In January 2017, Heraeus notified Biomet it had filed a claim for damages in the amount of €121.9 million for sales in Germany, which it first increased to €125.9 million and with a filing in June 2019 further increased to €146.7 million plus statutory interest. As of December 31, 2019, these two proceedings remained pending in front of the Darmstadt court. In September 2017, Heraeus filed an enforcement action in the Darmstadt court against Biomet Europe, requesting that a fine be imposed against Biomet Europe for failure to disclose the amount of the European Cements which Biomet Orthopaedics Switzerland had ordered to be manufactured in Germany (e.g., for the Chinese market). In June 2018, the Darmstadt court dismissed Heraeus' request. Heraeus appealed the decision. Also in September 2017, Heraeus filed suit against Zimmer Biomet Deutschland in the court of first instance in Freiberg concerning the sale of the European Cements with certain changed raw materials. Heraeus seeks an injunction on the basis that the continued use of the product names for the European Cements is misleading for customers and thus an act of unfair competition. On June 29, 2018, the court in Freiberg, Germany dismissed Heraeus' request for an injunction prohibiting the marketing of the European Cements under their current names on the grounds that the same request had already been decided upon by the Frankfurt Decision which became final and binding. Heraeus has appealed this decision to the Court of Appeals in Karlsruhe, Germany. The appeals hearing occurred in December 2019."
+     },
+     {
+      "heading": false,
+      "ord": 12,
+      "subheading": "Litigation",
+      "text": "United States: On September 8, 2014, Heraeus filed a complaint against a Biomet supplier, Esschem, Inc. (\"Esschem\"), in the U.S. District Court for the Eastern District of Pennsylvania. The lawsuit contained allegations that focused on two copolymer compounds that Esschem sold to Biomet, which Biomet incorporated into certain bone cement products that compete with Heraeus' bone cement products. The complaint alleged that Biomet helped Esschem to develop these copolymers, using Heraeus trade secrets that Biomet allegedly misappropriated. The complaint asserted a claim under the Pennsylvania Uniform Trade Secrets Act, as well as other various common law tort claims, all based upon the same trade secret misappropriation theory. Heraeus sought to enjoin Esschem from supplying the copolymers to any third party and actual damages. The complaint also sought punitive damages, costs and attorneys' fees. Although Biomet was not a party to this lawsuit, Biomet agreed, at Esschem's request and subject to certain limitations, to indemnify Esschem for any liability, damages and legal costs related to this matter. On November 3, 2014, the court entered an order denying Heraeus' motion for a temporary restraining order. On June 30, 2016, the court entered an order denying Heraeus' request to give preclusive effect to the factual findings in the Frankfurt Decision. On June 6, 2017, the court entered an order denying Heraeus' motion to add Biomet as a party to the lawsuit. On January 26, 2018, the court entered an order granting Esschem's motion for summary judgment and dismissed all of Heraeus' claims with prejudice. On February 21, 2018, Heraeus filed a notice of appeal to the U.S. Court of Appeals for the Third Circuit, which heard oral argument on the appeal on October 23, 2018. On June 21, 2019, the Third Circuit partially reversed the decision of the U.S. District Court for the Eastern District of Pennsylvania granting Esschem summary judgment and remanded the case back to the lower court. On July 5, 2019, Esschem filed a petition in the Third Circuit for rehearing en banc and a motion in the alternative to certify a question of state law to the Supreme Court of Pennsylvania, which was denied on August 1, 2019."
+     },
+     {
+      "heading": false,
+      "ord": 13,
+      "subheading": "Litigation",
+      "text": "On December 7, 2017, Heraeus filed a complaint against Zimmer Biomet Holdings, Inc. and Biomet, Inc. in the U.S. District Court for the Eastern District of Pennsylvania alleging a single claim of trade secret misappropriation under the Pennsylvania Uniform Trade Secrets Act based on the same factual allegations as the Esschem litigation. On March 5, 2018, Heraeus filed an amended complaint adding a second claim of trade secret misappropriation under Pennsylvania common law. Heraeus seeks to enjoin the Zimmer Biomet parties from future use of the allegedly misappropriated trade secrets and recovery of unspecified damages for alleged past use. On April 18, 2018, the Zimmer Biomet parties filed a motion to dismiss both claims. On March 8, 2019, the court stayed the case pending the Third Circuit's decision in the Esschem case described above. In September 2019, the Zimmer Biomet parties filed a motion to stay the proceedings pending (1) the court's decision on Esschem's motion for summary judgment in the Esschem case described above and (2) the outcome of the U.S. International Trade Commission complaint filed by Heraeus asserting similar claims, described below under \"Regulatory Matters, Government Investigations and Other Matters.\" The Zimmer Biomet parties' motion remained pending as of December 31, 2019."
+     },
+     {
+      "heading": false,
+      "ord": 14,
+      "subheading": "Litigation",
+      "text": "Other European Countries: Heraeus continues to pursue other related legal proceedings in Europe seeking various forms of relief, including injunctive relief and damages, against Biomet-related entities relating to the European Cements. On October 2, 2018, the Belgian Court of Appeal of Mons issued a judgment in favor of Heraeus relating to its request for past damages caused by the alleged misappropriation of its trade secrets, and an injunction preventing future sales of certain European Cements in Belgium (the \"Belgian Decision\"). We appealed this judgment to the Belgian Supreme Court. The Belgian Supreme Court dismissed our appeal in October 2019 and this decision is final. Heraeus filed a suit in Belgium concerning the continued sale of the European Cements with certain changed materials. Like its suit in Germany, Heraeus seeks an injunction on the basis that the continued use of the product names for the European Cements is misleading for customers and thus an act of unfair competition. On May 7, 2019, the Liège Commercial Court issued a judgment that Zimmer Biomet failed to inform its hospital and surgeon customers of the changes made to the composition of the cement with certain changed materials and ordered, as a sole remedy, that Zimmer Biomet send letters to those customers, which we have done. We and Heraeus have each filed an appeal to the judgment."
+     },
+     {
+      "heading": false,
+      "ord": 15,
+      "subheading": "Litigation",
+      "text": "On February 13, 2019, a Norwegian court of first instance issued a judgment in favor of Heraeus on its claim for misappropriation of trade secrets. The court awarded damages of 19,500,000 NOK, or approximately $2.3 million, plus attorneys' fees, and issued an injunction, which is not final and thus not currently being enforced, preventing Zimmer Biomet Norway from marketing in Norway bone cements identified with the current product names and bone cements making use of the trade secrets which were acknowledged in the Frankfurt Decision. We have appealed the Norwegian judgment to the court of second instance."
+     },
+     {
+      "heading": false,
+      "ord": 16,
+      "subheading": "Litigation",
+      "text": "On October 29, 2019, an Italian court of first instance issued a judgment in favor of Heraeus on its claim of misappropriation of trade secrets, but did not yet order an award of damages. We intend to appeal the decision."
+     },
+     {
+      "heading": false,
+      "ord": 17,
+      "subheading": "Litigation",
+      "text": "Heraeus is pursuing damages and injunctive relief in France in an effort to prevent us from manufacturing, marketing and selling the European Cements (the \"France Litigation\"). The European Cements are manufactured at our facility in Valence, France. On December 11, 2018, a hearing was held in the France Litigation before the commercial court in Romans-sur-Isère. On May 23, 2019, the commercial court ruled in our favor. On July 12, 2019, Hereaus filed an appeal to the court of second instance in Grenoble, France. Although we are vigorously defending the France Litigation, the ultimate outcome is uncertain. An adverse ruling in the France Litigation could have a material adverse effect on our business, financial condition and results of operations."
+     },
+     {
+      "heading": false,
+      "ord": 18,
+      "subheading": "Litigation",
+      "text": "We have accrued an estimated loss relating to the collective trade secret litigation, including estimated legal costs to defend. Damages relating to the Frankfurt Decision are subject to separate proceedings, and the Belgian court appointed an expert to determine the amount of damages related to the Belgian Decision. Thus, it is reasonably possible that our estimate of the loss we may incur may change in the future. Although we are vigorously defending these lawsuits, their ultimate resolution is uncertain."
+     },
+     {
+      "heading": false,
+      "ord": 19,
+      "subheading": "Litigation",
+      "text": "Stryker patent infringement lawsuit: On December 10, 2010, Stryker Corporation and related entities (\"Stryker\") filed suit against us in the U.S. District Court for the Western District of Michigan, alleging that certain of our Pulsavac® Plus Wound Debridement Products infringe three U.S. patents assigned to Stryker. The case was tried beginning on January 15, 2013, and on February 5, 2013, the jury found that we infringed certain claims of the subject patents. The jury awarded $70.0 million in monetary damages for lost profits. The jury also found that we willfully infringed the subject patents. We filed multiple post-trial motions, including a motion seeking a new trial. On August 7, 2013, the trial court issued a ruling denying all of our motions and awarded treble damages and attorneys' fees to Stryker. We filed a notice of appeal to the Court of Appeals for the Federal Circuit to seek reversal of both the jury's verdict and the trial court's rulings on our post-trial motions. Oral argument before the Court of Appeals for the Federal Circuit took place on September 8, 2014. On December 19, 2014, the Federal Circuit issued a decision affirming the $70.0 million lost profits award but reversed the willfulness finding, vacating the treble damages award and vacating and remanding the attorneys' fees award. We accrued an estimated loss of $70.0 million related to this matter in the three month period ended December 31, 2014. On January 20, 2015, Stryker filed a motion with the Federal Circuit for a rehearing en banc. On March 23, 2015, the Federal Circuit denied Stryker's petition. Stryker subsequently filed a petition for certiorari to the U.S. Supreme Court. In July 2015, we paid the final lost profits award of $90.3 million, which includes the original $70.0 million plus pre- and post-judgment interest and damages for sales that occurred post-trial but prior to our entry into a license agreement with Stryker. On October 19, 2015, the U.S. Supreme Court granted Stryker's petition for certiorari. Oral argument took place on February 23, 2016. On June 13, 2016, the U.S. Supreme Court issued its decision, vacating the judgment of the Federal Circuit and remanding the case for further proceedings related to the willfulness issue. On September 12, 2016, the Federal Circuit issued an opinion affirming the jury's willfulness finding and vacating and remanding the trial court's award of treble damages, its finding that this was an exceptional case and its award of attorneys' fees. The case was remanded back to the trial court. Oral argument on Stryker's renewed consolidated motion for enhanced damages and attorneys' fees took place on June 28, 2017. On July 12, 2017, the trial court issued an order reaffirming its award of treble damages, its finding that this was an exceptional case and its award of attorneys' fees. On July 24, 2017, we appealed the ruling to the Federal Circuit and obtained a supersedeas bond staying enforcement of the judgment pending appeal. Oral argument before the Federal Circuit took place on December 3, 2018 and the Federal Circuit affirmed the trial court's ruling in full on December 10, 2018. We accrued an estimated loss of approximately $168.0 million related to the award of treble damages and attorneys' fees in the three-month period ended December 31, 2018. On January 23, 2019, we filed a petition with the Federal Circuit for a rehearing en banc. On March 19, 2019, the petition for rehearing en banc was denied. In late March 2019, we paid the outstanding judgment of approximately $168.0 million. On June 17, 2019, we filed a petition for certiorari seeking U.S. Supreme Court review of the Federal Circuit's decision. On October 7, 2019, the U.S. Supreme Court denied certiorari."
+     },
+     {
+      "heading": false,
+      "ord": 20,
+      "subheading": "Litigation",
+      "text": "Putative Securities Class Action: On December 2, 2016, a complaint was filed in the U.S. District Court for the Northern District of Indiana (Shah v. Zimmer Biomet Holdings, Inc. et al.), naming us, one of our officers and two of our now former officers as defendants. On June 28, 2017, the plaintiffs filed a corrected amended complaint, naming as defendants, in addition to those previously named, current and former members of our Board of Directors, one additional officer, and the underwriters in connection with secondary offerings of our common stock by certain selling stockholders in 2016. On October 6, 2017, the plaintiffs voluntarily dismissed the underwriters without prejudice. On October 8, 2017, the plaintiffs filed a second amended complaint, naming as defendants, in addition to those current and former officers and Board members previously named, certain former stockholders of ours who sold shares of our common stock in secondary public offerings in 2016. We and our current and former officers and Board members named as defendants are sometimes hereinafter referred to as the \"Zimmer Biomet Defendant group\". The former stockholders of ours who sold shares of our common stock in secondary public offerings in 2016 are sometimes hereinafter referred to as the \"Private Equity Fund Defendant group\". The second amended complaint relates to a putative class action on behalf of persons who purchased our common stock between June 7, 2016 and November 7, 2016. The second amended complaint generally alleges that the defendants violated federal securities laws by making materially false and/or misleading statements and/or omissions about our compliance with U.S. Food and Drug Administration (\"FDA\") regulations and our ability to continue to accelerate our organic revenue growth rate in the second half of 2016. The defendants filed their respective motions to dismiss on December 20, 2017, plaintiffs filed their omnibus response to the motions to dismiss on March 13, 2018 and the defendants filed their respective reply briefs on May 18, 2018. On September 27, 2018, the court denied the Zimmer Biomet Defendant group's motion to dismiss in its entirety. The court granted the Private Equity Fund Defendant group's motion to dismiss, without prejudice. On October 9, 2018, the Zimmer Biomet Defendant group filed a motion (i) to amend the court's order on the motion to certify two issues for interlocutory appeal, and (ii) to stay proceedings pending appeal. On February 21, 2019, that motion was denied. On April 11, 2019, the plaintiffs moved for class certification. On June 20, 2019, the Zimmer Biomet Defendant group filed its response. The plaintiffs' motion remained pending as of February 18, 2020. The plaintiffs seek unspecified damages and interest, attorneys' fees, costs, and other relief. Although we believe this lawsuit is without merit, during a mediation in December 2019, plaintiffs and defendants, along with Zimmer Biomet's insurers, reached a settlement in principle to resolve the claims. We have made an accrual for the proposed settlement that we expect to be fully covered by our insurers."
+     },
+     {
+      "heading": false,
+      "ord": 21,
+      "subheading": "Litigation",
+      "text": "Shareholder Derivative Actions: On June 14, 2019 and July 29, 2019, two shareholder derivative actions, Green v. Begley et al. and Detectives Endowment Association Annuity Fund v. Begley et al., were filed in the Court of Chancery in the State of Delaware. On October 2, 2019 and October 11, 2019, two additional shareholder derivative actions, Karp v. Begley et al. and DiGaudio v. Begley et al., were filed in the U.S. District Court for the District of Delaware. The plaintiff in each action seeks to maintain the action purportedly on our behalf against certain of our current and former directors and officers (the \"individual defendants\") and certain former stockholders of ours who sold shares of our common stock in various secondary public offerings in 2016 (the \"private equity fund defendants\"). The plaintiff in each action alleges, among other things, breaches of fiduciary duties against the individual defendants and insider trading against two individual defendants and the private equity fund defendants, based on substantially the same factual allegations as the putative federal securities class action referenced above (Shah v. Zimmer Biomet Holdings, Inc. et al.). The plaintiffs do not seek damages from us, but instead request damages on our behalf from the defendants of an unspecified amount. The plaintiffs also seek attorneys' fees, costs and other relief."
+     },
+     {
+      "heading": true,
+      "ord": 22,
+      "text": "Regulatory Matters, Government Investigations and Other Matters"
+     },
+     {
+      "heading": false,
+      "ord": 23,
+      "subheading": "Regulatory Matters, Government Investigations and Other Matters",
+      "text": "U.S. International Trade Commission Investigation: On March 5, 2019, Heraeus filed a complaint with the U.S. International Trade Commission (\"ITC\") against us and certain of our subsidiaries. The complaint alleges that Biomet misappropriated Heraeus' trade secrets in the formulation and manufacture of two bone cement products now sold by Zimmer Biomet, both of which are imported from our Valence, France facility. Heraeus requested that the ITC institute an investigation and, after the investigation, issue a limited exclusion order and cease and desist orders. On April 5, 2019, the ITC ordered an investigation be instituted into whether we have committed an \"unfair act\" in the importation, sale for importation, or sale after importation of certain bone cement products, and the investigation is ongoing. An evidentiary hearing in front of an administrative law judge at the ITC was held in January 2020 and an initial determination is expected to issue by May 2020. We cannot currently predict the outcome of this investigation. An adverse outcome in this ITC proceeding could have a material adverse effect on our business, financial condition and results of operations."
+     },
+     {
+      "heading": false,
+      "ord": 24,
+      "subheading": "Regulatory Matters, Government Investigations and Other Matters",
+      "text": "FDA warning letters: In August 2018, we received a warning letter from the FDA related to observed non-conformities with current good manufacturing practice requirements of the FDA's Quality System Regulation (21 CFR Part 820) (\"QSR\") at our legacy Biomet manufacturing facility in Warsaw, Indiana (this facility is sometimes referred to in this report as the \"Warsaw North Campus\"). In September 2012, we received a warning letter from the FDA citing concerns relating to certain processes pertaining to products manufactured at our Ponce, Puerto Rico manufacturing facility. We have provided detailed responses to the FDA as to our corrective actions and will continue to work expeditiously to address the issues identified by the FDA during inspections in Warsaw and Ponce. As of December 31, 2019, the Warsaw and Ponce warning letters remained pending. Until the violations cited in the pending warning letters are corrected, we may be subject to additional regulatory action by the FDA, as described more fully below. Additionally, requests for Certificates to Foreign Governments related to products manufactured at certain of our facilities may not be granted and premarket approval applications for Class III devices to which the QSR deviations at these facilities are reasonably related will not be approved until the violations have been corrected. In addition to responding to the warning letters described above, we are in the process of addressing various FDA Form 483 inspectional observations at certain of our manufacturing facilities, including new observations issued by the FDA following an inspection of the Warsaw North Campus in January 2020. The ultimate outcome of these matters is presently uncertain. Among other available regulatory actions, the FDA may impose operating restrictions, including a ceasing of operations, at one or more facilities, enjoining and restraining certain violations of applicable law pertaining to products, seizure of products and assessing civil or criminal penalties against our officers, employees or us. The FDA could also issue a corporate warning letter or a recidivist warning letter or negotiate the entry of a consent decree of permanent injunction with us. The FDA may also recommend prosecution by the U.S. Department of Justice (\"DOJ\"). Any adverse regulatory action, depending on its magnitude, may restrict us from effectively manufacturing, marketing and selling our products and could have a material adverse effect on our business, financial condition and results of operations."
+     },
+     {
+      "heading": false,
+      "ord": 25,
+      "subheading": "Regulatory Matters, Government Investigations and Other Matters",
+      "text": "Deferred Prosecution Agreement (\"DPA\") relating to U.S. Foreign Corrupt Practices Act (\"FCPA\") matters: On January 12, 2017, we resolved previously-disclosed FCPA matters involving Biomet and certain of its subsidiaries. As part of the settlement, (i) Biomet resolved matters with the U.S. Securities and Exchange Commission (the \"SEC\") through an administrative cease-and-desist order (the \"Order\"); (ii) we entered into a DPA with the DOJ; and (iii) JERDS Luxembourg Holding S.à r.l. (\"JERDS\"), the direct parent company of Biomet 3i Mexico SA de CV and an indirect, wholly-owned subsidiary of Biomet, entered into a plea agreement (the \"Plea Agreement\") with the DOJ. The conduct underlying these resolutions occurred prior to our acquisition of Biomet."
+     },
+     {
+      "heading": false,
+      "ord": 26,
+      "subheading": "Regulatory Matters, Government Investigations and Other Matters",
+      "text": "Pursuant to the terms of the Order, Biomet resolved claims with the SEC related to violations of the books and records, internal controls and anti-bribery provisions of the FCPA by disgorging profits to the U.S. government in an aggregate amount of approximately $6.5 million, inclusive of pre-judgment interest, and paying a civil penalty in the amount of $6.5 million (collectively, the \"Civil Settlement Payments\"). We also agreed to pay a criminal penalty of approximately $17.5 million (together with the Civil Settlement Payments, the \"Settlement Payments\") to the U.S. government pursuant to the terms of the DPA. We made the Settlement Payments in January 2017 and, as previously disclosed, had accrued, as of June 24, 2015, the closing date of the Biomet merger, an amount sufficient to cover this matter."
+     },
+     {
+      "heading": false,
+      "ord": 27,
+      "subheading": "Regulatory Matters, Government Investigations and Other Matters",
+      "text": "Under the DPA, which has a term of three years, the DOJ agreed to defer criminal prosecution of us in connection with the charged violation of the internal controls provision of the FCPA as long as we comply with the terms of the DPA. In addition, we are subject to oversight by an independent compliance monitor, who was appointed effective as of August 7, 2017. The monitorship may remain in place until August 7, 2020. If we remain in compliance with the DPA during its term, the charges against us will be dismissed with prejudice. The term of the DPA and monitorship may be extended for up to one additional year at the DOJ's discretion. In addition, under its Plea Agreement with the DOJ, JERDS pleaded guilty on January 13, 2017 to aiding and abetting a violation of the books and records provision of the FCPA. In light of the DPA we entered into, JERDS paid only a nominal assessment and no criminal penalty."
+     },
+     {
+      "heading": false,
+      "ord": 28,
+      "subheading": "Regulatory Matters, Government Investigations and Other Matters",
+      "text": "If we do not comply with the terms of the DPA, we could be subject to prosecution for violating the internal controls provisions of the FCPA and the conduct of Biomet and its subsidiaries described in the DPA, which conduct pre-dated our acquisition of Biomet, as well as any new or continuing violations. We could also be subject to exclusion by the Office of Inspector General of the Department of Health and Human Services (\"OIG\") from participation in federal healthcare programs, including Medicaid and Medicare. Any of these events could have a material adverse effect on our business, financial condition, results of operations and cash flows."
+     }
+    ],
+    "paragraphs_omitted": 0,
+    "section_heading": "",
+    "xref": null
+   }
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1136869/000156459020005657/zbh-10k_20191231.htm"
+ },
+ "terms_not_found": [
+  "areas",
+  "arrangements",
+  "beyond",
+  "consulting",
+  "development",
+  "education",
+  "improper",
+  "indicate",
+  "medical",
+  "nature",
+  "otherwise",
+  "payment",
+  "present",
+  "primarily",
+  "produce",
+  "professional",
+  "research",
+  "spanning",
+  "submitted",
+  "variety"
+ ],
+ "thread": {
+  "absence_evidence": null,
+  "absence_note": "absent",
+  "absence_verified": true,
+  "agency_or_court": "HHS-OIG",
+  "filings_with_mention": 10,
+  "first_mention": {
+   "accession": "0001564590-17-016390",
+   "filed_date": "2017-08-08",
+   "form": "10-Q",
+   "kind": "contingencies",
+   "matter_text": "OIG subpoena: In June 2017, we received a subpoena from the OIG. The subpoena requests that we produce a variety of records primarily related to our healthcare professional consulting arrangements (including in the areas of medical education, product development, and clinical research) for the period spanning January 1, 2010 to the present. The subpoena does not indicate the nature of the OIG's investigation beyond reference to possible false or otherwise improper claims submitted for payment. We are in the process of responding to the subpoena. We cannot currently predict the outcome of this investigation.",
+   "paragraph_id": "par_7a2f3b0f13110106",
+   "paragraph_text": "OIG subpoena: In June 2017, we received a subpoena from the OIG. The subpoena requests that we produce a variety of records primarily related to our healthcare professional consulting arrangements (including in the areas of medical education, product development, and clinical research) for the period spanning January 1, 2010 to the present. The subpoena does not indicate the nature of the OIG's investigation beyond reference to possible false or otherwise improper claims submitted for payment. We are in the process of responding to the subpoena. We cannot currently predict the outcome of this investigation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1136869/000156459017016390/zbh-10q_20170630.htm"
+  },
+  "id": "inq_108aa143745d346d",
+  "last_mention": [
+   {
+    "accession": "0001564590-19-040417",
+    "filed_date": "2019-11-05",
+    "form": "10-Q",
+    "kind": "contingencies",
+    "matter_text": "OIG subpoena: In June 2017, we received a subpoena from the OIG. The subpoena requests that we produce a variety of records primarily related to our healthcare professional consulting arrangements (including in the areas of medical education, product development, and clinical research) for the period spanning January 1, 2010 to the present. The subpoena does not indicate the nature of the OIG's investigation beyond reference to possible false or otherwise improper claims submitted for payment. We are in the process of responding to the subpoena. We cannot currently predict the outcome of this investigation.",
+    "paragraph_id": "par_8dd4b9ee5627c830",
+    "paragraph_text": "OIG subpoena: In June 2017, we received a subpoena from the OIG. The subpoena requests that we produce a variety of records primarily related to our healthcare professional consulting arrangements (including in the areas of medical education, product development, and clinical research) for the period spanning January 1, 2010 to the present. The subpoena does not indicate the nature of the OIG's investigation beyond reference to possible false or otherwise improper claims submitted for payment. We are in the process of responding to the subpoena. We cannot currently predict the outcome of this investigation.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1136869/000156459019040417/zbh-10q_20190930.htm"
+   }
+  ],
+  "matter_type": "subpoena",
+  "mentions": 10,
+  "merged_from": [],
+  "review": "model",
+  "status": "not_in_latest",
+  "title": "HHS-OIG: healthcare professional consulting arrangements subpoena"
+ },
+ "ticker": "ZBH",
+ "truncated": false,
+ "verify_version": "1"
+}
