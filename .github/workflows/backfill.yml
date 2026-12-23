@@ -137,7 +137,7 @@ jobs:
           name: shard-${{ matrix.shard }}
           path: work/shard-${{ matrix.shard }}.sqlite
           if-no-files-found: error
-          retention-days: 7
+          retention-days: 3
 
   merge:
     needs: [plan, shard]
@@ -183,13 +183,13 @@ jobs:
           name: dist
           path: dist
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 7
       - uses: actions/upload-artifact@v4
         with:
           name: review-packets
           path: review-packets
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 7
       - name: Save state
         if: ${{ inputs.save_state }}
         env:

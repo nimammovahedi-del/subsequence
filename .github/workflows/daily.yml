@@ -77,7 +77,7 @@ jobs:
           name: dist
           path: dist
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 1  # about 180 MB a day; the next run rebuilds it from the saved state
       - uses: actions/upload-artifact@v4
         with:
           name: review-packets
