@@ -56,7 +56,9 @@ requested requesting response responded seeking should their there these those u
 """.split())
 
 INSTRUCTIONS = {
-    "task": ("Read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and "
+    "task": ("First read the thread's last mention: if it already states an outcome (settled, paid, closed, dismissed, "
+             "decided), the matter did not go quiet, so use `outcome_stated_elsewhere` and quote that sentence. "
+             "Otherwise read `later_annual_report.sections` in full: every paragraph of the legal-proceedings and "
              "contingencies sections of the first 10-K filed after the thread's last mention. Decide whether "
              "the matter of `thread` (see its first and last mention) is described anywhere in them, in any "
              "words. `keyword_hits` lists where the thread's distinguishing terms occur, to help, but a hit is "
@@ -67,9 +69,11 @@ INSTRUCTIONS = {
             "absent": "no paragraph of these sections describes the matter",
             "reworded_still_present": "a paragraph describes the same matter in other words",
             "merged_into_other_paragraph": "the matter is now a clause or sentence inside a broader paragraph",
-            "outcome_stated_elsewhere": "a paragraph states the outcome (settled, closed, resolved, dismissed)",
+            "outcome_stated_elsewhere": "the last mention or a later paragraph states the outcome (settled, "
+                                        "closed, resolved, dismissed)",
         },
-        "absence_evidence": "short quote (at most 500 characters) from these sections supporting the note; "
+        "absence_evidence": "short quote (at most 500 characters) from these sections, or from the last "
+                            "mention for an outcome stated there, supporting the note; "
                             "for 'absent', leave it out or quote the closest paragraph's first words",
         "absence_verified": "true: you read the complete sections in this packet (only then)",
         "review": "'model' (default) or 'human'",
