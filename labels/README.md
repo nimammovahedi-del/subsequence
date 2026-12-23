@@ -74,7 +74,9 @@ packet has the whole evidence:
   `terms_not_found` lists the terms that occur nowhere. A hit is not proof
   that the matter is there and a miss is not proof that it is gone.
 
-Read the sections in full, then set `absence_note`, `absence_evidence` and
+Read the thread's last mention first. If it already states an outcome, the
+matter did not go quiet: use `outcome_stated_elsewhere` and quote it.
+Otherwise read the sections in full, then set `absence_note`, `absence_evidence` and
 `absence_verified: true` on the thread. Packets stay under about 600 KB: when
 one would be larger, paragraph text is cut with `[TRUNCATED: n of m
 characters shown]` markers (the cap is lowered step by step, `truncated` and
@@ -143,7 +145,7 @@ filings mention the matter again the note is ignored.
 | `absent` | no paragraph of the next filing describes the matter | stays in went-quiet |
 | `reworded_still_present` | the next filing describes it in new words | status stays `not_in_latest`, left out of went-quiet. If the reworded text formed its own thread, prefer `same_matter_as` |
 | `merged_into_other_paragraph` | it is now a clause inside a broader paragraph | as above |
-| `outcome_stated_elsewhere` | the next filing states the outcome | exported with status `outcome_stated`; `absence_evidence` becomes the outcome text |
+| `outcome_stated_elsewhere` | the last mention itself, or the next filing, states the outcome | exported with status `outcome_stated`; `absence_evidence` becomes the outcome text |
 
 `status`, first and last mention, and events always come from the filings and
 cannot be labelled: they are facts about which filing says what. A label with
